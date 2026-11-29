@@ -5,7 +5,7 @@ import { html, raw, render, ICON } from '../../lib/dom.js';
 import * as store from '../../lib/store.js';
 import { kitTabs } from '../../components/kit.js';
 import { mountDrill } from '../../components/stepdrill.js';
-import { TABS, EYEBROW } from './shared.js';
+import { TABS, EYEBROW, FINAL_TABS } from './shared.js';
 
 const PAGES = {
   final: {
@@ -17,10 +17,6 @@ const PAGES = {
     lede: 'Units 1 and 2 as step-by-step problems: reactivity, mechanisms and First Law thermodynamics. Pick an answer and the next step opens; a wrong pick tells you why. Cross out energy-balance terms the way you would on the paper.',
   },
 };
-export const FINAL_TABS = [
-  { key: 'final-drill', label: 'Final drill', href: '/chem/final/drill' },
-  { key: 'drill', label: 'Midterm step drill', href: '/chem/midterm/drill' },
-];
 
 export default async function drill({ el, route }) {
   const which = route.page === 'final' ? 'final' : 'midterm';

@@ -28,3 +28,13 @@ export const TABS = [
   { key: 'drill', label: 'Step drill', href: `${BASE}/drill` },
   { key: 'mechanisms', label: 'Mechanism drills', href: `${BASE}/mechanisms` },
 ];
+
+// Final exam kit (Lectures 2–33): papers, worked practice questions and the step drills.
+export const FINAL = '/chem/final';
+export const FINAL_EYEBROW = 'APSC 131 · Final exam · Lectures 2–33';
+export const FINAL_TABS = [
+  { key: 'finals', label: 'Practice finals', href: `${FINAL}/finals` },
+  { key: 'practice', label: 'Practice questions', href: `${FINAL}/practice` },
+  { key: 'final-drill', label: 'Final drill', href: `${FINAL}/drill` },
+  { key: 'drill', label: 'Midterm step drill', href: `${BASE}/drill` },
+];

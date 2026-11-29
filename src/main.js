@@ -90,7 +90,11 @@ const ROUTES = [
   { re: /^\/chem\/midterm\/midterms\/([1-4])\/key$/, nav: 'kit-midterms', keys: ['n'], page: 'key', load: () => import('./views/chem/midterms.js') },
   { re: /^\/chem\/midterm\/mechanisms$/, nav: 'kit-mechanisms', page: 'mechanisms', load: () => import('./views/chem/midterms.js') },
   { re: /^\/chem\/midterm\/drill$/, nav: 'kit-drill', page: 'midterm', load: () => import('./views/chem/drill.js') },
-  { re: /^\/chem\/final$/, nav: 'kit-final-drill', page: 'final', load: () => import('./views/chem/drill.js') },
+  { re: /^\/chem\/final$/, nav: 'kit-finals', load: () => import('./views/chem/finals.js') },
+  { re: /^\/chem\/final\/finals$/, nav: 'kit-finals', load: () => import('./views/chem/finals.js') },
+  { re: /^\/chem\/final\/finals\/([1-5])$/, nav: 'kit-finals', keys: ['n'], load: () => import('./views/chem/finals.js') },
+  { re: /^\/chem\/final\/finals\/([1-5])\/key$/, nav: 'kit-finals', keys: ['n'], page: 'key', load: () => import('./views/chem/finals.js') },
+  { re: /^\/chem\/final\/practice$/, nav: 'kit-practice', load: () => import('./views/chem/practice.js') },
   { re: /^\/chem\/final\/drill$/, nav: 'kit-final-drill', page: 'final', load: () => import('./views/chem/drill.js') },
   { re: /^\/rocks\/midterm\/midterms$/, nav: 'kit-midterms', load: () => import('./views/rocks/midterms.js') },
   { re: /^\/rocks\/midterm\/midterms\/([1-5])$/, nav: 'kit-midterms', keys: ['n'], load: () => import('./views/rocks/midterms.js') },
@@ -259,7 +263,11 @@ function kitDescription(path) {
   if (path === '/chem/midterm/midterms') return 'Four full-length APSC 131 practice midterms in the real format (3 hours, five free-response questions, 100 points), each with a worked answer key, marks and diagrams.';
   if (/^\/chem\/midterm\/midterms\/\d\/key$/.test(path)) return 'Worked answer key for an APSC 131 practice midterm: setup, numbers, what each mark is for, and diagrams for mechanisms, P-V work and energy balances.';
   if (/^\/chem\/midterm\/midterms\/\d$/.test(path)) return 'An APSC 131 practice midterm: five 20-point free-response questions on reactivity and First Law thermodynamics, with a worked answer key.';
-  if (path === '/chem/final' || path === '/chem/final/drill') return 'APSC 131 final exam drill: 56 step-by-step problems covering Lectures 2\u201333, from reactivity and entropy to semiconductors, polymers and material selection, with instant feedback on every step.';
+  if (path === '/chem/final' || path === '/chem/final/finals') return 'Five full-length APSC 131 practice finals in the real format (3 hours, six free-response questions, 100 points): three at exam level and two hard, each with a worked answer key.';
+  if (/^\/chem\/final\/finals\/\d\/key$/.test(path)) return 'Worked answer key for an APSC 131 practice final: setup, numbers with units, what each mark is for, and diagrams for MO theory, energy balances and stress-strain curves.';
+  if (/^\/chem\/final\/finals\/\d$/.test(path)) return 'An APSC 131 practice final: six free-response questions on reactivity, thermodynamics and engineering materials, worth 100 points, with a worked answer key.';
+  if (path === '/chem/final/practice') return 'Sixty APSC 131 final practice questions in 12 topics, from bonding and energy balances to Gibbs energy, semiconductors and polymers, each with a full worked solution.';
+  if (path === '/chem/final/drill') return 'APSC 131 final exam drill: 56 step-by-step problems covering Lectures 2\u201333, from reactivity and entropy to semiconductors, polymers and material selection, with instant feedback on every step.';
   if (path === '/chem/midterm/drill') return 'APSC 131 midterm step drill: 28 step-by-step problems on reactivity, mechanisms and First Law energy balances, with instant feedback and energy-term cross-outs.';
   if (path === '/chem/midterm/mechanisms') return 'Five APSC 131 electron-pushing mechanism drills with a full key: saponification, amide formation, borohydride reduction, hydration and ether synthesis.';
   if (path === '/rocks/midterm/midterms') return 'Five APSC 151 practice midterms: 150 multiple-choice questions with instant feedback and an explanation of every answer.';
@@ -371,7 +379,7 @@ function sidebarHTML(c) {
     : item('midterms', 'midterms', 'Practice midterms') + item('topics', 'topics', 'Topics to understand') + item('memorize', 'memorize', 'Memorization guide') + item('drills', 'drills', 'Drills') + item('calculations', 'calculations', 'Calculations') + item('flashcards', 'flashcards', 'Flashcards')}
       </ul>
       ${chem ? `<div class="nav-group"><span class="gl"><i class="sw final"></i>Final exam</span><span class="gs">Lectures 2–33 · cumulative</span></div>
-      <ul class="nav final"><li><a href="/chem/final/drill" data-nav="kit-final-drill">Final drill</a></li></ul>` : ''}
+      <ul class="nav final"><li><a href="/chem/final/finals" data-nav="kit-finals">Practice finals</a></li><li><a href="/chem/final/practice" data-nav="kit-practice">Practice questions</a></li><li><a href="/chem/final/drill" data-nav="kit-final-drill">Final drill</a></li></ul>` : ''}
       <div class="sidebar-foot">
         <span class="test-date">Midterm · ${chem ? 'Thu Nov 5, 6:00 PM' : 'Tue Nov 3, 7:00 PM'}</span>
         <span class="countdown" id="countdown"></span>
