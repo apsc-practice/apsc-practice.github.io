@@ -1,0 +1,967 @@
+{
+ "id": "m2",
+ "title": "Practice Midterm 2",
+ "level": "standard",
+ "basis": "2024 Midterm 2 layout",
+ "minutes": 120,
+ "totalMarks": 60,
+ "pdf": "/assets/pdf/APSC171_Test2_Practice_Midterm_2.pdf",
+ "keyPdf": "/assets/pdf/APSC171_Test2_Midterm_2_Solution_Key.pdf",
+ "questions": [
+  {
+   "n": 1,
+   "marks": 6,
+   "title": "Download table",
+   "topics": [
+    "riemann"
+   ],
+   "statement": "<p>The <strong>download speed</strong> of a large file is recorded every 30 seconds. Download speed is the <em>rate</em> at which data arrives, measured in megabits per second (Mb/s). Recall that <span class=\"math inline\">1</span> byte <span class=\"math inline\">=8</span> bits, so <span class=\"math inline\">1</span> MB <span class=\"math inline\">=8</span> Mb.</p>\n<div class=\"center\">\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: left;\">Time (s)</th>\n<th style=\"text-align: center;\">0</th>\n<th style=\"text-align: center;\">30</th>\n<th style=\"text-align: center;\">60</th>\n<th style=\"text-align: center;\">90</th>\n<th style=\"text-align: center;\">120</th>\n<th style=\"text-align: center;\">150</th>\n<th style=\"text-align: center;\">180</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: left;\">Download speed (Mb/s)</td>\n<td style=\"text-align: center;\">42</td>\n<td style=\"text-align: center;\">55</td>\n<td style=\"text-align: center;\">61</td>\n<td style=\"text-align: center;\">58</td>\n<td style=\"text-align: center;\">64</td>\n<td style=\"text-align: center;\">50</td>\n<td style=\"text-align: center;\">47</td>\n</tr>\n</tbody>\n</table>\n</div>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Use a right sum with 6 intervals, RIGHT(6), to estimate the total amount of data downloaded during these 3 minutes, in <strong>megabytes (MB)</strong>. Include units in all answers. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Use a trapezoidal sum with 6 intervals, TRAP(6), to estimate the total amount of data downloaded, in MB. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The file is 1300 MB in size. Using your TRAP(6) estimate, and assuming the speed stays at 47 Mb/s from <span class=\"math inline\">t=180</span> s onward, about how many more seconds will the download take? <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>The integral of a rate gives the total: data <span class=\"math inline\">=\\int (\\text{Mb/s})\\,dt</span> has units of Mb. Here <span class=\"math inline\">\\Delta t=30</span> s.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">\\text{RIGHT}(6)=30\\,(55+61+58+64+50+47)=30(335)=10\\,050</span> Mb, and <span class=\"math inline\">\\dfrac{10\\,050\\text{ Mb}}{8\\text{ Mb/MB}}=\\boxed{1256\\text{ MB}}</span>  (1256.25).</p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\text{TRAP}(6)=30\\Big(\\dfrac{42}{2}+55+61+58+64+50+\\dfrac{47}{2}\\Big)=30(332.5)=9975</span> Mb <span class=\"math inline\">=\\boxed{1247\\text{ MB}}</span>  (1246.875).<br/>\n(Equivalently, <span class=\"math inline\">\\text{TRAP}=\\frac{\\text{LEFT}+\\text{RIGHT}}{2}</span> with <span class=\"math inline\">\\text{LEFT}(6)=30(330)=9900</span> Mb.)</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Remaining: <span class=\"math inline\">1300-1246.875=53.125</span> MB <span class=\"math inline\">=425</span> Mb. At 47 Mb/s this takes <span class=\"math inline\">\\dfrac{425}{47}\\approx\\boxed{9.04\\text{ s}}</span>.</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> correct RIGHT values (the last six); <span class=\"mpt\">1</span> <span class=\"math inline\">\\Delta t=30</span> s and the sum; <span class=\"mpt\">1</span> converts Mb to MB with units. (b) <span class=\"mpt\">1</span> correct TRAP weights (half of each endpoint); <span class=\"mpt\">1</span> value in MB. (c) <span class=\"mpt\">1</span> correct reasoning and value (follow-through accepted).</p>",
+   "verify": null,
+   "insight": "<p>The speed is not monotonic (it rises, then falls), so you cannot say whether LEFT or RIGHT is an over- or underestimate. Only claim bounds when the rate is monotonic. Watch the bit/byte conversion: it is a factor of 8, and it is easy to multiply when you should divide.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "riemann",
+     "prompt": "RIGHT(6) estimate of the data downloaded, in MB",
+     "answerTex": "\\text{RIGHT}(6)=10\\,050\\text{ Mb}=1256.25\\approx 1256\\text{ MB}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "10050/8",
+       "unit": "MB"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "1256"
+      ],
+      [
+       "1256.25"
+      ],
+      [
+       "10050/8"
+      ]
+     ],
+     "reject": [
+      [
+       "10050"
+      ],
+      [
+       "1237.5"
+      ],
+      [
+       "80400"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "riemann",
+     "prompt": "TRAP(6) estimate of the data downloaded, in MB",
+     "answerTex": "\\text{TRAP}(6)=9975\\text{ Mb}\\approx 1247\\text{ MB}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "9975/8",
+       "unit": "MB"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "1247"
+      ],
+      [
+       "1246.875"
+      ],
+      [
+       "9975/8"
+      ]
+     ],
+     "reject": [
+      [
+       "9975"
+      ],
+      [
+       "1256"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "riemann",
+     "prompt": "How many more seconds the download takes (follow-through from your TRAP(6) value is accepted)",
+     "answerTex": "\\tfrac{(1300-1246.875)\\cdot 8}{47}=\\tfrac{425}{47}\\approx 9.04\\text{ s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "425/47",
+       "unit": "s",
+       "tol": 0.05
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "9.04"
+      ],
+      [
+       "9.02"
+      ],
+      [
+       "425/47"
+      ]
+     ],
+     "reject": [
+      [
+       "1.13"
+      ],
+      [
+       "72.3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 12,
+   "title": "Three integrals",
+   "topics": [
+    "parts",
+    "sub"
+   ],
+   "statement": "<p>Evaluate the following definite and indefinite integrals. As always, show your work.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">\\displaystyle\\int x\\cos(3x)\\,dx</span> <span class=\"marks\" title=\"4 marks\">[4]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\displaystyle\\int_0^{\\pi/2} \\cos(x)\\,e^{\\sin x}\\,dx</span> <span class=\"marks\" title=\"4 marks\">[4]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p><span class=\"math inline\">\\displaystyle\\int_0^{3/2} \\frac{1}{\\sqrt{9-x^2}}\\,dx</span> <span class=\"marks\" title=\"4 marks\">[4]</span></p></li>\n</ol>",
+   "solution": "<div class=\"sol-part\"><span class=\"sol-label\">(a)</span><p>This is a product of <span class=\"math inline\">x</span> and a trig function with no inner derivative to cancel, so use integration by parts. Let <span class=\"math inline\">u=x</span> (<span class=\"math inline\">du=dx</span>) and <span class=\"math inline\">dv=\\cos(3x)\\,dx</span> (<span class=\"math inline\">v=\\tfrac13\\sin 3x</span>, by guess-and-check: <span class=\"math inline\">\\frac{d}{dx}\\sin 3x=3\\cos3x</span>). <span class=\"math display\">\\begin{aligned}\n\\int x\\cos3x\\,dx&amp;=\\frac{x}{3}\\sin 3x-\\int\\frac13\\sin3x\\,dx=\\frac{x}{3}\\sin3x-\\frac13\\Big(-\\frac13\\cos3x\\Big)+C\\\\&amp;=\\boxed{\\frac{x}{3}\\sin 3x+\\frac 19\\cos 3x+C}\n\\end{aligned}</span></p></div>\n<div class=\"sol-part\"><span class=\"sol-label\">(b)</span><p>The inner function <span class=\"math inline\">\\sin x</span> has derivative <span class=\"math inline\">\\cos x</span>, which appears as a factor, so substitute <span class=\"math inline\">w=\\sin x</span>, <span class=\"math inline\">dw=\\cos x\\,dx</span>. Bounds: <span class=\"math inline\">x=0\\Rightarrow w=0</span>, <span class=\"math inline\">x=\\frac\\pi2\\Rightarrow w=1</span>. <span class=\"math display\">\\int_0^{\\pi/2}\\cos x\\,e^{\\sin x}\\,dx=\\int_0^1 e^w\\,dw=\\Big[e^w\\Big]_0^1=\\boxed{e-1\\approx 1.718}</span></p></div>\n<div class=\"sol-part\"><span class=\"sol-label\">(c)</span><p>The form <span class=\"math inline\">\\frac{1}{\\sqrt{a^2-x^2}}</span> is an arcsine form, but it needs a 1 in place of the 9. Factor it out: <span class=\"math inline\">\\sqrt{9-x^2}=3\\sqrt{1-(x/3)^2}</span>. Let <span class=\"math inline\">w=x/3</span>, so <span class=\"math inline\">dx=3\\,dw</span>. Bounds: <span class=\"math inline\">0\\to0</span>, <span class=\"math inline\">\\tfrac32\\to\\tfrac12</span>. <span class=\"math display\">\\int_0^{3/2}\\frac{dx}{3\\sqrt{1-(x/3)^2}}=\\int_0^{1/2}\\frac{3\\,dw}{3\\sqrt{1-w^2}}=\\Big[\\arcsin w\\Big]_0^{1/2}=\\frac\\pi6-0=\\boxed{\\frac{\\pi}{6}\\approx 0.5236}</span></p></div>",
+   "marking": "<p>Each part <span class=\"mpt\">4</span>: <span class=\"mpt\">1</span> correct method and setup (<span class=\"math inline\">u,dv</span> or <span class=\"math inline\">w,dw</span>); <span class=\"mpt\">1</span> correct intermediate integral; <span class=\"mpt\">1</span> correct antiderivative; <span class=\"mpt\">1</span> final answer (<span class=\"math inline\">+C</span> in (a); bounds handled correctly in (b) and (c)). A common deduction is mixing <span class=\"math inline\">x</span>-bounds with a <span class=\"math inline\">w</span>-integral (<span class=\"math inline\">-1</span>).</p>",
+   "verify": "<p>(a) <span class=\"math inline\">\\frac{d}{dx}\\big[\\frac x3\\sin3x+\\frac19\\cos3x\\big]=\\frac13\\sin3x+x\\cos3x-\\frac13\\sin3x=x\\cos3x</span> ✓ (b) the integrand starts at 1, peaks near 1.46 and drops to 0 at <span class=\"math inline\">\\frac\\pi2</span>, so an average height of about 1.1 over a width of 1.57 gives about 1.7, matching <span class=\"math inline\">1.718</span> (c) the integrand is about <span class=\"math inline\">\\tfrac13</span> on <span class=\"math inline\">[0,1.5]</span>, giving roughly <span class=\"math inline\">0.5</span> ✓</p>",
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 4,
+     "topic": "parts",
+     "prompt": "\\(\\displaystyle\\int x\\cos(3x)\\,dx\\)",
+     "answerTex": "\\dfrac{x}{3}\\sin 3x+\\dfrac19\\cos 3x+C",
+     "fields": [
+      {
+       "kind": "antiderivative",
+       "value": "x*sin(3*x)/3+cos(3*x)/9",
+       "var": "x",
+       "domain": [
+        -3,
+        3
+       ],
+       "requireC": true
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "x sin(3x)/3 + cos(3x)/9 + C"
+      ],
+      [
+       "(x/3)sin(3x) + (1/9)cos(3x) + C"
+      ]
+     ],
+     "reject": [
+      [
+       "x sin(3x)/3 - cos(3x)/9 + C"
+      ],
+      [
+       "x sin(3x)/3 + cos(3x)/9"
+      ],
+      [
+       "3x sin(3x) + 9cos(3x) + C"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 4,
+     "topic": "sub",
+     "prompt": "\\(\\displaystyle\\int_0^{\\pi/2} \\cos(x)\\,e^{\\sin x}\\,dx\\)",
+     "answerTex": "e-1\\approx 1.718",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "e-1"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "e-1"
+      ],
+      [
+       "1.718"
+      ],
+      [
+       "1.72"
+      ]
+     ],
+     "reject": [
+      [
+       "e"
+      ],
+      [
+       "e^(pi/2)-1"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 4,
+     "topic": "sub",
+     "prompt": "\\(\\displaystyle\\int_0^{3/2} \\frac{1}{\\sqrt{9-x^2}}\\,dx\\)",
+     "answerTex": "\\dfrac{\\pi}{6}\\approx 0.5236",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "pi/6"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "pi/6"
+      ],
+      [
+       "0.5236"
+      ],
+      [
+       "0.524"
+      ]
+     ],
+     "reject": [
+      [
+       "pi/18"
+      ],
+      [
+       "pi/2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 6,
+   "title": "arctan x by parts",
+   "topics": [
+    "parts"
+   ],
+   "statement": "<p>Consider the integral <span class=\"math inline\">\\displaystyle\\int \\arctan(x)\\,dx</span>.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Evaluate the indefinite integral. <span class=\"marks\" title=\"5 marks\">[5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Determine by differentiating whether or not your answer to part (a) is correct. State your conclusion clearly for the grader. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"sol-part\"><span class=\"sol-label\">(a)</span><p>We know the <em>derivative</em> of <span class=\"math inline\">\\arctan x</span>, but not its antiderivative. So use parts with <span class=\"math inline\">u=\\arctan x</span> and the “invisible” factor <span class=\"math inline\">dv=1\\,dx</span>: <span class=\"math display\">u=\\arctan x\\Rightarrow du=\\frac{1}{1+x^2}\\,dx,\\qquad dv=dx\\Rightarrow v=x.</span> <span class=\"math display\">\\int\\arctan x\\,dx=x\\arctan x-\\int\\frac{x}{1+x^2}\\,dx.</span> For the new integral let <span class=\"math inline\">w=1+x^2</span>, <span class=\"math inline\">dw=2x\\,dx</span>: <span class=\"math inline\">\\int\\frac{x}{1+x^2}dx=\\frac12\\int\\frac{dw}{w}=\\frac12\\ln|w|=\\frac12\\ln(1+x^2)</span>. <span class=\"math display\">\\int\\arctan x\\,dx=\\boxed{x\\arctan x-\\tfrac 12\\ln(1+x^2)+C}</span> (No absolute value is needed since <span class=\"math inline\">1+x^2&gt;0</span>.)</p></div>\n<div class=\"sol-part\"><span class=\"sol-label\">(b)</span><p><span class=\"math inline\">\\dfrac{d}{dx}\\Big[x\\arctan x-\\tfrac12\\ln(1+x^2)\\Big]=\\arctan x+\\dfrac{x}{1+x^2}-\\dfrac12\\cdot\\dfrac{2x}{1+x^2}=\\arctan x.</span>  This is the original integrand, so <strong>part (a) is correct</strong>.</p></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> chooses <span class=\"math inline\">u=\\arctan x</span>, <span class=\"math inline\">dv=dx</span>; <span class=\"mpt\">1</span> correct <span class=\"math inline\">du</span> and <span class=\"math inline\">v</span>; <span class=\"mpt\">1</span> correct <span class=\"math inline\">uv-\\int v\\,du</span>; <span class=\"mpt\">1</span> substitution for <span class=\"math inline\">\\int\\frac{x}{1+x^2}dx</span>; <span class=\"mpt\">1</span> final answer with <span class=\"math inline\">+C</span>. (b) <span class=\"mpt\">1</span> correct differentiation with a stated conclusion.</p>",
+   "verify": null,
+   "insight": "<p>“Lone” inverse functions (<span class=\"math inline\">\\ln x</span>, <span class=\"math inline\">\\arctan x</span>, <span class=\"math inline\">\\arcsin x</span>) are integrated by parts with <span class=\"math inline\">dv=dx</span>. Their derivatives are algebraic, so the new integral is usually a quick substitution.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 5,
+     "topic": "parts",
+     "prompt": "\\(\\displaystyle\\int \\arctan(x)\\,dx\\)",
+     "answerTex": "x\\arctan x-\\tfrac12\\ln(1+x^2)+C",
+     "fields": [
+      {
+       "kind": "antiderivative",
+       "value": "x*arctan(x)-ln(1+x^2)/2",
+       "var": "x",
+       "domain": [
+        -3,
+        3
+       ],
+       "requireC": true
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "x arctan(x) - ln(1+x^2)/2 + C"
+      ],
+      [
+       "x tan^-1(x) - 0.5ln(x^2+1) + C"
+      ]
+     ],
+     "reject": [
+      [
+       "x arctan(x) + ln(1+x^2)/2 + C"
+      ],
+      [
+       "x arctan(x) - ln(1+x^2)/2"
+      ],
+      [
+       "x arctan(x) - ln(1+x^2) + C"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "parts",
+     "prompt": "Differentiate your answer to (a) and state clearly whether it is correct",
+     "answerTex": "\\tfrac{d}{dx}\\big[x\\arctan x-\\tfrac12\\ln(1+x^2)\\big]=\\arctan x+\\tfrac{x}{1+x^2}-\\tfrac{x}{1+x^2}=\\arctan x,\\text{ so (a) is correct}",
+     "fields": [],
+     "selfMark": true,
+     "accept": [],
+     "reject": []
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 4,
+   "title": "Velocity graph",
+   "topics": [
+    "net"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>A particle moves along a straight line. Its velocity <span class=\"math inline\">v(t)</span>, in m/s, is shown in the graph for <span class=\"math inline\">0\\le t\\le 8</span> seconds. The graph consists of straight line segments.</p>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 4\" decoding=\"async\" height=\"238\" loading=\"lazy\" src=\"/assets/figures/m2-q4-f1-9994611b79.svg\" width=\"461\"/></figure>\n</div></div>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the displacement of the particle from <span class=\"math inline\">t=0</span> to <span class=\"math inline\">t=8</span>. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the total distance travelled from <span class=\"math inline\">t=0</span> to <span class=\"math inline\">t=8</span>. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>If the particle’s position at <span class=\"math inline\">t=0</span> is <span class=\"math inline\">s(0)=-3</span> m, find <span class=\"math inline\">s(8)</span>. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>At what time in <span class=\"math inline\">[0,8]</span> is the particle farthest from its starting point, and how far away is it then? <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<figure class=\"fig annotated\"><img src=\"/assets/figures/m2-q4-f1a-3f0f8e777b.svg\" width=\"461\" height=\"238\" alt=\"Annotated figure for question 4\" loading=\"lazy\" decoding=\"async\"><figcaption>Annotated figure</figcaption></figure>\n<p>Signed areas: <span class=\"math inline\">[0,2]</span> rectangle <span class=\"math inline\">4\\times2=+8</span>; <span class=\"math inline\">[2,4]</span> triangle <span class=\"math inline\">\\tfrac12(2)(4)=+4</span>; <span class=\"math inline\">[4,6]</span> triangle <span class=\"math inline\">-\\tfrac12(2)(2)=-2</span>; <span class=\"math inline\">[6,8]</span> rectangle <span class=\"math inline\">-2\\times2=-4</span>.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Displacement <span class=\"math inline\">=\\int_0^8v\\,dt=8+4-2-4=\\boxed{6\\text{ m}}</span> (in the positive direction).</p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Distance <span class=\"math inline\">=\\int_0^8|v|\\,dt=8+4+2+4=\\boxed{18\\text{ m}}</span>.</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Net change theorem: <span class=\"math inline\">s(8)=s(0)+\\int_0^8 v\\,dt=-3+6=\\boxed{3\\text{ m}}</span>.</p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p><span class=\"math inline\">v&gt;0</span> on <span class=\"math inline\">[0,4)</span>, so the particle moves forward until <span class=\"math inline\">t=4</span>, then moves backward. Its displacement peaks at <span class=\"math inline\">t=4</span>: <span class=\"math inline\">\\int_0^4v\\,dt=12</span>. Afterwards it returns 6 m, ending 6 m from the start. So it is farthest at .</p></li>\n</ol>",
+   "marking": "<p><span class=\"mpt\">1</span> each part. In (d), both the time and the distance are needed.</p>",
+   "verify": null,
+   "insight": "<p>Displacement uses <em>signed</em> area; distance uses <em>total</em> area. The farthest point is where <span class=\"math inline\">v</span> changes sign (a critical point of position). This is the same idea as finding a maximum, applied to <span class=\"math inline\">s(t)</span>, whose derivative is <span class=\"math inline\">v(t)</span>.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1,
+     "topic": "net",
+     "prompt": "Displacement from \\(t=0\\) to \\(t=8\\)",
+     "answerTex": "6\\text{ m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "6",
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "6"
+      ]
+     ],
+     "reject": [
+      [
+       "18"
+      ],
+      [
+       "-6"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "net",
+     "prompt": "Total distance travelled from \\(t=0\\) to \\(t=8\\)",
+     "answerTex": "18\\text{ m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "18",
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "18"
+      ]
+     ],
+     "reject": [
+      [
+       "6"
+      ],
+      [
+       "12"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "net",
+     "prompt": "\\(s(8)\\), given \\(s(0)=-3\\) m",
+     "answerTex": "s(8)=-3+6=3\\text{ m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3",
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "3"
+      ]
+     ],
+     "reject": [
+      [
+       "6"
+      ],
+      [
+       "-9"
+      ]
+     ]
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1,
+     "topic": "net",
+     "prompt": "When the particle is farthest from its starting point, and how far away it is then",
+     "answerTex": "t=4\\text{ s},\\ 12\\text{ m from the start}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "4",
+       "unit": "s",
+       "label": "Time"
+      },
+      {
+       "kind": "number",
+       "value": "12",
+       "unit": "m",
+       "label": "Distance from the start"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "4",
+       "12"
+      ]
+     ],
+     "reject": [
+      [
+       "8",
+       "6"
+      ],
+      [
+       "4",
+       "6"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 5,
+   "title": "Hidden semicircle",
+   "topics": [
+    "props"
+   ],
+   "statement": "<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Without using an antiderivative, determine the <strong>exact</strong> value of the integral <span class=\"math inline\">\\displaystyle\\int_{0}^{6}\\sqrt{6x-x^2}\\,dx</span>.<br/>\n<em>Hint:</em> complete the square inside the root, then sketch. Decimal answers will not be accepted for this part. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Compute the exact value of the related integral <span class=\"math inline\">\\displaystyle\\int_0^{3}\\Big(2\\sqrt{6x-x^2}-x\\Big)\\,dx</span>. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Complete the square: <span class=\"math inline\">6x-x^2=9-(x^2-6x+9)=9-(x-3)^2</span>. So <span class=\"math inline\">y=\\sqrt{9-(x-3)^2}</span> means <span class=\"math inline\">y\\ge0</span> and <span class=\"math inline\">(x-3)^2+y^2=9</span>: the <strong>upper semicircle</strong> of radius 3 centred at <span class=\"math inline\">(3,0)</span>, running from <span class=\"math inline\">x=0</span> to <span class=\"math inline\">x=6</span>. <span class=\"math display\">\\int_0^6\\sqrt{6x-x^2}\\,dx=\\tfrac12\\pi(3)^2=\\boxed{\\frac{9\\pi}{2}}</span></p>\n<div class=\"center\">\n<figure class=\"fig\"><img alt=\"Annotated figure for question 5\" decoding=\"async\" height=\"187\" loading=\"lazy\" src=\"/assets/figures/m2-q5-f1-f610e9c451.svg\" width=\"286\"/></figure>\n</div></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>By linearity, <span class=\"math inline\">2\\int_0^3\\sqrt{6x-x^2}\\,dx-\\int_0^3x\\,dx</span>. On <span class=\"math inline\">[0,3]</span> the semicircle gives a <em>quarter</em> circle (shaded), of area <span class=\"math inline\">\\frac{9\\pi}{4}</span>, and <span class=\"math inline\">\\int_0^3x\\,dx=\\frac92</span> (a triangle). <span class=\"math display\">2\\cdot\\frac{9\\pi}{4}-\\frac92=\\boxed{\\frac{9\\pi}{2}-\\frac 92\\approx 9.637}</span></p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> completes the square; <span class=\"mpt\">1</span> identifies the semicircle with its centre and radius (sketch); <span class=\"mpt\">1</span> exact value. (b) <span class=\"mpt\">1</span> quarter-circle area used with linearity; <span class=\"mpt\">1</span> exact value.</p>",
+   "verify": null,
+   "insight": "<p>The square root of a quadratic with a negative <span class=\"math inline\">x^2</span> term is almost always a hidden circle. Completing the square reveals the centre and radius. In (b), the upper limit 3 is the centre, so only half of the semicircle counts.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "props",
+     "prompt": "Exact value of \\(\\displaystyle\\int_{0}^{6}\\sqrt{6x-x^2}\\,dx\\) (decimals are not accepted)",
+     "answerTex": "\\dfrac{9\\pi}{2}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "9*pi/2",
+       "tol": 0
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "9pi/2"
+      ],
+      [
+       "4.5pi"
+      ]
+     ],
+     "reject": [
+      [
+       "14.137"
+      ],
+      [
+       "9pi"
+      ],
+      [
+       "9pi/4"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "props",
+     "prompt": "Exact value of \\(\\displaystyle\\int_0^{3}\\Big(2\\sqrt{6x-x^2}-x\\Big)\\,dx\\)",
+     "answerTex": "\\dfrac{9\\pi}{2}-\\dfrac92\\approx 9.637",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "9*pi/2-9/2",
+       "tol": 0
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "9pi/2 - 9/2"
+      ],
+      [
+       "9(pi-1)/2"
+      ],
+      [
+       "(9pi-9)/2"
+      ]
+     ],
+     "reject": [
+      [
+       "9.637"
+      ],
+      [
+       "9pi/4 - 9/2"
+      ],
+      [
+       "9pi/2 + 9/2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 7,
+   "title": "Shed cost",
+   "topics": [
+    "optim"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>A storage shed is to be built as a rectangular box with a <strong>square floor</strong> and a flat roof. It must enclose a volume of <span class=\"math inline\">54\\text{ m}^3</span>. The concrete floor costs <span class=\"math inline\">\\$30</span> per m<span class=\"math inline\">^2</span>, the four walls cost <span class=\"math inline\">\\$20</span> per m<span class=\"math inline\">^2</span>, and the roof costs <span class=\"math inline\">\\$10</span> per m<span class=\"math inline\">^2</span>.</p>\n<p>Find the dimensions of the shed that minimize the total cost, and find that minimum cost. Justify that your answer is a minimum.</p>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 6\" decoding=\"async\" height=\"178\" loading=\"lazy\" src=\"/assets/figures/m2-q6-f1-f372a39711.svg\" width=\"212\"/></figure>\n</div></div>\n<p class=\"marks-line\"><span class=\"marks\">[7 marks]</span></p>",
+   "solution": "<p><strong>Minimize</strong> cost <span class=\"math inline\">C</span>. <strong>Variables:</strong> floor side <span class=\"math inline\">x</span>, height <span class=\"math inline\">h</span> (m).<br/>\n<strong>Constraint:</strong> <span class=\"math inline\">x^2h=54\\Rightarrow h=\\dfrac{54}{x^2}</span>.<br/>\n<strong>Cost:</strong> floor <span class=\"math inline\">30x^2</span>, roof <span class=\"math inline\">10x^2</span>, walls <span class=\"math inline\">20(4xh)</span>: <span class=\"math display\">C=30x^2+10x^2+80xh=40x^2+80x\\cdot\\frac{54}{x^2}=40x^2+\\frac{4320}{x},\\qquad x&gt;0.</span> <strong>Critical point:</strong> <span class=\"math inline\">C'(x)=80x-\\dfrac{4320}{x^2}=0\\Rightarrow x^3=54\\Rightarrow x=\\sqrt[3]{54}=3\\sqrt[3]{2}\\approx 3.7798</span> m.<br/>\n<strong>Global minimum:</strong> <span class=\"math inline\">C''(x)=80+\\dfrac{8640}{x^3}&gt;0</span> for all <span class=\"math inline\">x&gt;0</span>, so <span class=\"math inline\">C</span> is concave up on its whole (open) domain and the only critical point is the global minimum. (Also, <span class=\"math inline\">C\\to\\infty</span> as <span class=\"math inline\">x\\to0^+</span> and as <span class=\"math inline\">x\\to\\infty</span>.)<br/>\n<strong>Values:</strong> <span class=\"math inline\">h=\\dfrac{54}{x^2}=\\dfrac{54}{(54)^{2/3}}=\\sqrt[3]{54}\\approx3.7798</span> m, so the optimal shed is a <strong>cube</strong>. <span class=\"math display\">C_{\\min}=40(3.7798)^2+\\frac{4320}{3.7798}\\approx 571.46+1142.93=\\boxed{\\$1714.39}\\quad\\text{with}\\quad \\boxed{x=h\\approx 3.780\\text{ m}}</span></p>",
+   "marking": "<p><span class=\"mpt\">1</span> volume constraint <span class=\"mpt\">1</span> cost of each surface (floor and roof separate, four walls) <span class=\"mpt\">1</span> <span class=\"math inline\">C(x)</span> in one variable, with domain <span class=\"math inline\">x&gt;0</span> <span class=\"mpt\">1</span> <span class=\"math inline\">C'(x)</span> <span class=\"mpt\">1</span> critical point <span class=\"mpt\">1</span> justification of the global minimum on an <em>open</em> interval <span class=\"mpt\">1</span> dimensions and cost with units.</p>",
+   "verify": "<p><span class=\"math inline\">x^2h=(3.7798)^3=54.0</span> ✓. Nearby: <span class=\"math inline\">C(3.5)=1724.3</span> and <span class=\"math inline\">C(4)=1720.0</span>, both larger.</p>",
+   "insight": "<p>On an open interval there are no endpoints to check, so you need an argument: a single critical point with <span class=\"math inline\">C''&gt;0</span> everywhere, or <span class=\"math inline\">C\\to\\infty</span> at both ends. The cube answer is not a coincidence. Floor plus roof costs <span class=\"math inline\">\\$40</span>/m<span class=\"math inline\">^2</span>, exactly twice the wall rate, which balances the cost the same way as an all-equal-cost closed box.</p>",
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 7,
+     "topic": "optim",
+     "prompt": "Floor side length \\(x\\), height \\(h\\), and the minimum cost (your justification of the minimum is marked against the scheme)",
+     "answerTex": "x=h=\\sqrt[3]{54}\\approx 3.780\\text{ m (a cube)},\\quad C_{\\min}=120\\cdot 54^{2/3}\\approx \\$1714.39",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "54^(1/3)",
+       "unit": "m",
+       "label": "Floor side length x"
+      },
+      {
+       "kind": "number",
+       "value": "54^(1/3)",
+       "unit": "m",
+       "label": "Height h"
+      },
+      {
+       "kind": "number",
+       "value": "120*54^(2/3)",
+       "unit": "dollars",
+       "label": "Minimum cost"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "3.780",
+       "3.780",
+       "1714.39"
+      ],
+      [
+       "cbrt(54)",
+       "cbrt(54)",
+       "120*54^(2/3)"
+      ],
+      [
+       "3.78",
+       "3.78",
+       "1714"
+      ]
+     ],
+     "reject": [
+      [
+       "4.160",
+       "3.120",
+       "1557.7"
+      ],
+      [
+       "3",
+       "6",
+       "1080"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 6,
+   "title": "Water trough",
+   "topics": [
+    "rates"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>A water trough is 5 m long. Its ends are isosceles triangles (vertex at the bottom) that are 1 m across the top and 0.5 m deep. Water is pumped into the trough at a rate of <span class=\"math inline\">0.2</span> m<span class=\"math inline\">^3</span>/min.</p>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 7\" decoding=\"async\" height=\"115\" loading=\"lazy\" src=\"/assets/figures/m2-q7-f1-4fd5dc1176.svg\" width=\"397\"/></figure>\n</div></div>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>How fast is the water level rising when the water is 0.3 m deep? <span class=\"marks\" title=\"4 marks\">[4]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>At that same moment, how fast is the width of the water surface increasing? <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p><strong>Variables:</strong> <span class=\"math inline\">h</span> = water depth, <span class=\"math inline\">w</span> = width of the water surface (m), <span class=\"math inline\">V</span> = volume (m<span class=\"math inline\">^3</span>). Known: <span class=\"math inline\">\\frac{dV}{dt}=0.2</span> m<span class=\"math inline\">^3</span>/min. Want: <span class=\"math inline\">\\frac{dh}{dt}</span> when <span class=\"math inline\">h=0.3</span>.<br/>\n<strong>Similar triangles:</strong> <span class=\"math inline\">\\dfrac{w}{h}=\\dfrac{1}{0.5}\\Rightarrow w=2h</span>.<br/>\n<strong>Volume:</strong> cross-section area <span class=\"math inline\">\\times</span> length <span class=\"math inline\">=\\tfrac12wh\\cdot5=\\tfrac12(2h)h\\cdot5=5h^2</span>.<br/>\n<strong>Differentiate in <span class=\"math inline\">t</span>:</strong> <span class=\"math inline\">\\dfrac{dV}{dt}=10h\\dfrac{dh}{dt}\\Rightarrow 0.2=10(0.3)\\dfrac{dh}{dt}\\Rightarrow\\dfrac{dh}{dt}=\\dfrac{0.2}{3}=\\boxed{\\tfrac{1}{15}\\approx 0.0667\\text{ m/min}}</span>.<br/>\n(b) <span class=\"math inline\">w=2h\\Rightarrow\\dfrac{dw}{dt}=2\\dfrac{dh}{dt}=\\boxed{\\tfrac{2}{15}\\approx 0.133\\text{ m/min}}</span>.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> variables, known and wanted rates; <span class=\"mpt\">1</span> <span class=\"math inline\">w=2h</span> from similar triangles; <span class=\"mpt\">1</span> <span class=\"math inline\">V=5h^2</span> differentiated correctly; <span class=\"mpt\">1</span> value with units. (b) <span class=\"mpt\">1</span> relation <span class=\"math inline\">w=2h</span> differentiated; <span class=\"mpt\">1</span> value with units.</p>",
+   "verify": null,
+   "insight": "<p>Eliminate the extra variable <em>before</em> differentiating (here, <span class=\"math inline\">w=2h</span>), so that <span class=\"math inline\">V</span> depends on <span class=\"math inline\">h</span> alone. The level rises more slowly as <span class=\"math inline\">h</span> grows (<span class=\"math inline\">\\frac{dh}{dt}=\\frac{0.02}{h}</span>), because the surface gets wider.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 4,
+     "topic": "rates",
+     "prompt": "How fast the water level rises when the water is 0.3 m deep",
+     "answerTex": "\\dfrac{dh}{dt}=\\dfrac{1}{15}\\approx 0.0667\\text{ m/min}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1/15",
+       "unit": "m/min"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "1/15"
+      ],
+      [
+       "0.0667"
+      ],
+      [
+       "0.2/3"
+      ]
+     ],
+     "reject": [
+      [
+       "0.267"
+      ],
+      [
+       "0.133"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "rates",
+     "prompt": "How fast the width of the water surface increases at that moment",
+     "answerTex": "\\dfrac{dw}{dt}=\\dfrac{2}{15}\\approx 0.133\\text{ m/min}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2/15",
+       "unit": "m/min"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "2/15"
+      ],
+      [
+       "0.133"
+      ]
+     ],
+     "reject": [
+      [
+       "1/15"
+      ],
+      [
+       "1/30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 7,
+   "title": "y² = x³ − 3x + 3",
+   "topics": [
+    "implicit"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>The relation <span class=\"math inline\">y^2=x^3-3x+3</span> defines the curve shown at the right.</p>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 8\" decoding=\"async\" height=\"278\" loading=\"lazy\" src=\"/assets/figures/m2-q8-f1-4d2b0e8d9b.svg\" width=\"337\"/></figure>\n</div></div>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find a formula for <span class=\"math inline\">\\dfrac{dy}{dx}</span> for points on this curve. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the <span class=\"math inline\">(x,y)</span> coordinates of <strong>all</strong> points where the curve has a horizontal tangent line. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The point <span class=\"math inline\">(2,\\sqrt5)</span> lies on the curve. Find the equation of the tangent line at this point, and use it to estimate <span class=\"math inline\">y</span> on the curve (upper branch) at <span class=\"math inline\">x=2.1</span>. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<figure class=\"fig annotated\"><img src=\"/assets/figures/m2-q8-f1a-d2b3e0e005.svg\" width=\"337\" height=\"278\" alt=\"Annotated figure for question 8\" loading=\"lazy\" decoding=\"async\"><figcaption>Annotated figure</figcaption></figure>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">\\dfrac{d}{dx}(y^2)=\\dfrac{d}{dx}(x^3-3x+3)\\Rightarrow 2y\\dfrac{dy}{dx}=3x^2-3\\Rightarrow\\boxed{\\dfrac{dy}{dx}=\\dfrac{3x^2-3}{2y}}</span> (<span class=\"math inline\">y\\neq0</span>).</p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\frac{dy}{dx}=0\\Leftrightarrow 3x^2-3=0\\Leftrightarrow x=\\pm1</span> (with <span class=\"math inline\">y\\ne0</span>). Substitute back into the curve:<br/>\n<span class=\"math inline\">x=1</span>: <span class=\"math inline\">y^2=1-3+3=1\\Rightarrow y=\\pm1</span>. <span class=\"math inline\">x=-1</span>: <span class=\"math inline\">y^2=-1+3+3=5\\Rightarrow y=\\pm\\sqrt5</span>. <span class=\"math display\">\\boxed{(1,1),\\ (1,-1),\\ (-1,\\sqrt 5),\\ (-1,-\\sqrt 5)}</span> All four are visible on the graph: two local maxima and two local minima of the branches.</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Slope: <span class=\"math inline\">\\frac{3(4)-3}{2\\sqrt5}=\\frac{9}{2\\sqrt5}=\\frac{9\\sqrt5}{10}\\approx2.0125</span>. Tangent: <span class=\"math inline\">\\boxed{y=\\sqrt 5+\\tfrac{9\\sqrt 5}{10}(x-2)}</span>.<br/>\n<span class=\"math inline\">y(2.1)\\approx2.2361+2.0125(0.1)=\\boxed{2.437}</span>  (true value <span class=\"math inline\">\\sqrt{5.961}\\approx2.4415</span>).</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> chain rule on <span class=\"math inline\">y^2</span>; <span class=\"mpt\">1</span> solved for <span class=\"math inline\">\\frac{dy}{dx}</span>. (b) <span class=\"mpt\">1</span> sets the numerator to zero; <span class=\"mpt\">1</span> substitutes back into the relation; <span class=\"mpt\">1</span> all four points (<strong><span class=\"math inline\">-\\tfrac12</span> per missing point</strong>). (c) <span class=\"mpt\">1</span> tangent line; <span class=\"mpt\">1</span> estimate.</p>",
+   "verify": null,
+   "insight": "<p>Each <span class=\"math inline\">x</span>-value can correspond to <em>two</em> <span class=\"math inline\">y</span>-values on a relation, and graders take marks off for missing solutions (“missing one solution, <span class=\"math inline\">-0.5</span>”). After finding <span class=\"math inline\">x</span>, always go back to the original equation and find every matching <span class=\"math inline\">y</span>.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "implicit",
+     "prompt": "\\(\\dfrac{dy}{dx}\\) in terms of \\(x\\) and \\(y\\)",
+     "answerTex": "\\dfrac{dy}{dx}=\\dfrac{3x^2-3}{2y}",
+     "fields": [
+      {
+       "kind": "expr",
+       "value": "(3*x^2-3)/(2*y)",
+       "vars": {
+        "x": [
+         -2,
+         2
+        ],
+        "y": [
+         0.3,
+         2.5
+        ]
+       },
+       "label": "dy/dx ="
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "(3x^2-3)/(2y)"
+      ],
+      [
+       "dy/dx = 3(x^2-1)/(2y)"
+      ]
+     ],
+     "reject": [
+      [
+       "(3x^2-3)/2"
+      ],
+      [
+       "2y/(3x^2-3)"
+      ],
+      [
+       "(3x^2-3)/(2sqrt(x^3-3x+3))"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "implicit",
+     "prompt": "All points with a horizontal tangent line",
+     "answerTex": "(1,1),\\ (1,-1),\\ (-1,\\sqrt5),\\ (-1,-\\sqrt5)",
+     "fields": [
+      {
+       "kind": "points",
+       "value": [
+        [
+         "1",
+         "1"
+        ],
+        [
+         "1",
+         "-1"
+        ],
+        [
+         "-1",
+         "sqrt(5)"
+        ],
+        [
+         "-1",
+         "-sqrt(5)"
+        ]
+       ]
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "(1,1), (1,-1), (-1, sqrt(5)), (-1, -sqrt(5))"
+      ],
+      [
+       "(-1,-2.236), (-1,2.236), (1,-1), (1,1)"
+      ]
+     ],
+     "reject": [
+      [
+       "(1,1), (-1, sqrt(5))"
+      ],
+      [
+       "(1,1), (1,-1), (-1,1), (-1,-1)"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "implicit",
+     "prompt": "Tangent line at \\((2,\\sqrt5)\\) and the estimate of \\(y\\) at \\(x=2.1\\)",
+     "answerTex": "y=\\sqrt5+\\tfrac{9\\sqrt5}{10}(x-2),\\quad y(2.1)\\approx 2.437",
+     "fields": [
+      {
+       "kind": "expr",
+       "value": "sqrt(5)+9*sqrt(5)/10*(x-2)",
+       "vars": {
+        "x": [
+         -2,
+         4
+        ]
+       },
+       "label": "Tangent line: y ="
+      },
+      {
+       "kind": "number",
+       "value": "1.09*sqrt(5)",
+       "label": "Estimate of y at x = 2.1"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "y = sqrt(5) + (9sqrt(5)/10)(x-2)",
+       "2.437"
+      ],
+      [
+       "sqrt(5) + (9/(2sqrt(5)))(x-2)",
+       "2.44"
+      ]
+     ],
+     "reject": [
+      [
+       "y = sqrt(5) + 4.5(x-2)",
+       "2.686"
+      ],
+      [
+       "y = sqrt(5) + (9/10)(x-2)",
+       "2.326"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 7,
+   "title": "Area and true/false",
+   "topics": [
+    "slice",
+    "props"
+   ],
+   "statement": "<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the area of the finite region(s) enclosed between the graphs of <span class=\"math inline\">y=x^3-x</span> and <span class=\"math inline\">y=3x</span>. The graph of <span class=\"math inline\">y=x^3-x</span> is shown below. <span class=\"marks\" title=\"4 marks\">[4]</span></p>\n<figure class=\"fig\"><img alt=\"Figure for question 9\" decoding=\"async\" height=\"338\" loading=\"lazy\" src=\"/assets/figures/m2-q9-f1-f0428a5eab.svg\" width=\"325\"/></figure></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Indicate whether the following statements are true or false by circling the appropriate answer. No explanation is required. <span class=\"marks\" title=\"3 marks\">[3]</span></p>\n<table>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: left;\">If <span class=\"math inline\">f</span> is continuous and decreasing on <span class=\"math inline\">[a,b]</span>, then <span class=\"math inline\">\\text{LEFT}(n)\\ge\\displaystyle\\int_a^b f(x)\\,dx</span> for every <span class=\"math inline\">n</span>.</td>\n<td style=\"text-align: center;\">T  /  F</td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\">If <span class=\"math inline\">f</span> is continuous and <span class=\"math inline\">\\displaystyle\\int_a^b f(x)\\,dx=0</span>, then <span class=\"math inline\">f(x)=0</span> for every <span class=\"math inline\">x</span> in <span class=\"math inline\">[a,b]</span>.</td>\n<td style=\"text-align: center;\">T  /  F</td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\">A function that is continuous on an open interval <span class=\"math inline\">(a,b)</span> must have a global maximum on that interval.</td>\n<td style=\"text-align: center;\">T  /  F</td>\n</tr>\n</tbody>\n</table></li>\n</ol>",
+   "solution": "<figure class=\"fig annotated\"><img src=\"/assets/figures/m2-q9-f1a-2da6f88805.svg\" width=\"325\" height=\"338\" alt=\"Annotated figure for question 9\" loading=\"lazy\" decoding=\"async\"><figcaption>Annotated figure</figcaption></figure>\n<div class=\"sol-part\"><span class=\"sol-label\">(a)</span><p><strong>Intersections:</strong> <span class=\"math inline\">x^3-x=3x\\Rightarrow x^3-4x=0\\Rightarrow x(x-2)(x+2)=0</span>, so <span class=\"math inline\">x=-2,0,2</span>.<br/>\n<strong>Which is on top?</strong> Test <span class=\"math inline\">x=-1</span>: cubic <span class=\"math inline\">=0</span>, line <span class=\"math inline\">=-3</span>, so the cubic is on top on <span class=\"math inline\">[-2,0]</span>. Test <span class=\"math inline\">x=1</span>: cubic <span class=\"math inline\">=0</span>, line <span class=\"math inline\">=3</span>, so the line is on top on <span class=\"math inline\">[0,2]</span>. The two curves cross at <span class=\"math inline\">x=0</span>, so the area must be split there. <span class=\"math display\">\\begin{aligned}\nA&amp;=\\int_{-2}^{0}\\big[(x^3-x)-3x\\big]dx+\\int_{0}^{2}\\big[3x-(x^3-x)\\big]dx\\\\&amp;=\\Big[\\tfrac{x^4}{4}-2x^2\\Big]_{-2}^{0}+\\Big[2x^2-\\tfrac{x^4}{4}\\Big]_0^2=(0-(4-8))+(8-4)=4+4=\\boxed{8\\text{ square units}}\n\\end{aligned}</span> (By symmetry, both pieces have equal area since both functions are odd.)</p></div>\n<div class=\"sol-part\"><span class=\"sol-label\">(b)</span><p><strong>True</strong>: on each subinterval, a decreasing function is largest at the left endpoint, so each LEFT rectangle overestimates (this holds even where <span class=\"math inline\">f&lt;0</span>). <strong>False</strong>: e.g. <span class=\"math inline\">\\int_0^{2\\pi}\\sin x\\,dx=0</span>, but <span class=\"math inline\">\\sin x\\not\\equiv0</span>. Positive and negative areas can cancel. <strong>False</strong>: e.g. <span class=\"math inline\">f(x)=x</span> on <span class=\"math inline\">(0,1)</span> never attains its supremum 1. Global extrema are only guaranteed on <em>closed</em> intervals.</p></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> intersection points; <span class=\"mpt\">1</span> correct top/bottom on each piece (split at 0); <span class=\"mpt\">1</span> correct integrals; <span class=\"mpt\">1</span> value 8. A single integral <span class=\"math inline\">\\int_{-2}^{2}(x^3-4x)\\,dx=0</span> earns at most 1 mark. (b) <span class=\"mpt\">1</span> each.</p>",
+   "verify": null,
+   "insight": "<p>Area is never zero or negative. If one integral over the whole interval gives 0, that is your signal that the curves crossed in between and you must split the integral.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 4,
+     "topic": "slice",
+     "prompt": "Total area of the finite region(s) between \\(y=x^3-x\\) and \\(y=3x\\)",
+     "answerTex": "8\\text{ square units}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "8"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "8"
+      ]
+     ],
+     "reject": [
+      [
+       "0"
+      ],
+      [
+       "4"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "props",
+     "prompt": "True or false? (1) \\(f\\) decreasing \\(\\Rightarrow \\text{LEFT}(n)\\ge\\int_a^b f\\); (2) \\(\\int_a^b f=0\\Rightarrow f\\equiv 0\\); (3) continuous on \\((a,b)\\Rightarrow\\) a global maximum exists",
+     "answerTex": "\\text{T, F, F}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "label": "Statement 1"
+      },
+      {
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "label": "Statement 2"
+      },
+      {
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "label": "Statement 3"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "True",
+       "False",
+       "False"
+      ]
+     ],
+     "reject": [
+      [
+       "True",
+       "True",
+       "False"
+      ],
+      [
+       "False",
+       "False",
+       "False"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

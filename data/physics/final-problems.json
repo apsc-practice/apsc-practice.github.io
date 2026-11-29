@@ -1,0 +1,4331 @@
+{
+ "version": 2,
+ "course": "APSC 111",
+ "exam": "final",
+ "title": "APSC 111 final exam practice problems",
+ "g": 9.8,
+ "topics": [
+  {
+   "key": "kin",
+   "name": "Kinematics and projectiles",
+   "lectures": "AT 1 Kinematics: constant acceleration, projectiles, relative velocity",
+   "notes": "AT 1 notes"
+  },
+  {
+   "key": "rotk",
+   "name": "Rotational kinematics",
+   "lectures": "AT 1: θ, ω, α; s = rθ, v = rω, a_t = rα, a_r = v²/r; belts and axles",
+   "notes": "AT 1 notes"
+  },
+  {
+   "key": "forces",
+   "name": "Newton’s laws and friction",
+   "lectures": "AT 2 Newton’s laws: free-body diagrams, friction, connected and stacked bodies",
+   "notes": "AT 2 notes"
+  },
+  {
+   "key": "circ",
+   "name": "Circular motion with forces",
+   "lectures": "AT 2: centripetal force, banked curves, vertical circles",
+   "notes": "AT 2 notes"
+  },
+  {
+   "key": "work",
+   "name": "Work and the work–energy theorem",
+   "lectures": "AT 3 Work–Energy: W = F·d, ∫F·dl, W_net = ΔK",
+   "notes": "AT 3 notes"
+  },
+  {
+   "key": "spring",
+   "name": "Springs and Hooke’s law",
+   "lectures": "AT 3: F_s = −kx, U_s = ½kx²",
+   "notes": "AT 3 notes"
+  },
+  {
+   "key": "power",
+   "name": "Power and efficiency",
+   "lectures": "AT 3: P = dW/dt = F·v, e = P_out/P_in",
+   "notes": "AT 3 notes"
+  },
+  {
+   "key": "energy",
+   "name": "Conservation of energy",
+   "lectures": "AT 3: W_nc = ΔK + ΔU, energy with friction and circular motion",
+   "notes": "AT 3 notes"
+  },
+  {
+   "key": "impulse",
+   "name": "Momentum and impulse",
+   "lectures": "AT 4 Momentum: J = ∫F dt = Δp, average force",
+   "notes": "AT 4 notes"
+  },
+  {
+   "key": "pcons",
+   "name": "Conservation of momentum and explosions",
+   "lectures": "AT 4: P_i = P_f in x and y",
+   "notes": "AT 4 notes"
+  },
+  {
+   "key": "coll",
+   "name": "Collisions",
+   "lectures": "AT 4: elastic, inelastic, totally inelastic; collision chains",
+   "notes": "AT 4 notes"
+  },
+  {
+   "key": "cm",
+   "name": "Centre of mass",
+   "lectures": "AT 4: particles, composite bodies, holes, ∫r dm",
+   "notes": "AT 4 notes"
+  },
+  {
+   "key": "cmmotion",
+   "name": "Motion of the centre of mass",
+   "lectures": "AT 4: ΣF_ext = M a_cm",
+   "notes": "AT 4 notes"
+  },
+  {
+   "key": "rollk",
+   "name": "Rolling without slipping (kinematics)",
+   "lectures": "AT 5A: v_cm = ωr, velocity of points, yo-yos and spools",
+   "notes": "AT 5A notes"
+  },
+  {
+   "key": "inertia",
+   "name": "Moment of inertia and parallel axis",
+   "lectures": "AT 5A: I = Σmr² = ∫r²dm, table values, I = I_cm + Mh²",
+   "notes": "AT 5A notes"
+  },
+  {
+   "key": "rotenergy",
+   "name": "Energy with rotation",
+   "lectures": "AT 5A: K = ½I_cmω² + ½Mv_cm², W_nc = ΔK + ΔU for rotating bodies",
+   "notes": "AT 5A notes"
+  },
+  {
+   "key": "torque",
+   "name": "Torque and Στ = Iα",
+   "lectures": "AT 5B: τ = rF sinθ, lever arm, Στ = Iα with massive pulleys",
+   "notes": "AT 5B notes"
+  },
+  {
+   "key": "rolldyn",
+   "name": "Rolling dynamics, friction and slipping",
+   "lectures": "AT 5B: friction while rolling, onset of slipping, sliding-to-rolling",
+   "notes": "AT 5B notes"
+  },
+  {
+   "key": "equil",
+   "name": "Static equilibrium",
+   "lectures": "AT 6 Equilibrium: ΣF = 0, Στ = 0 about a chosen point; beams, cables, ladders",
+   "notes": "AT 6 notes"
+  },
+  {
+   "key": "tipping",
+   "name": "Centre of gravity and tipping",
+   "lectures": "AT 6: centre of gravity, base of support, tip-or-slip",
+   "notes": "AT 6 notes"
+  }
+ ],
+ "problems": [
+  {
+   "id": "phys-final-kin-01",
+   "topic": "kin",
+   "difficulty": 1,
+   "title": "Ball thrown straight up",
+   "prompt": "<p>A ball is thrown straight up at 15.0 m/s from ground level. Find the maximum height it reaches and the time until it returns to the launch point.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "11.4796",
+     "unit": "m",
+     "label": "maximum height",
+     "tol": 0.115
+    },
+    {
+     "kind": "number",
+     "value": "3.06122",
+     "unit": "s",
+     "label": "time to return",
+     "tol": 0.0306
+    }
+   ],
+   "answerTex": "h = 11.5\\ \\text{m},\\quad t = 3.06\\ \\text{s}",
+   "hint": "<p>At the top v = 0. The motion is symmetric, so the return time is twice the rise time.</p>",
+   "solution": "<p>Up positive, \\(a = -g\\). Top: \\(0 = v_0^2 - 2gh \\Rightarrow h = \\dfrac{15.0^2}{2(9.8)} = 11.5\\ \\text{m}\\).</p><p>Return to \\(y = 0\\): \\(0 = v_0t - \\tfrac12gt^2 \\Rightarrow t = 2v_0/g = 3.06\\ \\text{s}\\) (the other root, t = 0, is the launch).</p>",
+   "accept": [
+    [
+     "11.5",
+     "3.06"
+    ],
+    [
+     "11.48",
+     "3.061"
+    ]
+   ],
+   "reject": [
+    [
+     "23.0",
+     "3.06"
+    ],
+    [
+     "11.5",
+     "1.53"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-kin-02",
+   "topic": "kin",
+   "difficulty": 2,
+   "title": "Two-phase rocket: powered, then free flight",
+   "prompt": "<p>A model rocket accelerates straight up from rest at 20.0 m/s² for 4.00 s, when its fuel runs out. Ignoring air resistance, find its maximum height and the total time from launch until it hits the ground.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "486.531",
+     "unit": "m",
+     "label": "maximum height",
+     "tol": 4.87
+    },
+    {
+     "kind": "number",
+     "value": "22.1278",
+     "unit": "s",
+     "label": "total time",
+     "tol": 0.221
+    }
+   ],
+   "answerTex": "y_{\\max} = 487\\ \\text{m},\\quad t = 22.1\\ \\text{s}",
+   "hint": "<p>Two phases with different accelerations. Find position and velocity at burnout, then restart the clock with a = −g. Never put both accelerations in one equation.</p>",
+   "solution": "<p>Phase 1 (a = +20.0): \\(v_b = 20.0(4.00) = 80.0\\ \\text{m/s}\\), \\(y_b = \\tfrac12(20.0)(4.00)^2 = 160\\ \\text{m}\\).</p><p>Phase 2 (a = −9.8) from burnout: rises a further \\(v_b^2/2g = 327\\) m in \\(v_b/g = 8.16\\) s, so \\(y_{\\max} = 487\\ \\text{m}\\).</p><p>Fall from rest at 487 m: \\(t = \\sqrt{2(487)/9.8} = 9.96\\) s. Total: \\(4.00 + 8.16 + 9.96 = 22.1\\ \\text{s}\\).</p><p>Check with one equation for phase 2: \\(0 = 160 + 80.0\\,t - 4.9t^2\\) gives \\(t = 18.1\\) s after burnout ✓.</p>",
+   "accept": [
+    [
+     "487",
+     "22.1"
+    ],
+    [
+     "486.5",
+     "22.13"
+    ]
+   ],
+   "reject": [
+    [
+     "160",
+     "22.1"
+    ],
+    [
+     "487",
+     "12.2"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-kin-03",
+   "topic": "kin",
+   "difficulty": 3,
+   "title": "Horizontal launch landing on a slope",
+   "prompt": "<p>A ball is launched horizontally at 10.0 m/s from the top of a hill that slopes down at a constant 30.0° below the horizontal. How long is it in the air, and how far down the slope (measured along the slope) does it land?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1.17827",
+     "unit": "s",
+     "label": "time of flight",
+     "tol": 0.0118
+    },
+    {
+     "kind": "number",
+     "value": "13.6054",
+     "unit": "m",
+     "label": "distance along the slope",
+     "tol": 0.136
+    }
+   ],
+   "answerTex": "t = 1.18\\ \\text{s},\\quad d = 13.6\\ \\text{m}",
+   "hint": "<p>The landing point is on the slope: \\(y = -x\\tan30^\\circ\\). Substitute \\(x(t)\\) and \\(y(t)\\) into that line.</p>",
+   "solution": "<p>Origin at the launch point, up positive: \\(x = 10.0t\\), \\(y = -4.9t^2\\). The slope is the line \\(y = -x\\tan30^\\circ\\).</p><p>Landing: \\(-4.9t^2 = -10.0t\\tan30^\\circ \\Rightarrow t = \\dfrac{2(10.0)\\tan30^\\circ}{9.8} = 1.18\\ \\text{s}\\).</p><p>\\(x = 10.0(1.18) = 11.8\\ \\text{m}\\); along the slope \\(d = x/\\cos30^\\circ = 13.6\\ \\text{m}\\).</p>",
+   "accept": [
+    [
+     "1.18",
+     "13.6"
+    ],
+    [
+     "1.178",
+     "13.61"
+    ]
+   ],
+   "reject": [
+    [
+     "1.18",
+     "11.8"
+    ],
+    [
+     "2.36",
+     "13.6"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-kin-04",
+   "topic": "kin",
+   "difficulty": 3,
+   "title": "Projectile striking a wall",
+   "prompt": "<p>A ball is kicked at 20.0 m/s at 40.0° above the horizontal toward a wall 30.0 m away. At what height does it hit the wall, and what is its velocity at impact? Give the velocity as (v<sub>x</sub>, v<sub>y</sub>) with x toward the wall and y up.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "6.38542",
+     "unit": "m",
+     "label": "height on the wall",
+     "tol": 0.0639
+    },
+    {
+     "kind": "points",
+     "value": [
+      [
+       "15.32",
+       "-6.334"
+      ]
+     ],
+     "label": "velocity (vx, vy) in m/s"
+    }
+   ],
+   "answerTex": "y = 6.39\\ \\text{m},\\quad \\vec v = (15.3,\\ -6.33)\\ \\text{m/s}",
+   "hint": "<p>The horizontal distance fixes the time; then evaluate \\(y(t)\\) and \\(v_y(t)\\). A negative \\(v_y\\) means it is already coming down.</p>",
+   "solution": "<p>\\(v_{0x} = 20.0\\cos40^\\circ = 15.3\\) m/s, \\(v_{0y} = 20.0\\sin40^\\circ = 12.9\\) m/s. Time to the wall: \\(t = 30.0/15.3 = 1.96\\ \\text{s}\\).</p><p>Height: \\(y = 12.9(1.96) - 4.9(1.96)^2 = 6.39\\ \\text{m}\\).</p><p>Velocity: \\(v_x = 15.3\\) m/s (unchanged), \\(v_y = 12.9 - 9.8(1.96) = -6.33\\) m/s, so \\(\\vec v = (15.3, -6.33)\\) m/s: the ball is past the top of its arc (which is at \\(t = 1.31\\) s).</p>",
+   "accept": [
+    [
+     "6.39",
+     "(15.3, -6.33)"
+    ],
+    [
+     "6.385",
+     "(15.32,-6.334)"
+    ]
+   ],
+   "reject": [
+    [
+     "6.39",
+     "(15.3, 6.33)"
+    ],
+    [
+     "25.2",
+     "(15.3, -6.33)"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-rotk-01",
+   "topic": "rotk",
+   "difficulty": 1,
+   "title": "Wheel slowing down",
+   "prompt": "<p>A wheel slows uniformly from 50.0 rad/s to 20.0 rad/s in 6.00 s. Find its angular acceleration and the number of revolutions it makes in that time.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "-5",
+     "unit": "rad/s²",
+     "label": "α",
+     "tol": 0.05
+    },
+    {
+     "kind": "number",
+     "value": "33.4225",
+     "unit": "rev",
+     "label": "revolutions",
+     "tol": 0.334
+    }
+   ],
+   "answerTex": "\\alpha = -5.00\\ \\text{rad/s}^2,\\quad 33.4\\ \\text{rev}",
+   "hint": "<p>\\(\\omega = \\omega_0 + \\alpha t\\) for α (it will be negative), then \\(\\Delta\\theta = \\tfrac12(\\omega_0 + \\omega)t\\).</p>",
+   "solution": "<p>\\(\\alpha = \\dfrac{\\omega - \\omega_0}{t} = \\dfrac{20.0 - 50.0}{6.00} = -5.00\\ \\text{rad/s}^2\\).</p><p>\\(\\Delta\\theta = \\tfrac12(50.0 + 20.0)(6.00) = 210\\ \\text{rad} = 33.4\\ \\text{rev}\\). Check with \\(\\omega^2 = \\omega_0^2 + 2\\alpha\\Delta\\theta\\): \\(400 = 2500 - 10(210)\\) ✓.</p>",
+   "accept": [
+    [
+     "-5.00",
+     "33.4"
+    ],
+    [
+     "-5.000",
+     "33.42"
+    ]
+   ],
+   "reject": [
+    [
+     "5.00",
+     "33.4"
+    ],
+    [
+     "-5.00",
+     "210"
+    ]
+   ]
+  },
+  {
+   "id": "p-fp10",
+   "topic": "rotk",
+   "difficulty": 1,
+   "title": "Belt-and-pulley chain to a hanging block",
+   "prompt": "<p>Pulley 1 (radius 10.0 cm) is driven by a motor and accelerates from rest at 2.00 rad/s². A belt connects it to pulley 2 (radius 25.0 cm). Pulley 3 (radius 10.0 cm) is welded to pulley 2, and a cord wound on pulley 3 lifts a block vertically. (a) Relate ω₃ to ω₁. (b) Find the block's speed after 5.00 s. (c) Find the block's acceleration.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.4",
+     "tol": 0.004,
+     "label": "ω₃/ω₁"
+    },
+    {
+     "kind": "number",
+     "value": "0.4",
+     "tol": 0.004,
+     "unit": "m/s",
+     "label": "block speed after 5.00 s"
+    },
+    {
+     "kind": "number",
+     "value": "0.08",
+     "tol": 0.0008,
+     "unit": "m/s²",
+     "label": "block acceleration"
+    }
+   ],
+   "answerTex": "\\omega _3\\text{/}\\omega _1=0.4,\\quad \\text{block speed after 5.00 s}=0.4\\ \\text{m/s},\\quad \\text{block acceleration}=0.08\\ \\text{m/s}^2",
+   "hint": "<p>A belt shares rim speed, a weld shares ω.</p>",
+   "solution": "<div class=\"physics-sol\">\n      <div class=\"eq\">(a) belt: ω₁r₁ = ω₂r₂  →  ω₂ = ω₁(r₁/r₂) = 0.400 ω₁;   welded: ω₃ = ω₂  →  <span class=\"ans\">ω₃ = 0.400 ω₁</span>\n(b) ω₁ = αt = 10.0 rad/s  →  ω₃ = 4.00 rad/s  →  v_block = ω₃ r₃ = 4.00(0.100) = <span class=\"ans\">0.400 m/s</span>\n(c) a_block = α₃ r₃ = (0.400 × 2.00)(0.100) = <span class=\"ans\">0.0800 m/s²</span></div>\n      <p class=\"src\">Same two rules as the Midterm 1 wheel questions: a belt shares rim speed, a weld shares ω.</p>\n    </div>",
+   "accept": [
+    [
+     "0.400",
+     "0.400",
+     "0.0800"
+    ],
+    [
+     "0.4000",
+     "0.4000",
+     "0.08000"
+    ]
+   ],
+   "reject": [
+    [
+     "0.460",
+     "0.460",
+     "0.0920"
+    ],
+    [
+     "-0.400",
+     "-0.400",
+     "-0.0800"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-rotk-02",
+   "topic": "rotk",
+   "difficulty": 2,
+   "title": "Belt drive between two pulleys",
+   "prompt": "<p>A motor pulley of radius 4.00 cm turns at 1800 rpm and drives a belt that does not slip around a second pulley of radius 12.0 cm. Find the belt speed and the rotation rate of the second pulley in rpm.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "7.53982",
+     "unit": "m/s",
+     "label": "belt speed",
+     "tol": 0.0754
+    },
+    {
+     "kind": "number",
+     "value": "600",
+     "unit": "rpm",
+     "label": "second pulley",
+     "tol": 6.0
+    }
+   ],
+   "answerTex": "v = 7.54\\ \\text{m/s},\\quad 600\\ \\text{rpm}",
+   "hint": "<p>A belt that does not slip has the same speed at both rims: \\(\\omega_1r_1 = \\omega_2r_2\\). (Pulleys on a common axle share ω instead.)</p>",
+   "solution": "<p>\\(\\omega_1 = 1800(2\\pi/60) = 188\\ \\text{rad/s}\\); belt speed \\(v = \\omega_1r_1 = 188(0.0400) = 7.54\\ \\text{m/s}\\).</p><p>\\(\\omega_2 = v/r_2\\), i.e. \\(\\omega_2 = \\omega_1 r_1/r_2 = 1800(4.00/12.0) = 600\\ \\text{rpm}\\). The ratio of radii carries over directly to rpm.</p>",
+   "accept": [
+    [
+     "7.54",
+     "600"
+    ],
+    [
+     "7.540",
+     "600.0"
+    ]
+   ],
+   "reject": [
+    [
+     "72.0",
+     "600"
+    ],
+    [
+     "7.54",
+     "5400"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-rotk-03",
+   "topic": "rotk",
+   "difficulty": 3,
+   "title": "Speeding up on a circular track",
+   "prompt": "<p>A car starts from rest on a circular track of radius 60.0 m and speeds up with a constant tangential acceleration of 1.50 m/s². How long after starting is the magnitude of its total acceleration 3.00 m/s², and how far along the track has it travelled by then?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "8.32358",
+     "unit": "s",
+     "label": "time",
+     "tol": 0.0832
+    },
+    {
+     "kind": "number",
+     "value": "51.9615",
+     "unit": "m",
+     "label": "distance along the track",
+     "tol": 0.52
+    }
+   ],
+   "answerTex": "t = 8.32\\ \\text{s},\\quad s = 52.0\\ \\text{m}",
+   "hint": "<p>\\(a_t\\) is constant but \\(a_r = v^2/r\\) grows as the car speeds up. The total is \\(\\sqrt{a_t^2 + a_r^2}\\).</p>",
+   "solution": "<p>\\(a^2 = a_t^2 + a_r^2 \\Rightarrow a_r = \\sqrt{3.00^2 - 1.50^2} = 2.60\\ \\text{m/s}^2\\).</p><p>\\(a_r = v^2/r \\Rightarrow v = \\sqrt{2.60(60.0)} = 12.5\\ \\text{m/s}\\). With constant \\(a_t\\) from rest: \\(t = v/a_t = 8.32\\ \\text{s}\\) and \\(s = v^2/(2a_t) = 52.0\\ \\text{m}\\).</p><p>In angular terms, \\(\\theta = s/r = 0.866\\) rad: the condition \\(a_r = a_t\\cdot2\\theta\\) (from \\(v^2 = 2a_t s\\)) gives the same thing.</p>",
+   "accept": [
+    [
+     "8.32",
+     "52.0"
+    ],
+    [
+     "8.324",
+     "51.96"
+    ]
+   ],
+   "reject": [
+    [
+     "40.0",
+     "52.0"
+    ],
+    [
+     "8.32",
+     "60.0"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-rotk-04",
+   "topic": "rotk",
+   "difficulty": 3,
+   "title": "Drum, wheel and belt: a chain of constraints",
+   "prompt": "<p>A string wound on a drum of radius 5.00 cm lowers a mass that starts from rest and accelerates down at 0.600 m/s². The drum is welded to a coaxial wheel of radius 20.0 cm, which drives a belt (no slipping) around wheel C of radius 10.0 cm. After 3.00 s, find the angular speed of wheel C and the number of revolutions C has made.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "72",
+     "unit": "rad/s",
+     "label": "ω of wheel C",
+     "tol": 0.72
+    },
+    {
+     "kind": "number",
+     "value": "17.1887",
+     "unit": "rev",
+     "label": "revolutions of C",
+     "tol": 0.172
+    }
+   ],
+   "answerTex": "\\omega_C = 72.0\\ \\text{rad/s},\\quad 17.2\\ \\text{rev}",
+   "hint": "<p>Walk the chain one link at a time: string → drum (\\(a = \\alpha r\\)), drum → welded wheel (same α), wheel → belt → C (same rim acceleration).</p>",
+   "solution": "<p>Drum: \\(\\alpha_A = a/r_A = 0.600/0.0500 = 12.0\\ \\text{rad/s}^2\\); welded wheel has the same α. Its rim (and the belt) accelerate at \\(\\alpha_A R_A = 2.40\\ \\text{m/s}^2\\).</p><p>Wheel C: \\(\\alpha_C = 2.40/0.100 = 24.0\\ \\text{rad/s}^2\\). After 3.00 s: \\(\\omega_C = 24.0(3.00) = 72.0\\ \\text{rad/s}\\).</p><p>\\(\\theta_C = \\tfrac12\\alpha_Ct^2 = \\tfrac12(24.0)(9.00) = 108\\ \\text{rad} = 17.2\\ \\text{rev}\\).</p>",
+   "accept": [
+    [
+     "72.0",
+     "17.2"
+    ],
+    [
+     "72.00",
+     "17.19"
+    ]
+   ],
+   "reject": [
+    [
+     "18.0",
+     "17.2"
+    ],
+    [
+     "72.0",
+     "108"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-forces-01",
+   "topic": "forces",
+   "difficulty": 1,
+   "title": "Scale in an elevator",
+   "prompt": "<p>A 70.0 kg person stands on a bathroom scale in an elevator. What does the scale read (in newtons) (a) while the elevator accelerates upward at 1.50 m/s², and (b) while it moves upward but slows down at 2.00 m/s²?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "791",
+     "unit": "N",
+     "label": "(a)",
+     "tol": 7.91
+    },
+    {
+     "kind": "number",
+     "value": "546",
+     "unit": "N",
+     "label": "(b)",
+     "tol": 5.46
+    }
+   ],
+   "answerTex": "N_a = 791\\ \\text{N},\\quad N_b = 546\\ \\text{N}",
+   "hint": "<p>The scale reads the normal force. Write \\(N - mg = ma\\) with up positive; “slowing while moving up” means the acceleration points down.</p>",
+   "solution": "<p>(a) \\(N = m(g + a) = 70.0(9.8 + 1.50) = 791\\ \\text{N}\\).</p><p>(b) Moving up and slowing: \\(a = -2.00\\) m/s². \\(N = 70.0(9.8 - 2.00) = 546\\ \\text{N}\\). The scale reads less than the weight (686 N) whenever the acceleration is downward, whichever way the elevator is moving.</p>",
+   "accept": [
+    [
+     "791",
+     "546"
+    ],
+    [
+     "791.0",
+     "546.0"
+    ]
+   ],
+   "reject": [
+    [
+     "686",
+     "546"
+    ],
+    [
+     "791",
+     "826"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-forces-02",
+   "topic": "forces",
+   "difficulty": 2,
+   "title": "Pushing two blocks across a rough floor",
+   "prompt": "<p>A 30.0 N horizontal force pushes a 4.00 kg block, which pushes a 2.00 kg block in front of it across a floor; μ<sub>k</sub> = 0.200 for both blocks. Find the acceleration and the contact force between the blocks.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "3.04",
+     "unit": "m/s²",
+     "label": "acceleration",
+     "tol": 0.0304
+    },
+    {
+     "kind": "number",
+     "value": "10",
+     "unit": "N",
+     "label": "contact force",
+     "tol": 0.1
+    }
+   ],
+   "answerTex": "a = 3.04\\ \\text{m/s}^2,\\quad P = 10.00\\ \\text{N}",
+   "hint": "<p>Treat both blocks as one system to get a; then an FBD of the front block alone gives the contact force.</p>",
+   "solution": "<p>System (6.00 kg): \\(F - \\mu_k(m_1 + m_2)g = (m_1 + m_2)a \\Rightarrow a = \\dfrac{30.0 - 0.200(6.00)(9.8)}{6.00} = 3.04\\ \\text{m/s}^2\\).</p><p>Front block: \\(P - \\mu_k m_2 g = m_2 a \\Rightarrow P = 2.00(3.04) + 0.200(2.00)(9.8) = 10.00\\ \\text{N}\\).</p><p>Notice \\(P = F\\,m_2/(m_1 + m_2) = 10.0\\) N exactly: with equal μ on both blocks the contact force does not depend on the friction at all.</p>",
+   "accept": [
+    [
+     "3.04",
+     "10.00"
+    ],
+    [
+     "3.040",
+     "10.000"
+    ]
+   ],
+   "reject": [
+    [
+     "5.00",
+     "10.00"
+    ],
+    [
+     "3.04",
+     "6.08"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-forces-03",
+   "topic": "forces",
+   "difficulty": 3,
+   "title": "Stacked blocks: when does the top block slip?",
+   "prompt": "<p>A 2.00 kg block rests on a 5.00 kg block on a frictionless table. The coefficient of static friction between the blocks is 0.400. A horizontal force F is applied to the <em>bottom</em> block. (a) What is the largest F for which the blocks move together? (b) If F = 20.0 N, what is the friction force on the top block?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "27.44",
+     "unit": "N",
+     "label": "(a) maximum F",
+     "tol": 0.274
+    },
+    {
+     "kind": "number",
+     "value": "5.71429",
+     "unit": "N",
+     "label": "(b) friction on the top block",
+     "tol": 0.0571
+    }
+   ],
+   "answerTex": "F_{\\max} = 27.4\\ \\text{N},\\quad f = 5.71\\ \\text{N}",
+   "hint": "<p>Only friction from the bottom block can accelerate the top block, so the top block’s FBD caps the shared acceleration at \\(\\mu_s g\\). Friction below the limit is whatever the motion requires, not \\(\\mu_sN\\).</p>",
+   "solution": "<p>(a) Top block: \\(f = m_t a\\), with \\(f \\le \\mu_s m_t g\\), so \\(a_{\\max} = \\mu_s g = 3.92\\ \\text{m/s}^2\\). Whole system: \\(F_{\\max} = (m_t + m_b)a_{\\max} = 7.00(3.92) = 27.4\\ \\text{N}\\).</p><p>(b) 20.0 N < 27.4 N, so they move together: \\(a = 20.0/7.00 = 2.86\\ \\text{m/s}^2\\) and the top block needs \\(f = m_ta = 2.00(2.86) = 5.71\\ \\text{N}\\) (forward), well under the 7.84 N limit.</p>",
+   "accept": [
+    [
+     "27.4",
+     "5.71"
+    ],
+    [
+     "27.44",
+     "5.714"
+    ]
+   ],
+   "reject": [
+    [
+     "7.84",
+     "5.71"
+    ],
+    [
+     "27.4",
+     "7.84"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-forces-04",
+   "topic": "forces",
+   "difficulty": 3,
+   "title": "Block on a rough incline tied to a hanging block",
+   "prompt": "<p>A 5.00 kg block on a 35.0° incline (μ<sub>k</sub> = 0.150) is tied by a string, parallel to the incline and over a light frictionless pulley at the top, to a 4.00 kg block hanging freely. The hanging block moves down. Find the acceleration and the tension.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.563776",
+     "unit": "m/s²",
+     "label": "acceleration",
+     "tol": 0.00564
+    },
+    {
+     "kind": "number",
+     "value": "36.9449",
+     "unit": "N",
+     "label": "tension",
+     "tol": 0.369
+    }
+   ],
+   "answerTex": "a = 0.564\\ \\text{m/s}^2,\\quad T = 36.9\\ \\text{N}",
+   "hint": "<p>Check the direction first: compare the hanging weight with \\(m_1g\\sin\\theta\\). Friction on the incline block opposes its motion (down the slope here) and uses \\(N = m_1g\\cos\\theta\\).</p>",
+   "solution": "<p>Direction: \\(m_2g = 39.2\\) N > \\(m_1g\\sin35^\\circ = 28.1\\) N, so the incline block moves up the slope and friction acts down the slope: \\(f = 0.150(5.00)(9.8)\\cos35^\\circ = 6.02\\) N.</p><p>Incline block (up-slope positive): \\(T - m_1g\\sin\\theta - f = m_1a\\). Hanging block (down positive): \\(m_2g - T = m_2a\\).</p><p>Add: \\(a = \\dfrac{39.2 - 28.1 - 6.02}{9.00} = 0.564\\ \\text{m/s}^2\\). Then \\(T = 4.00(9.8 - 0.564) = 36.9\\ \\text{N}\\).</p>",
+   "accept": [
+    [
+     "0.564",
+     "36.9"
+    ],
+    [
+     "0.5638",
+     "36.94"
+    ]
+   ],
+   "reject": [
+    [
+     "1.23",
+     "36.9"
+    ],
+    [
+     "0.564",
+     "39.2"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-circ-01",
+   "topic": "circ",
+   "difficulty": 1,
+   "title": "Car over the crest of a hill",
+   "prompt": "<p>A road crests a hill whose top is a circular arc of radius 40.0 m. (a) What is the greatest speed at which a car can pass over the top without losing contact? (b) What normal force acts on a 1200 kg car passing over the top at 15.0 m/s?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "19.799",
+     "unit": "m/s",
+     "label": "(a) maximum speed",
+     "tol": 0.198
+    },
+    {
+     "kind": "number",
+     "value": "5010",
+     "unit": "N",
+     "label": "(b) normal force",
+     "tol": 50.1
+    }
+   ],
+   "answerTex": "v_{\\max} = 19.8\\ \\text{m/s},\\quad N = 5010\\ \\text{N}",
+   "hint": "<p>At the top the centre is below the car: \\(mg - N = mv^2/R\\). Losing contact means N = 0.</p>",
+   "solution": "<p>(a) \\(N = 0\\): \\(mg = mv^2/R \\Rightarrow v = \\sqrt{gR} = \\sqrt{9.8(40.0)} = 19.8\\ \\text{m/s}\\).</p><p>(b) \\(N = m\\big(g - v^2/R\\big) = 1200(9.8 - 5.625) = 5010\\ \\text{N}\\), less than the weight (11 760 N): passengers feel light.</p>",
+   "accept": [
+    [
+     "19.8",
+     "5010"
+    ],
+    [
+     "19.80",
+     "5010"
+    ]
+   ],
+   "reject": [
+    [
+     "28.0",
+     "5010"
+    ],
+    [
+     "19.8",
+     "18500"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-circ-02",
+   "topic": "circ",
+   "difficulty": 2,
+   "title": "Rotor ride: minimum spin rate",
+   "prompt": "<p>In a “rotor” ride, riders stand against the wall of a cylinder of radius 2.50 m that spins about a vertical axis; then the floor drops away. With μ<sub>s</sub> = 0.400 between riders and wall, what is the minimum angular speed (in rad/s and in rpm) that keeps the riders from sliding down?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "3.1305",
+     "unit": "rad/s",
+     "label": "ω",
+     "tol": 0.0313
+    },
+    {
+     "kind": "number",
+     "value": "29.894",
+     "unit": "rpm",
+     "label": "ω in rpm",
+     "tol": 0.299
+    }
+   ],
+   "answerTex": "\\omega = 3.13\\ \\text{rad/s} = 29.9\\ \\text{rpm}",
+   "hint": "<p>The wall’s normal force is horizontal and supplies the centripetal force; static friction (vertical) holds the weight. Limiting case: \\(f_s = \\mu_sN\\).</p>",
+   "solution": "<p>Horizontal: \\(N = m\\omega^2R\\). Vertical: \\(f_s = mg\\). Not slipping requires \\(mg \\le \\mu_s m\\omega^2R\\), so \\(\\omega_{\\min} = \\sqrt{\\dfrac{g}{\\mu_sR}} = \\sqrt{\\dfrac{9.8}{0.400(2.50)}} = 3.13\\ \\text{rad/s}\\).</p><p>In rpm: \\(3.13\\times60/2\\pi = 29.9\\ \\text{rpm}\\). Mass cancels: heavy and light riders stick equally well.</p>",
+   "accept": [
+    [
+     "3.13",
+     "29.9"
+    ],
+    [
+     "3.130",
+     "29.89"
+    ]
+   ],
+   "reject": [
+    [
+     "9.80",
+     "29.9"
+    ],
+    [
+     "3.13",
+     "188"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-circ-03",
+   "topic": "circ",
+   "difficulty": 3,
+   "title": "Loop-the-loop released from three radii up",
+   "prompt": "<p>A 0.200 kg block slides without friction down a track and around a vertical loop of radius 0.500 m. It is released from rest at a height of 3R = 1.50 m above the bottom of the loop. Find the normal force on the block (a) at the top of the loop and (b) at the side of the loop (level with the centre).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1.96",
+     "unit": "N",
+     "label": "(a) top",
+     "tol": 0.0196
+    },
+    {
+     "kind": "number",
+     "value": "7.84",
+     "unit": "N",
+     "label": "(b) side",
+     "tol": 0.0784
+    }
+   ],
+   "answerTex": "N_{\\text{top}} = 1.96\\ \\text{N},\\quad N_{\\text{side}} = 7.84\\ \\text{N}",
+   "hint": "<p>Energy gives \\(v^2\\) at each point; Newton’s law toward the centre gives N. At the top both N and mg point to the centre; at the side only N does.</p>",
+   "solution": "<p>Energy from release (y = 3R) on the frictionless track: \\(v^2 = 2g(3R - y)\\).</p><p>(a) Top, y = 2R: \\(v^2 = 2gR\\). Toward the centre: \\(N + mg = mv^2/R = 2mg \\Rightarrow N = mg = 1.96\\ \\text{N}\\).</p><p>(b) Side, y = R: \\(v^2 = 4gR\\). Gravity is tangential there, so \\(N = mv^2/R = 4mg = 7.84\\ \\text{N}\\).</p><p>Minimum release height to make the loop is 2.5R (where \\(N_{\\text{top}} = 0\\)); from 3R the block has margin.</p>",
+   "accept": [
+    [
+     "1.96",
+     "7.84"
+    ],
+    [
+     "1.960",
+     "7.840"
+    ]
+   ],
+   "reject": [
+    [
+     "3.92",
+     "7.84"
+    ],
+    [
+     "1.96",
+     "9.80"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-circ-04",
+   "topic": "circ",
+   "difficulty": 3,
+   "title": "Banked curve below the design speed",
+   "prompt": "<p>A curve of radius 60.0 m is banked at 20.0°, with μ<sub>s</sub> = 0.250. (a) What is the minimum speed at which a car can round the curve without sliding down the bank? (b) What friction force acts on a 1000 kg car rounding it at 10.0 m/s (give the magnitude; it acts up the slope)?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "7.83743",
+     "unit": "m/s",
+     "label": "(a) minimum speed",
+     "tol": 0.0784
+    },
+    {
+     "kind": "number",
+     "value": "1785.64",
+     "unit": "N",
+     "label": "(b) friction force",
+     "tol": 17.9
+    }
+   ],
+   "answerTex": "v_{\\min} = 7.84\\ \\text{m/s},\\quad f = 1790\\ \\text{N up the slope}",
+   "hint": "<p>Below the design speed \\(\\sqrt{gr\\tan\\theta}\\) the car tends to slide down, so friction points <em>up</em> the slope. In (b) friction is not at its limit: solve for it.</p>",
+   "solution": "<p>Design speed: \\(\\sqrt{9.8(60.0)\\tan20^\\circ} = 14.6\\) m/s; both speeds asked about are below it, so friction acts up the slope.</p><p>(a) At the limit \\(f = \\mu_sN\\). Horizontal (toward centre): \\(N\\sin\\theta - \\mu_sN\\cos\\theta = mv^2/r\\); vertical: \\(N\\cos\\theta + \\mu_sN\\sin\\theta = mg\\). Dividing:</p>\\[v_{\\min}^2 = gr\\,\\frac{\\sin\\theta - \\mu_s\\cos\\theta}{\\cos\\theta + \\mu_s\\sin\\theta} = 588\\,\\frac{0.3420 - 0.2349}{0.9397 + 0.0855} = 61.4\\]<p>so \\(v_{\\min} = 7.84\\ \\text{m/s}\\).</p><p>(b) Use axes along and perpendicular to the slope. The centripetal acceleration \\(v^2/r\\) is horizontal; its component down the slope is \\((v^2/r)\\cos\\theta\\). Along the slope (down positive): \\(mg\\sin\\theta - f = m(v^2/r)\\cos\\theta \\Rightarrow f = 1000\\big(9.8\\sin20^\\circ - \\tfrac{100}{60.0}\\cos20^\\circ\\big) = 1790\\ \\text{N}\\) up the slope. Check: \\(N = m(g\\cos\\theta + (v^2/r)\\sin\\theta) = 9780\\) N and \\(f/N = 0.183 < 0.250\\) ✓, so the car does not slip.</p>",
+   "accept": [
+    [
+     "7.84",
+     "1790"
+    ],
+    [
+     "7.837",
+     "1786"
+    ]
+   ],
+   "reject": [
+    [
+     "14.6",
+     "1790"
+    ],
+    [
+     "7.84",
+     "2300"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-work-01",
+   "topic": "work",
+   "difficulty": 1,
+   "title": "Lifting at constant speed",
+   "prompt": "<p>You lift a 10.0 kg box straight up 3.00 m at constant speed. Find the work you do on the box and the work done on it by gravity.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "294",
+     "unit": "J",
+     "label": "your work",
+     "tol": 2.94
+    },
+    {
+     "kind": "number",
+     "value": "-294",
+     "unit": "J",
+     "label": "work by gravity",
+     "tol": 2.94
+    }
+   ],
+   "answerTex": "W_{\\text{you}} = 294\\ \\text{J},\\quad W_g = -294\\ \\text{J}",
+   "hint": "<p>Constant speed ⇒ zero net force, so your force equals mg. Then the net work is zero, as \\(\\Delta K = 0\\) requires.</p>",
+   "solution": "<p>Your force: \\(F = mg = 98.0\\) N up, displacement 3.00 m up: \\(W = +294\\ \\text{J}\\).</p><p>Gravity: 98.0 N down, displacement up: \\(W_g = -mgh = -294\\ \\text{J}\\).</p><p>\\(W_{\\text{net}} = 0 = \\Delta K\\) ✓. Your positive work is stored as gravitational potential energy.</p>",
+   "accept": [
+    [
+     "294",
+     "-294"
+    ],
+    [
+     "294.0",
+     "-294.0"
+    ]
+   ],
+   "reject": [
+    [
+     "294",
+     "294"
+    ],
+    [
+     "30.0",
+     "-294"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-work-02",
+   "topic": "work",
+   "difficulty": 2,
+   "title": "Work from a force–position graph",
+   "prompt": "<p>The net force on a 3.00 kg cart, along its direction of motion, rises linearly from 0 at x = 0 to 10.0 N at x = 2.00 m, stays at 10.0 N until x = 5.00 m, then falls linearly to 0 at x = 6.00 m. The cart starts from rest at x = 0. Find the total work done and the cart’s speed at x = 6.00 m.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "45",
+     "unit": "J",
+     "label": "work",
+     "tol": 0.45
+    },
+    {
+     "kind": "number",
+     "value": "5.47723",
+     "unit": "m/s",
+     "label": "speed",
+     "tol": 0.0548
+    }
+   ],
+   "answerTex": "W = 45.0\\ \\text{J},\\quad v = 5.48\\ \\text{m/s}",
+   "hint": "<p>Work is the area under the F–x graph: two triangles and a rectangle. Since F is the net force, \\(W = \\Delta K\\).</p>",
+   "solution": "<p>Areas: \\(\\tfrac12(2.00)(10.0) + (3.00)(10.0) + \\tfrac12(1.00)(10.0) = 10.0 + 30.0 + 5.0 = 45.0\\ \\text{J}\\).</p><p>\\(\\tfrac12(3.00)v^2 = 45.0 \\Rightarrow v = 5.48\\ \\text{m/s}\\).</p>",
+   "accept": [
+    [
+     "45.0",
+     "5.48"
+    ],
+    [
+     "45.00",
+     "5.477"
+    ]
+   ],
+   "reject": [
+    [
+     "60.0",
+     "5.48"
+    ],
+    [
+     "45.0",
+     "3.87"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-work-03",
+   "topic": "work",
+   "difficulty": 3,
+   "title": "Work done by friction on a pushed crate (variant of course example 4.19)",
+   "prompt": "<p>A 500 kg crate on a 25.0° incline is pushed 4.00 m up the incline by a constant <em>horizontal</em> force of 4000 N. Its speed increases from 1.00 m/s to 2.50 m/s. Find the work done by friction and the coefficient of kinetic friction.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "-4905.11",
+     "unit": "J",
+     "label": "work by friction",
+     "tol": 49.1
+    },
+    {
+     "kind": "number",
+     "value": "0.2",
+     "label": "μₖ",
+     "tol": 0.002
+    }
+   ],
+   "answerTex": "W_f = -4910\\ \\text{J},\\quad \\mu_k = 0.200",
+   "hint": "<p>Use \\(W_{nc} = \\Delta K + \\Delta U\\) where \\(W_{nc} = W_P + W_f\\) (N does no work). For μ you need N, which includes the push’s component into the slope.</p>",
+   "solution": "<p>Push: \\(W_P = (4000\\cos25^\\circ)(4.00) = 14500\\ \\text{J}\\). \\(\\Delta K = \\tfrac12(500)(2.50^2 - 1.00^2) = 1310\\ \\text{J}\\). \\(\\Delta U = mg\\,d\\sin25^\\circ = 8280\\ \\text{J}\\).</p><p>\\(W_P + W_f = \\Delta K + \\Delta U \\Rightarrow W_f = 1310 + 8280 - 14500 = -4910\\ \\text{J}\\).</p><p>Normal force: \\(N = mg\\cos25^\\circ + P\\sin25^\\circ = 6130\\ \\text{N}\\). \\(|W_f| = \\mu_kNd \\Rightarrow \\mu_k = \\dfrac{4910}{6130(4.00)} = 0.200\\).</p>",
+   "accept": [
+    [
+     "-4910",
+     "0.200"
+    ],
+    [
+     "-4905",
+     "0.2000"
+    ]
+   ],
+   "reject": [
+    [
+     "4910",
+     "0.200"
+    ],
+    [
+     "-4910",
+     "0.276"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-work-04",
+   "topic": "work",
+   "difficulty": 3,
+   "title": "Work along two different paths",
+   "prompt": "<p>An object moves in the xy-plane under the force \\(\\vec F = (y\\,\\hat\\imath + 2x\\,\\hat\\jmath)\\) N (x, y in m). Find the work done by this force as the object moves from (0, 0) to (2.00, 3.00) m (a) along the straight line between them and (b) along the x axis to (2.00, 0) and then straight up to (2.00, 3.00). (c) Is the force conservative?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "9",
+     "unit": "J",
+     "label": "(a) straight line",
+     "tol": 0.09
+    },
+    {
+     "kind": "number",
+     "value": "12",
+     "unit": "J",
+     "label": "(b) two legs",
+     "tol": 0.12
+    },
+    {
+     "kind": "choice",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "answer": 1,
+     "label": "(c) conservative?"
+    }
+   ],
+   "answerTex": "W_a = 9.00\\ \\text{J},\\quad W_b = 12.0\\ \\text{J},\\quad \\text{not conservative}",
+   "hint": "<p>\\(W = \\int F_x\\,dx + \\int F_y\\,dy\\) along the path. On the straight line, use \\(y = 1.5x\\) to write everything in terms of x.</p>",
+   "solution": "<p>(a) Line: \\(y = 1.5x\\), \\(dy = 1.5\\,dx\\). \\(W = \\displaystyle\\int_0^2\\big(1.5x + 2x(1.5)\\big)dx = \\int_0^2 4.5x\\,dx = 9.00\\ \\text{J}\\).</p><p>(b) Leg 1 along y = 0: \\(F_x = y = 0\\), and dy = 0, so W = 0. Leg 2 at x = 2.00: dx = 0, \\(F_y = 2x = 4.00\\) N: \\(W = \\int_0^3 4.00\\,dy = 12.0\\ \\text{J}\\). Total 12.0 J.</p><p>(c) The work depends on the path, so the force is <strong>not</strong> conservative and has no potential energy function.</p>",
+   "accept": [
+    [
+     "9.00",
+     "12.0",
+     "1"
+    ],
+    [
+     "9",
+     "12",
+     "1"
+    ]
+   ],
+   "reject": [
+    [
+     "12.0",
+     "12.0",
+     "0"
+    ],
+    [
+     "9.00",
+     "12.0",
+     "0"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-spring-01",
+   "topic": "spring",
+   "difficulty": 1,
+   "title": "Spring launcher",
+   "prompt": "<p>A spring (k = 400 N/m) is compressed 15.0 cm and used to launch a 0.500 kg block along a frictionless horizontal surface. How much energy was stored in the spring, and what is the block’s launch speed?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4.5",
+     "unit": "J",
+     "label": "stored energy",
+     "tol": 0.045
+    },
+    {
+     "kind": "number",
+     "value": "4.24264",
+     "unit": "m/s",
+     "label": "launch speed",
+     "tol": 0.0424
+    }
+   ],
+   "answerTex": "U_s = 4.50\\ \\text{J},\\quad v = 4.24\\ \\text{m/s}",
+   "hint": "<p>All the spring energy \\(\\tfrac12kx^2\\) becomes kinetic energy (no friction, no height change).</p>",
+   "solution": "<p>\\(U_s = \\tfrac12kx^2 = \\tfrac12(400)(0.150)^2 = 4.50\\ \\text{J}\\).</p><p>\\(\\tfrac12mv^2 = 4.50 \\Rightarrow v = \\sqrt{2(4.50)/0.500} = 4.24\\ \\text{m/s}\\), i.e. \\(v = x\\sqrt{k/m}\\).</p>",
+   "accept": [
+    [
+     "4.50",
+     "4.24"
+    ],
+    [
+     "4.500",
+     "4.243"
+    ]
+   ],
+   "reject": [
+    [
+     "9.00",
+     "4.24"
+    ],
+    [
+     "4.50",
+     "120"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-spring-02",
+   "topic": "spring",
+   "difficulty": 2,
+   "title": "Block slides down an incline onto a spring",
+   "prompt": "<p>A 2.00 kg block is released from rest on a frictionless 30.0° incline, 0.600 m (measured along the incline) above the end of a spring of constant 500 N/m lying along the incline. Find the maximum compression of the spring.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.17421",
+     "unit": "m",
+     "label": "maximum compression",
+     "tol": 0.00174
+    }
+   ],
+   "answerTex": "x = 0.174\\ \\text{m}",
+   "hint": "<p>The block keeps descending while it compresses the spring, so gravity acts over a distance \\(0.600 + x\\) along the slope, i.e. a height \\((0.600 + x)\\sin30^\\circ\\).</p>",
+   "solution": "<p>Release to maximum compression (at rest both times): \\(mg(0.600 + x)\\sin30^\\circ = \\tfrac12kx^2\\), i.e. \\(250x^2 - 9.8x - 5.88 = 0\\).</p><p>\\(x = \\dfrac{9.8 + \\sqrt{9.8^2 + 4(250)(5.88)}}{500} = 0.174\\ \\text{m}\\) (positive root).</p><p>Ignoring the extra drop during compression would give \\(\\sqrt{2(5.88)/500} = 0.153\\) m, an underestimate.</p>",
+   "accept": [
+    [
+     "0.174"
+    ],
+    [
+     "0.1742"
+    ]
+   ],
+   "reject": [
+    [
+     "0.153"
+    ],
+    [
+     "0.226"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-spring-03",
+   "topic": "spring",
+   "difficulty": 3,
+   "title": "Bungee jump (course example 4.10)",
+   "prompt": "<p>A 61.0 kg bungee jumper steps off a bridge 45.0 m above a river. The cord has a relaxed length of 25.0 m and obeys Hooke’s law with k = 160 N/m. Find the height of the jumper above the water at the lowest point, and her maximum speed during the fall. (Treat her as a point at the end of the cord.)</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2.09434",
+     "unit": "m",
+     "label": "height at the lowest point",
+     "tol": 0.0209
+    },
+    {
+     "kind": "number",
+     "value": "22.9481",
+     "unit": "m/s",
+     "label": "maximum speed",
+     "tol": 0.229
+    }
+   ],
+   "answerTex": "h = 2.09\\ \\text{m},\\quad v_{\\max} = 22.9\\ \\text{m/s}",
+   "hint": "<p>The cord only stretches after 25.0 m of free fall. Lowest point: all of gravity’s energy over \\(L + x\\) is in the cord. Maximum speed: where the cord force equals her weight, not where the cord first goes taut.</p>",
+   "solution": "<p>Lowest point (rest at top and bottom): \\(mg(L + x) = \\tfrac12kx^2\\): \\(80x^2 - 597.8x - 14\\,945 = 0 \\Rightarrow x = 17.9\\ \\text{m}\\). Height above water: \\(45.0 - 25.0 - 17.9 = 2.09\\ \\text{m}\\).</p><p>Maximum speed at \\(kx_e = mg\\), \\(x_e = 597.8/160 = 3.74\\ \\text{m}\\): \\(\\tfrac12mv^2 = mg(L + x_e) - \\tfrac12kx_e^2 \\Rightarrow v = 22.9\\ \\text{m/s}\\) (compared with \\(\\sqrt{2gL} = 22.1\\) m/s when the cord first goes taut).</p>",
+   "accept": [
+    [
+     "2.09",
+     "22.9"
+    ],
+    [
+     "2.094",
+     "22.95"
+    ]
+   ],
+   "reject": [
+    [
+     "6.33",
+     "22.9"
+    ],
+    [
+     "2.09",
+     "22.1"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-spring-04",
+   "topic": "spring",
+   "difficulty": 3,
+   "title": "Up a ramp into a spring, with and without friction (variant of course example 4.6)",
+   "prompt": "<p>A 4.00 kg block is launched up a 25.0° ramp at 9.00 m/s. A spring (k = 2500 N/m) lies along the ramp with its free end 1.50 m higher (vertically) than the launch point. Find the spring’s maximum compression (a) if the ramp is frictionless and (b) if μ<sub>k</sub> = 0.150.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.280782",
+     "unit": "m",
+     "label": "(a) frictionless",
+     "tol": 0.00281
+    },
+    {
+     "kind": "number",
+     "value": "0.251059",
+     "unit": "m",
+     "label": "(b) with friction",
+     "tol": 0.00251
+    }
+   ],
+   "answerTex": "x_a = 0.281\\ \\text{m},\\quad x_b = 0.251\\ \\text{m}",
+   "hint": "<p>The block climbs the distance to the spring (\\(1.50/\\sin25^\\circ\\)) plus the compression x, rising \\(x\\sin25^\\circ\\) more. Friction acts over that whole distance with \\(N = mg\\cos25^\\circ\\).</p>",
+   "solution": "<p>Distance along the ramp to the spring: \\(L = 1.50/\\sin25^\\circ = 3.55\\ \\text{m}\\). Initial K = \\(\\tfrac12(4.00)(9.00)^2 = 162\\) J.</p><p>(a) \\(162 = mg(1.50 + x\\sin25^\\circ) + \\tfrac12kx^2 \\Rightarrow 1250x^2 + 16.57x - 103.2 = 0 \\Rightarrow x = 0.281\\ \\text{m}\\).</p><p>(b) Add friction work: \\(\\mu_kmg\\cos25^\\circ(L + x) = 5.33(3.55 + x)\\). \\(162 = 58.8 + 16.57x + 5.33(3.55 + x) + 1250x^2 \\Rightarrow x = 0.251\\ \\text{m}\\).</p><p>Friction over the 3.80 m climb removes 20.3 J, cutting the compression by about 10.6%.</p>",
+   "accept": [
+    [
+     "0.281",
+     "0.251"
+    ],
+    [
+     "0.2808",
+     "0.2511"
+    ]
+   ],
+   "reject": [
+    [
+     "0.281",
+     "0.281"
+    ],
+    [
+     "0.345",
+     "0.251"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-power-01",
+   "topic": "power",
+   "difficulty": 1,
+   "title": "Running up the stairs",
+   "prompt": "<p>A 65.0 kg student runs up a flight of stairs with a vertical rise of 4.00 m in 5.00 s. What average power does she develop against gravity, in watts and in horsepower?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "509.6",
+     "unit": "W",
+     "label": "power",
+     "tol": 5.1
+    },
+    {
+     "kind": "number",
+     "value": "0.68311",
+     "unit": "hp",
+     "label": "power in hp",
+     "tol": 0.00683
+    }
+   ],
+   "answerTex": "P = 510\\ \\text{W} = 0.683\\ \\text{hp}",
+   "hint": "<p>\\(P_{av} = W/\\Delta t\\), with W = mgh (only the vertical rise matters).</p>",
+   "solution": "<p>\\(W = mgh = 65.0(9.8)(4.00) = 2550\\ \\text{J}\\). \\(P = 2550/5.00 = 510\\ \\text{W}\\), or \\(510/746 = 0.683\\ \\text{hp}\\).</p>",
+   "accept": [
+    [
+     "510",
+     "0.683"
+    ],
+    [
+     "509.6",
+     "0.6831"
+    ]
+   ],
+   "reject": [
+    [
+     "2550",
+     "0.683"
+    ],
+    [
+     "510",
+     "0.510"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-power-02",
+   "topic": "power",
+   "difficulty": 2,
+   "title": "Power against air drag",
+   "prompt": "<p>At highway speeds the only significant resistance on a car is air drag \\(F_D = cv^2\\) with c = 0.400 N·s²/m². (a) What power is needed to cruise at a steady 30.0 m/s? (b) What power is needed to cruise 10.0% faster?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "10.8",
+     "unit": "kW",
+     "label": "(a)",
+     "tol": 0.108
+    },
+    {
+     "kind": "number",
+     "value": "14.3748",
+     "unit": "kW",
+     "label": "(b)",
+     "tol": 0.144
+    }
+   ],
+   "answerTex": "P_a = 10.8\\ \\text{kW},\\quad P_b = 14.4\\ \\text{kW}",
+   "hint": "<p>At constant speed the drive force equals the drag; \\(P = Fv = cv^3\\).</p>",
+   "solution": "<p>(a) \\(F = 0.400(30.0)^2 = 360\\) N, \\(P = Fv = 360(30.0) = 10800\\ \\text{W} = 10.8\\ \\text{kW}\\).</p><p>(b) \\(P \\propto v^3\\): \\(P_b = (1.10)^3(10.8) = 14.4\\ \\text{kW}\\). A 10% speed increase costs 33% more power.</p>",
+   "accept": [
+    [
+     "10.8",
+     "14.4"
+    ],
+    [
+     "10.80",
+     "14.37"
+    ]
+   ],
+   "reject": [
+    [
+     "10.8",
+     "11.9"
+    ],
+    [
+     "0.360",
+     "14.4"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-power-03",
+   "topic": "power",
+   "difficulty": 3,
+   "title": "Pump lifting and discharging water",
+   "prompt": "<p>A pump lifts water from a reservoir through a vertical height of 15.0 m and discharges it at 6.00 m/s, at a rate of 200 kg per minute. The pump is 70.0% efficient. Find the useful power output and the electrical power input.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "550",
+     "unit": "W",
+     "label": "useful power",
+     "tol": 5.5
+    },
+    {
+     "kind": "number",
+     "value": "785.714",
+     "unit": "W",
+     "label": "input power",
+     "tol": 7.86
+    }
+   ],
+   "answerTex": "P_{out} = 550\\ \\text{W},\\quad P_{in} = 786\\ \\text{W}",
+   "hint": "<p>Each second the pump gives a mass of water both potential energy and kinetic energy. Then \\(P_{in} = P_{out}/e\\).</p>",
+   "solution": "<p>Mass rate: \\(200/60 = 3.33\\) kg/s. Energy per kilogram: \\(gh + \\tfrac12v^2 = 147 + 18.0 = 165\\) J/kg.</p><p>\\(P_{out} = 3.33(165) = 550\\ \\text{W}\\). \\(P_{in} = 550/0.700 = 786\\ \\text{W}\\); the rest (236 W) is lost as heat.</p>",
+   "accept": [
+    [
+     "550",
+     "786"
+    ],
+    [
+     "550.0",
+     "785.7"
+    ]
+   ],
+   "reject": [
+    [
+     "490",
+     "700"
+    ],
+    [
+     "550",
+     "385"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-power-04",
+   "topic": "power",
+   "difficulty": 3,
+   "title": "Truck climbing a grade: top speed and acceleration",
+   "prompt": "<p>A 12 000 kg truck climbs a 4.00° grade. Its engine delivers 150 kW to the wheels. The resistances are a constant rolling resistance of 1500 N and air drag \\(F_D = 2.00v^2\\) (N, with v in m/s). Find the truck’s top speed on this grade, and its acceleration at the moment it is moving at 10.0 m/s.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "14.7915",
+     "unit": "m/s",
+     "label": "top speed",
+     "tol": 0.148
+    },
+    {
+     "kind": "number",
+     "value": "0.42472",
+     "unit": "m/s²",
+     "label": "acceleration at 10.0 m/s",
+     "tol": 0.00425
+    }
+   ],
+   "answerTex": "v_{\\max} = 14.8\\ \\text{m/s},\\quad a = 0.425\\ \\text{m/s}^2",
+   "hint": "<p>Top speed: the drive force P/v equals the total resistance (gravity component + rolling + drag), a cubic in v. At 10.0 m/s the surplus of P/v over the resistance accelerates the truck.</p>",
+   "solution": "<p>Resistance along the slope: \\(mg\\sin4^\\circ + 1500 + 2.00v^2 = 8200 + 1500 + 2.00v^2 = 9700 + 2.00v^2\\) N.</p><p>Top speed: \\(P = v(9700 + 2.00v^2) \\Rightarrow 2.00v^3 + 9700\\,v - 150\\,000 = 0\\). Solving (calculator or trial): \\(v = 14.8\\ \\text{m/s}\\) (about 53.2 km/h).</p><p>At 10.0 m/s: drive force \\(150\\,000/10.0 = 15\\,000\\) N; resistance \\(9700 + 200 = 9900\\) N; \\(a = \\dfrac{15\\,000 - 9900}{12\\,000} = 0.425\\ \\text{m/s}^2\\).</p>",
+   "accept": [
+    [
+     "14.8",
+     "0.425"
+    ],
+    [
+     "14.79",
+     "0.4247"
+    ]
+   ],
+   "reject": [
+    [
+     "15.5",
+     "0.425"
+    ],
+    [
+     "14.8",
+     "1.25"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-energy-01",
+   "topic": "energy",
+   "difficulty": 1,
+   "title": "Pendulum released from 40°",
+   "prompt": "<p>A 2.00 kg pendulum bob on a 1.20 m string is released from rest with the string at 40.0° to the vertical. Find its speed and the string tension at the lowest point.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2.34577",
+     "unit": "m/s",
+     "label": "speed at the bottom",
+     "tol": 0.0235
+    },
+    {
+     "kind": "number",
+     "value": "28.7711",
+     "unit": "N",
+     "label": "tension at the bottom",
+     "tol": 0.288
+    }
+   ],
+   "answerTex": "v = 2.35\\ \\text{m/s},\\quad T = 28.8\\ \\text{N}",
+   "hint": "<p>Tension does no work, so energy gives the speed; the drop is \\(L(1 - \\cos\\theta)\\). At the bottom, \\(T - mg = mv^2/L\\).</p>",
+   "solution": "<p>Drop: \\(h = 1.20(1 - \\cos40^\\circ) = 0.281\\ \\text{m}\\). \\(v = \\sqrt{2gh} = 2.35\\ \\text{m/s}\\).</p><p>\\(T = mg + mv^2/L = 19.6 + 2.00(5.50)/1.20 = 28.8\\ \\text{N}\\).</p>",
+   "accept": [
+    [
+     "2.35",
+     "28.8"
+    ],
+    [
+     "2.346",
+     "28.77"
+    ]
+   ],
+   "reject": [
+    [
+     "4.85",
+     "28.8"
+    ],
+    [
+     "2.35",
+     "19.6"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-energy-02",
+   "topic": "energy",
+   "difficulty": 2,
+   "title": "Sled down a rough slope and across flat snow",
+   "prompt": "<p>A 30.0 kg sled starts down a 25.0 m long slope inclined at 20.0° with a speed of 2.00 m/s. μ<sub>k</sub> = 0.100 on the slope and on the level snow at the bottom. Find its speed at the bottom of the slope and how far it slides on the level before stopping.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "11.2047",
+     "unit": "m/s",
+     "label": "speed at the bottom",
+     "tol": 0.112
+    },
+    {
+     "kind": "number",
+     "value": "64.0535",
+     "unit": "m",
+     "label": "distance on the level",
+     "tol": 0.641
+    }
+   ],
+   "answerTex": "v = 11.2\\ \\text{m/s},\\quad d = 64.1\\ \\text{m}",
+   "hint": "<p>\\(W_{nc} = \\Delta K + \\Delta U\\) in two stages. N differs between the slope (\\(mg\\cos\\theta\\)) and the level (mg).</p>",
+   "solution": "<p>Slope: \\(-\\mu_kmg\\cos20^\\circ L = \\tfrac12m(v^2 - v_0^2) - mgL\\sin20^\\circ\\), so \\(v^2 = 4.00 + 2(9.8)(25.0)(\\sin20^\\circ - 0.100\\cos20^\\circ) = 126\\), \\(v = 11.2\\ \\text{m/s}\\).</p><p>Level: \\(-\\mu_kmg\\,d = 0 - \\tfrac12mv^2 \\Rightarrow d = \\dfrac{v^2}{2\\mu_kg} = \\dfrac{126}{1.96} = 64.1\\ \\text{m}\\). The mass cancels throughout.</p>",
+   "accept": [
+    [
+     "11.2",
+     "64.1"
+    ],
+    [
+     "11.20",
+     "64.05"
+    ]
+   ],
+   "reject": [
+    [
+     "13.1",
+     "64.1"
+    ],
+    [
+     "11.2",
+     "6.41"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-energy-03",
+   "topic": "energy",
+   "difficulty": 3,
+   "title": "Mass on a rigid rod swung over the top",
+   "prompt": "<p>A 0.500 kg mass is on the end of a light rigid rod of length 0.800 m that pivots freely about its other end in a vertical plane. The rod starts horizontal and the mass is given a downward speed v<sub>0</sub>. (a) What is the minimum v<sub>0</sub> for the mass to swing down and around 270° to the top (directly above the pivot)? (b) If v<sub>0</sub> = 5.00 m/s, what force does the rod exert on the mass at the top, and is it a tension (pull toward the pivot) or a compression (push away)?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "3.9598",
+     "unit": "m/s",
+     "label": "(a) minimum v₀",
+     "tol": 0.0396
+    },
+    {
+     "kind": "number",
+     "value": "0.925",
+     "unit": "N",
+     "label": "(b) magnitude",
+     "tol": 0.00925
+    },
+    {
+     "kind": "choice",
+     "options": [
+      "tension (pulls toward the pivot)",
+      "compression (pushes away from the pivot)"
+     ],
+     "answer": 0,
+     "label": "(b) type"
+    }
+   ],
+   "answerTex": "v_{0,\\min} = 3.96\\ \\text{m/s},\\quad F = 0.925\\ \\text{N tension}",
+   "hint": "<p>A rigid rod can push as well as pull, so the mass only needs to <em>reach</em> the top (v<sub>top</sub> ≥ 0), unlike a string (which needs \\(\\sqrt{gR}\\)). The top is R above the starting height.</p>",
+   "solution": "<p>(a) Start: horizontal, at pivot height. Top: R higher. \\(\\tfrac12mv_0^2 = mgR\\) with \\(v_{\\text{top}} = 0\\): \\(v_0 = \\sqrt{2gR} = 3.96\\ \\text{m/s}\\).</p><p>(b) \\(v_{\\text{top}}^2 = 25.0 - 2(9.8)(0.800) = 9.32\\). Toward the centre (down) at the top: \\(mg + F = mv^2/R\\), with F positive if the rod pulls down (toward the pivot). \\(F = 0.500(9.32)/0.800 - 4.90 = 0.925\\ \\text{N}\\): positive, so the rod is in <strong>tension</strong>.</p>",
+   "accept": [
+    [
+     "3.96",
+     "0.925",
+     "0"
+    ],
+    [
+     "3.960",
+     "0.9250",
+     "0"
+    ]
+   ],
+   "reject": [
+    [
+     "4.85",
+     "0.925",
+     "0"
+    ],
+    [
+     "3.96",
+     "0.925",
+     "1"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-energy-04",
+   "topic": "energy",
+   "difficulty": 3,
+   "title": "Quarter circle, rough patch and spring: where does it stop?",
+   "prompt": "<p>A 1.50 kg block slides from rest down a frictionless quarter-circle track of radius 2.00 m onto a level floor. Immediately after the curve is a 3.00 m rough patch (μ<sub>k</sub> = 0.300); beyond it the floor is frictionless and ends at a spring (k = 600 N/m). Find (a) the normal force on the block at the bottom of the curve, (b) the maximum compression of the spring, and (c) where the block finally comes to rest, measured from the start of the rough patch (the end next to the curve).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "44.1",
+     "unit": "N",
+     "label": "(a) normal force",
+     "tol": 0.441
+    },
+    {
+     "kind": "number",
+     "value": "0.232164",
+     "unit": "m",
+     "label": "(b) maximum compression",
+     "tol": 0.00232
+    },
+    {
+     "kind": "number",
+     "value": "0.666667",
+     "unit": "m",
+     "label": "(c) resting point",
+     "tol": 0.00667
+    }
+   ],
+   "answerTex": "N = 44.1\\ \\text{N},\\quad x = 0.232\\ \\text{m},\\quad d = 0.667\\ \\text{m}",
+   "hint": "<p>Each crossing of the rough patch removes the same energy \\(\\mu_kmg(3.00)\\). Track the remaining energy back and forth until it is less than one crossing’s worth.</p>",
+   "solution": "<p>(a) At the bottom \\(v^2 = 2gR\\); \\(N - mg = mv^2/R \\Rightarrow N = 3mg = 44.1\\ \\text{N}\\) (independent of R).</p><p>(b) Energy at the bottom: \\(mgR = 29.4\\) J. One crossing costs \\(0.300(1.50)(9.8)(3.00) = 13.2\\) J. At the spring: \\(\\tfrac12kx^2 = 29.4 - 13.2 = 16.2\\) J ⇒ \\(x = 0.232\\ \\text{m}\\).</p><p>(c) Second crossing (back toward the curve) leaves \\(16.2 - 13.2 = 2.94\\) J; it climbs the curve, returns, and starts a third crossing with 2.94 J, which stops it after \\(\\dfrac{2.94}{\\mu_kmg} = 0.667\\ \\text{m}\\) from the curve end of the patch.</p>",
+   "accept": [
+    [
+     "44.1",
+     "0.232",
+     "0.667"
+    ],
+    [
+     "44.10",
+     "0.2322",
+     "0.6667"
+    ]
+   ],
+   "reject": [
+    [
+     "14.7",
+     "0.232",
+     "0.667"
+    ],
+    [
+     "44.1",
+     "0.313",
+     "2.33"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-impulse-01",
+   "topic": "impulse",
+   "difficulty": 1,
+   "title": "Ball bouncing off the floor",
+   "prompt": "<p>A 0.200 kg ball hits the floor moving straight down at 8.00 m/s and rebounds straight up at 6.00 m/s. The contact lasts 10.0 ms. Find the magnitude of the ball’s change in momentum and the average force the floor exerts on it.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2.8",
+     "unit": "kg·m/s",
+     "label": "|Δp|",
+     "tol": 0.028
+    },
+    {
+     "kind": "number",
+     "value": "281.96",
+     "unit": "N",
+     "label": "average floor force",
+     "tol": 2.82
+    }
+   ],
+   "answerTex": "|\\Delta p| = 2.80\\ \\text{kg·m/s},\\quad N_{av} = 282\\ \\text{N}",
+   "hint": "<p>Up positive: \\(\\Delta p = m(v_f - v_i)\\) with \\(v_i = -8.00\\). The impulse is from the <em>net</em> force \\(N - mg\\).</p>",
+   "solution": "<p>\\(\\Delta p = 0.200(6.00 - (-8.00)) = 2.80\\ \\text{kg·m/s}\\) upward.</p><p>\\((N - mg)\\Delta t = \\Delta p \\Rightarrow N = \\dfrac{2.80}{0.0100} + 0.200(9.8) = 280 + 1.96 = 282\\ \\text{N}\\). Gravity is 1.96 N, under 1% of the impact force, which is why it is usually neglected during collisions.</p>",
+   "accept": [
+    [
+     "2.80",
+     "282"
+    ],
+    [
+     "2.800",
+     "282.0"
+    ]
+   ],
+   "reject": [
+    [
+     "0.400",
+     "282"
+    ],
+    [
+     "2.80",
+     "40.0"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-impulse-02",
+   "topic": "impulse",
+   "difficulty": 2,
+   "title": "Crash: why air bags help",
+   "prompt": "<p>A 1200 kg car travelling at 15.0 m/s hits a wall and stops in 0.120 s. (a) What average force acts on the car? (b) A 70.0 kg passenger is brought to rest by the seat belt and air bag over 0.300 s. What average force acts on the passenger?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "150000",
+     "unit": "N",
+     "label": "(a) on the car",
+     "tol": 1500.0
+    },
+    {
+     "kind": "number",
+     "value": "3500",
+     "unit": "N",
+     "label": "(b) on the passenger",
+     "tol": 35.0
+    }
+   ],
+   "answerTex": "F_a = 150000\\ \\text{N},\\quad F_b = 3500\\ \\text{N}",
+   "hint": "<p>\\(F_{av}\\Delta t = \\Delta p\\). Same change in velocity, longer stopping time ⇒ smaller force.</p>",
+   "solution": "<p>(a) \\(F = \\dfrac{m\\Delta v}{\\Delta t} = \\dfrac{1200(15.0)}{0.120} = 150000\\ \\text{N}\\).</p><p>(b) \\(F = \\dfrac{70.0(15.0)}{0.300} = 3500\\ \\text{N}\\), about 5.10 times the passenger’s weight. Stopping in 0.120 s with the car would make it 8750 N.</p>",
+   "accept": [
+    [
+     "150000",
+     "3500"
+    ],
+    [
+     "150000",
+     "3500"
+    ]
+   ],
+   "reject": [
+    [
+     "18000",
+     "3500"
+    ],
+    [
+     "150000",
+     "8750"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-impulse-03",
+   "topic": "impulse",
+   "difficulty": 3,
+   "title": "Ball rebounding obliquely from a wall",
+   "prompt": "<p>A 60.0 g ball hits a wall at 25.0 m/s at 30.0° to the normal (the line perpendicular to the wall) and rebounds at the same speed and angle on the other side of the normal. The contact lasts 4.00 ms. Take x along the normal, pointing out of the wall, and y along the wall in the direction of the ball’s motion along the wall. Give Δp as (x, y) and the average force magnitude.</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "2.598",
+       "0"
+      ]
+     ],
+     "label": "Δp (x, y) in kg·m/s"
+    },
+    {
+     "kind": "number",
+     "value": "649.519",
+     "unit": "N",
+     "label": "average force",
+     "tol": 6.5
+    }
+   ],
+   "answerTex": "\\Delta\\vec p = (2.60,\\ 0)\\ \\text{kg·m/s},\\quad F_{av} = 650\\ \\text{N}",
+   "hint": "<p>The component along the wall is unchanged; only the normal component reverses.</p>",
+   "solution": "<p>Before: \\(v_x = -25.0\\cos30^\\circ = -21.7\\), \\(v_y = 25.0\\sin30^\\circ = 12.5\\) m/s. After: \\(v_x = +21.7\\), \\(v_y = 12.5\\) m/s.</p><p>\\(\\Delta\\vec p = m(\\Delta v_x, \\Delta v_y) = 0.0600(2(21.7), 0) = (2.60, 0)\\ \\text{kg·m/s}\\), straight out of the wall.</p><p>\\(F_{av} = 2.60/0.00400 = 650\\ \\text{N}\\), perpendicular to the wall (a smooth wall can only push normally, which is why the parallel component is unchanged).</p>",
+   "accept": [
+    [
+     "(2.60, 0)",
+     "650"
+    ],
+    [
+     "(2.598, 0.0)",
+     "649.5"
+    ]
+   ],
+   "reject": [
+    [
+     "(3.00, 0)",
+     "750"
+    ],
+    [
+     "(0, 2.60)",
+     "650"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-impulse-04",
+   "topic": "impulse",
+   "difficulty": 3,
+   "title": "Peak force from a trapezoidal force–time graph",
+   "prompt": "<p>A 0.400 kg ball moving at 10.0 m/s strikes a wall head-on and rebounds at 8.00 m/s. The force from the wall rises linearly from 0 to F<sub>max</sub> in 2.00 ms, stays at F<sub>max</sub> for 6.00 ms, and falls linearly to 0 in 2.00 ms. Find F<sub>max</sub> and the average force over the whole contact.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "900",
+     "unit": "N",
+     "label": "F (max)",
+     "tol": 9.0
+    },
+    {
+     "kind": "number",
+     "value": "720",
+     "unit": "N",
+     "label": "average force",
+     "tol": 7.2
+    }
+   ],
+   "answerTex": "F_{\\max} = 900\\ \\text{N},\\quad F_{av} = 720\\ \\text{N}",
+   "hint": "<p>Impulse = Δp = area under the F–t graph. The trapezoid’s area is \\(F_{\\max}\\times(\\text{flat time} + \\tfrac12\\text{ramp times})\\).</p>",
+   "solution": "<p>\\(J = \\Delta p = m(v_f - v_i) = 0.400(8.00 - (-10.0)) = 7.20\\ \\text{N·s}\\) (away from the wall).</p><p>Area: \\(J = F_{\\max}\\big(0.00600 + \\tfrac12(0.00200) + \\tfrac12(0.00200)\\big) = F_{\\max}(0.00800)\\), so \\(F_{\\max} = 900\\ \\text{N}\\).</p><p>Average over the 10.0 ms contact: \\(7.20/0.0100 = 720\\ \\text{N}\\), less than the peak, as it must be.</p>",
+   "accept": [
+    [
+     "900",
+     "720"
+    ],
+    [
+     "900.0",
+     "720.0"
+    ]
+   ],
+   "reject": [
+    [
+     "100",
+     "720"
+    ],
+    [
+     "720",
+     "900"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-pcons-01",
+   "topic": "pcons",
+   "difficulty": 1,
+   "title": "Rifle recoil",
+   "prompt": "<p>A 4.00 kg rifle fires a 10.0 g bullet at 600 m/s. What is the rifle’s recoil speed (if it is free to move)?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1.5",
+     "unit": "m/s",
+     "label": "recoil speed",
+     "tol": 0.015
+    }
+   ],
+   "answerTex": "v = 1.50\\ \\text{m/s}",
+   "hint": "<p>Rifle + bullet start at rest, so their momenta after firing are equal and opposite.</p>",
+   "solution": "<p>\\(0 = m_rv_r + m_bv_b \\Rightarrow v_r = -\\dfrac{0.0100(600)}{4.00} = -1.50\\ \\text{m/s}\\): 1.50 m/s backward.</p>",
+   "accept": [
+    [
+     "1.50"
+    ],
+    [
+     "1.500"
+    ]
+   ],
+   "reject": [
+    [
+     "150"
+    ],
+    [
+     "6.00"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-pcons-02",
+   "topic": "pcons",
+   "difficulty": 2,
+   "title": "Bullet through one block into another (course example 5.14)",
+   "prompt": "<p>A 3.50 g bullet is fired horizontally at two blocks resting on a smooth table. It passes through the first block (1.20 kg) and embeds in the second (1.80 kg), giving them speeds of 0.630 m/s and 1.40 m/s respectively. Find the bullet’s original speed and its speed between the blocks.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "937.4",
+     "unit": "m/s",
+     "label": "original speed",
+     "tol": 9.37
+    },
+    {
+     "kind": "number",
+     "value": "721.4",
+     "unit": "m/s",
+     "label": "speed between the blocks",
+     "tol": 7.21
+    }
+   ],
+   "answerTex": "v_0 = 937\\ \\text{m/s},\\quad v_1 = 721\\ \\text{m/s}",
+   "hint": "<p>No horizontal external force: total momentum before (bullet only) equals total after (block 1, plus block 2 with the bullet in it).</p>",
+   "solution": "<p>Whole process: \\(m_bv_0 = m_1(0.630) + (m_2 + m_b)(1.40) = 0.756 + 2.5249 = 3.2809\\) kg·m/s, so \\(v_0 = 3.2809/0.00350 = 937\\ \\text{m/s}\\).</p><p>First block only: \\(m_bv_0 = m_1(0.630) + m_bv_1 \\Rightarrow v_1 = 937 - \\dfrac{0.756}{0.00350} = 721\\ \\text{m/s}\\). Check second block: \\(0.00350(721) = 1.8035(1.40)\\) ✓.</p>",
+   "accept": [
+    [
+     "937",
+     "721"
+    ],
+    [
+     "937.4",
+     "721.4"
+    ]
+   ],
+   "reject": [
+    [
+     "721",
+     "721"
+    ],
+    [
+     "937",
+     "937"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-pcons-03",
+   "topic": "pcons",
+   "difficulty": 3,
+   "title": "Object at rest explodes into three pieces (variant of course example 5.19)",
+   "prompt": "<p>An object at rest explodes into three pieces. A piece of mass m flies off along +x at 30.0 m/s and a second piece of mass m flies off along +y at 20.0 m/s. The third piece has mass 2m. Give the third piece’s velocity as (x, y) in m/s, and its speed.</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "-15.00",
+       "-10.00"
+      ]
+     ],
+     "label": "velocity (x, y)"
+    },
+    {
+     "kind": "number",
+     "value": "18.0278",
+     "unit": "m/s",
+     "label": "speed",
+     "tol": 0.18
+    }
+   ],
+   "answerTex": "\\vec v_3 = (-15.0,\\ -10.0)\\ \\text{m/s},\\quad |\\vec v_3| = 18.0\\ \\text{m/s}",
+   "hint": "<p>Total momentum is zero before and after: \\(m\\vec v_1 + m\\vec v_2 + 2m\\vec v_3 = 0\\), component by component. m cancels.</p>",
+   "solution": "<p>x: \\(m(30.0) + 0 + 2mv_{3x} = 0 \\Rightarrow v_{3x} = -15.0\\) m/s. y: \\(0 + m(20.0) + 2mv_{3y} = 0 \\Rightarrow v_{3y} = -10.0\\) m/s.</p><p>\\(\\vec v_3 = (-15.0, -10.0)\\) m/s, speed \\(\\sqrt{15.0^2 + 10.0^2} = 18.0\\ \\text{m/s}\\), pointing into the third quadrant (33.7° below the −x axis).</p>",
+   "accept": [
+    [
+     "(-15.0, -10.0)",
+     "18.0"
+    ],
+    [
+     "(-15, -10)",
+     "18.03"
+    ]
+   ],
+   "reject": [
+    [
+     "(15.0, 10.0)",
+     "18.0"
+    ],
+    [
+     "(-10.0, -15.0)",
+     "18.0"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-pcons-04",
+   "topic": "pcons",
+   "difficulty": 3,
+   "title": "Jumping onto a cart, then stepping off",
+   "prompt": "<p>A 60.0 kg person running at 4.00 m/s jumps onto a 30.0 kg cart that is rolling toward them at 1.00 m/s on a frictionless track. (a) What is the velocity of the person + cart just afterwards? (b) How much kinetic energy was lost? (c) The person then jumps off the back so that, relative to the ground, they are at rest just after leaving. What is the cart’s velocity then? (Take the person’s original direction as positive.)</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2.33333",
+     "unit": "m/s",
+     "label": "(a)",
+     "tol": 0.0233
+    },
+    {
+     "kind": "number",
+     "value": "250",
+     "unit": "J",
+     "label": "(b) energy lost",
+     "tol": 2.5
+    },
+    {
+     "kind": "number",
+     "value": "7",
+     "unit": "m/s",
+     "label": "(c) cart",
+     "tol": 0.07
+    }
+   ],
+   "answerTex": "v = 2.33\\ \\text{m/s},\\quad \\Delta K = -250\\ \\text{J},\\quad v_{\\text{cart}} = 7.00\\ \\text{m/s}",
+   "hint": "<p>Landing on the cart is a totally inelastic collision; jumping off is an “explosion”. Momentum is conserved in each step; energy is not.</p>",
+   "solution": "<p>(a) \\(60.0(4.00) + 30.0(-1.00) = 90.0v \\Rightarrow v = 2.33\\ \\text{m/s}\\).</p><p>(b) \\(K_i = 480 + 15.0 = 495\\) J; \\(K_f = \\tfrac12(90.0)(2.33)^2 = 245\\) J; lost \\(250\\ \\text{J}\\).</p><p>(c) \\(90.0(2.33) = 60.0(0) + 30.0v_c \\Rightarrow v_c = 7.00\\ \\text{m/s}\\). (The person’s legs supply the energy for this step: K goes from 245 J to 735 J.)</p>",
+   "accept": [
+    [
+     "2.33",
+     "250",
+     "7.00"
+    ],
+    [
+     "2.333",
+     "250.0",
+     "7.000"
+    ]
+   ],
+   "reject": [
+    [
+     "2.67",
+     "250",
+     "7.00"
+    ],
+    [
+     "2.33",
+     "245",
+     "2.33"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-coll-01",
+   "topic": "coll",
+   "difficulty": 1,
+   "title": "Totally inelastic collision",
+   "prompt": "<p>A 2.00 kg cart moving at 5.00 m/s collides with and sticks to a 3.00 kg cart at rest. Find their common velocity and the kinetic energy lost.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2",
+     "unit": "m/s",
+     "label": "common velocity",
+     "tol": 0.02
+    },
+    {
+     "kind": "number",
+     "value": "15",
+     "unit": "J",
+     "label": "energy lost",
+     "tol": 0.15
+    }
+   ],
+   "answerTex": "v = 2.00\\ \\text{m/s},\\quad \\Delta K = -15.0\\ \\text{J}",
+   "hint": "<p>Momentum only: kinetic energy is not conserved when objects stick.</p>",
+   "solution": "<p>\\(2.00(5.00) = 5.00v \\Rightarrow v = 2.00\\ \\text{m/s}\\).</p><p>\\(K_i = 25.0\\) J, \\(K_f = \\tfrac12(5.00)(2.00)^2 = 10.0\\) J, so 15.0 J (60%) is lost to deformation and heat. For a target at rest the fraction lost is \\(m_2/(m_1 + m_2)\\).</p>",
+   "accept": [
+    [
+     "2.00",
+     "15.0"
+    ],
+    [
+     "2.000",
+     "15.00"
+    ]
+   ],
+   "reject": [
+    [
+     "3.33",
+     "15.0"
+    ],
+    [
+     "2.00",
+     "10.0"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-coll-02",
+   "topic": "coll",
+   "difficulty": 2,
+   "title": "Neutron moderators: deuterium vs carbon (course example 5.11)",
+   "prompt": "<p>A neutron (mass m) makes a head-on elastic collision with a stationary nucleus. (a) If the nucleus is a deuteron (mass 2m), what fraction of its original speed does the neutron keep, and (b) what fraction of its kinetic energy? (c) What fraction of its speed does it keep if the nucleus is carbon (mass 12m)?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1/3",
+     "label": "(a) speed fraction, deuteron",
+     "tol": 0.00333
+    },
+    {
+     "kind": "number",
+     "value": "1/9",
+     "label": "(b) KE fraction, deuteron",
+     "tol": 0.00111
+    },
+    {
+     "kind": "number",
+     "value": "11/13",
+     "label": "(c) speed fraction, carbon",
+     "tol": 0.00846
+    }
+   ],
+   "answerTex": "\\tfrac13,\\quad \\tfrac19,\\quad \\tfrac{11}{13}",
+   "hint": "<p>Momentum plus \\(u_1 - u_2 = v_2 - v_1\\) give \\(u_1 = \\dfrac{m_1 - m_2}{m_1 + m_2}v_1\\) for a target at rest. Speeds are magnitudes; the neutron bounces back.</p>",
+   "solution": "<p>(a) \\(u_1 = \\dfrac{m - 2m}{3m}v_1 = -\\tfrac13v_1\\): it keeps 1/3 = 0.333 of its speed (moving backward).</p><p>(b) \\(K \\propto v^2\\): \\((1/3)^2 = 0.111\\) of its kinetic energy.</p><p>(c) \\(u_1 = \\dfrac{m - 12m}{13m}v_1 = -\\tfrac{11}{13}v_1\\): it keeps 0.846 of its speed. Deuterium (closer in mass to the neutron) takes far more energy per collision, so fewer collisions are needed to slow neutrons: the reason CANDU reactors use heavy water.</p>",
+   "accept": [
+    [
+     "0.333",
+     "0.111",
+     "0.846"
+    ],
+    [
+     "1/3",
+     "1/9",
+     "11/13"
+    ]
+   ],
+   "reject": [
+    [
+     "0.667",
+     "0.111",
+     "0.846"
+    ],
+    [
+     "0.333",
+     "0.333",
+     "0.0769"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-coll-03",
+   "topic": "coll",
+   "difficulty": 3,
+   "title": "Spring launch, elastic collision, ramp (final-exam chain)",
+   "prompt": "<p>Block A (2.00 kg) is pushed against a spring (k = 800 N/m), compressing it 15.0 cm, and released on a frictionless floor. It collides elastically and head-on with block B (3.00 kg) at rest; B then slides up a frictionless ramp. Find A’s velocity just after the collision (positive = toward B) and the height B reaches on the ramp.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "-0.6",
+     "unit": "m/s",
+     "label": "velocity of A after",
+     "tol": 0.006
+    },
+    {
+     "kind": "number",
+     "value": "0.293878",
+     "unit": "m",
+     "label": "height reached by B",
+     "tol": 0.00294
+    }
+   ],
+   "answerTex": "u_A = -0.600\\ \\text{m/s},\\quad h = 0.294\\ \\text{m}",
+   "hint": "<p>Three stages, three tools: energy (spring → A), momentum + elastic relation (collision), energy (B up the ramp). Never run one energy equation through the collision.</p>",
+   "solution": "<p>Spring: \\(\\tfrac12kx^2 = \\tfrac12m_Av_A^2 \\Rightarrow v_A = 0.150\\sqrt{800/2.00} = 3.00\\ \\text{m/s}\\).</p><p>Collision: \\(2.00(3.00) = 2.00u_A + 3.00u_B\\) and \\(u_A - u_B = 0 - 3.00\\). Solving: \\(u_B = 2.40\\ \\text{m/s}\\), \\(u_A = -0.600\\ \\text{m/s}\\) (A bounces back).</p><p>Ramp: \\(h = u_B^2/2g = 0.294\\ \\text{m}\\). Check energy: 9.00 J before; \\(0.36 + 8.64 = 9.00\\) J after ✓.</p>",
+   "accept": [
+    [
+     "-0.600",
+     "0.294"
+    ],
+    [
+     "-0.6000",
+     "0.2939"
+    ]
+   ],
+   "reject": [
+    [
+     "0.600",
+     "0.294"
+    ],
+    [
+     "-0.600",
+     "0.459"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-coll-04",
+   "topic": "coll",
+   "difficulty": 3,
+   "title": "Bullet passes through a pendulum block",
+   "prompt": "<p>A 10.0 g bullet moving horizontally at 400 m/s passes through a 2.00 kg block hanging from a 1.50 m string and emerges at 150 m/s. Find the maximum angle the string makes with the vertical as the block swings up, and the kinetic energy lost in the collision.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "18.7636",
+     "unit": "°",
+     "label": "maximum angle",
+     "tol": 0.188
+    },
+    {
+     "kind": "number",
+     "value": "685.938",
+     "unit": "J",
+     "label": "energy lost",
+     "tol": 0.5
+    }
+   ],
+   "answerTex": "\\theta = 18.8^\\circ,\\quad \\Delta K = -686\\ \\text{J}",
+   "hint": "<p>Momentum during the brief passage (the bullet keeps going, so it is not a stick-together collision); then energy for the swing; then geometry \\(h = L(1 - \\cos\\theta)\\).</p>",
+   "solution": "<p>Momentum: \\(0.0100(400) = 0.0100(150) + 2.00V \\Rightarrow V = 1.25\\ \\text{m/s}\\).</p><p>Swing: \\(h = V^2/2g = 0.0797\\ \\text{m}\\); \\(\\cos\\theta = 1 - 0.0797/1.50 \\Rightarrow \\theta = 18.8^\\circ\\).</p><p>Energy lost: \\(\\tfrac12(0.0100)(400^2 - 150^2) - \\tfrac12(2.00)(1.25)^2 = 687.5 - 1.56 = 686\\ \\text{J}\\): almost all of the bullet’s lost energy becomes heat; only 1.56 J goes into the block.</p>",
+   "accept": [
+    [
+     "18.8",
+     "686"
+    ],
+    [
+     "18.76",
+     "685.9"
+    ]
+   ],
+   "reject": [
+    [
+     "3.05",
+     "686"
+    ],
+    [
+     "18.8",
+     "688"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-cm-01",
+   "topic": "cm",
+   "difficulty": 1,
+   "title": "Two rods forming an L (course concept question)",
+   "prompt": "<p>Two identical thin uniform rods, each of length 1.20 m, form an L: one lies along the x axis from the origin and the other along the y axis from the origin. Find the centre of mass of the pair as (x, y) in metres.</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "0.3000",
+       "0.3000"
+      ]
+     ],
+     "label": "centre of mass (x, y)"
+    }
+   ],
+   "answerTex": "\\vec r_{cm} = (0.300,\\ 0.300)\\ \\text{m} = (L/4,\\ L/4)",
+   "hint": "<p>Replace each uniform rod by a point mass at its own midpoint, then average.</p>",
+   "solution": "<p>Rod on x: CM at (0.600, 0); rod on y: CM at (0, 0.600); equal masses. \\(x_{cm} = \\tfrac12(0.600 + 0) = 0.300\\) m, \\(y_{cm} = 0.300\\) m.</p><p>The CM, (L/4, L/4), lies outside both rods, in the empty corner of the L.</p>",
+   "accept": [
+    [
+     "(0.300, 0.300)"
+    ],
+    [
+     "(0.3, 0.3)"
+    ]
+   ],
+   "reject": [
+    [
+     "(0.6, 0.6)"
+    ],
+    [
+     "(0.3, 0.6)"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-cm-02",
+   "topic": "cm",
+   "difficulty": 2,
+   "title": "Rod with a sphere on the end",
+   "prompt": "<p>A uniform 3.00 kg rod of length 1.20 m lies along the x axis from x = 0. A uniform 2.00 kg sphere of radius 10.0 cm is attached to the end at x = 1.20 m, so its centre is at x = 1.30 m. Find the x-coordinate of the centre of mass.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.88",
+     "unit": "m",
+     "label": "x (cm)",
+     "tol": 0.0088
+    }
+   ],
+   "answerTex": "x_{cm} = 0.880\\ \\text{m}",
+   "hint": "<p>Each uniform piece acts as a point mass at its own centre. The sphere’s centre is at L + R, not at L.</p>",
+   "solution": "<p>\\(x_{cm} = \\dfrac{3.00(0.600) + 2.00(1.30)}{5.00} = \\dfrac{1.80 + 2.60}{5.00} = 0.880\\ \\text{m}\\).</p><p>Using 1.20 m for the sphere would give 0.840 m: the radius matters.</p>",
+   "accept": [
+    [
+     "0.880"
+    ],
+    [
+     "0.8800"
+    ]
+   ],
+   "reject": [
+    [
+     "0.840"
+    ],
+    [
+     "0.600"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-cm-03",
+   "topic": "cm",
+   "difficulty": 3,
+   "title": "Cylinder topped by a hemisphere (uses the hemisphere result 3R/8)",
+   "prompt": "<p>A solid uniform cylinder of radius 0.200 m and height 0.500 m stands on its base. A solid hemisphere of the same radius and material sits flat side down on top of it. (a) How far above its flat face is the centre of mass of a solid hemisphere of radius 0.200 m? (b) How high above the base of the cylinder is the centre of mass of the combined object?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.075",
+     "unit": "m",
+     "label": "(a) hemisphere CM above its flat face",
+     "tol": 0.00075
+    },
+    {
+     "kind": "number",
+     "value": "0.318421",
+     "unit": "m",
+     "label": "(b) height of the combined CM",
+     "tol": 0.00318
+    }
+   ],
+   "answerTex": "(a)\\ \\tfrac38R = 0.0750\\ \\text{m};\\quad (b)\\ y_{cm} = 0.318\\ \\text{m}",
+   "hint": "<p>(a) Course example 5.22: \\(y_{cm} = \\frac1M\\int y\\,dm\\) with thin disks \\(dm = \\rho\\pi(R^2 - y^2)dy\\) gives \\(3R/8\\). (b) Same density, so mass ∝ volume.</p>",
+   "solution": "<p>(a) Slice the hemisphere into disks at height y: \\(dm = \\rho\\pi(R^2 - y^2)\\,dy\\). \\(\\displaystyle\\int_0^R y\\pi(R^2 - y^2)dy = \\frac{\\pi R^4}{4}\\) and \\(V = \\tfrac23\\pi R^3\\), so \\(y_{cm} = \\dfrac{3R}{8} = 0.0750\\ \\text{m}\\).</p><p>(b) Volumes: cylinder \\(\\pi(0.200)^2(0.500) = 0.0628\\ \\text{m}^3\\) with CM at 0.250 m; hemisphere \\(\\tfrac23\\pi(0.200)^3 = 0.0168\\ \\text{m}^3\\) with CM at \\(0.500 + 0.0750 = 0.575\\) m.</p><p>\\(y_{cm} = \\dfrac{0.0628(0.250) + 0.0168(0.575)}{0.0628 + 0.0168} = 0.318\\ \\text{m}\\).</p>",
+   "accept": [
+    [
+     "0.0750",
+     "0.318"
+    ],
+    [
+     "0.07500",
+     "0.3184"
+    ]
+   ],
+   "reject": [
+    [
+     "0.100",
+     "0.318"
+    ],
+    [
+     "0.0750",
+     "0.412"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-cm-04",
+   "topic": "cm",
+   "difficulty": 3,
+   "title": "Quarter-disk plate (integral)",
+   "prompt": "<p>A thin uniform plate has the shape of a quarter of a disk of radius 0.600 m, occupying the region \\(x \\ge 0,\\ y \\ge 0,\\ x^2 + y^2 \\le R^2\\). Find its centre of mass as (x, y) in metres.</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "0.2546",
+       "0.2546"
+      ]
+     ],
+     "label": "centre of mass (x, y)"
+    }
+   ],
+   "answerTex": "\\vec r_{cm} = \\Big(\\frac{4R}{3\\pi},\\ \\frac{4R}{3\\pi}\\Big) = (0.255,\\ 0.255)\\ \\text{m}",
+   "hint": "<p>\\(x_{cm} = \\frac1M\\int x\\,dm\\) with \\(dm = \\sigma\\,dA\\). Vertical strips work: at position x the strip has height \\(\\sqrt{R^2 - x^2}\\). By symmetry \\(y_{cm} = x_{cm}\\).</p>",
+   "solution": "<p>\\(M = \\sigma\\frac{\\pi R^2}{4}\\). Strip at x of width dx: \\(dm = \\sigma\\sqrt{R^2 - x^2}\\,dx\\).</p><p>\\(\\displaystyle\\int_0^R x\\sqrt{R^2 - x^2}\\,dx = \\Big[-\\tfrac13(R^2 - x^2)^{3/2}\\Big]_0^R = \\frac{R^3}{3}\\).</p><p>\\(x_{cm} = \\dfrac{\\sigma R^3/3}{\\sigma\\pi R^2/4} = \\dfrac{4R}{3\\pi} = \\dfrac{4(0.600)}{3\\pi} = 0.255\\ \\text{m}\\), and \\(y_{cm} = 0.255\\) m by symmetry about the line y = x.</p>",
+   "accept": [
+    [
+     "(0.255, 0.255)"
+    ],
+    [
+     "(0.2546,0.2546)"
+    ]
+   ],
+   "reject": [
+    [
+     "(0.300, 0.300)"
+    ],
+    [
+     "(0.200, 0.200)"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-cmmotion-01",
+   "topic": "cmmotion",
+   "difficulty": 1,
+   "title": "Two skaters pull on a rope",
+   "prompt": "<p>A 50.0 kg skater and a 75.0 kg skater stand 10.0 m apart on frictionless ice holding the ends of a light rope. They pull themselves together until they meet. How far does the 50.0 kg skater move?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "6",
+     "unit": "m",
+     "label": "distance moved by the 50.0 kg skater",
+     "tol": 0.06
+    }
+   ],
+   "answerTex": "d = 6.00\\ \\text{m}",
+   "hint": "<p>Only internal forces act horizontally, so the centre of mass stays where it started. They meet at the CM.</p>",
+   "solution": "<p>Origin at the 50.0 kg skater: \\(x_{cm} = \\dfrac{75.0(10.0)}{125} = 6.00\\ \\text{m}\\). They meet there, so the lighter skater moves 6.00 m and the heavier one moves \\(10.0 - 6.00 = 4.00\\) m.</p>",
+   "accept": [
+    [
+     "6.00"
+    ],
+    [
+     "6.000"
+    ]
+   ],
+   "reject": [
+    [
+     "4.00"
+    ],
+    [
+     "5.00"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-cmmotion-02",
+   "topic": "cmmotion",
+   "difficulty": 2,
+   "title": "Unequal fragments from an explosion at the apex",
+   "prompt": "<p>A 4.00 kg shell is fired at 30.0 m/s, 50.0° above the horizontal, over level ground. At the top of its path it explodes into a 1.00 kg piece, which drops straight down from rest, and a 3.00 kg piece. Where does the 3.00 kg piece land (distance from the launch point)?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "105.515",
+     "unit": "m",
+     "label": "landing point",
+     "tol": 1.06
+    }
+   ],
+   "answerTex": "x_2 = \\tfrac{7}{6}R = 106\\ \\text{m}",
+   "hint": "<p>The CM still lands at the intact shell’s range R. Both pieces land at the same time (both start the descent with zero vertical velocity), so \\(Mx_{cm} = m_1x_1 + m_2x_2\\) at landing.</p>",
+   "solution": "<p>Range: \\(R = \\dfrac{30.0^2\\sin100^\\circ}{9.8} = 90.4\\ \\text{m}\\). The 1.00 kg piece lands at \\(R/2 = 45.2\\) m.</p><p>\\(4.00R = 1.00(R/2) + 3.00x_2 \\Rightarrow x_2 = \\tfrac{7}{6}R = 106\\ \\text{m}\\).</p><p>Check by momentum at the apex: \\(4.00(30.0\\cos50^\\circ) = 3.00v \\Rightarrow v = 25.7\\) m/s for the descent time \\(2.35\\) s, covering 60.3 m beyond R/2 ✓.</p>",
+   "accept": [
+    [
+     "106"
+    ],
+    [
+     "105.5"
+    ]
+   ],
+   "reject": [
+    [
+     "136"
+    ],
+    [
+     "90.4"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-cmmotion-03",
+   "topic": "cmmotion",
+   "difficulty": 3,
+   "title": "Walking on a raft: distance and speed",
+   "prompt": "<p>An 80.0 kg person stands at one end of a 120 kg raft floating at rest (ignore water resistance). (a) The person walks 4.00 m along the raft. How far does the raft move? (b) If the person walks at a steady 1.20 m/s <em>relative to the raft</em>, how fast does the raft move relative to the water?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1.6",
+     "unit": "m",
+     "label": "(a) raft displacement",
+     "tol": 0.016
+    },
+    {
+     "kind": "number",
+     "value": "0.48",
+     "unit": "m/s",
+     "label": "(b) raft speed",
+     "tol": 0.0048
+    }
+   ],
+   "answerTex": "d = 1.60\\ \\text{m},\\quad v = 0.480\\ \\text{m/s}",
+   "hint": "<p>The CM stays put (no horizontal external force). Displacements and velocities relative to the raft must be converted to relative to the water.</p>",
+   "solution": "<p>(a) Raft moves d backward; person moves \\(4.00 - d\\) forward relative to the water. \\(80.0(4.00 - d) = 120d \\Rightarrow d = 1.60\\ \\text{m}\\).</p><p>(b) Total momentum stays zero: person’s velocity relative to the water is \\(1.20 - v\\). \\(80.0(1.20 - v) = 120v \\Rightarrow v = 0.480\\ \\text{m/s}\\). (Differentiating (a) gives the same thing.)</p>",
+   "accept": [
+    [
+     "1.60",
+     "0.480"
+    ],
+    [
+     "1.600",
+     "0.4800"
+    ]
+   ],
+   "reject": [
+    [
+     "2.67",
+     "0.800"
+    ],
+    [
+     "1.60",
+     "1.20"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-cmmotion-04",
+   "topic": "cmmotion",
+   "difficulty": 3,
+   "title": "Spring-linked blocks: find one block from the other",
+   "prompt": "<p>Blocks A (2.00 kg) and B (6.00 kg), joined by a light spring, rest on a frictionless floor. A constant 12.0 N horizontal force pulls on A for 3.00 s. At that instant B has moved 1.20 m. Find the velocity of the centre of mass and how far A has moved.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4.5",
+     "unit": "m/s",
+     "label": "v (cm)",
+     "tol": 0.045
+    },
+    {
+     "kind": "number",
+     "value": "23.4",
+     "unit": "m",
+     "label": "displacement of A",
+     "tol": 0.234
+    }
+   ],
+   "answerTex": "v_{cm} = 4.50\\ \\text{m/s},\\quad x_A = 23.4\\ \\text{m}",
+   "hint": "<p>The spring is internal, so the CM moves as an 8.00 kg particle pushed by 12.0 N. Then \\(Mx_{cm} = m_Ax_A + m_Bx_B\\) gives A.</p>",
+   "solution": "<p>\\(a_{cm} = 12.0/8.00 = 1.50\\) m/s². After 3.00 s: \\(v_{cm} = 4.50\\ \\text{m/s}\\), \\(x_{cm} = \\tfrac12(1.50)(9.00) = 6.75\\ \\text{m}\\).</p><p>\\(8.00(6.75) = 2.00x_A + 6.00(1.20) \\Rightarrow x_A = 23.4\\ \\text{m}\\). A is well ahead of B; the spring is stretched by 22.2 m beyond its starting length.</p>",
+   "accept": [
+    [
+     "4.50",
+     "23.4"
+    ],
+    [
+     "4.500",
+     "23.40"
+    ]
+   ],
+   "reject": [
+    [
+     "18.0",
+     "23.4"
+    ],
+    [
+     "4.50",
+     "27.0"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-rollk-01",
+   "topic": "rollk",
+   "difficulty": 1,
+   "title": "Speeds of points on a rolling wheel",
+   "prompt": "<p>A wheel of radius 0.350 m rolls without slipping at 12.0 m/s. Find its angular speed and the speed of the point at the top of the wheel. (The contact point is at rest.)</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "34.2857",
+     "unit": "rad/s",
+     "label": "ω",
+     "tol": 0.343
+    },
+    {
+     "kind": "number",
+     "value": "24",
+     "unit": "m/s",
+     "label": "speed of the top point",
+     "tol": 0.24
+    }
+   ],
+   "answerTex": "\\omega = 34.3\\ \\text{rad/s},\\quad v_{\\text{top}} = 24.0\\ \\text{m/s}",
+   "hint": "<p>Rolling without slipping: \\(v_{cm} = \\omega R\\). Each point moves with \\(v_{cm}\\) plus its rotational velocity about the centre; at the top they add.</p>",
+   "solution": "<p>\\(\\omega = v_{cm}/R = 12.0/0.350 = 34.3\\ \\text{rad/s}\\).</p><p>Top: \\(v_{cm} + \\omega R = 2v_{cm} = 24.0\\ \\text{m/s}\\). Bottom: \\(v_{cm} - \\omega R = 0\\), the instantaneous point at rest.</p>",
+   "accept": [
+    [
+     "34.3",
+     "24.0"
+    ],
+    [
+     "34.29",
+     "24.00"
+    ]
+   ],
+   "reject": [
+    [
+     "4.20",
+     "24.0"
+    ],
+    [
+     "34.3",
+     "12.0"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-rollk-02",
+   "topic": "rollk",
+   "difficulty": 2,
+   "title": "Drum pulled by a string over its top (variant of course example 6.2)",
+   "prompt": "<p>A drum of radius 12.0 cm rolls without slipping on a horizontal floor. A string wound around it leaves from the top of the drum and is pulled horizontally so that the string’s free end accelerates from rest at 3.00 m/s². After 4.00 s, what is the drum’s angular speed and how far has its centre moved?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "50",
+     "unit": "rad/s",
+     "label": "ω",
+     "tol": 0.5
+    },
+    {
+     "kind": "number",
+     "value": "12",
+     "unit": "m",
+     "label": "distance moved by the centre",
+     "tol": 0.12
+    }
+   ],
+   "answerTex": "\\omega = 50.0\\ \\text{rad/s},\\quad x_{cm} = 12.0\\ \\text{m}",
+   "hint": "<p>The string leaves from the top of the drum, which moves at \\(2v_{cm} = 2\\omega r\\). So the centre has half the string’s acceleration.</p>",
+   "solution": "<p>String speed after 4.00 s: \\(3.00(4.00) = 12.0\\) m/s. Top of the drum: \\(v_{\\text{top}} = 2\\omega r\\), so \\(\\omega = \\dfrac{12.0}{2(0.120)} = 50.0\\ \\text{rad/s}\\).</p><p>Centre: \\(a_{cm} = \\tfrac12(3.00) = 1.50\\) m/s², so \\(x_{cm} = \\tfrac12(1.50)(4.00)^2 = 12.0\\ \\text{m}\\) (half the 24.0 m of string pulled).</p>",
+   "accept": [
+    [
+     "50.0",
+     "12.0"
+    ],
+    [
+     "50.00",
+     "12.00"
+    ]
+   ],
+   "reject": [
+    [
+     "100",
+     "12.0"
+    ],
+    [
+     "50.0",
+     "24.0"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-rollk-03",
+   "topic": "rollk",
+   "difficulty": 3,
+   "title": "Spool pulled by a string: under vs over the hub",
+   "prompt": "<p>A spool has a hub of radius 3.00 cm and rims of radius 6.00 cm, and rolls without slipping on its rims. A string wound on the hub is pulled horizontally at a steady 0.400 m/s. (a) If the string comes off the <em>bottom</em> of the hub, find the spool’s angular speed and the speed of its centre. (b) If instead the string comes off the <em>top</em> of the hub, find the speed of the centre.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "13.3333",
+     "unit": "rad/s",
+     "label": "(a) ω",
+     "tol": 0.133
+    },
+    {
+     "kind": "number",
+     "value": "0.8",
+     "unit": "m/s",
+     "label": "(a) v (cm)",
+     "tol": 0.008
+    },
+    {
+     "kind": "number",
+     "value": "0.266667",
+     "unit": "m/s",
+     "label": "(b) v (cm)",
+     "tol": 0.00267
+    }
+   ],
+   "answerTex": "(a)\\ \\omega = 13.3\\ \\text{rad/s},\\ v_{cm} = 0.800\\ \\text{m/s};\\quad (b)\\ v_{cm} = 0.267\\ \\text{m/s}",
+   "hint": "<p>Treat rolling as pure rotation about the contact point P: a point a distance d above P moves at \\(\\omega d\\). The string leaves the hub at height \\(R - r\\) (bottom) or \\(R + r\\) (top) above P.</p>",
+   "solution": "<p>(a) The string’s exit point is \\(R - r = 0.0300\\) m above the contact point, so \\(0.400 = \\omega(0.0300) \\Rightarrow \\omega = 13.3\\ \\text{rad/s}\\); the centre is R above P: \\(v_{cm} = \\omega R = 0.800\\ \\text{m/s}\\), in the direction of the pull and twice as fast as the string.</p><p>(b) Exit point at \\(R + r = 0.0900\\) m: \\(\\omega = 0.400/0.0900 = 4.44\\) rad/s, \\(v_{cm} = 4.44(0.0600) = 0.267\\ \\text{m/s}\\). The string must be pulled out faster than the spool moves, so string unwinds.</p>",
+   "accept": [
+    [
+     "13.3",
+     "0.800",
+     "0.267"
+    ],
+    [
+     "13.33",
+     "0.8000",
+     "0.2667"
+    ]
+   ],
+   "reject": [
+    [
+     "13.3",
+     "0.400",
+     "0.267"
+    ],
+    [
+     "13.3",
+     "0.800",
+     "0.800"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-rollk-04",
+   "topic": "rollk",
+   "difficulty": 3,
+   "title": "Big wheel riding on small wheels (course concept question)",
+   "prompt": "<p>A device has a large wheel of radius 25.0 cm fixed to the same axle as two small wheels of radius 10.0 cm. The small wheels roll without slipping along rails, and the large wheel hangs below the rails between them. The axle moves forward (+x) at 2.00 m/s. Find the velocity of (a) the lowest point of the large wheel and (b) the highest point of the large wheel (positive = forward).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "-3",
+     "unit": "m/s",
+     "label": "(a) lowest point",
+     "tol": 0.03
+    },
+    {
+     "kind": "number",
+     "value": "7",
+     "unit": "m/s",
+     "label": "(b) highest point",
+     "tol": 0.07
+    }
+   ],
+   "answerTex": "v_{\\text{low}} = -3.00\\ \\text{m/s},\\quad v_{\\text{high}} = 7.00\\ \\text{m/s}",
+   "hint": "<p>ω is set by the wheels touching the rails: \\(\\omega = v_{cm}/R_2\\). Every point on the rigid body has velocity \\(v_{cm} \\pm \\omega\\times\\)(distance from the axle).</p>",
+   "solution": "<p>\\(\\omega = 2.00/0.100 = 20.0\\) rad/s (clockwise for forward motion).</p><p>(a) Lowest point of the big wheel, 0.250 m below the axle: rotation velocity \\(\\omega(0.250) = 5.00\\) m/s backward. \\(v = 2.00 - 5.00 = -3.00\\ \\text{m/s}\\): it moves <em>backward</em>, because it is below the rail contact point (the instantaneous point at rest). Equivalently \\(\\omega(R_2 - R_3)\\).</p><p>(b) Highest point: \\(v = 2.00 + 5.00 = 7.00\\ \\text{m/s}\\), i.e. \\(\\omega(R_2 + R_3)\\).</p>",
+   "accept": [
+    [
+     "-3.00",
+     "7.00"
+    ],
+    [
+     "-3.000",
+     "7.000"
+    ]
+   ],
+   "reject": [
+    [
+     "3.00",
+     "7.00"
+    ],
+    [
+     "0",
+     "4.00"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-inertia-01",
+   "topic": "inertia",
+   "difficulty": 1,
+   "title": "Four point masses on a square frame (variant of course example 6.3)",
+   "prompt": "<p>Four small 0.500 kg masses sit at the corners of a light square frame of side 0.400 m. Find the moment of inertia about (a) an axis through the centre of the square, perpendicular to its plane, and (b) an axis along one diagonal.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.16",
+     "unit": "kg·m²",
+     "label": "(a) perpendicular axis",
+     "tol": 0.0016
+    },
+    {
+     "kind": "number",
+     "value": "0.08",
+     "unit": "kg·m²",
+     "label": "(b) diagonal axis",
+     "tol": 0.0008
+    }
+   ],
+   "answerTex": "I_a = 0.160\\ \\text{kg·m}^2,\\quad I_b = 0.0800\\ \\text{kg·m}^2",
+   "hint": "<p>\\(I = \\sum m r^2\\) with r the <em>perpendicular</em> distance from each mass to the axis. Masses on the axis contribute nothing.</p>",
+   "solution": "<p>(a) Each corner is half a diagonal from the centre: \\(r = 0.400/\\sqrt2 = 0.283\\) m, \\(r^2 = 0.0800\\). \\(I = 4(0.500)(0.0800) = 0.160\\ \\text{kg·m}^2\\).</p><p>(b) Two masses lie on the diagonal (r = 0); the other two are \\(0.283\\) m from it. \\(I = 2(0.500)(0.0800) = 0.0800\\ \\text{kg·m}^2\\).</p>",
+   "accept": [
+    [
+     "0.160",
+     "0.0800"
+    ],
+    [
+     "0.1600",
+     "0.08000"
+    ]
+   ],
+   "reject": [
+    [
+     "0.320",
+     "0.0800"
+    ],
+    [
+     "0.160",
+     "0.160"
+    ]
+   ]
+  },
+  {
+   "id": "p-fp9",
+   "topic": "inertia",
+   "difficulty": 1,
+   "title": "Compound pendulum moment of inertia",
+   "prompt": "<p>A clock pendulum is a 0.500 m rod of mass 0.400 kg pivoted at one end, with a solid sphere of mass 1.50 kg and radius 0.100 m attached at the other end. (a) Find I about the pivot. (b) Find the rotational KE when ω = 3.00 rad/s.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.579",
+     "tol": 0.00579,
+     "unit": "kg·m²",
+     "label": "I about the pivot"
+    },
+    {
+     "kind": "number",
+     "value": "2.61",
+     "tol": 0.0261,
+     "unit": "J",
+     "label": "rotational KE at 3.00 rad/s"
+    }
+   ],
+   "answerTex": "\\text{I about the pivot}=0.579\\ \\text{kg}\\cdot \\text{m}^2,\\quad \\text{rotational KE at 3.00 rad/s}=2.61\\ \\text{J}",
+   "hint": "<p>I = ⅓M_rL² + ⅖M_sR² + M_s(L + R)². Don’t drop the sphere’s own ⅖MR², and measure to the sphere’s centre.</p>",
+   "solution": "<div class=\"physics-sol\">\n      <div class=\"eq\">(a) I = ⅓M_r L² + [⅖M_s R² + M_s(L + R)²]\n      = ⅓(0.4)(0.25) + 0.4(1.5)(0.01) + 1.5(0.6)²\n      = 0.0333 + 0.0060 + 0.5400 = <span class=\"ans\">0.579 kg·m²</span>\n(b) K = ½Iω² = ½(0.5793)(9) = <span class=\"ans\">2.61 J</span></div>\n      <p class=\"src\">The sphere's centre is at L + R = 0.600 m from the pivot, not L. And its own ⅖MR² term is small here but it is the mark the question is testing.</p>\n    </div>",
+   "accept": [
+    [
+     "0.579",
+     "2.61"
+    ],
+    [
+     "0.5790",
+     "2.610"
+    ]
+   ],
+   "reject": [
+    [
+     "0.666",
+     "3.00"
+    ],
+    [
+     "-0.579",
+     "-2.61"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-inertia-02",
+   "topic": "inertia",
+   "difficulty": 2,
+   "title": "Parallel-axis theorem for a rod",
+   "prompt": "<p>A uniform rod has mass 2.00 kg and length 1.50 m. Using \\(I_{cm} = \\tfrac{1}{12}ML^2\\) and the parallel-axis theorem, find its moment of inertia about a perpendicular axis (a) through one end and (b) through a point L/4 from one end.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1.5",
+     "unit": "kg·m²",
+     "label": "(a) through an end",
+     "tol": 0.015
+    },
+    {
+     "kind": "number",
+     "value": "0.65625",
+     "unit": "kg·m²",
+     "label": "(b) L/4 from an end",
+     "tol": 0.00656
+    }
+   ],
+   "answerTex": "I_a = 1.50\\ \\text{kg·m}^2,\\quad I_b = 0.656\\ \\text{kg·m}^2",
+   "hint": "<p>\\(I = I_{cm} + Mh^2\\), where h is the distance from the centre of mass (not from the end) to the new axis.</p>",
+   "solution": "<p>\\(I_{cm} = \\tfrac1{12}(2.00)(1.50)^2 = 0.375\\ \\text{kg·m}^2\\).</p><p>(a) \\(h = L/2 = 0.750\\) m: \\(I = 0.375 + 2.00(0.750)^2 = 1.50\\ \\text{kg·m}^2\\) \\(= \\tfrac13ML^2\\) ✓.</p><p>(b) \\(h = L/2 - L/4 = 0.375\\) m: \\(I = 0.375 + 2.00(0.375)^2 = 0.656\\ \\text{kg·m}^2\\) \\(= \\tfrac{7}{48}ML^2\\). Using h = L/4 (from the end) would be the classic slip.</p>",
+   "accept": [
+    [
+     "1.50",
+     "0.656"
+    ],
+    [
+     "1.500",
+     "0.6562"
+    ]
+   ],
+   "reject": [
+    [
+     "0.375",
+     "0.656"
+    ],
+    [
+     "1.50",
+     "2.91"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-inertia-03",
+   "topic": "inertia",
+   "difficulty": 3,
+   "title": "Rod with a sphere on the end, pivoted at the other end",
+   "prompt": "<p>A uniform rod (1.20 kg, 0.900 m) is pivoted at one end. A solid uniform sphere (2.00 kg, radius 10.0 cm) is fixed to the other end so that its centre is 1.00 m from the pivot. Find the moment of inertia about the pivot.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2.332",
+     "unit": "kg·m²",
+     "label": "I about the pivot",
+     "tol": 0.0233
+    }
+   ],
+   "answerTex": "I = 2.33\\ \\text{kg·m}^2",
+   "hint": "<p>Add the pieces: rod about its end, plus the sphere’s own \\(\\tfrac25mR^2\\) moved out by the parallel-axis term \\(m(L + R)^2\\).</p>",
+   "solution": "<p>Rod about its end: \\(\\tfrac13(1.20)(0.900)^2 = 0.324\\) kg·m².</p><p>Sphere: \\(\\tfrac25(2.00)(0.100)^2 + 2.00(1.00)^2 = 0.00800 + 2.00 = 2.008\\) kg·m².</p><p>Total: \\(I = 2.33\\ \\text{kg·m}^2\\). The sphere’s own term is small here, but using L instead of L + R (\\(2.00(0.900)^2 = 1.62\\)) would be a 16% error.</p>",
+   "accept": [
+    [
+     "2.33"
+    ],
+    [
+     "2.332"
+    ]
+   ],
+   "reject": [
+    [
+     "1.94"
+    ],
+    [
+     "2.09"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-inertia-04",
+   "topic": "inertia",
+   "difficulty": 3,
+   "title": "Thick tube: integral and parallel axis",
+   "prompt": "<p>A uniform tube has mass 3.00 kg, inner radius 4.00 cm and outer radius 6.00 cm. (a) Starting from \\(I = \\int r^2\\,dm\\), find its moment of inertia about its central axis. (b) Find its moment of inertia about an axis parallel to the central axis that runs along the tube’s outer surface.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.0078",
+     "unit": "kg·m²",
+     "label": "(a) central axis",
+     "tol": 7.8e-05
+    },
+    {
+     "kind": "number",
+     "value": "0.0186",
+     "unit": "kg·m²",
+     "label": "(b) along the outer surface",
+     "tol": 0.000186
+    }
+   ],
+   "answerTex": "I_{cm} = 0.00780\\ \\text{kg·m}^2,\\quad I = 0.0186\\ \\text{kg·m}^2",
+   "hint": "<p>Use thin cylindrical shells: \\(dm = \\rho(2\\pi rL)\\,dr\\). Factor out M at the end with \\(M = \\rho\\pi L(R_2^2 - R_1^2)\\). Then \\(h = R_2\\) for (b).</p>",
+   "solution": "<p>(a) \\(I = \\displaystyle\\int_{R_1}^{R_2} r^2\\rho(2\\pi Lr)\\,dr = \\frac{\\pi\\rho L}{2}(R_2^4 - R_1^4) = \\frac{\\pi\\rho L}{2}(R_2^2 - R_1^2)(R_2^2 + R_1^2) = \\tfrac12M(R_1^2 + R_2^2)\\).</p><p>\\(I_{cm} = \\tfrac12(3.00)(0.0400^2 + 0.0600^2) = 0.00780\\ \\text{kg·m}^2\\).</p><p>(b) \\(I = I_{cm} + MR_2^2 = 0.00780 + 3.00(0.0600)^2 = 0.0186\\ \\text{kg·m}^2\\).</p>",
+   "accept": [
+    [
+     "0.00780",
+     "0.0186"
+    ],
+    [
+     "0.007800",
+     "0.01860"
+    ]
+   ],
+   "reject": [
+    [
+     "0.00300",
+     "0.0186"
+    ],
+    [
+     "0.00780",
+     "0.0126"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-rotenergy-01",
+   "topic": "rotenergy",
+   "difficulty": 1,
+   "title": "Kinetic energy of a flywheel",
+   "prompt": "<p>A flywheel is a uniform solid disk of mass 20.0 kg and radius 0.300 m, spinning at 300 rpm about its axis. Find its moment of inertia and its rotational kinetic energy.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.9",
+     "unit": "kg·m²",
+     "label": "I",
+     "tol": 0.009
+    },
+    {
+     "kind": "number",
+     "value": "444.132",
+     "unit": "J",
+     "label": "K",
+     "tol": 4.44
+    }
+   ],
+   "answerTex": "I = 0.900\\ \\text{kg·m}^2,\\quad K = 444\\ \\text{J}",
+   "hint": "<p>\\(I = \\tfrac12MR^2\\) for a solid disk; \\(K = \\tfrac12I\\omega^2\\) with ω in rad/s.</p>",
+   "solution": "<p>\\(I = \\tfrac12(20.0)(0.300)^2 = 0.900\\ \\text{kg·m}^2\\). \\(\\omega = 300(2\\pi/60) = 31.4\\) rad/s.</p><p>\\(K = \\tfrac12(0.900)(31.4)^2 = 444\\ \\text{J}\\).</p>",
+   "accept": [
+    [
+     "0.900",
+     "444"
+    ],
+    [
+     "0.9000",
+     "444.1"
+    ]
+   ],
+   "reject": [
+    [
+     "1.80",
+     "444"
+    ],
+    [
+     "0.900",
+     "40500"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-rotenergy-02",
+   "topic": "rotenergy",
+   "difficulty": 2,
+   "title": "Hoop vs solid cylinder down a ramp",
+   "prompt": "<p>A hoop and a solid cylinder are released from rest at a height of 1.50 m on a ramp and roll without slipping to the bottom. Find the speed of each at the bottom.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "3.83406",
+     "unit": "m/s",
+     "label": "hoop",
+     "tol": 0.0383
+    },
+    {
+     "kind": "number",
+     "value": "4.42719",
+     "unit": "m/s",
+     "label": "solid cylinder",
+     "tol": 0.0443
+    }
+   ],
+   "answerTex": "v_{\\text{hoop}} = 3.83\\ \\text{m/s},\\quad v_{\\text{cyl}} = 4.43\\ \\text{m/s}",
+   "hint": "<p>\\(Mgh = \\tfrac12Mv^2 + \\tfrac12I_{cm}\\omega^2\\) with \\(\\omega = v/R\\). Static friction does no work.</p>",
+   "solution": "<p>With \\(I_{cm} = cMR^2\\): \\(Mgh = \\tfrac12Mv^2(1 + c) \\Rightarrow v = \\sqrt{\\dfrac{2gh}{1 + c}}\\).</p><p>Hoop (c = 1): \\(v = \\sqrt{gh} = 3.83\\ \\text{m/s}\\). Solid cylinder (c = ½): \\(v = \\sqrt{4gh/3} = 4.43\\ \\text{m/s}\\).</p><p>Mass and radius cancel; the cylinder wins because less of its energy goes into rotation (1/3 vs 1/2).</p>",
+   "accept": [
+    [
+     "3.83",
+     "4.43"
+    ],
+    [
+     "3.834",
+     "4.427"
+    ]
+   ],
+   "reject": [
+    [
+     "5.42",
+     "4.43"
+    ],
+    [
+     "4.43",
+     "3.83"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-rotenergy-03",
+   "topic": "rotenergy",
+   "difficulty": 3,
+   "title": "Block down a rough incline unwinding a massive pulley (variant of course example 6.18)",
+   "prompt": "<p>A 2.00 kg block slides down a 35.0° incline (μ<sub>k</sub> = 0.200), pulling a string that unwinds from a pulley at the top. The pulley is a uniform disk of mass 0.800 kg turning on a frictionless axle. Starting from rest, what is the block’s speed after sliding 2.50 m, and what is its acceleration?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4.09039",
+     "unit": "m/s",
+     "label": "speed",
+     "tol": 0.0409
+    },
+    {
+     "kind": "number",
+     "value": "3.34626",
+     "unit": "m/s²",
+     "label": "acceleration",
+     "tol": 0.0335
+    }
+   ],
+   "answerTex": "v = 4.09\\ \\text{m/s},\\quad a = 3.35\\ \\text{m/s}^2",
+   "hint": "<p>\\(W_{nc} = \\Delta K + \\Delta U\\) with the pulley’s \\(\\tfrac12I\\omega^2 = \\tfrac14Mv^2\\). Since the forces are constant, \\(v^2 = 2ad\\) then gives a.</p>",
+   "solution": "<p>Friction work: \\(-\\mu_kmg\\cos35^\\circ d = -8.03\\) J. Height lost: \\(d\\sin35^\\circ = 1.43\\) m.</p><p>\\(-8.03 = \\tfrac12mv^2 + \\tfrac12\\big(\\tfrac12MR^2\\big)(v/R)^2 - mgd\\sin35^\\circ\\), so</p>\\[v^2 = \\frac{2mgd(\\sin\\theta - \\mu_k\\cos\\theta)}{m + M/2} = \\frac{2(2.00)(9.8)(2.50)(0.5736 - 0.1638)}{2.40} = 16.7\\]<p>\\(v = 4.09\\ \\text{m/s}\\), and \\(a = v^2/(2d) = 3.35\\ \\text{m/s}^2\\). The pulley acts like an extra \\(M/2 = 0.400\\) kg of inertia.</p>",
+   "accept": [
+    [
+     "4.09",
+     "3.35"
+    ],
+    [
+     "4.090",
+     "3.346"
+    ]
+   ],
+   "reject": [
+    [
+     "4.48",
+     "3.35"
+    ],
+    [
+     "4.09",
+     "4.02"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-rotenergy-04",
+   "topic": "rotenergy",
+   "difficulty": 3,
+   "title": "Square plate swinging about a corner (course example 6.16)",
+   "prompt": "<p>A uniform square plate (3.00 kg, side 0.500 m) hangs from a frictionless pivot at one corner. It is released from rest with its centre of mass level with the pivot. Find its angular speed and the speed of its centre of mass when the centre of mass is directly below the pivot. (Use \\(I_{cm} = \\tfrac16Md^2\\) for a square plate about a perpendicular axis.)</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "6.44809",
+     "unit": "rad/s",
+     "label": "ω",
+     "tol": 0.0645
+    },
+    {
+     "kind": "number",
+     "value": "2.27974",
+     "unit": "m/s",
+     "label": "v (cm)",
+     "tol": 0.0228
+    }
+   ],
+   "answerTex": "\\omega = 6.45\\ \\text{rad/s},\\quad v_{cm} = 2.28\\ \\text{m/s}",
+   "hint": "<p>Pure rotation about the corner: \\(K = \\tfrac12I_0\\omega^2\\) with \\(I_0 = I_{cm} + Mh^2\\), h = half the diagonal. The CM drops by h. α is not constant, so energy (not kinematics) is the tool.</p>",
+   "solution": "<p>\\(h = d/\\sqrt2 = 0.354\\ \\text{m}\\). \\(I_0 = \\tfrac16Md^2 + M\\tfrac{d^2}{2} = \\tfrac23Md^2 = 0.500\\ \\text{kg·m}^2\\).</p><p>Energy: \\(Mgh = \\tfrac12I_0\\omega^2 \\Rightarrow \\omega = \\sqrt{\\dfrac{2Mgh}{I_0}} = \\sqrt{\\dfrac{2(3.00)(9.8)(0.354)}{0.500}} = 6.45\\ \\text{rad/s}\\).</p><p>\\(v_{cm} = \\omega h = 2.28\\ \\text{m/s}\\).</p>",
+   "accept": [
+    [
+     "6.45",
+     "2.28"
+    ],
+    [
+     "6.448",
+     "2.280"
+    ]
+   ],
+   "reject": [
+    [
+     "12.9",
+     "2.28"
+    ],
+    [
+     "6.45",
+     "3.22"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-torque-01",
+   "topic": "torque",
+   "difficulty": 1,
+   "title": "Torque on a wrench (course concept question)",
+   "prompt": "<p>A plumber pushes straight down with 900 N on the end of a 0.800 m wrench. The wrench handle makes an angle of 19.0° with the horizontal. (a) What torque does he apply about the pipe? (b) What torque would the same force give if applied perpendicular to the handle?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "680.773",
+     "unit": "N·m",
+     "label": "(a)",
+     "tol": 6.81
+    },
+    {
+     "kind": "number",
+     "value": "720",
+     "unit": "N·m",
+     "label": "(b)",
+     "tol": 7.2
+    }
+   ],
+   "answerTex": "\\tau_a = 681\\ \\text{N·m},\\quad \\tau_b = 720\\ \\text{N·m}",
+   "hint": "<p>\\(\\tau = rF\\sin\\phi\\) where φ is the angle between \\(\\vec r\\) and \\(\\vec F\\), or equivalently force × lever arm (perpendicular distance from the axis to the line of action).</p>",
+   "solution": "<p>(a) The force is vertical; its line of action is a horizontal distance \\(0.800\\cos19.0^\\circ = 0.756\\) m from the pipe. \\(\\tau = (0.756)(900) = 681\\ \\text{N·m}\\). (Angle between \\(\\vec r\\) and \\(\\vec F\\) is 71.0°, and \\(\\sin71^\\circ = \\cos19^\\circ\\).)</p><p>(b) Perpendicular: \\(\\tau = 0.800(900) = 720\\ \\text{N·m}\\), the maximum possible.</p>",
+   "accept": [
+    [
+     "681",
+     "720"
+    ],
+    [
+     "680.8",
+     "720.0"
+    ]
+   ],
+   "reject": [
+    [
+     "234",
+     "720"
+    ],
+    [
+     "681",
+     "681"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-torque-02",
+   "topic": "torque",
+   "difficulty": 2,
+   "title": "Pulling a string off a pulley (variant of course example 6.14)",
+   "prompt": "<p>A light cord is wrapped around a uniform disk pulley (5.00 kg, radius 0.250 m) on a frictionless fixed axle. The cord is pulled with a constant 20.0 N. Starting from rest, find the angular acceleration and the angular speed after the pulley has turned 2.00 revolutions.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "32",
+     "unit": "rad/s²",
+     "label": "α",
+     "tol": 0.32
+    },
+    {
+     "kind": "number",
+     "value": "28.3593",
+     "unit": "rad/s",
+     "label": "ω after 2.00 rev",
+     "tol": 0.284
+    }
+   ],
+   "answerTex": "\\alpha = 32.0\\ \\text{rad/s}^2,\\quad \\omega = 28.4\\ \\text{rad/s}",
+   "hint": "<p>The axle force passes through the axis (no torque); the cord is tangent, so \\(\\tau = FR\\). Constant torque ⇒ constant α ⇒ rotational kinematics.</p>",
+   "solution": "<p>\\(\\tau = FR = 20.0(0.250) = 5.00\\) N·m; \\(I = \\tfrac12(5.00)(0.250)^2 = 0.156\\) kg·m². \\(\\alpha = \\tau/I = 32.0\\ \\text{rad/s}^2\\) (= \\(2F/MR\\)).</p><p>\\(\\theta = 2.00(2\\pi) = 4\\pi\\) rad. \\(\\omega^2 = 2\\alpha\\theta \\Rightarrow \\omega = 28.4\\ \\text{rad/s}\\). Energy check: \\(W = F(R\\theta) = 20.0(3.14) = 62.8\\) J \\(= \\tfrac12I\\omega^2\\) ✓.</p>",
+   "accept": [
+    [
+     "32.0",
+     "28.4"
+    ],
+    [
+     "32.00",
+     "28.36"
+    ]
+   ],
+   "reject": [
+    [
+     "16.0",
+     "28.4"
+    ],
+    [
+     "32.0",
+     "11.3"
+    ]
+   ]
+  },
+  {
+   "id": "p-fp1",
+   "topic": "torque",
+   "difficulty": 2,
+   "title": "Atwood machine with a massive pulley",
+   "prompt": "<p>Blocks of 4.00 kg and 6.00 kg hang from a string over a solid-disk pulley (M = 2.00 kg, R = 0.100 m) on a frictionless axle. The string does not slip. (a) Find the acceleration. (b) Find both tensions. (c) Find the speed of the blocks after the heavier one has fallen 1.50 m, using energy, and check it against (a).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1.78",
+     "tol": 0.0178,
+     "unit": "m/s²",
+     "label": "acceleration"
+    },
+    {
+     "kind": "number",
+     "value": "46.3",
+     "tol": 0.463,
+     "unit": "N",
+     "label": "T₁ (4.00 kg side)"
+    },
+    {
+     "kind": "number",
+     "value": "48.1",
+     "tol": 0.481,
+     "unit": "N",
+     "label": "T₂ (6.00 kg side)"
+    },
+    {
+     "kind": "number",
+     "value": "2.31",
+     "tol": 0.0231,
+     "unit": "m/s",
+     "label": "speed after 1.50 m"
+    }
+   ],
+   "answerTex": "\\text{acceleration}=1.78\\ \\text{m/s}^2,\\quad \\text{T}_1\\text{ (4.00 kg side)}=46.3\\ \\text{N},\\quad \\text{T}_2\\text{ (6.00 kg side)}=48.1\\ \\text{N},\\quad \\text{speed after 1.50 m}=2.31\\ \\text{m/s}",
+   "hint": "<p>One equation per block plus (T₂ − T₁)R = Iα for the pulley; half the pulley mass rides along.</p>",
+   "solution": "<div class=\"physics-sol\">\n      <div class=\"eq\">6 kg:  m₂g − T₂ = m₂a          4 kg:  T₁ − m₁g = m₁a          pulley:  (T₂ − T₁)R = (½MR²)(a/R)\n(a) a = (m₂ − m₁)g/(m₁ + m₂ + ½M) = 2(9.8)/11.0 = <span class=\"ans\">1.78 m/s²</span>\n(b) T₁ = 4(9.8 + 1.782) = <span class=\"ans\">46.3 N</span>,   T₂ = 6(9.8 − 1.782) = <span class=\"ans\">48.1 N</span>   (check: (48.1 − 46.3)(0.1) = 0.178 = ½(2)(0.1)²(17.8) ✓)\n(c) (m₂ − m₁)g d = ½(m₁ + m₂)v² + ½(½MR²)(v/R)²  →  v² = 2(2)(9.8)(1.5)/11.0 = 5.345  →  v = <span class=\"ans\">2.31 m/s</span>\n    kinematics check: v = √(2ad) = √(2 · 1.782 · 1.5) = 2.31 ✓</div>\n    </div>",
+   "accept": [
+    [
+     "1.78",
+     "46.3",
+     "48.1",
+     "2.31"
+    ],
+    [
+     "1.780",
+     "46.30",
+     "48.10",
+     "2.310"
+    ]
+   ],
+   "reject": [
+    [
+     "2.05",
+     "53.2",
+     "55.3",
+     "2.66"
+    ],
+    [
+     "-1.78",
+     "-46.3",
+     "-48.1",
+     "-2.31"
+    ]
+   ]
+  },
+  {
+   "id": "p-fp4",
+   "topic": "torque",
+   "difficulty": 2,
+   "title": "Rod released from horizontal: swing speed and pivot force",
+   "prompt": "<p>A uniform rod (M = 2.00 kg, L = 1.20 m) is pivoted at one end and released from rest in the horizontal position. (a) Find the angular acceleration at the instant of release and the linear acceleration of the free tip. (b) Find the angular speed when the rod is vertical. (c) Find the force the pivot exerts on the rod at the bottom of the swing.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "12.3",
+     "tol": 0.123,
+     "unit": "rad/s²",
+     "label": "α at release"
+    },
+    {
+     "kind": "number",
+     "value": "14.7",
+     "tol": 0.147,
+     "unit": "m/s²",
+     "label": "tip acceleration"
+    },
+    {
+     "kind": "number",
+     "value": "4.95",
+     "tol": 0.0495,
+     "unit": "rad/s",
+     "label": "ω at vertical"
+    },
+    {
+     "kind": "number",
+     "value": "49",
+     "tol": 0.49,
+     "unit": "N",
+     "label": "pivot force at the bottom"
+    }
+   ],
+   "answerTex": "\\alpha \\text{ at release}=12.3\\ \\text{rad/s}^2,\\quad \\text{tip acceleration}=14.7\\ \\text{m/s}^2,\\quad \\omega \\text{ at vertical}=4.95\\ \\text{rad/s},\\quad \\text{pivot force at the bottom}=49\\ \\text{N}",
+   "hint": "<p>τ = Iα at the instant of release (α is not constant), energy for ω at the bottom, then ΣF = ma_cm for the pivot force.</p>",
+   "solution": "<div class=\"physics-sol\">\n      <div class=\"eq\">I_end = ⅓ML² = 0.960 kg·m²\n(a) τ = Mg(L/2) = 11.76 N·m  →  α = τ/I = 3g/(2L) = <span class=\"ans\">12.3 rad/s²</span>;  a_tip = αL = <span class=\"ans\">14.7 m/s²</span> (&gt; g: the tip outruns free fall)\n(b) α is NOT constant, so use energy: Mg(L/2) = ½Iω²  →  ω = √(3g/L) = <span class=\"ans\">4.95 rad/s</span>\n(c) at the bottom the CM moves in a circle of radius L/2 at ω: a_cm = ω²(L/2) = (3g/L)(L/2) = 1.5g upward\n    F_pivot − Mg = M(1.5g)  →  F_pivot = 2.5Mg = <span class=\"ans\">49.0 N upward</span></div>\n    </div>",
+   "accept": [
+    [
+     "12.3",
+     "14.7",
+     "4.95",
+     "49.0"
+    ],
+    [
+     "12.30",
+     "14.70",
+     "4.950",
+     "49.00"
+    ]
+   ],
+   "reject": [
+    [
+     "14.1",
+     "16.9",
+     "5.69",
+     "56.3"
+    ],
+    [
+     "-12.3",
+     "-14.7",
+     "-4.95",
+     "-49.0"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-torque-03",
+   "topic": "torque",
+   "difficulty": 3,
+   "title": "Table block, massive pulley, hanging block (course example 6.19)",
+   "prompt": "<p>A 4.00 kg block on a horizontal table (μ<sub>k</sub> = 0.200) is connected by a string over a pulley to a 3.00 kg hanging block. The pulley is a uniform solid disk of mass 2.00 kg and the string does not slip on it. Find the acceleration and the tension in each part of the string.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2.695",
+     "unit": "m/s²",
+     "label": "acceleration",
+     "tol": 0.027
+    },
+    {
+     "kind": "number",
+     "value": "18.62",
+     "unit": "N",
+     "label": "T₁ (table side)",
+     "tol": 0.186
+    },
+    {
+     "kind": "number",
+     "value": "21.315",
+     "unit": "N",
+     "label": "T₂ (hanging side)",
+     "tol": 0.213
+    }
+   ],
+   "answerTex": "a = 2.70\\ \\text{m/s}^2,\\quad T_1 = 18.6\\ \\text{N},\\quad T_2 = 21.3\\ \\text{N}",
+   "hint": "<p>Three FBDs: table block (ΣF = ma), hanging block (ΣF = ma), pulley (Στ = Iα with \\((T_2 - T_1)R\\)). Link them with \\(a = \\alpha R\\). A massive pulley means \\(T_1 \\ne T_2\\).</p>",
+   "solution": "<p>Table block: \\(T_1 - \\mu_km_1g = m_1a\\). Hanging block: \\(m_2g - T_2 = m_2a\\). Pulley: \\((T_2 - T_1)R = \\tfrac12MR^2(a/R) \\Rightarrow T_2 - T_1 = \\tfrac12Ma\\).</p><p>Add all three: \\(m_2g - \\mu_km_1g = (m_1 + m_2 + \\tfrac12M)a \\Rightarrow a = \\dfrac{29.4 - 7.84}{8.00} = 2.70\\ \\text{m/s}^2\\).</p><p>\\(T_1 = 4.00(2.70) + 7.84 = 18.6\\ \\text{N}\\); \\(T_2 = 3.00(9.8 - 2.70) = 21.3\\ \\text{N}\\). Check: \\(T_2 - T_1 = 2.70 = \\tfrac12(2.00)(2.70)\\) ✓.</p>",
+   "accept": [
+    [
+     "2.70",
+     "18.6",
+     "21.3"
+    ],
+    [
+     "2.695",
+     "18.62",
+     "21.32"
+    ]
+   ],
+   "reject": [
+    [
+     "3.08",
+     "18.6",
+     "21.3"
+    ],
+    [
+     "2.70",
+     "21.3",
+     "21.3"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-torque-04",
+   "topic": "torque",
+   "difficulty": 3,
+   "title": "Rod released from horizontal (course example 6.13)",
+   "prompt": "<p>A uniform rod of length 1.20 m is pivoted at one end and released from rest in a horizontal position. Find (a) its angular acceleration just after release, (b) its angular acceleration when it has swung to 30.0° below the horizontal, and (c) the linear acceleration of its free end just after release.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "12.25",
+     "unit": "rad/s²",
+     "label": "(a) α at release",
+     "tol": 0.123
+    },
+    {
+     "kind": "number",
+     "value": "10.6088",
+     "unit": "rad/s²",
+     "label": "(b) α at 30.0°",
+     "tol": 0.106
+    },
+    {
+     "kind": "number",
+     "value": "14.7",
+     "unit": "m/s²",
+     "label": "(c) tip acceleration",
+     "tol": 0.147
+    }
+   ],
+   "answerTex": "\\alpha_0 = 12.3\\ \\text{rad/s}^2,\\quad \\alpha_{30} = 10.6\\ \\text{rad/s}^2,\\quad a_{\\text{tip}} = 14.7\\ \\text{m/s}^2",
+   "hint": "<p>The weight acts at the centre; its lever arm about the pivot is \\(\\tfrac L2\\cos\\theta\\) (θ below horizontal), so the torque and α decrease as it swings. \\(I = \\tfrac13ML^2\\).</p>",
+   "solution": "<p>\\(\\tau = Mg\\tfrac L2\\cos\\theta = \\tfrac13ML^2\\alpha \\Rightarrow \\alpha = \\dfrac{3g\\cos\\theta}{2L}\\).</p><p>(a) θ = 0: \\(\\alpha = \\dfrac{3(9.8)}{2(1.20)} = 12.3\\ \\text{rad/s}^2\\). (b) θ = 30.0°: \\(\\alpha = 12.3\\cos30^\\circ = 10.6\\ \\text{rad/s}^2\\).</p><p>(c) Just after release ω = 0, so the tip has only tangential acceleration: \\(a = \\alpha L = 14.7\\ \\text{m/s}^2 = 1.5g\\), faster than free fall (the falling-chimney effect). Because α changes, constant-α kinematics must not be used for the swing; use energy for ω.</p>",
+   "accept": [
+    [
+     "12.3",
+     "10.6",
+     "14.7"
+    ],
+    [
+     "12.25",
+     "10.61",
+     "14.70"
+    ]
+   ],
+   "reject": [
+    [
+     "8.17",
+     "10.6",
+     "9.80"
+    ],
+    [
+     "12.3",
+     "6.12",
+     "14.7"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-rolldyn-01",
+   "topic": "rolldyn",
+   "difficulty": 1,
+   "title": "Solid sphere rolling down an incline",
+   "prompt": "<p>A solid sphere rolls without slipping down a 25.0° incline. (a) What is its acceleration? (b) Which way does the friction force on it point?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2.95833",
+     "unit": "m/s²",
+     "label": "(a) acceleration",
+     "tol": 0.0296
+    },
+    {
+     "kind": "choice",
+     "options": [
+      "up the incline",
+      "down the incline",
+      "there is no friction"
+     ],
+     "answer": 0,
+     "label": "(b) friction"
+    }
+   ],
+   "answerTex": "a = \\tfrac57g\\sin\\theta = 2.96\\ \\text{m/s}^2;\\ \\text{friction up the incline}",
+   "hint": "<p>ΣF along the slope and Στ about the centre, linked by \\(a = \\alpha R\\). Only friction exerts a torque about the centre.</p>",
+   "solution": "<p>Along the slope: \\(Mg\\sin\\theta - f = Ma\\). About the centre: \\(fR = \\tfrac25MR^2(a/R) \\Rightarrow f = \\tfrac25Ma\\).</p><p>So \\(Mg\\sin\\theta = \\tfrac75Ma \\Rightarrow a = \\tfrac57(9.8)\\sin25^\\circ = 2.96\\ \\text{m/s}^2\\).</p><p>Friction is static and points <strong>up</strong> the incline: it must spin the sphere up (clockwise as it rolls down), and it does no work because the contact point does not slide.</p>",
+   "accept": [
+    [
+     "2.96",
+     "0"
+    ],
+    [
+     "2.958",
+     "0"
+    ]
+   ],
+   "reject": [
+    [
+     "4.14",
+     "0"
+    ],
+    [
+     "2.96",
+     "1"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-rolldyn-02",
+   "topic": "rolldyn",
+   "difficulty": 2,
+   "title": "Friction on a rolling sphere and the onset of slipping (course example 6.25)",
+   "prompt": "<p>A 3.00 kg solid sphere rolls without slipping down a 30.0° incline. (a) Find the friction force on it. (b) If μ<sub>s</sub> = 0.500, at what incline angle would the sphere just begin to slip?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4.2",
+     "unit": "N",
+     "label": "(a) friction",
+     "tol": 0.042
+    },
+    {
+     "kind": "number",
+     "value": "60.2551",
+     "unit": "°",
+     "label": "(b) angle",
+     "tol": 0.603
+    }
+   ],
+   "answerTex": "f = \\tfrac27mg\\sin\\theta = 4.20\\ \\text{N},\\quad \\theta = 60.3^\\circ",
+   "hint": "<p>From the rolling equations, \\(f = \\tfrac27mg\\sin\\theta\\). Slipping begins when this reaches \\(\\mu_sN = \\mu_smg\\cos\\theta\\).</p>",
+   "solution": "<p>(a) \\(f = \\tfrac25Ma\\) and \\(a = \\tfrac57g\\sin\\theta\\) give \\(f = \\tfrac27mg\\sin\\theta = \\tfrac27(3.00)(9.8)(0.500) = 4.20\\ \\text{N}\\).</p><p>(b) \\(\\tfrac27mg\\sin\\theta = \\mu_smg\\cos\\theta \\Rightarrow \\tan\\theta = \\tfrac72\\mu_s = 1.75 \\Rightarrow \\theta = 60.3^\\circ\\). Steeper than this the sphere slides while it rolls.</p>",
+   "accept": [
+    [
+     "4.20",
+     "60.3"
+    ],
+    [
+     "4.200",
+     "60.26"
+    ]
+   ],
+   "reject": [
+    [
+     "12.7",
+     "60.3"
+    ],
+    [
+     "4.20",
+     "26.6"
+    ]
+   ]
+  },
+  {
+   "id": "p-fp2",
+   "topic": "rolldyn",
+   "difficulty": 2,
+   "title": "Rolling sphere: speed, friction and the minimum μₛ",
+   "prompt": "<p>A solid sphere (3.00 kg, radius 0.120 m) is released from rest and rolls without slipping down a 25.0° incline from a height of 2.00 m. (a) Find its speed at the bottom. (b) Find its acceleration along the incline. (c) Find the friction force and its direction. (d) What minimum μ<sub>s</sub> is needed for it to roll without slipping?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "5.29",
+     "tol": 0.0529,
+     "unit": "m/s",
+     "label": "speed at the bottom"
+    },
+    {
+     "kind": "number",
+     "value": "2.96",
+     "tol": 0.0296,
+     "unit": "m/s²",
+     "label": "acceleration"
+    },
+    {
+     "kind": "number",
+     "value": "3.55",
+     "tol": 0.0355,
+     "unit": "N",
+     "label": "friction force"
+    },
+    {
+     "kind": "number",
+     "value": "0.133",
+     "tol": 0.00133,
+     "label": "minimum μₛ"
+    }
+   ],
+   "answerTex": "\\text{speed at the bottom}=5.29\\ \\text{m/s},\\quad \\text{acceleration}=2.96\\ \\text{m/s}^2,\\quad \\text{friction force}=3.55\\ \\text{N},\\quad \\text{minimum }\\mu _s=0.133",
+   "hint": "<p>a = g sinθ/(1 + I/MR²); friction supplies the torque and points up the slope.</p>",
+   "solution": "<div class=\"physics-sol\">\n      <div class=\"eq\">(a) mgh = ½mv² + ½(⅖mR²)(v/R)² = (7/10)mv²  →  v = √(10gh/7) = √(28) = <span class=\"ans\">5.29 m/s</span>   (R and m cancel)\n(b) a = g sinθ/(1 + ⅖) = 5(9.8)(0.4226)/7 = <span class=\"ans\">2.96 m/s²</span>\n(c) along the slope: mg sinθ − f = ma  →  f = m(g sinθ − a) = 3(4.142 − 2.958) = <span class=\"ans\">3.55 N, up the slope</span>\n    (torque check: fR = Iα = ⅖mR²(a/R) → f = ⅖ma = 0.4(3)(2.958) = 3.55 ✓)\n(d) N = mg cosθ = 26.65 N  →  μ_s ≥ f/N = <span class=\"ans\">0.133</span>   (general result: (2/7)tanθ for a sphere)</div>\n    </div>",
+   "accept": [
+    [
+     "5.29",
+     "2.96",
+     "3.55",
+     "0.133"
+    ],
+    [
+     "5.290",
+     "2.960",
+     "3.550",
+     "0.1330"
+    ]
+   ],
+   "reject": [
+    [
+     "6.08",
+     "3.40",
+     "4.08",
+     "0.153"
+    ],
+    [
+     "-5.29",
+     "-2.96",
+     "-3.55",
+     "-0.133"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-rolldyn-03",
+   "topic": "rolldyn",
+   "difficulty": 3,
+   "title": "Bowling ball: from sliding to rolling (course example 6.20)",
+   "prompt": "<p>A bowling ball (uniform solid sphere) is thrown along a lane with speed 6.00 m/s and no initial spin. The coefficient of kinetic friction is 0.100. Find the time until it starts rolling without slipping, the distance it slides in that time, and its speed once it rolls.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1.74927",
+     "unit": "s",
+     "label": "time",
+     "tol": 0.0175
+    },
+    {
+     "kind": "number",
+     "value": "8.99625",
+     "unit": "m",
+     "label": "distance",
+     "tol": 0.09
+    },
+    {
+     "kind": "number",
+     "value": "4.28571",
+     "unit": "m/s",
+     "label": "final speed",
+     "tol": 0.0429
+    }
+   ],
+   "answerTex": "t = 1.75\\ \\text{s},\\quad d = 9.00\\ \\text{m},\\quad v = 4.29\\ \\text{m/s}",
+   "hint": "<p>While it slides, friction is kinetic (\\(\\mu_kMg\\)): it decelerates the centre and spins the ball up. Find v(t) and ω(t) separately and set \\(v = \\omega R\\).</p>",
+   "solution": "<p>Linear: \\(a = -\\mu_kg = -0.980\\) m/s², so \\(v = 6.00 - 0.980t\\). Rotation: \\(\\mu_kMgR = \\tfrac25MR^2\\alpha \\Rightarrow \\alpha R = \\tfrac52\\mu_kg = 2.45\\) m/s², so \\(\\omega R = 2.45t\\).</p><p>Rolling when \\(6.00 - 0.980t = 2.45t \\Rightarrow t = \\dfrac{2v_0}{7\\mu_kg} = 1.75\\ \\text{s}\\).</p><p>Distance: \\(d = 6.00t - \\tfrac12(0.980)t^2 = 9.00\\ \\text{m}\\). Speed: \\(v = 6.00 - 0.980(1.75) = 4.29\\ \\text{m/s} = \\tfrac57v_0\\).</p>",
+   "accept": [
+    [
+     "1.75",
+     "9.00",
+     "4.29"
+    ],
+    [
+     "1.749",
+     "8.996",
+     "4.286"
+    ]
+   ],
+   "reject": [
+    [
+     "6.12",
+     "9.00",
+     "4.29"
+    ],
+    [
+     "1.75",
+     "10.5",
+     "6.00"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-rolldyn-04",
+   "topic": "rolldyn",
+   "difficulty": 3,
+   "title": "Spool pulled from under its hub",
+   "prompt": "<p>A 2.00 kg spool has rims of radius 10.0 cm, a hub of radius 5.00 cm, and \\(I_{cm} = 0.0120\\) kg·m². It rests on a level floor and a string wound on the hub leaves from the <em>bottom</em> of the hub and is pulled horizontally to the right with 6.00 N. The spool rolls without slipping. Find (a) the acceleration of its centre, (b) the magnitude of the friction force, and (c) the friction direction.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.9375",
+     "unit": "m/s²",
+     "label": "(a) a (cm)",
+     "tol": 0.00938
+    },
+    {
+     "kind": "number",
+     "value": "4.125",
+     "unit": "N",
+     "label": "(b) friction",
+     "tol": 0.0413
+    },
+    {
+     "kind": "choice",
+     "options": [
+      "to the right",
+      "to the left"
+     ],
+     "answer": 1,
+     "label": "(c) direction"
+    }
+   ],
+   "answerTex": "a = 0.938\\ \\text{m/s}^2\\ (\\text{right}),\\quad f = 4.12\\ \\text{N to the left}",
+   "hint": "<p>Take torques about the contact point P, where the unknown friction has no lever arm: \\(F(R - r) = (I_{cm} + MR^2)\\alpha\\). Then \\(\\Sigma F = Ma\\) gives friction. Let the sign tell you its direction.</p>",
+   "solution": "<p>About P: the string’s line of action is \\(R - r = 0.0500\\) m above P. \\(\\tau = 6.00(0.0500) = 0.300\\) N·m (clockwise, so it rolls right). \\(I_P = 0.0120 + 2.00(0.100)^2 = 0.0320\\) kg·m². \\(\\alpha = 0.300/0.0320 = 9.38\\ \\text{rad/s}^2\\), \\(a = \\alpha R = 0.938\\ \\text{m/s}^2\\).</p><p>Horizontal (right positive), friction f assumed right: \\(6.00 + f = 2.00(0.938) \\Rightarrow f = -4.12\\ \\text{N}\\). Negative, so friction is 4.12 N to the <strong>left</strong>.</p><p>Check about the centre: friction gives \\(Rf = 0.100(4.125) = 0.4125\\) N·m clockwise and the string gives \\(rF = 0.0500(6.00) = 0.300\\) N·m counterclockwise; the net 0.1125 N·m clockwise equals \\(I_{cm}\\alpha = 0.0120(9.375)\\) ✓.</p>",
+   "accept": [
+    [
+     "0.938",
+     "4.12",
+     "1"
+    ],
+    [
+     "0.9375",
+     "4.125",
+     "1"
+    ]
+   ],
+   "reject": [
+    [
+     "3.00",
+     "4.12",
+     "1"
+    ],
+    [
+     "0.938",
+     "4.12",
+     "0"
+    ]
+   ]
+  },
+  {
+   "id": "p-fp3",
+   "topic": "rolldyn",
+   "difficulty": 3,
+   "title": "Yo-yo pulled by a string from the bottom of its spool",
+   "prompt": "<p>A yo-yo (m = 0.800 kg, outer radius R = 6.00 cm, inner radius r = 3.00 cm, I<sub>cm</sub> = 1.20 × 10⁻³ kg·m²) rests on a horizontal table. A string wound on the inner spool leaves from the <em>bottom</em> of the spool and is pulled horizontally to the right with F = 2.00 N. The yo-yo rolls without slipping. (a) Which way does it roll? Justify with a torque. (b) Find a<sub>cm</sub>. (c) Find the friction force (magnitude and direction).</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "options": [
+      "To the right (toward the pull)",
+      "To the left"
+     ],
+     "answer": 0,
+     "label": "Direction"
+    },
+    {
+     "kind": "number",
+     "value": "0.882",
+     "tol": 0.00882,
+     "unit": "m/s²",
+     "label": "a of the centre of mass"
+    },
+    {
+     "kind": "number",
+     "value": "1.29",
+     "tol": 0.0129,
+     "unit": "N",
+     "label": "friction magnitude"
+    }
+   ],
+   "answerTex": "\\text{rolls right},\\quad a_{\\text{cm}}=0.882\\ \\text{m/s}^2,\\quad f=1.29\\ \\text{N (to the left)}",
+   "hint": "<p>Take torques about the contact point to decide the direction and find α without knowing friction, then ΣF = ma for the friction.</p>",
+   "solution": "<div class=\"physics-sol\">\n      <div class=\"eq\">(a) About the contact point P, F acts at height (R − r) above P and points right ⇒ clockwise torque ⇒ <span class=\"ans\">rolls to the right</span> (toward the pull).\n(b) Torques about P (friction and N have no lever arm):  F(R − r) = (I_cm + mR²) α\n    α = 2.00(0.030)/(0.0012 + 0.00288) = 0.060/0.00408 = 14.7 rad/s²  →  a_cm = αR = <span class=\"ans\">0.882 m/s²</span>\n(c) ΣF_x: F + f = m a_cm  (taking f to the right)  →  f = 0.8(0.882) − 2.00 = −1.29 N\n    so f = <span class=\"ans\">1.29 N to the LEFT</span>\n    torque check about the CM (clockwise +): fR − Fr = 1.294(0.06) − 2.00(0.03) = 0.0176 = I_cm α = 0.0012(14.7) ✓</div>\n      <p class=\"src\">Using the contact point in (b) avoids guessing the friction direction; using the CM in (c) then confirms it. Both routes are accepted; the first is shorter.</p>\n    </div>",
+   "accept": [
+    [
+     "0",
+     "0.882",
+     "1.29"
+    ],
+    [
+     "0",
+     "0.8820",
+     "1.290"
+    ]
+   ],
+   "reject": [
+    [
+     "1",
+     "1.01",
+     "1.48"
+    ],
+    [
+     "0",
+     "-0.882",
+     "-1.29"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-equil-01",
+   "topic": "equil",
+   "difficulty": 1,
+   "title": "Beam resting on two scales (course example 7.1)",
+   "prompt": "<p>A uniform 1.80 kg beam rests with its ends on two scales. A uniform 2.70 kg block sits on the beam with its centre one quarter of the beam’s length from the left end. What does each scale read (in newtons)?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "28.665",
+     "unit": "N",
+     "label": "left scale",
+     "tol": 0.287
+    },
+    {
+     "kind": "number",
+     "value": "15.435",
+     "unit": "N",
+     "label": "right scale",
+     "tol": 0.154
+    }
+   ],
+   "answerTex": "F_L = 28.7\\ \\text{N},\\quad F_R = 15.4\\ \\text{N}",
+   "hint": "<p>Take torques about one end so that scale’s force drops out; the length L cancels. Then ΣF<sub>y</sub> = 0 gives the other.</p>",
+   "solution": "<p>About the left end: \\(F_RL = (1.80)(9.8)\\tfrac L2 + (2.70)(9.8)\\tfrac L4 \\Rightarrow F_R = 8.82 + 6.615 = 15.4\\ \\text{N}\\).</p><p>\\(F_L = (4.50)(9.8) - 15.4 = 28.7\\ \\text{N}\\). The left scale reads more because the block is nearer to it.</p>",
+   "accept": [
+    [
+     "28.7",
+     "15.4"
+    ],
+    [
+     "28.66",
+     "15.44"
+    ]
+   ],
+   "reject": [
+    [
+     "15.4",
+     "28.7"
+    ],
+    [
+     "22.1",
+     "22.1"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-equil-02",
+   "topic": "equil",
+   "difficulty": 2,
+   "title": "Pinned beam held by a cable (variant of course example 7.5)",
+   "prompt": "<p>A uniform horizontal beam (weight 300 N, length 6.00 m) is attached to a wall by a pin. Its far end is held by a cable making 40.0° with the beam. A 700 N person stands 4.50 m from the wall. Find the cable tension and the force of the pin on the beam as (R<sub>x</sub>, R<sub>y</sub>) in newtons, with x away from the wall and y up.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1050.11",
+     "unit": "N",
+     "label": "tension",
+     "tol": 10.5
+    },
+    {
+     "kind": "points",
+     "value": [
+      [
+       "804.4",
+       "325.0"
+      ]
+     ],
+     "label": "pin force (Rx, Ry) in N"
+    }
+   ],
+   "answerTex": "T = 1050\\ \\text{N},\\quad \\vec R = (804,\\ 325)\\ \\text{N}",
+   "hint": "<p>Torques about the pin eliminate both unknown pin components. The cable’s lever arm about the pin is \\(L\\sin40^\\circ\\). Then ΣF<sub>x</sub> and ΣF<sub>y</sub>.</p>",
+   "solution": "<p>About the pin: \\(T\\sin40^\\circ(6.00) = 300(3.00) + 700(4.50) = 4050 \\Rightarrow T = 1050\\ \\text{N}\\).</p><p>x: the cable pulls toward the wall with \\(T\\cos40^\\circ\\), so \\(R_x = T\\cos40^\\circ = 804\\ \\text{N}\\) (pin pushes away from the wall).</p><p>y: \\(R_y + T\\sin40^\\circ = 1000 \\Rightarrow R_y = 1000 - 675 = 325\\ \\text{N}\\) (up).</p><p>As the person walks out, T and \\(R_x\\) grow while \\(R_y\\) shrinks: the cable takes over the lifting.</p>",
+   "accept": [
+    [
+     "1050",
+     "(804, 325)"
+    ],
+    [
+     "1050",
+     "(804.4,325.0)"
+    ]
+   ],
+   "reject": [
+    [
+     "1050",
+     "(325, 804)"
+    ],
+    [
+     "881",
+     "(804, 325)"
+    ]
+   ]
+  },
+  {
+   "id": "p-fp5",
+   "topic": "equil",
+   "difficulty": 2,
+   "title": "Ladder with a climber: write the three equations, then find d",
+   "prompt": "<p>A 5.00 m uniform ladder of mass 12.0 kg leans against a frictionless wall at 60.0° to the ground. μ<sub>s</sub> at the floor is 0.350. A 70.0 kg person climbs it. (a) Draw the FBD and write the three equilibrium equations with the person at distance d along the ladder. (b) How far up the ladder can the person climb before it slips?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "3.12",
+     "tol": 0.0312,
+     "unit": "m",
+     "label": "distance up the ladder"
+    }
+   ],
+   "answerTex": "\\text{distance up the ladder}=3.12\\ \\text{m}",
+   "hint": "<p>Torques about the foot; slipping when floor friction reaches μ_s N_floor, and N_floor is the total weight.</p>",
+   "solution": "<div class=\"physics-sol\">\n      <div class=\"eq\">Forces: N_floor (up), f (toward the wall, at the foot), N_wall (horizontal, away from the wall, at the top), m_L g at L/2, m_p g at d.\n(a) ΣF_y: N_floor = (m_L + m_p)g = 803.6 N\n    ΣF_x: f = N_wall\n    Στ about the foot: N_wall (L sin60°) = m_L g (L/2)cos60° + m_p g d cos60°\n(b) slipping when f = μ_s N_floor = 281.3 N = N_wall:\n    281.3(5)(0.866) = 117.6(2.5)(0.5) + 686(0.5) d\n    1218 = 147 + 343 d  →  d = <span class=\"ans\">3.12 m</span> (62% of the way up)</div>\n      <p class=\"src\">The ladder's own weight contributes a torque whether or not the person is on it; that is the term students lose.</p>\n    </div>",
+   "accept": [
+    [
+     "3.12"
+    ],
+    [
+     "3.120"
+    ]
+   ],
+   "reject": [
+    [
+     "3.59"
+    ],
+    [
+     "-3.12"
+    ]
+   ]
+  },
+  {
+   "id": "p-fp6",
+   "topic": "equil",
+   "difficulty": 2,
+   "title": "Board against a wall, cord at an angle to the wall",
+   "prompt": "<p>A uniform 6.00 kg board of length L is horizontal, its left end pressed against a rough wall (not attached). A cord attached at ¾L from the wall runs up to the wall making 35.0° with the wall. The board is on the verge of slipping down. (a) Find the cord tension. (b) Find the normal force and friction at the wall. (c) Find μ<sub>s</sub>.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "47.9",
+     "tol": 0.479,
+     "unit": "N",
+     "label": "tension"
+    },
+    {
+     "kind": "number",
+     "value": "27.4",
+     "tol": 0.274,
+     "unit": "N",
+     "label": "normal force"
+    },
+    {
+     "kind": "number",
+     "value": "19.6",
+     "tol": 0.196,
+     "unit": "N",
+     "label": "friction"
+    },
+    {
+     "kind": "number",
+     "value": "0.714",
+     "tol": 0.00714,
+     "label": "μₛ"
+    }
+   ],
+   "answerTex": "\\text{tension}=47.9\\ \\text{N},\\quad \\text{normal force}=27.4\\ \\text{N},\\quad \\text{friction}=19.6\\ \\text{N},\\quad \\mu _s=0.714",
+   "hint": "<p>The cord angle is measured from the wall, so its vertical component is T cos35°. Torques about the wall contact.</p>",
+   "solution": "<div class=\"physics-sol\">\n      <div class=\"eq\">The cord's vertical component is T cos35° (angle measured from the wall).\n(a) torques about the wall contact: T cos35° (¾L) = mg(½L)  →  T = 58.8(0.5)/(0.75 × 0.8192) = <span class=\"ans\">47.9 N</span>\n(b) ΣF_x: N = T sin35° = <span class=\"ans\">27.4 N</span>;   ΣF_y: f = mg − T cos35° = 58.8 − 39.2 = <span class=\"ans\">19.6 N upward</span>\n(c) μ_s = f/N = 19.6/27.4 = <span class=\"ans\">0.714</span></div>\n    </div>",
+   "accept": [
+    [
+     "47.9",
+     "27.4",
+     "19.6",
+     "0.714"
+    ],
+    [
+     "47.90",
+     "27.40",
+     "19.60",
+     "0.7140"
+    ]
+   ],
+   "reject": [
+    [
+     "55.1",
+     "31.5",
+     "22.5",
+     "0.821"
+    ],
+    [
+     "-47.9",
+     "-27.4",
+     "-19.6",
+     "-0.714"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-equil-03",
+   "topic": "equil",
+   "difficulty": 3,
+   "title": "How far up the ladder? (variant of course example 7.4)",
+   "prompt": "<p>A 15.0 kg uniform ladder, 10.0 m long, leans against a frictionless wall at 65.0° to the ground. The coefficient of static friction at the ground is 0.350. How far along the ladder (from the bottom) can a 75.0 kg person climb before the ladder starts to slip, and what is the wall’s normal force at that moment?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "8.00693",
+     "unit": "m",
+     "label": "distance along the ladder",
+     "tol": 0.0801
+    },
+    {
+     "kind": "number",
+     "value": "308.7",
+     "unit": "N",
+     "label": "wall normal force",
+     "tol": 3.09
+    }
+   ],
+   "answerTex": "x = 8.01\\ \\text{m},\\quad N_w = 309\\ \\text{N}",
+   "hint": "<p>Frictionless wall ⇒ only a horizontal N<sub>w</sub> at the top. ΣF<sub>y</sub> gives the floor’s normal force; ΣF<sub>x</sub> says floor friction = N<sub>w</sub>. Torques about the foot. Slipping when friction reaches μ<sub>s</sub>N<sub>floor</sub>.</p>",
+   "solution": "<p>Vertical: \\(N_f = (15.0 + 75.0)(9.8) = 882\\) N. Horizontal: \\(f = N_w\\). At the limit \\(f = 0.350(882) = 309\\) N, so \\(N_w = 309\\ \\text{N}\\).</p><p>Torques about the foot: \\(N_wL\\sin65^\\circ = m_Lg\\tfrac L2\\cos65^\\circ + m_Pgx\\cos65^\\circ\\):</p>\\[309(10.0)(0.9063) = 147(5.00)(0.4226) + 735x(0.4226)\\]<p>\\(x = 8.01\\ \\text{m}\\). Beyond this point the required friction exceeds the maximum and the ladder slips: the higher the climber, the larger N<sub>w</sub> must be.</p>",
+   "accept": [
+    [
+     "8.01",
+     "309"
+    ],
+    [
+     "8.007",
+     "308.7"
+    ]
+   ],
+   "reject": [
+    [
+     "10.0",
+     "309"
+    ],
+    [
+     "8.01",
+     "257"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-equil-04",
+   "topic": "equil",
+   "difficulty": 3,
+   "title": "Bar held against a rough wall by a rope (variant of course example M80)",
+   "prompt": "<p>A uniform 4.00 m bar weighing 50.0 N is held horizontal with one end pressed against a rough vertical wall; there is no pin. A rope attached to the bar’s far end runs up to the wall at 35.0° above the bar. A 150 N sign hangs 3.00 m from the wall. Find the rope tension, the friction force at the wall, and the minimum coefficient of static friction between bar and wall.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "239.724",
+     "unit": "N",
+     "label": "tension",
+     "tol": 2.4
+    },
+    {
+     "kind": "number",
+     "value": "62.5",
+     "unit": "N",
+     "label": "friction at the wall",
+     "tol": 0.625
+    },
+    {
+     "kind": "number",
+     "value": "0.318276",
+     "label": "minimum μₛ",
+     "tol": 0.00318
+    }
+   ],
+   "answerTex": "T = 240\\ \\text{N},\\quad f = 62.5\\ \\text{N (up)},\\quad \\mu_{s,\\min} = 0.318",
+   "hint": "<p>At the wall act an unknown normal force (horizontal) and an unknown friction (vertical). Taking torques about the wall contact removes both. Then ΣF<sub>x</sub> gives N, ΣF<sub>y</sub> gives f, and \\(\\mu_{\\min} = f/N\\).</p>",
+   "solution": "<p>About the wall contact: \\(T\\sin35^\\circ(4.00) = 50.0(2.00) + 150(3.00) = 550 \\Rightarrow T = 240\\ \\text{N}\\).</p><p>x: \\(N = T\\cos35^\\circ = 196\\ \\text{N}\\) (the wall pushes the bar outward).</p><p>y: \\(f + T\\sin35^\\circ = 200 \\Rightarrow f = 200 - 138 = 62.5\\ \\text{N}\\), upward (the bar’s end tends to slide down).</p><p>\\(\\mu_{s,\\min} = f/N = 62.5/196 = 0.318\\).</p>",
+   "accept": [
+    [
+     "240",
+     "62.5",
+     "0.318"
+    ],
+    [
+     "239.7",
+     "62.50",
+     "0.3183"
+    ]
+   ],
+   "reject": [
+    [
+     "240",
+     "200",
+     "1.02"
+    ],
+    [
+     "168",
+     "62.5",
+     "0.318"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-tipping-01",
+   "topic": "tipping",
+   "difficulty": 1,
+   "title": "Tall box on a tilting board",
+   "prompt": "<p>A uniform box 0.400 m wide and 1.00 m tall stands upright on a board. The board is slowly tilted, and friction is large enough that the box never slides. At what tilt angle does the box tip over?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "21.8014",
+     "unit": "°",
+     "label": "tipping angle",
+     "tol": 0.218
+    }
+   ],
+   "answerTex": "\\theta = 21.8^\\circ",
+   "hint": "<p>The box tips when its centre of gravity passes directly above the lower edge of its base (the edge of the base of support).</p>",
+   "solution": "<p>The centre of gravity is \\(h/2 = 0.500\\) m above the base and \\(w/2 = 0.200\\) m from the lower edge. It is directly above that edge when \\(\\tan\\theta = \\dfrac{w/2}{h/2} = \\dfrac{0.400}{1.00}\\), so \\(\\theta = 21.8^\\circ\\).</p><p>A wider or shorter box can be tilted further: the result depends only on the aspect ratio.</p>",
+   "accept": [
+    [
+     "21.8"
+    ],
+    [
+     "21.80"
+    ]
+   ],
+   "reject": [
+    [
+     "68.2"
+    ],
+    [
+     "11.3"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-tipping-02",
+   "topic": "tipping",
+   "difficulty": 2,
+   "title": "Tip or slip: pushing a cube at its top edge (course example 7.9)",
+   "prompt": "<p>A uniform 20.0 kg cube rests on a table. A horizontal force F is applied at the top edge of one face, perpendicular to that face, and slowly increased. (a) What force is needed to start tipping the cube about its far bottom edge (assuming it does not slide)? (b) What is the minimum coefficient of static friction for the cube to tip before it slips?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "98",
+     "unit": "N",
+     "label": "(a) force to tip",
+     "tol": 0.98
+    },
+    {
+     "kind": "number",
+     "value": "0.5",
+     "label": "(b) minimum μₛ",
+     "tol": 0.005
+    }
+   ],
+   "answerTex": "F = \\tfrac12mg = 98.0\\ \\text{N},\\quad \\mu_{s,\\min} = 0.500",
+   "hint": "<p>At the point of tipping the table’s normal force and friction both act at the far bottom edge. Torques about that edge: F has lever arm L, the weight has lever arm L/2.</p>",
+   "solution": "<p>(a) About the far bottom edge: \\(F L = mg\\,\\tfrac L2 \\Rightarrow F = \\tfrac12mg = 98.0\\ \\text{N}\\).</p><p>(b) Before tipping, horizontal balance needs friction \\(f = F\\), and \\(N = mg\\). The cube must not slip while F rises to 98.0 N: \\(\\mu_smg \\ge \\tfrac12mg \\Rightarrow \\mu_s \\ge 0.500\\). If μ<sub>s</sub> < 0.500 it slides first.</p>",
+   "accept": [
+    [
+     "98.0",
+     "0.5"
+    ],
+    [
+     "98.00",
+     "0.500"
+    ]
+   ],
+   "reject": [
+    [
+     "196",
+     "0.5"
+    ],
+    [
+     "98.0",
+     "1"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-tipping-03",
+   "topic": "tipping",
+   "difficulty": 3,
+   "title": "Walking out on an overhanging plank",
+   "prompt": "<p>A uniform 5.00 m, 30.0 kg plank rests on two supports, 1.00 m and 3.00 m from its left end; the right part overhangs. A 50.0 kg person walks along it. (a) Find the force from each support when the person stands 2.50 m from the left end. (b) How far from the left end can the person go before the plank tips?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "196",
+     "unit": "N",
+     "label": "(a) left support",
+     "tol": 1.96
+    },
+    {
+     "kind": "number",
+     "value": "588",
+     "unit": "N",
+     "label": "(a) right support",
+     "tol": 5.88
+    },
+    {
+     "kind": "number",
+     "value": "3.3",
+     "unit": "m",
+     "label": "(b) furthest point",
+     "tol": 0.033
+    }
+   ],
+   "answerTex": "N_L = 196\\ \\text{N},\\quad N_R = 588\\ \\text{N},\\quad x_{\\max} = 3.30\\ \\text{m}",
+   "hint": "<p>(a) Torques about one support. (b) On the verge of tipping the plank lifts off the left support (N<sub>L</sub> = 0); take torques about the right support.</p>",
+   "solution": "<p>(a) About the left support (x = 1.00 m): \\(N_R(2.00) = 294(1.50) + 490(1.50) \\Rightarrow N_R = 588\\ \\text{N}\\); \\(N_L = 784 - 588 = 196\\ \\text{N}\\).</p><p>(b) With \\(N_L = 0\\), about the right support: the plank’s weight (CM at 2.50 m) is 0.500 m to the left, the person a distance d to the right: \\(490d = 294(0.500) \\Rightarrow d = 0.300\\) m. So \\(x_{\\max} = 3.00 + 0.300 = 3.30\\ \\text{m}\\), and the plank tips if the person goes further.</p>",
+   "accept": [
+    [
+     "196",
+     "588",
+     "3.30"
+    ],
+    [
+     "196.0",
+     "588.0",
+     "3.300"
+    ]
+   ],
+   "reject": [
+    [
+     "588",
+     "196",
+     "3.30"
+    ],
+    [
+     "196",
+     "588",
+     "5.00"
+    ]
+   ]
+  },
+  {
+   "id": "phys-final-tipping-04",
+   "topic": "tipping",
+   "difficulty": 3,
+   "title": "Pushing a cabinet: slide without tipping",
+   "prompt": "<p>A uniform 40.0 kg cabinet, 0.600 m deep and 1.80 m tall, is pushed across a floor at constant velocity by a horizontal force applied at height h on its back face; μ<sub>k</sub> = 0.350. Find the pushing force and the greatest height h at which it can be applied without tipping the cabinet forward.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "137.2",
+     "unit": "N",
+     "label": "pushing force",
+     "tol": 1.37
+    },
+    {
+     "kind": "number",
+     "value": "0.857143",
+     "unit": "m",
+     "label": "maximum height",
+     "tol": 0.00857
+    }
+   ],
+   "answerTex": "F = 137\\ \\text{N},\\quad h_{\\max} = 0.857\\ \\text{m}",
+   "hint": "<p>Constant velocity: F = f<sub>k</sub> = μ<sub>k</sub>mg. At the verge of tipping, the floor’s normal force and friction act at the front bottom edge; take torques about that edge.</p>",
+   "solution": "<p>\\(N = mg = 392\\) N, \\(F = f_k = 0.350(392) = 137\\ \\text{N}\\).</p><p>About the front bottom edge (where N and f act at the tipping limit): the push tends to tip forward with \\(Fh\\); the weight resists with \\(mg\\,\\tfrac w2\\). \\(Fh_{\\max} = mg\\tfrac w2 \\Rightarrow h_{\\max} = \\dfrac{w}{2\\mu_k} = \\dfrac{0.600}{0.700} = 0.857\\ \\text{m}\\).</p><p>Push lower than 0.857 m (under half the cabinet’s height) to slide it safely.</p>",
+   "accept": [
+    [
+     "137",
+     "0.857"
+    ],
+    [
+     "137.2",
+     "0.8571"
+    ]
+   ],
+   "reject": [
+    [
+     "392",
+     "0.857"
+    ],
+    [
+     "137",
+     "0.900"
+    ]
+   ]
+  }
+ ]
+}

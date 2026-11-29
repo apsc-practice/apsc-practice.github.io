@@ -1,0 +1,2303 @@
+{
+ "version": 1,
+ "problems": [
+  {
+   "id": "props-01",
+   "topic": "props",
+   "difficulty": 1,
+   "title": "Linearity of the definite integral",
+   "prompt": "<p>Suppose \\(\\displaystyle\\int_1^4 f(x)\\,dx=6\\) and \\(\\displaystyle\\int_1^4 g(x)\\,dx=-2\\). Find \\(\\displaystyle\\int_1^4\\big(3f(x)-2g(x)+1\\big)\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "25"
+    }
+   ],
+   "answerTex": "25",
+   "hint": "<p>Split the integral into three integrals and pull out the constants. The constant 1 integrates to the length of the interval, not to 1.</p>",
+   "solution": "<p>By linearity,</p>\\[\\int_1^4\\big(3f-2g+1\\big)\\,dx=3\\int_1^4 f\\,dx-2\\int_1^4 g\\,dx+\\int_1^4 1\\,dx=3(6)-2(-2)+(4-1)=25.\\]<p>Check: the \\(+1\\) term is the area of a rectangle of height 1 and width 3, so it contributes 3, not 1.</p>",
+   "accept": [
+    [
+     "25"
+    ],
+    [
+     "25.0"
+    ]
+   ],
+   "reject": [
+    [
+     "23"
+    ],
+    [
+     "17"
+    ]
+   ]
+  },
+  {
+   "id": "props-02",
+   "topic": "props",
+   "difficulty": 2,
+   "title": "Signed area from geometry",
+   "prompt": "<p>Without finding an antiderivative, evaluate \\(\\displaystyle\\int_{-3}^{3}\\Big(\\sqrt{9-x^2}-2\\Big)\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "9*pi/2 - 12"
+    }
+   ],
+   "answerTex": "\\frac{9\\pi}{2}-12\\approx 2.137",
+   "hint": "<p>\\(y=\\sqrt{9-x^2}\\) is the top half of the circle \\(x^2+y^2=9\\). Split the integral into the semicircle part and the constant part.</p>",
+   "solution": "<p>Split by linearity: \\(\\displaystyle\\int_{-3}^{3}\\sqrt{9-x^2}\\,dx-\\int_{-3}^{3}2\\,dx\\).</p><p>The first integral is the area of a semicircle of radius 3, \\(\\tfrac12\\pi(3)^2=\\tfrac{9\\pi}{2}\\). The second is a rectangle of height 2 and width 6, area 12.</p>\\[\\int_{-3}^{3}\\Big(\\sqrt{9-x^2}-2\\Big)\\,dx=\\frac{9\\pi}{2}-12\\approx 2.137.\\]<p>Check: the integrand is negative near \\(x=\\pm3\\) and positive near 0, so a small positive total is plausible.</p>",
+   "accept": [
+    [
+     "9pi/2 - 12"
+    ],
+    [
+     "2.137"
+    ],
+    [
+     "4.5pi-12"
+    ]
+   ],
+   "reject": [
+    [
+     "9pi/2"
+    ],
+    [
+     "9pi - 12"
+    ],
+    [
+     "2.1"
+    ]
+   ]
+  },
+  {
+   "id": "props-03",
+   "topic": "props",
+   "difficulty": 2,
+   "title": "Splitting and reversing limits",
+   "prompt": "<p>Given \\(\\displaystyle\\int_0^5 f(x)\\,dx=8\\), \\(\\displaystyle\\int_3^5 f(x)\\,dx=-1\\) and \\(\\displaystyle\\int_0^3 g(x)\\,dx=4\\), find \\(\\displaystyle\\int_3^0\\big(2f(x)-g(x)\\big)\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "-14"
+    }
+   ],
+   "answerTex": "-14",
+   "hint": "<p>First get \\(\\int_0^3 f\\,dx\\) from the two given \\(f\\) integrals (additivity over intervals). Then remember what swapping the limits does.</p>",
+   "solution": "<p>Additivity: \\(\\int_0^5 f\\,dx=\\int_0^3 f\\,dx+\\int_3^5 f\\,dx\\), so \\(\\int_0^3 f\\,dx=8-(-1)=9\\).</p><p>Then \\(\\int_0^3(2f-g)\\,dx=2(9)-4=14\\). Reversing the limits changes the sign:</p>\\[\\int_3^0\\big(2f(x)-g(x)\\big)\\,dx=-\\int_0^3\\big(2f(x)-g(x)\\big)\\,dx=-14.\\]<p>Check: subtracting \\(\\int_3^5 f\\,dx=-1\\) as if it were \\(+1\\) gives \\(\\int_0^3 f\\,dx=7\\) and a final answer of \\(-10\\), the most common slip here.</p>",
+   "accept": [
+    [
+     "-14"
+    ],
+    [
+     "-14.0"
+    ]
+   ],
+   "reject": [
+    [
+     "14"
+    ],
+    [
+     "-10"
+    ]
+   ]
+  },
+  {
+   "id": "props-04",
+   "topic": "props",
+   "difficulty": 3,
+   "title": "Using symmetry",
+   "prompt": "<p>The function \\(f\\) is continuous and <strong>even</strong>, and \\(\\displaystyle\\int_{-2}^{2} f(x)\\,dx=10\\). Find (i) \\(\\displaystyle\\int_0^2 f(x)\\,dx\\) and (ii) \\(\\displaystyle\\int_{-2}^{0}\\big(f(x)+x^3\\big)\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "5",
+     "label": "(i)"
+    },
+    {
+     "kind": "number",
+     "value": "1",
+     "label": "(ii)"
+    }
+   ],
+   "answerTex": "\\text{(i) } 5\\qquad\\text{(ii) } 1",
+   "hint": "<p>An even function has the same area on \\([-2,0]\\) as on \\([0,2]\\). The \\(x^3\\) part is a plain power: integrate it directly and watch its sign on \\([-2,0]\\).</p>",
+   "solution": "<p>(i) Because \\(f(-x)=f(x)\\), the areas on \\([-2,0]\\) and \\([0,2]\\) are equal, so \\(\\int_0^2 f\\,dx=\\tfrac12(10)=5\\).</p><p>(ii) The same symmetry gives \\(\\int_{-2}^0 f\\,dx=5\\). For the power,</p>\\[\\int_{-2}^{0}x^3\\,dx=\\Big[\\frac{x^4}{4}\\Big]_{-2}^{0}=0-4=-4,\\]<p>so \\(\\int_{-2}^{0}\\big(f(x)+x^3\\big)\\,dx=5-4=1\\).</p><p>Check: \\(x^3<0\\) on \\([-2,0]\\), so its contribution must be negative.</p>",
+   "accept": [
+    [
+     "5",
+     "1"
+    ],
+    [
+     "5.0",
+     "1.0"
+    ]
+   ],
+   "reject": [
+    [
+     "5",
+     "9"
+    ],
+    [
+     "10",
+     "6"
+    ]
+   ]
+  },
+  {
+   "id": "props-05",
+   "topic": "props",
+   "difficulty": 3,
+   "title": "An odd function and a shifted integrand",
+   "prompt": "<p>The function \\(f\\) is continuous and <em>odd</em>, and \\(\\displaystyle\\int_{-3}^{0}\\big(f(x)+2\\big)\\,dx=4\\). Find (i) \\(\\displaystyle\\int_0^3 f(x)\\,dx\\) and (ii) \\(\\displaystyle\\int_{-3}^{3}\\big(x^2-f(x)\\big)\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2",
+     "label": "(i)"
+    },
+    {
+     "kind": "number",
+     "value": "18",
+     "label": "(ii)"
+    }
+   ],
+   "answerTex": "\\text{(i) } 2,\\qquad \\text{(ii) } 18",
+   "hint": "<p>Split the given integral: the \\(+2\\) contributes \\(2\\times\\)(length of the interval). That gives \\(\\int_{-3}^{0}f\\). For an odd function the integral over \\([-3,0]\\) is the negative of the integral over \\([0,3]\\), and the integral over a symmetric interval is zero.</p>",
+   "solution": "<p>(i) \\(\\displaystyle\\int_{-3}^{0}\\big(f+2\\big)\\,dx=\\int_{-3}^{0}f\\,dx+2(3)=4\\), so \\(\\displaystyle\\int_{-3}^{0}f\\,dx=-2\\). Because \\(f\\) is odd, \\(\\displaystyle\\int_0^3 f\\,dx=-\\int_{-3}^{0}f\\,dx=2\\).</p><p>(ii) \\(x^2\\) is even and \\(f\\) is odd, so over the symmetric interval</p>\\[\\int_{-3}^{3}\\big(x^2-f(x)\\big)\\,dx=2\\int_0^3x^2\\,dx-0=2\\Big[\\tfrac{x^3}{3}\\Big]_0^3=18.\\]<p>Check with an example: \\(f(x)=\\tfrac{2}{3}x\\) is odd with \\(\\int_{-3}^{0}f=-3\\)… that gives \\(-3+6=3\\ne4\\), so try \\(f(x)=\\tfrac{4}{9}x\\): \\(\\int_{-3}^{0}\\tfrac49x\\,dx=-2\\) ✓, \\(\\int_0^3\\tfrac49x\\,dx=2\\) ✓, and \\(\\int_{-3}^{3}(x^2-\\tfrac49x)\\,dx=18-0=18\\) ✓.</p>",
+   "accept": [
+    [
+     "2",
+     "18"
+    ],
+    [
+     "2.0",
+     "18.0"
+    ]
+   ],
+   "reject": [
+    [
+     "-2",
+     "18"
+    ],
+    [
+     "2",
+     "0"
+    ],
+    [
+     "2",
+     "36"
+    ]
+   ]
+  },
+  {
+   "id": "props-06",
+   "topic": "props",
+   "difficulty": 3,
+   "title": "Signed area from two shapes",
+   "prompt": "<p>Without finding an antiderivative, evaluate (i) \\(\\displaystyle\\int_{-1}^{3}|x-1|\\,dx\\) and (ii) \\(\\displaystyle\\int_{-1}^{3}\\Big(|x-1|-\\sqrt{4-(x-1)^2}\\,\\Big)\\,dx\\). Give (ii) exactly.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4",
+     "label": "(i)"
+    },
+    {
+     "kind": "number",
+     "value": "4-2*pi",
+     "label": "(ii)"
+    }
+   ],
+   "answerTex": "\\text{(i) } 4,\\qquad \\text{(ii) } 4-2\\pi",
+   "hint": "<p>Sketch both pieces. \\(|x-1|\\) is a V with its vertex at \\(x=1\\); \\(y=\\sqrt{4-(x-1)^2}\\) is the upper half of a circle. Centre and radius? Then use linearity: the integral of a difference is the difference of the two areas.</p>",
+   "solution": "<p>(i) The graph of \\(|x-1|\\) on \\([-1,3]\\) is two right triangles, each with base 2 and height 2: area \\(2+2=4\\).</p><p>(ii) \\(y=\\sqrt{4-(x-1)^2}\\) is the upper half of the circle \\((x-1)^2+y^2=4\\): centre \\((1,0)\\), radius 2, so on \\([-1,3]\\) it is exactly a semicircle of area \\(\\tfrac12\\pi(2)^2=2\\pi\\). By linearity,</p>\\[\\int_{-1}^{3}\\Big(|x-1|-\\sqrt{4-(x-1)^2}\\Big)dx=4-2\\pi\\approx-2.28.\\]<p>Check the sign: the semicircle lies above the V everywhere except at the endpoints, so the integrand is negative and the signed area must be negative. ✓</p>",
+   "accept": [
+    [
+     "4",
+     "4-2pi"
+    ],
+    [
+     "4",
+     "4 - 2*pi"
+    ],
+    [
+     "4.0",
+     "-2.283"
+    ]
+   ],
+   "reject": [
+    [
+     "4",
+     "2pi-4"
+    ],
+    [
+     "4",
+     "4-4pi"
+    ],
+    [
+     "2",
+     "4-2pi"
+    ]
+   ]
+  },
+  {
+   "id": "net-01",
+   "topic": "net",
+   "difficulty": 1,
+   "title": "Evaluate with the FTC",
+   "prompt": "<p>Evaluate \\(\\displaystyle\\int_1^4\\Big(2\\sqrt{x}-\\frac{1}{x^2}\\Big)\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "103/12"
+    }
+   ],
+   "answerTex": "\\frac{103}{12}\\approx 8.583",
+   "hint": "<p>Rewrite the integrand with exponents, \\(2x^{1/2}-x^{-2}\\), and use the power rule on each term.</p>",
+   "solution": "<p>An antiderivative is \\(F(x)=2\\cdot\\dfrac{x^{3/2}}{3/2}-\\dfrac{x^{-1}}{-1}=\\tfrac43x^{3/2}+\\tfrac1x\\).</p>\\[\\int_1^4\\Big(2\\sqrt x-\\frac1{x^2}\\Big)dx=F(4)-F(1)=\\Big(\\frac{32}{3}+\\frac14\\Big)-\\Big(\\frac43+1\\Big)=\\frac{103}{12}\\approx 8.583.\\]<p>Check: \\(F'(x)=2x^{1/2}-x^{-2}\\), the integrand. Note that \\(\\int -x^{-2}\\,dx=+x^{-1}\\): the two minus signs cancel.</p>",
+   "accept": [
+    [
+     "103/12"
+    ],
+    [
+     "8.583"
+    ],
+    [
+     "8.58"
+    ]
+   ],
+   "reject": [
+    [
+     "121/12"
+    ],
+    [
+     "8.5"
+    ]
+   ]
+  },
+  {
+   "id": "net-02",
+   "topic": "net",
+   "difficulty": 2,
+   "title": "Water in a tank",
+   "prompt": "<p>A tank holds 500 L at \\(t=0\\). Water flows in at a net rate of \\(r(t)=24-2t\\) litres per minute for \\(0\\le t\\le 20\\) (negative values mean water is leaving).</p><p>Find the volume at \\(t=20\\) min, and the largest volume during \\(0\\le t\\le 20\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "580",
+     "unit": "L",
+     "label": "Volume at t = 20"
+    },
+    {
+     "kind": "number",
+     "value": "644",
+     "unit": "L",
+     "label": "Largest volume"
+    }
+   ],
+   "answerTex": "V(20)=580\\text{ L},\\quad V_{\\max}=V(12)=644\\text{ L}",
+   "hint": "<p>Net change theorem: \\(V(t)=V(0)+\\int_0^t r(s)\\,ds\\). The volume is largest where the rate changes from positive to negative.</p>",
+   "solution": "<p>\\(V(t)=500+\\int_0^t(24-2s)\\,ds=500+24t-t^2\\).</p><p>At \\(t=20\\): \\(V(20)=500+480-400=580\\) L.</p><p>\\(V'(t)=r(t)=24-2t=0\\) at \\(t=12\\). The rate is positive before 12 min and negative after, so the volume peaks there: \\(V(12)=500+288-144=644\\) L. The endpoint values \\(V(0)=500\\) and \\(V(20)=580\\) are both smaller.</p><p>Check: units are (L/min)(min) = L.</p>",
+   "accept": [
+    [
+     "580",
+     "644"
+    ],
+    [
+     "580.0",
+     "644.0"
+    ]
+   ],
+   "reject": [
+    [
+     "80",
+     "144"
+    ],
+    [
+     "580",
+     "580"
+    ]
+   ]
+  },
+  {
+   "id": "net-03",
+   "topic": "net",
+   "difficulty": 2,
+   "title": "Displacement versus distance",
+   "prompt": "<p>A piston moves along a line with velocity \\(v(t)=\\cos\\!\\big(\\tfrac{\\pi t}{2}\\big)\\) m/s for \\(0\\le t\\le 3\\) s. Find its displacement and the total distance it travels.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "-2/pi",
+     "unit": "m",
+     "label": "Displacement"
+    },
+    {
+     "kind": "number",
+     "value": "6/pi",
+     "unit": "m",
+     "label": "Total distance"
+    }
+   ],
+   "answerTex": "\\text{displacement }-\\tfrac{2}{\\pi}\\approx-0.637\\text{ m},\\quad\\text{distance }\\tfrac{6}{\\pi}\\approx1.910\\text{ m}",
+   "hint": "<p>Displacement is \\(\\int_0^3 v\\,dt\\). For distance, integrate \\(|v|\\): find where \\(v\\) changes sign and split the interval there.</p>",
+   "solution": "<p>An antiderivative of \\(\\cos\\big(\\tfrac{\\pi t}{2}\\big)\\) is \\(\\tfrac{2}{\\pi}\\sin\\big(\\tfrac{\\pi t}{2}\\big)\\).</p><p>Displacement: \\(\\tfrac{2}{\\pi}\\big[\\sin(\\tfrac{\\pi t}{2})\\big]_0^3=\\tfrac{2}{\\pi}(-1-0)=-\\tfrac{2}{\\pi}\\approx-0.637\\) m.</p><p>\\(v=0\\) when \\(\\tfrac{\\pi t}{2}=\\tfrac{\\pi}{2}\\), i.e. \\(t=1\\). So \\(v>0\\) on \\([0,1)\\) and \\(v<0\\) on \\((1,3)\\).</p>\\[\\text{distance}=\\int_0^1 v\\,dt-\\int_1^3 v\\,dt=\\frac{2}{\\pi}(1-0)-\\frac{2}{\\pi}(-1-1)=\\frac{6}{\\pi}\\approx1.910\\text{ m}.\\]<p>Check: the distance can never be smaller than the size of the displacement, and \\(1.910>0.637\\).</p>",
+   "accept": [
+    [
+     "-2/pi",
+     "6/pi"
+    ],
+    [
+     "-0.637",
+     "1.91"
+    ]
+   ],
+   "reject": [
+    [
+     "2/pi",
+     "6/pi"
+    ],
+    [
+     "-2/pi",
+     "2/pi"
+    ]
+   ]
+  },
+  {
+   "id": "net-04",
+   "topic": "net",
+   "difficulty": 3,
+   "title": "Charge from a current",
+   "prompt": "<p>The current in a circuit is \\(i(t)=3t\\,e^{-t}\\) amperes, for \\(t\\) in seconds. The charge that passes a point is the integral of the current (in coulombs). How much charge passes during the first 2 seconds?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "3 - 9*e^(-2)",
+     "unit": "C",
+     "label": "Charge Q"
+    }
+   ],
+   "answerTex": "3-9e^{-2}\\approx1.782\\text{ C}",
+   "hint": "<p>The net change in charge is \\(\\int_0^2 i(t)\\,dt\\). The integrand is a polynomial times an exponential with no inner derivative, so integrate by parts with \\(u=t\\).</p>",
+   "solution": "<p>\\(Q=\\int_0^2 3t\\,e^{-t}\\,dt\\). Parts with \\(u=t,\\ dv=e^{-t}dt\\), so \\(du=dt,\\ v=-e^{-t}\\):</p>\\[\\int t\\,e^{-t}\\,dt=-t\\,e^{-t}+\\int e^{-t}\\,dt=-(t+1)e^{-t}+C.\\]\\[Q=3\\Big[-(t+1)e^{-t}\\Big]_0^2=3\\big(1-3e^{-2}\\big)=3-9e^{-2}\\approx1.782\\text{ C}.\\]<p>Check: \\(\\frac{d}{dt}\\big[-(t+1)e^{-t}\\big]=-e^{-t}+(t+1)e^{-t}=t\\,e^{-t}\\), the integrand without its factor 3.</p>",
+   "accept": [
+    [
+     "3 - 9e^(-2)"
+    ],
+    [
+     "1.782"
+    ],
+    [
+     "3(1-3e^(-2))"
+    ]
+   ],
+   "reject": [
+    [
+     "1.218"
+    ],
+    [
+     "3 + 9e^(-2)"
+    ]
+   ]
+  },
+  {
+   "id": "net-05",
+   "topic": "net",
+   "difficulty": 3,
+   "title": "From acceleration to distance travelled",
+   "prompt": "<p>A cart moves along a straight track with acceleration \\(a(t)=6-2t\\) m/s² for \\(0\\le t\\le 6\\) s, and its velocity at \\(t=0\\) is \\(v(0)=-5\\) m/s. Find (i) the displacement of the cart over \\([0,6]\\) and (ii) the total distance it travels.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "6",
+     "unit": "m",
+     "label": "(i) displacement"
+    },
+    {
+     "kind": "number",
+     "value": "46/3",
+     "unit": "m",
+     "label": "(ii) distance"
+    }
+   ],
+   "answerTex": "\\text{(i) } 6\\text{ m},\\qquad \\text{(ii) } \\tfrac{46}{3}\\approx15.3\\text{ m}",
+   "hint": "<p>First recover \\(v(t)\\) by integrating \\(a\\) and using \\(v(0)=-5\\) to fix the constant. Displacement is \\(\\int_0^6 v\\,dt\\). For distance you need \\(\\int_0^6|v|\\,dt\\): factor \\(v(t)\\) to find where it changes sign and split the integral there.</p>",
+   "solution": "<p>\\(v(t)=\\int(6-2t)\\,dt=6t-t^2+C\\), and \\(v(0)=-5\\Rightarrow C=-5\\), so \\(v(t)=-t^2+6t-5=-(t-1)(t-5)\\).</p><p>(i) Displacement: \\(\\displaystyle\\int_0^6 v\\,dt=\\Big[3t^2-\\tfrac{t^3}{3}-5t\\Big]_0^6=108-72-30=6\\) m.</p><p>(ii) \\(v<0\\) on \\([0,1)\\), \\(v>0\\) on \\((1,5)\\), \\(v<0\\) on \\((5,6]\\). With \\(V(t)=3t^2-\\tfrac{t^3}{3}-5t\\): \\(V(1)=-\\tfrac73,\\ V(5)=\\tfrac{25}{3},\\ V(6)=6\\).</p>\\[\\text{distance}=\\Big|{-\\tfrac73}\\Big|+\\Big|\\tfrac{25}{3}+\\tfrac73\\Big|+\\Big|6-\\tfrac{25}{3}\\Big|=\\tfrac73+\\tfrac{32}{3}+\\tfrac73=\\tfrac{46}{3}\\text{ m}.\\]<p>Check: distance \\(\\ge\\) |displacement| and the three pieces add to \\(-\\tfrac73+\\tfrac{32}{3}-\\tfrac73=6\\), the displacement. ✓</p>",
+   "accept": [
+    [
+     "6",
+     "46/3"
+    ],
+    [
+     "6.0",
+     "15.33"
+    ],
+    [
+     "6",
+     "15.3"
+    ]
+   ],
+   "reject": [
+    [
+     "6",
+     "6"
+    ],
+    [
+     "-6",
+     "46/3"
+    ],
+    [
+     "6",
+     "32/3"
+    ]
+   ]
+  },
+  {
+   "id": "net-06",
+   "topic": "net",
+   "difficulty": 3,
+   "title": "Draining a reservoir",
+   "prompt": "<p>Water leaves a reservoir at the rate \\(r(t)=40e^{-t/5}\\) m³/min, where \\(t\\) is in minutes. (i) How much water leaves during the first 10 minutes? (ii) The reservoir held 180 m³ at \\(t=0\\). At what time is only 20 m³ left?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "200*(1-e^(-2))",
+     "unit": "m³",
+     "label": "(i)"
+    },
+    {
+     "kind": "number",
+     "value": "5*ln(5)",
+     "unit": "min",
+     "label": "(ii) t"
+    }
+   ],
+   "answerTex": "\\text{(i) } 200\\big(1-e^{-2}\\big)\\approx173\\text{ m}^3,\\qquad \\text{(ii) } t=5\\ln5\\approx8.05\\text{ min}",
+   "hint": "<p>The amount that leaves between \\(0\\) and \\(T\\) is \\(\\int_0^T r(t)\\,dt\\) (net change theorem). For (ii), write the volume remaining as \\(180-\\int_0^t r\\,ds\\), set it equal to 20 and solve the exponential equation with a logarithm.</p>",
+   "solution": "<p>(i) \\(\\displaystyle\\int_0^{10}40e^{-t/5}\\,dt=\\Big[-200e^{-t/5}\\Big]_0^{10}=200\\big(1-e^{-2}\\big)\\approx172.9\\) m³.</p><p>(ii) After \\(t\\) minutes, \\(V(t)=180-\\displaystyle\\int_0^{t}40e^{-s/5}\\,ds=180-200\\big(1-e^{-t/5}\\big)\\). Setting \\(V=20\\):</p>\\[200\\big(1-e^{-t/5}\\big)=160\\ \\Rightarrow\\ e^{-t/5}=\\tfrac15\\ \\Rightarrow\\ t=5\\ln5\\approx8.05\\text{ min}.\\]<p>Check: \\(t=8.05\\) is less than the 10 minutes of part (i), and more than 160 m³ has left by then (172.9 after 10 min), so the answer is consistent. Note that the total that can ever drain is \\(200\\) m³, which is more than 180, so the reservoir does empty eventually.</p>",
+   "accept": [
+    [
+     "200(1-e^-2)",
+     "5 ln(5)"
+    ],
+    [
+     "172.9",
+     "8.05"
+    ],
+    [
+     "200*(1-e^(-2))",
+     "5*ln(5)"
+    ]
+   ],
+   "reject": [
+    [
+     "200",
+     "8.05"
+    ],
+    [
+     "172.9",
+     "5ln(4)"
+    ],
+    [
+     "27.07",
+     "8.05"
+    ]
+   ]
+  },
+  {
+   "id": "sub-01",
+   "topic": "sub",
+   "difficulty": 1,
+   "title": "An inside function and its derivative",
+   "prompt": "<p>Find \\(\\displaystyle\\int(3x^2+1)(x^3+x)^4\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "antiderivative",
+     "value": "(x^3+x)^5/5",
+     "var": "x",
+     "domain": [
+      -1.5,
+      1.5
+     ],
+     "requireC": true
+    }
+   ],
+   "answerTex": "\\frac{(x^3+x)^5}{5}+C",
+   "hint": "<p>Look at the inside of the power: the derivative of \\(x^3+x\\) is sitting outside as a factor.</p>",
+   "solution": "<p>Let \\(w=x^3+x\\), so \\(dw=(3x^2+1)\\,dx\\).</p>\\[\\int(3x^2+1)(x^3+x)^4\\,dx=\\int w^4\\,dw=\\frac{w^5}{5}+C=\\frac{(x^3+x)^5}{5}+C.\\]<p>Check: \\(\\frac{d}{dx}\\Big[\\frac{(x^3+x)^5}{5}\\Big]=(x^3+x)^4(3x^2+1)\\), the original integrand.</p>",
+   "accept": [
+    [
+     "(x^3+x)^5/5 + C"
+    ],
+    [
+     "0.2(x^3+x)^5 + C"
+    ]
+   ],
+   "reject": [
+    [
+     "(x^3+x)^5/5"
+    ],
+    [
+     "(x^3+x)^5 + C"
+    ],
+    [
+     "(3x^2+1)(x^3+x)^5/5 + C"
+    ]
+   ]
+  },
+  {
+   "id": "sub-02",
+   "topic": "sub",
+   "difficulty": 2,
+   "title": "A root inside an exponential",
+   "prompt": "<p>Find \\(\\displaystyle\\int\\frac{e^{\\sqrt{x}}}{\\sqrt{x}}\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "antiderivative",
+     "value": "2*e^(sqrt(x))",
+     "var": "x",
+     "domain": [
+      0.2,
+      4
+     ],
+     "requireC": true
+    }
+   ],
+   "answerTex": "2e^{\\sqrt{x}}+C",
+   "hint": "<p>The inner function is \\(\\sqrt x\\), and its derivative \\(\\dfrac{1}{2\\sqrt x}\\) appears up to a constant factor.</p>",
+   "solution": "<p>Let \\(w=\\sqrt{x}\\), so \\(dw=\\dfrac{1}{2\\sqrt x}\\,dx\\), that is, \\(\\dfrac{dx}{\\sqrt x}=2\\,dw\\).</p>\\[\\int\\frac{e^{\\sqrt x}}{\\sqrt x}\\,dx=\\int e^{w}\\,(2\\,dw)=2e^{w}+C=2e^{\\sqrt x}+C.\\]<p>Check: \\(\\frac{d}{dx}\\big[2e^{\\sqrt x}\\big]=2e^{\\sqrt x}\\cdot\\dfrac{1}{2\\sqrt x}=\\dfrac{e^{\\sqrt x}}{\\sqrt x}\\).</p>",
+   "accept": [
+    [
+     "2e^(sqrt(x)) + C"
+    ],
+    [
+     "2 exp(sqrt x) + C"
+    ]
+   ],
+   "reject": [
+    [
+     "2e^(sqrt(x))"
+    ],
+    [
+     "e^(sqrt(x))/2 + C"
+    ],
+    [
+     "e^(sqrt(x)) + C"
+    ]
+   ]
+  },
+  {
+   "id": "sub-03",
+   "topic": "sub",
+   "difficulty": 2,
+   "title": "Substitution with new limits",
+   "prompt": "<p>Evaluate \\(\\displaystyle\\int_0^1\\frac{x}{\\sqrt{1+8x^2}}\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1/4"
+    }
+   ],
+   "answerTex": "\\frac14",
+   "hint": "<p>The derivative of \\(1+8x^2\\) is \\(16x\\), a constant multiple of the numerator. When you substitute, change the limits to \\(w\\)-values too.</p>",
+   "solution": "<p>Let \\(w=1+8x^2\\), \\(dw=16x\\,dx\\), so \\(x\\,dx=\\tfrac{1}{16}\\,dw\\). Limits: \\(x=0\\Rightarrow w=1\\) and \\(x=1\\Rightarrow w=9\\).</p>\\[\\int_0^1\\frac{x}{\\sqrt{1+8x^2}}\\,dx=\\frac{1}{16}\\int_1^9 w^{-1/2}\\,dw=\\frac{1}{16}\\Big[2\\sqrt w\\Big]_1^9=\\frac{1}{16}(6-2)=\\frac14.\\]<p>Check: keeping the old limits 0 and 1 in the \\(w\\)-integral gives \\(\\tfrac18\\), a common wrong answer. The integrand rises from 0 to \\(\\tfrac13\\) on \\([0,1]\\), so 0.25 is plausible.</p>",
+   "accept": [
+    [
+     "1/4"
+    ],
+    [
+     "0.25"
+    ]
+   ],
+   "reject": [
+    [
+     "1/8"
+    ],
+    [
+     "1/2"
+    ]
+   ]
+  },
+  {
+   "id": "sub-04",
+   "topic": "sub",
+   "difficulty": 3,
+   "title": "Complete the square, then arctan",
+   "prompt": "<p>Find \\(\\displaystyle\\int\\frac{dx}{x^2+6x+13}\\).</p>",
+   "fields": [
+    {
+     "kind": "antiderivative",
+     "value": "arctan((x+3)/2)/2",
+     "var": "x",
+     "domain": [
+      -10,
+      10
+     ],
+     "requireC": true
+    }
+   ],
+   "answerTex": "\\frac12\\arctan\\Big(\\frac{x+3}{2}\\Big)+C",
+   "hint": "<p>The denominator has no real roots and there is no \\(x\\) on top, so aim for the arctan form \\(\\displaystyle\\int\\frac{dw}{w^2+a^2}\\). Complete the square first.</p>",
+   "solution": "<p>Complete the square: \\(x^2+6x+13=(x+3)^2+4\\). Let \\(w=x+3\\), \\(dw=dx\\):</p>\\[\\int\\frac{dx}{(x+3)^2+4}=\\int\\frac{dw}{w^2+2^2}=\\frac12\\arctan\\frac{w}{2}+C=\\frac12\\arctan\\Big(\\frac{x+3}{2}\\Big)+C.\\]<p>Check: \\(\\frac{d}{dx}\\Big[\\frac12\\arctan\\frac{x+3}{2}\\Big]=\\frac12\\cdot\\dfrac{1/2}{1+\\frac{(x+3)^2}{4}}=\\dfrac{1}{4+(x+3)^2}\\), the integrand.</p>",
+   "accept": [
+    [
+     "arctan((x+3)/2)/2 + C"
+    ],
+    [
+     "0.5arctan((x+3)/2) + C"
+    ],
+    [
+     "(1/2)tan^-1((x+3)/2) + C"
+    ]
+   ],
+   "reject": [
+    [
+     "arctan((x+3)/2) + C"
+    ],
+    [
+     "arctan(x+3) + C"
+    ],
+    [
+     "arctan((x+3)/2)/2"
+    ]
+   ]
+  },
+  {
+   "id": "sub-05",
+   "topic": "sub",
+   "difficulty": 3,
+   "title": "A substitution that leaves an extra factor",
+   "prompt": "<p>Find \\(\\displaystyle\\int x^3\\sqrt{x^2+4}\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "antiderivative",
+     "value": "(1/5)*(x^2+4)^(5/2) - (4/3)*(x^2+4)^(3/2)",
+     "var": "x",
+     "domain": [
+      -2,
+      2
+     ],
+     "requireC": true
+    }
+   ],
+   "answerTex": "\\tfrac15\\,(x^2+4)^{5/2}-\\tfrac43\\,(x^2+4)^{3/2}+C",
+   "hint": "<p>Let \\(u=x^2+4\\), so \\(du=2x\\,dx\\) uses up one factor of \\(x\\). Write the remaining \\(x^2\\) in terms of \\(u\\) (\\(x^2=u-4\\)) before integrating.</p>",
+   "solution": "<p>With \\(u=x^2+4\\): \\(du=2x\\,dx\\) and \\(x^2=u-4\\), so</p>\\[\\int x^3\\sqrt{x^2+4}\\,dx=\\int x^2\\sqrt{x^2+4}\\,(x\\,dx)=\\tfrac12\\int(u-4)\\sqrt u\\,du=\\tfrac12\\int\\big(u^{3/2}-4u^{1/2}\\big)du.\\]\\[=\\tfrac12\\Big(\\tfrac25u^{5/2}-\\tfrac83u^{3/2}\\Big)+C=\\tfrac15(x^2+4)^{5/2}-\\tfrac43(x^2+4)^{3/2}+C.\\]<p>Check by differentiating: \\(\\tfrac15\\cdot\\tfrac52(x^2+4)^{3/2}(2x)-\\tfrac43\\cdot\\tfrac32(x^2+4)^{1/2}(2x)=x(x^2+4)^{1/2}\\big[(x^2+4)-4\\big]=x^3\\sqrt{x^2+4}\\). ✓ An equivalent factored form is \\(\\tfrac{1}{15}(x^2+4)^{3/2}(3x^2-8)+C\\).</p>",
+   "accept": [
+    [
+     "(1/5)(x^2+4)^(5/2) - (4/3)(x^2+4)^(3/2) + C"
+    ],
+    [
+     "(x^2+4)^(3/2)(3x^2-8)/15 + C"
+    ],
+    [
+     "1/5*(x^2+4)^(5/2)-4/3*(x^2+4)^(3/2)+C"
+    ]
+   ],
+   "reject": [
+    [
+     "(1/5)(x^2+4)^(5/2) - (4/3)(x^2+4)^(3/2)"
+    ],
+    [
+     "(1/5)(x^2+4)^(5/2) + C"
+    ],
+    [
+     "(2/5)(x^2+4)^(5/2) - (8/3)(x^2+4)^(3/2) + C"
+    ]
+   ]
+  },
+  {
+   "id": "sub-06",
+   "topic": "sub",
+   "difficulty": 3,
+   "title": "A substitution into an arctangent form",
+   "prompt": "<p>Evaluate \\(\\displaystyle\\int_0^{\\pi/3}\\frac{\\sin x}{1+\\cos^2x}\\,dx\\) exactly.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "pi/4 - arctan(1/2)"
+    }
+   ],
+   "answerTex": "\\frac{\\pi}{4}-\\arctan\\!\\Big(\\frac12\\Big)\\approx0.322",
+   "hint": "<p>The \\(\\sin x\\,dx\\) on top is (minus) the derivative of \\(\\cos x\\), which appears squared below. Substitute \\(u=\\cos x\\), change the limits, and recognise the table form \\(\\int\\frac{du}{1+u^2}=\\arctan u\\).</p>",
+   "solution": "<p>Let \\(u=\\cos x\\), \\(du=-\\sin x\\,dx\\). When \\(x=0\\), \\(u=1\\); when \\(x=\\pi/3\\), \\(u=\\tfrac12\\).</p>\\[\\int_0^{\\pi/3}\\frac{\\sin x}{1+\\cos^2x}\\,dx=\\int_{1}^{1/2}\\frac{-du}{1+u^2}=\\int_{1/2}^{1}\\frac{du}{1+u^2}=\\Big[\\arctan u\\Big]_{1/2}^{1}=\\frac{\\pi}{4}-\\arctan\\tfrac12\\approx0.322.\\]<p>Check: the integrand is positive on \\([0,\\pi/3]\\) and at most about \\(0.87/1.25\\approx0.69\\) over an interval of length \\(1.05\\), so a value around \\(0.3\\) is plausible. Reversing the limits to absorb the minus sign is the step most often done wrong.</p>",
+   "accept": [
+    [
+     "pi/4 - arctan(1/2)"
+    ],
+    [
+     "0.322"
+    ],
+    [
+     "arctan(1) - arctan(0.5)"
+    ]
+   ],
+   "reject": [
+    [
+     "arctan(1/2) - pi/4"
+    ],
+    [
+     "pi/4"
+    ],
+    [
+     "0.5"
+    ]
+   ]
+  },
+  {
+   "id": "parts-01",
+   "topic": "parts",
+   "difficulty": 1,
+   "title": "Parts with a linear factor",
+   "prompt": "<p>Find \\(\\displaystyle\\int(2x+1)\\,e^{x}\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "antiderivative",
+     "value": "(2*x-1)*e^x",
+     "var": "x",
+     "domain": [
+      -3,
+      3
+     ],
+     "requireC": true
+    }
+   ],
+   "answerTex": "(2x-1)e^{x}+C",
+   "hint": "<p>A polynomial times an exponential, with no inner derivative to substitute: integrate by parts and let \\(u\\) be the polynomial.</p>",
+   "solution": "<p>\\(u=2x+1\\Rightarrow du=2\\,dx\\); \\(dv=e^x\\,dx\\Rightarrow v=e^x\\).</p>\\[\\int(2x+1)e^x\\,dx=(2x+1)e^x-\\int 2e^x\\,dx=(2x+1)e^x-2e^x+C=(2x-1)e^x+C.\\]<p>Check: \\(\\frac{d}{dx}\\big[(2x-1)e^x\\big]=2e^x+(2x-1)e^x=(2x+1)e^x\\).</p>",
+   "accept": [
+    [
+     "(2x-1)e^x + C"
+    ],
+    [
+     "2x e^x - e^x + C"
+    ]
+   ],
+   "reject": [
+    [
+     "(2x-1)e^x"
+    ],
+    [
+     "(2x+1)e^x + C"
+    ],
+    [
+     "(2x+3)e^x + C"
+    ]
+   ]
+  },
+  {
+   "id": "parts-02",
+   "topic": "parts",
+   "difficulty": 2,
+   "title": "A logarithm over a power",
+   "prompt": "<p>Find \\(\\displaystyle\\int\\frac{\\ln x}{x^2}\\,dx\\) for \\(x>0\\).</p>",
+   "fields": [
+    {
+     "kind": "antiderivative",
+     "value": "-(ln(x)+1)/x",
+     "var": "x",
+     "domain": [
+      0.3,
+      5
+     ],
+     "requireC": true
+    }
+   ],
+   "answerTex": "-\\frac{\\ln x+1}{x}+C",
+   "hint": "<p>\\(\\ln x\\) is the factor that gets simpler when you differentiate it, and \\(x^{-2}\\) is easy to integrate. Choose \\(u\\) and \\(dv\\) accordingly.</p>",
+   "solution": "<p>\\(u=\\ln x\\Rightarrow du=\\frac1x\\,dx\\); \\(dv=x^{-2}\\,dx\\Rightarrow v=-\\frac1x\\).</p>\\[\\int\\frac{\\ln x}{x^2}\\,dx=-\\frac{\\ln x}{x}+\\int\\frac{1}{x^2}\\,dx=-\\frac{\\ln x}{x}-\\frac1x+C=-\\frac{\\ln x+1}{x}+C.\\]<p>Check: \\(\\frac{d}{dx}\\Big[-\\frac{\\ln x+1}{x}\\Big]=-\\dfrac{\\frac1x\\cdot x-(\\ln x+1)}{x^2}=\\dfrac{\\ln x}{x^2}\\).</p>",
+   "accept": [
+    [
+     "-(ln(x)+1)/x + C"
+    ],
+    [
+     "-ln(x)/x - 1/x + C"
+    ]
+   ],
+   "reject": [
+    [
+     "-(ln(x)+1)/x"
+    ],
+    [
+     "-(ln(x)-1)/x + C"
+    ],
+    [
+     "ln(x)/x - 1/x + C"
+    ]
+   ]
+  },
+  {
+   "id": "parts-03",
+   "topic": "parts",
+   "difficulty": 2,
+   "title": "A definite integral by parts",
+   "prompt": "<p>Evaluate \\(\\displaystyle\\int_0^{\\pi/2}x\\cos x\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "pi/2 - 1"
+    }
+   ],
+   "answerTex": "\\frac{\\pi}{2}-1\\approx0.571",
+   "hint": "<p>A product of \\(x\\) and a trig function: integrate by parts with \\(u=x\\). Evaluate the \\(uv\\) term at the limits as well as the remaining integral.</p>",
+   "solution": "<p>\\(u=x,\\ dv=\\cos x\\,dx\\Rightarrow du=dx,\\ v=\\sin x\\).</p>\\[\\int_0^{\\pi/2}x\\cos x\\,dx=\\Big[x\\sin x\\Big]_0^{\\pi/2}-\\int_0^{\\pi/2}\\sin x\\,dx=\\frac{\\pi}{2}-\\Big[-\\cos x\\Big]_0^{\\pi/2}=\\frac{\\pi}{2}-1\\approx0.571.\\]<p>Check: the integrand is positive on \\((0,\\tfrac{\\pi}{2})\\) and never more than about 0.56, so a value of 0.57 over an interval of length 1.57 is plausible.</p>",
+   "accept": [
+    [
+     "pi/2 - 1"
+    ],
+    [
+     "0.571"
+    ]
+   ],
+   "reject": [
+    [
+     "pi/2"
+    ],
+    [
+     "pi/2 + 1"
+    ]
+   ]
+  },
+  {
+   "id": "parts-04",
+   "topic": "parts",
+   "difficulty": 3,
+   "title": "Repeated parts: the square of a logarithm",
+   "prompt": "<p>Find \\(\\displaystyle\\int(\\ln x)^2\\,dx\\) for \\(x>0\\).</p>",
+   "fields": [
+    {
+     "kind": "antiderivative",
+     "value": "x*ln(x)^2 - 2*x*ln(x) + 2*x",
+     "var": "x",
+     "domain": [
+      0.3,
+      5
+     ],
+     "requireC": true
+    }
+   ],
+   "answerTex": "x(\\ln x)^2-2x\\ln x+2x+C",
+   "hint": "<p>There is only one factor, so take \\(dv=dx\\) and \\(u=(\\ln x)^2\\). The new integral still contains \\(\\ln x\\), so you will need parts a second time.</p>",
+   "solution": "<p>First round: \\(u=(\\ln x)^2\\Rightarrow du=\\dfrac{2\\ln x}{x}\\,dx\\); \\(dv=dx\\Rightarrow v=x\\):</p>\\[\\int(\\ln x)^2\\,dx=x(\\ln x)^2-\\int 2\\ln x\\,dx.\\]<p>Second round, with \\(u=\\ln x,\\ dv=dx\\): \\(\\int\\ln x\\,dx=x\\ln x-x\\). So</p>\\[\\int(\\ln x)^2\\,dx=x(\\ln x)^2-2x\\ln x+2x+C.\\]<p>Check: \\(\\frac{d}{dx}\\big[x(\\ln x)^2-2x\\ln x+2x\\big]=(\\ln x)^2+2\\ln x-2\\ln x-2+2=(\\ln x)^2\\).</p>",
+   "accept": [
+    [
+     "x(ln x)^2 - 2x ln x + 2x + C"
+    ],
+    [
+     "x*ln(x)^2-2*x*ln(x)+2*x+C"
+    ]
+   ],
+   "reject": [
+    [
+     "x(ln x)^2 - 2x ln x + 2x"
+    ],
+    [
+     "x(ln x)^2 - 2x ln x + C"
+    ],
+    [
+     "x(ln x)^2 + 2x ln x - 2x + C"
+    ]
+   ]
+  },
+  {
+   "id": "parts-05",
+   "topic": "parts",
+   "difficulty": 3,
+   "title": "Parts with an inverse trig function",
+   "prompt": "<p>Find \\(\\displaystyle\\int\\arctan x\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "antiderivative",
+     "value": "x*arctan(x) - (1/2)*ln(1+x^2)",
+     "var": "x",
+     "domain": [
+      -3,
+      3
+     ],
+     "requireC": true
+    }
+   ],
+   "answerTex": "x\\arctan x-\\tfrac12\\ln\\!\\big(1+x^2\\big)+C",
+   "hint": "<p>There is only one factor, so take \\(u=\\arctan x\\) (you know its derivative but not its antiderivative) and \\(dv=dx\\). The integral that remains is a substitution: the numerator is a multiple of the derivative of the denominator.</p>",
+   "solution": "<p>\\(u=\\arctan x\\Rightarrow du=\\dfrac{dx}{1+x^2}\\); \\(dv=dx\\Rightarrow v=x\\):</p>\\[\\int\\arctan x\\,dx=x\\arctan x-\\int\\frac{x}{1+x^2}\\,dx.\\]<p>For the last integral let \\(w=1+x^2\\), \\(dw=2x\\,dx\\): \\(\\displaystyle\\int\\frac{x}{1+x^2}\\,dx=\\tfrac12\\ln(1+x^2)\\). So</p>\\[\\int\\arctan x\\,dx=x\\arctan x-\\tfrac12\\ln(1+x^2)+C.\\]<p>Check: \\(\\frac{d}{dx}\\big[x\\arctan x-\\tfrac12\\ln(1+x^2)\\big]=\\arctan x+\\dfrac{x}{1+x^2}-\\dfrac{x}{1+x^2}=\\arctan x\\). ✓</p>",
+   "accept": [
+    [
+     "x arctan(x) - (1/2) ln(1+x^2) + C"
+    ],
+    [
+     "x*atan(x) - ln(1+x^2)/2 + C"
+    ],
+    [
+     "x arctan x - ln(sqrt(1+x^2)) + C"
+    ]
+   ],
+   "reject": [
+    [
+     "x arctan(x) - (1/2) ln(1+x^2)"
+    ],
+    [
+     "x arctan(x) + (1/2) ln(1+x^2) + C"
+    ],
+    [
+     "x arctan(x) - ln(1+x^2) + C"
+    ]
+   ]
+  },
+  {
+   "id": "parts-06",
+   "topic": "parts",
+   "difficulty": 3,
+   "title": "A root times a logarithm, with limits",
+   "prompt": "<p>Evaluate \\(\\displaystyle\\int_1^4\\sqrt{x}\\,\\ln x\\,dx\\) exactly.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "(32/3)*ln(2) - 28/9"
+    }
+   ],
+   "answerTex": "\\frac{32}{3}\\ln2-\\frac{28}{9}\\approx4.28",
+   "hint": "<p>Choose \\(u=\\ln x\\) (it simplifies when differentiated) and \\(dv=x^{1/2}\\,dx\\). After the parts step the remaining integral is a plain power. Keep the limits on every term, or find the antiderivative first and evaluate at the end.</p>",
+   "solution": "<p>\\(u=\\ln x\\Rightarrow du=\\dfrac{dx}{x}\\); \\(dv=x^{1/2}dx\\Rightarrow v=\\tfrac23x^{3/2}\\):</p>\\[\\int\\sqrt x\\ln x\\,dx=\\tfrac23x^{3/2}\\ln x-\\int\\tfrac23x^{3/2}\\cdot\\frac1x\\,dx=\\tfrac23x^{3/2}\\ln x-\\tfrac23\\int x^{1/2}dx=\\tfrac23x^{3/2}\\ln x-\\tfrac49x^{3/2}.\\]<p>Evaluate from 1 to 4 (note \\(4^{3/2}=8\\) and \\(\\ln1=0\\)):</p>\\[\\Big[\\tfrac23x^{3/2}\\ln x-\\tfrac49x^{3/2}\\Big]_1^4=\\Big(\\tfrac{16}{3}\\ln4-\\tfrac{32}{9}\\Big)-\\Big(0-\\tfrac49\\Big)=\\tfrac{32}{3}\\ln2-\\tfrac{28}{9}\\approx4.28.\\]<p>Check: on \\([1,4]\\) the integrand lies between 0 and \\(2\\ln4\\approx2.77\\), so a value of about 4.3 over an interval of length 3 is sensible.</p>",
+   "accept": [
+    [
+     "(32/3)ln(2) - 28/9"
+    ],
+    [
+     "4.28"
+    ],
+    [
+     "16/3*ln(4) - 28/9"
+    ]
+   ],
+   "reject": [
+    [
+     "(32/3)ln(2) + 28/9"
+    ],
+    [
+     "(16/3)ln(4) - 32/9"
+    ],
+    [
+     "4.0"
+    ]
+   ]
+  },
+  {
+   "id": "riemann-01",
+   "topic": "riemann",
+   "difficulty": 1,
+   "title": "A left sum by hand",
+   "prompt": "<p>Compute LEFT(4) for \\(f(x)=x^2\\) on \\([0,2]\\). Is it an overestimate or an underestimate of \\(\\displaystyle\\int_0^2x^2\\,dx\\)?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1.75",
+     "label": "LEFT(4)"
+    },
+    {
+     "kind": "choice",
+     "options": [
+      "Overestimate",
+      "Underestimate"
+     ],
+     "answer": 1,
+     "label": "LEFT(4) is an"
+    }
+   ],
+   "answerTex": "\\text{LEFT}(4)=1.75\\text{, an underestimate}",
+   "hint": "<p>\\(\\Delta x=\\dfrac{b-a}{n}\\), and LEFT uses the left endpoint of each subinterval. Whether it is over or under depends only on whether \\(f\\) is increasing or decreasing.</p>",
+   "solution": "<p>\\(\\Delta x=\\tfrac{2-0}{4}=0.5\\), with left endpoints \\(0,\\ 0.5,\\ 1,\\ 1.5\\).</p>\\[\\text{LEFT}(4)=0.5\\big(0^2+0.5^2+1^2+1.5^2\\big)=0.5(0+0.25+1+2.25)=1.75.\\]<p>\\(f(x)=x^2\\) is increasing on \\([0,2]\\), so each left rectangle sits under the curve: LEFT(4) is an <strong>underestimate</strong>.</p><p>Check: the exact value is \\(\\tfrac83\\approx2.667\\), which is larger than 1.75.</p>",
+   "accept": [
+    [
+     "1.75",
+     "Underestimate"
+    ],
+    [
+     "7/4",
+     "Underestimate"
+    ]
+   ],
+   "reject": [
+    [
+     "3.75",
+     "Overestimate"
+    ],
+    [
+     "1.75",
+     "Overestimate"
+    ]
+   ]
+  },
+  {
+   "id": "riemann-02",
+   "topic": "riemann",
+   "difficulty": 2,
+   "title": "Distance from a speed table",
+   "prompt": "<p>A test car accelerates from rest. Its speed is recorded every 2 seconds:</p><table><thead><tr><th scope=\"row\">\\(t\\) (s)</th><th>0</th><th>2</th><th>4</th><th>6</th><th>8</th></tr></thead><tbody><tr><th scope=\"row\">\\(v\\) (m/s)</th><td>0</td><td>6.2</td><td>10.8</td><td>13.9</td><td>15.6</td></tr></tbody></table><p>Use TRAP(4) to estimate the distance travelled in the 8 seconds. The speed graph is concave down. Is TRAP(4) an overestimate or an underestimate?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "77.4",
+     "unit": "m",
+     "label": "TRAP(4)"
+    },
+    {
+     "kind": "choice",
+     "options": [
+      "Overestimate",
+      "Underestimate"
+     ],
+     "answer": 1,
+     "label": "TRAP(4) is an"
+    }
+   ],
+   "answerTex": "\\text{TRAP}(4)=77.4\\text{ m, an underestimate}",
+   "hint": "<p>Distance is the integral of speed. TRAP(4) is the average of LEFT(4) and RIGHT(4). On a concave down graph, the top edge of each trapezoid is a chord that lies below the curve.</p>",
+   "solution": "<p>\\(\\Delta t=2\\) s. \\(\\text{LEFT}(4)=2(0+6.2+10.8+13.9)=61.8\\) m and \\(\\text{RIGHT}(4)=2(6.2+10.8+13.9+15.6)=93.0\\) m.</p>\\[\\text{TRAP}(4)=\\frac{61.8+93.0}{2}=77.4\\text{ m}.\\]<p>The speed is concave down, so each chord lies below the curve and TRAP(4) is an <strong>underestimate</strong>.</p><p>Check: units are (m/s)(s) = m, and 77.4 m lies between LEFT and RIGHT, as it must for an increasing speed.</p>",
+   "accept": [
+    [
+     "77.4",
+     "Underestimate"
+    ],
+    [
+     "77.40",
+     "Underestimate"
+    ]
+   ],
+   "reject": [
+    [
+     "38.7",
+     "Underestimate"
+    ],
+    [
+     "77.4",
+     "Overestimate"
+    ]
+   ]
+  },
+  {
+   "id": "riemann-03",
+   "topic": "riemann",
+   "difficulty": 2,
+   "title": "A midpoint sum and concavity",
+   "prompt": "<p>Compute MID(4) for \\(f(x)=\\dfrac1x\\) on \\([1,3]\\), to at least 3 significant figures. Is MID(4) an overestimate or an underestimate of \\(\\displaystyle\\int_1^3\\frac{dx}{x}\\)?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "3776/3465",
+     "label": "MID(4)"
+    },
+    {
+     "kind": "choice",
+     "options": [
+      "Overestimate",
+      "Underestimate"
+     ],
+     "answer": 1,
+     "label": "MID(4) is an"
+    }
+   ],
+   "answerTex": "\\text{MID}(4)\\approx1.090\\text{, an underestimate}",
+   "hint": "<p>The midpoints of the four subintervals are \\(1.25,\\ 1.75,\\ 2.25,\\ 2.75\\). For MID, concavity decides: the midpoint rectangle has the same area as the trapezoid under the tangent line at the midpoint.</p>",
+   "solution": "<p>\\(\\Delta x=\\tfrac{3-1}{4}=0.5\\).</p>\\[\\text{MID}(4)=0.5\\Big(\\frac1{1.25}+\\frac1{1.75}+\\frac1{2.25}+\\frac1{2.75}\\Big)=0.5(0.8000+0.5714+0.4444+0.3636)\\approx1.090.\\]<p>\\(f''(x)=\\dfrac{2}{x^3}>0\\), so \\(f\\) is concave up. Each midpoint rectangle has the same area as the trapezoid under the tangent line at its midpoint, and that tangent lies below a concave up curve. So MID(4) is an <strong>underestimate</strong>.</p><p>Check: the exact value is \\(\\ln 3\\approx1.0986\\), slightly larger than 1.090.</p>",
+   "accept": [
+    [
+     "1.090",
+     "Underestimate"
+    ],
+    [
+     "1.0898",
+     "Underestimate"
+    ]
+   ],
+   "reject": [
+    [
+     "1.099",
+     "Underestimate"
+    ],
+    [
+     "1.0898",
+     "Overestimate"
+    ]
+   ]
+  },
+  {
+   "id": "riemann-04",
+   "topic": "riemann",
+   "difficulty": 3,
+   "title": "Fuel use with mixed time units",
+   "prompt": "<p>A backup generator's fuel consumption rate is measured every 15 minutes:</p><table><thead><tr><th scope=\"row\">\\(t\\) (min)</th><th>0</th><th>15</th><th>30</th><th>45</th><th>60</th><th>75</th><th>90</th></tr></thead><tbody><tr><th scope=\"row\">Rate (L/h)</th><td>12.0</td><td>10.6</td><td>9.5</td><td>8.7</td><td>8.1</td><td>7.7</td><td>7.5</td></tr></tbody></table><p>Use TRAP(6) to estimate the total fuel used in the 90 minutes, in litres. The rate is decreasing and concave up. Is TRAP(6) an overestimate or an underestimate?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "13.5875",
+     "unit": "L",
+     "label": "TRAP(6)"
+    },
+    {
+     "kind": "choice",
+     "options": [
+      "Overestimate",
+      "Underestimate"
+     ],
+     "answer": 0,
+     "label": "TRAP(6) is an"
+    }
+   ],
+   "answerTex": "\\text{TRAP}(6)\\approx13.59\\text{ L, an overestimate}",
+   "hint": "<p>The rate is per <em>hour</em>, but the table steps are 15 <em>minutes</em>. Write \\(\\Delta t\\) in hours before you add anything up.</p>",
+   "solution": "<p>\\(\\Delta t=15\\text{ min}=0.25\\) h.</p>\\[\\text{TRAP}(6)=0.25\\Big(\\frac{12.0}{2}+10.6+9.5+8.7+8.1+7.7+\\frac{7.5}{2}\\Big)=0.25(54.35)\\approx13.59\\text{ L}.\\]<p>The rate is concave up, so every chord lies above the curve and TRAP(6) is an <strong>overestimate</strong>.</p><p>Check: using \\(\\Delta t=15\\) gives 815 L, which is 60 times too large. A generator burning about 9 L/h for 1.5 h uses about 13.5 L, so 13.59 L is plausible.</p>",
+   "accept": [
+    [
+     "13.59",
+     "Overestimate"
+    ],
+    [
+     "13.6",
+     "Overestimate"
+    ]
+   ],
+   "reject": [
+    [
+     "815.25",
+     "Overestimate"
+    ],
+    [
+     "13.59",
+     "Underestimate"
+    ]
+   ]
+  },
+  {
+   "id": "riemann-05",
+   "topic": "riemann",
+   "difficulty": 3,
+   "title": "Bounding a total from a decreasing rate",
+   "prompt": "<p>Water drains from a tank. The outflow rate is measured every 10 minutes:</p><table class=\\\"data-table small\\\"><tr><th>\\(t\\) (min)</th><td>0</td><td>10</td><td>20</td><td>30</td><td>40</td></tr><tr><th>rate (L/min)</th><td>9.6</td><td>8.1</td><td>7.0</td><td>6.2</td><td>5.7</td></tr></table><p>(i) Compute LEFT(4) as an estimate of the total volume drained over the 40 minutes. (ii) The rate decreases throughout. Which statement about LEFT(4) and RIGHT(4) is correct?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "309",
+     "unit": "L",
+     "label": "(i) LEFT(4)"
+    },
+    {
+     "kind": "choice",
+     "label": "(ii)",
+     "options": [
+      "LEFT(4) is an overestimate and RIGHT(4) is an underestimate",
+      "LEFT(4) is an underestimate and RIGHT(4) is an overestimate",
+      "Both are overestimates",
+      "Both are underestimates"
+     ],
+     "answer": 0
+    }
+   ],
+   "answerTex": "\\text{(i) LEFT(4)}=309\\text{ L};\\ \\text{(ii) LEFT overestimates, RIGHT underestimates (RIGHT(4)}=270\\text{ L)}",
+   "hint": "<p>Each subinterval is 10 minutes wide. LEFT uses the first four rates, RIGHT the last four. For a decreasing rate, the left endpoint of each subinterval is the highest value on it.</p>",
+   "solution": "<p>(i) \\(\\Delta t=10\\) min, so \\(\\text{LEFT}(4)=10\\,(9.6+8.1+7.0+6.2)=309\\) L, and \\(\\text{RIGHT}(4)=10\\,(8.1+7.0+6.2+5.7)=270\\) L.</p><p>(ii) Because the rate is decreasing, every left-endpoint rectangle sits above the curve and every right-endpoint rectangle sits below it. So LEFT(4) is an overestimate and RIGHT(4) an underestimate, and the true volume lies between 270 L and 309 L.</p><p>Check: LEFT − RIGHT \\(=\\Delta t\\,\\big(r(0)-r(40)\\big)=10(9.6-5.7)=39\\) L, the usual formula for a monotone function. ✓</p>",
+   "accept": [
+    [
+     "309",
+     "LEFT(4) is an overestimate and RIGHT(4) is an underestimate"
+    ],
+    [
+     "309.0",
+     "LEFT(4) is an overestimate and RIGHT(4) is an underestimate"
+    ]
+   ],
+   "reject": [
+    [
+     "270",
+     "LEFT(4) is an overestimate and RIGHT(4) is an underestimate"
+    ],
+    [
+     "309",
+     "LEFT(4) is an underestimate and RIGHT(4) is an overestimate"
+    ],
+    [
+     "30.9",
+     "Both are overestimates"
+    ]
+   ]
+  },
+  {
+   "id": "riemann-06",
+   "topic": "riemann",
+   "difficulty": 3,
+   "title": "When concavity doesn't settle it",
+   "prompt": "<p>(i) Use TRAP(4) to estimate \\(\\displaystyle\\int_0^2e^{-x^2}\\,dx\\), to 3 significant figures. (ii) Can you tell from the concavity of \\(f(x)=e^{-x^2}\\) whether TRAP(4) is an overestimate or an underestimate?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.5*((1+e^(-4))/2 + e^(-1/4) + e^(-1) + e^(-9/4))",
+     "label": "(i) TRAP(4)"
+    },
+    {
+     "kind": "choice",
+     "label": "(ii)",
+     "options": [
+      "Yes: it is an overestimate",
+      "Yes: it is an underestimate",
+      "No: the concavity changes inside the interval, so the trapezoid rule is not consistently above or below the curve"
+     ],
+     "answer": 2
+    }
+   ],
+   "answerTex": "\\text{(i) TRAP(4)}\\approx0.881;\\ \\text{(ii) no, } f \\text{ has an inflection point at } x=\\tfrac{1}{\\sqrt2}",
+   "hint": "<p>\\(\\Delta x=0.5\\). TRAP(4) \\(=\\Delta x\\big[\\tfrac12f(0)+f(0.5)+f(1)+f(1.5)+\\tfrac12f(2)\\big]\\). For (ii), find \\(f''\\) and check its sign on \\([0,2]\\): the trapezoid rule overestimates where the curve is concave up and underestimates where it is concave down.</p>",
+   "solution": "<p>(i) \\(f(0)=1,\\ f(0.5)=e^{-0.25}\\approx0.7788,\\ f(1)=e^{-1}\\approx0.3679,\\ f(1.5)=e^{-2.25}\\approx0.1054,\\ f(2)=e^{-4}\\approx0.0183\\).</p>\\[\\text{TRAP}(4)=0.5\\Big[\\tfrac{1+0.0183}{2}+0.7788+0.3679+0.1054\\Big]\\approx0.881.\\]<p>(ii) \\(f'(x)=-2xe^{-x^2}\\) and \\(f''(x)=(4x^2-2)e^{-x^2}\\), which is negative for \\(0\\le x<\\tfrac1{\\sqrt2}\\) and positive for \\(x>\\tfrac1{\\sqrt2}\\). The curve is concave down on the first part of \\([0,2]\\) and concave up on the rest, so the trapezoids lie below the curve at first and above it later. Concavity alone cannot say which effect wins.</p><p>(For the record, the exact value is \\(0.8821\\), so TRAP(4) happens to be a slight underestimate here, but that is not something the concavity test can tell you.)</p>",
+   "accept": [
+    [
+     "0.881",
+     "No: the concavity changes inside the interval, so the trapezoid rule is not consistently above or below the curve"
+    ],
+    [
+     "0.8806",
+     "No: the concavity changes inside the interval, so the trapezoid rule is not consistently above or below the curve"
+    ]
+   ],
+   "reject": [
+    [
+     "0.881",
+     "Yes: it is an overestimate"
+    ],
+    [
+     "0.881",
+     "Yes: it is an underestimate"
+    ],
+    [
+     "1.76",
+     "No: the concavity changes inside the interval, so the trapezoid rule is not consistently above or below the curve"
+    ]
+   ]
+  },
+  {
+   "id": "optim-01",
+   "topic": "optim",
+   "difficulty": 1,
+   "title": "The closed interval method",
+   "prompt": "<p>Find the absolute maximum and absolute minimum values of \\(f(x)=x-2\\sqrt{x}\\) on \\([0,9]\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "3",
+     "label": "Absolute maximum value"
+    },
+    {
+     "kind": "number",
+     "value": "-1",
+     "label": "Absolute minimum value"
+    }
+   ],
+   "answerTex": "\\max=3\\ (x=9),\\quad\\min=-1\\ (x=1)",
+   "hint": "<p>On a closed interval, compare \\(f\\) at the critical points inside the interval and at both endpoints.</p>",
+   "solution": "<p>\\(f'(x)=1-\\dfrac{1}{\\sqrt x}=0\\Rightarrow\\sqrt x=1\\Rightarrow x=1\\). (\\(f'\\) is undefined at \\(x=0\\), which is an endpoint anyway.)</p><p>Candidates: \\(f(0)=0\\), \\(f(1)=1-2=-1\\), \\(f(9)=9-6=3\\).</p><p>Absolute maximum \\(3\\) at \\(x=9\\); absolute minimum \\(-1\\) at \\(x=1\\).</p><p>Check: \\(f'<0\\) on \\((0,1)\\) and \\(f'>0\\) on \\((1,9)\\), so \\(x=1\\) is a minimum, consistent with the table of values.</p>",
+   "accept": [
+    [
+     "3",
+     "-1"
+    ],
+    [
+     "3.0",
+     "-1.0"
+    ]
+   ],
+   "reject": [
+    [
+     "0",
+     "-1"
+    ],
+    [
+     "3",
+     "0"
+    ]
+   ]
+  },
+  {
+   "id": "optim-02",
+   "topic": "optim",
+   "difficulty": 2,
+   "title": "The least wire for two posts",
+   "prompt": "<p>Two vertical posts, 6 m and 9 m tall, stand 15 m apart on level ground. A wire runs from the top of the 6 m post to a stake in the ground between the posts, then to the top of the 9 m post. How far from the 6 m post should the stake go to use the least wire, and what is that length?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "6",
+     "unit": "m",
+     "label": "Stake distance from the 6 m post"
+    },
+    {
+     "kind": "number",
+     "value": "15*sqrt(2)",
+     "unit": "m",
+     "label": "Least wire length"
+    }
+   ],
+   "answerTex": "x=6\\text{ m},\\quad L_{\\min}=15\\sqrt2\\approx21.21\\text{ m}",
+   "hint": "<p>Let \\(x\\) be the distance from the 6 m post to the stake. Each piece of wire is the hypotenuse of a right triangle, and the domain is the closed interval \\(0\\le x\\le15\\).</p>",
+   "solution": "<p>\\(L(x)=\\sqrt{x^2+36}+\\sqrt{(15-x)^2+81}\\), for \\(0\\le x\\le15\\).</p>\\[L'(x)=\\frac{x}{\\sqrt{x^2+36}}-\\frac{15-x}{\\sqrt{(15-x)^2+81}}=0.\\]<p>Squaring and simplifying: \\(x^2\\big((15-x)^2+81\\big)=(15-x)^2(x^2+36)\\Rightarrow 81x^2=36(15-x)^2\\Rightarrow 9x=6(15-x)\\) (both sides are positive), so \\(x=6\\).</p><p>Compare: \\(L(0)=6+\\sqrt{306}\\approx23.49\\), \\(L(6)=\\sqrt{72}+\\sqrt{162}=15\\sqrt2\\approx21.21\\), \\(L(15)=\\sqrt{261}+9\\approx25.16\\). The stake goes 6 m from the 6 m post, and the least wire is \\(15\\sqrt2\\approx21.21\\) m.</p><p>Check: at \\(x=6\\) both pieces make the same angle with the ground (\\(6/6=9/9\\)), just like a light ray reflecting off a mirror.</p>",
+   "accept": [
+    [
+     "6",
+     "15sqrt(2)"
+    ],
+    [
+     "6.00",
+     "21.21"
+    ]
+   ],
+   "reject": [
+    [
+     "9",
+     "15sqrt(2)"
+    ],
+    [
+     "7.5",
+     "21.32"
+    ]
+   ]
+  },
+  {
+   "id": "optim-03",
+   "topic": "optim",
+   "difficulty": 2,
+   "title": "The strongest beam from a log",
+   "prompt": "<p>A rectangular beam is cut from a circular log 60 cm in diameter. The strength of a beam is proportional to its width times the square of its depth, \\(S=k\\,w\\,d^2\\). Find the width and depth of the strongest beam.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "20*sqrt(3)",
+     "unit": "cm",
+     "label": "Width w"
+    },
+    {
+     "kind": "number",
+     "value": "20*sqrt(6)",
+     "unit": "cm",
+     "label": "Depth d"
+    }
+   ],
+   "answerTex": "w=20\\sqrt3\\approx34.64\\text{ cm},\\quad d=20\\sqrt6\\approx48.99\\text{ cm}",
+   "hint": "<p>The diagonal of the rectangle is a diameter of the log, so \\(w^2+d^2=60^2\\). Use that to write \\(S\\) in terms of \\(w\\) alone.</p>",
+   "solution": "<p>Constraint: \\(w^2+d^2=3600\\), so \\(d^2=3600-w^2\\) and \\(S(w)=k\\,w(3600-w^2)=k(3600w-w^3)\\) for \\(0\\le w\\le60\\).</p><p>\\(S'(w)=k(3600-3w^2)=0\\Rightarrow w^2=1200\\Rightarrow w=20\\sqrt3\\approx34.64\\) cm.</p><p>\\(S''(w)=-6kw<0\\), so this is a maximum (and \\(S(0)=S(60)=0\\)). Then \\(d=\\sqrt{3600-1200}=\\sqrt{2400}=20\\sqrt6\\approx48.99\\) cm.</p><p>Check: \\(w^2+d^2=1200+2400=3600\\), and \\(d=\\sqrt2\\,w\\): the strongest beam is deeper than it is wide.</p>",
+   "accept": [
+    [
+     "20sqrt(3)",
+     "20sqrt(6)"
+    ],
+    [
+     "34.64",
+     "48.99"
+    ]
+   ],
+   "reject": [
+    [
+     "30sqrt(2)",
+     "30sqrt(2)"
+    ],
+    [
+     "48.99",
+     "34.64"
+    ]
+   ]
+  },
+  {
+   "id": "optim-04",
+   "topic": "optim",
+   "difficulty": 3,
+   "title": "A rain gutter cross-section",
+   "prompt": "<p>A rain gutter is made from a sheet of metal 30 cm wide by bending up 10 cm on each side. The cross-section is a trapezoid: the base is 10 cm, and each 10 cm side leans outward at an angle \\(\\theta\\) above the horizontal, where \\(0\\le\\theta\\le\\frac{\\pi}{2}\\). Find the angle \\(\\theta\\) that gives the largest cross-sectional area, and that area.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "pi/3",
+     "unit": "rad",
+     "label": "Angle θ"
+    },
+    {
+     "kind": "number",
+     "value": "75*sqrt(3)",
+     "unit": "cm²",
+     "label": "Largest area"
+    }
+   ],
+   "answerTex": "\\theta=\\tfrac{\\pi}{3}\\ (60^\\circ),\\quad A_{\\max}=75\\sqrt3\\approx129.9\\text{ cm}^2",
+   "hint": "<p>The trapezoid has height \\(10\\sin\\theta\\) and top width \\(10+2(10\\cos\\theta)\\). After differentiating, use \\(\\cos^2\\theta-\\sin^2\\theta=2\\cos^2\\theta-1\\) to get a quadratic in \\(\\cos\\theta\\).</p>",
+   "solution": "<p>Area \\(=\\tfrac12(\\text{base}+\\text{top})\\times\\text{height}\\):</p>\\[A(\\theta)=\\tfrac12\\big(10+10+20\\cos\\theta\\big)(10\\sin\\theta)=100\\sin\\theta\\,(1+\\cos\\theta).\\]<p>\\(A'(\\theta)=100\\big(\\cos\\theta+\\cos^2\\theta-\\sin^2\\theta\\big)=100\\big(2\\cos^2\\theta+\\cos\\theta-1\\big)=100(2\\cos\\theta-1)(\\cos\\theta+1)\\).</p><p>\\(A'=0\\) gives \\(\\cos\\theta=\\tfrac12\\), so \\(\\theta=\\tfrac{\\pi}{3}\\) (\\(\\cos\\theta=-1\\) is outside the domain).</p><p>Compare: \\(A(0)=0\\), \\(A(\\tfrac{\\pi}{3})=100\\cdot\\tfrac{\\sqrt3}{2}\\cdot\\tfrac32=75\\sqrt3\\approx129.9\\), \\(A(\\tfrac{\\pi}{2})=100\\). The largest area is \\(75\\sqrt3\\approx129.9\\text{ cm}^2\\), at \\(\\theta=\\tfrac{\\pi}{3}\\) (60°).</p><p>Check: at 60° the cross-section is half of a regular hexagon with side 10 cm, whose area is \\(\\tfrac12\\cdot\\tfrac{3\\sqrt3}{2}(10)^2=75\\sqrt3\\).</p>",
+   "accept": [
+    [
+     "pi/3",
+     "75sqrt(3)"
+    ],
+    [
+     "1.047",
+     "129.9"
+    ]
+   ],
+   "reject": [
+    [
+     "pi/2",
+     "100"
+    ],
+    [
+     "pi/4",
+     "120.7"
+    ]
+   ]
+  },
+  {
+   "id": "optim-05",
+   "topic": "optim",
+   "difficulty": 3,
+   "title": "The cheapest can",
+   "prompt": "<p>A closed cylindrical can must hold 500 cm³. The material for the top and bottom costs twice as much per cm² as the material for the curved side. Find the radius \\(r\\) and height \\(h\\) that minimise the cost of the can, to 3 significant figures.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "5/pi^(1/3)",
+     "unit": "cm",
+     "label": "r"
+    },
+    {
+     "kind": "number",
+     "value": "20/pi^(1/3)",
+     "unit": "cm",
+     "label": "h"
+    }
+   ],
+   "answerTex": "r=\\frac{5}{\\sqrt[3]{\\pi}}\\approx3.41\\text{ cm},\\qquad h=\\frac{20}{\\sqrt[3]{\\pi}}\\approx13.7\\text{ cm}\\ (=4r)",
+   "hint": "<p>Let the side cost \\(k\\) per cm², so the two discs cost \\(2k\\) per cm². Cost \\(=2k(2\\pi r^2)+k(2\\pi rh)\\). Use the volume \\(\\pi r^2h=500\\) to eliminate \\(h\\), then minimise over \\(r>0\\). Don't forget to confirm it is a minimum.</p>",
+   "solution": "<p>With side cost \\(k\\) per cm²: \\(C=2k\\cdot2\\pi r^2+k\\cdot2\\pi rh=4\\pi kr^2+2\\pi krh\\). Since \\(h=\\dfrac{500}{\\pi r^2}\\),</p>\\[C(r)=4\\pi kr^2+\\frac{1000k}{r},\\qquad r>0.\\]\\[C'(r)=8\\pi kr-\\frac{1000k}{r^2}=0\\ \\Rightarrow\\ r^3=\\frac{125}{\\pi}\\ \\Rightarrow\\ r=\\frac{5}{\\sqrt[3]{\\pi}}\\approx3.41\\text{ cm}.\\]<p>\\(C''(r)=8\\pi k+\\dfrac{2000k}{r^3}>0\\) for all \\(r>0\\), so this critical point is the absolute minimum on \\((0,\\infty)\\) (\\(C\\to\\infty\\) at both ends). Then</p>\\[h=\\frac{500}{\\pi r^2}=\\frac{500}{\\pi\\cdot25/\\pi^{2/3}}=\\frac{20}{\\sqrt[3]{\\pi}}\\approx13.7\\text{ cm}.\\]<p>Check: \\(h=4r\\). For equal material costs the cheapest can has \\(h=2r\\); doubling the cost of the discs makes the can taller and thinner, as expected.</p>",
+   "accept": [
+    [
+     "3.41",
+     "13.7"
+    ],
+    [
+     "5/pi^(1/3)",
+     "20/pi^(1/3)"
+    ],
+    [
+     "3.414",
+     "13.66"
+    ]
+   ],
+   "reject": [
+    [
+     "4.30",
+     "8.60"
+    ],
+    [
+     "3.41",
+     "6.83"
+    ],
+    [
+     "13.7",
+     "3.41"
+    ]
+   ]
+  },
+  {
+   "id": "optim-06",
+   "topic": "optim",
+   "difficulty": 3,
+   "title": "The largest rectangle under a parabola",
+   "prompt": "<p>A rectangle has its base on the \\(x\\)-axis and its two upper corners on the parabola \\(y=12-x^2\\). Find the width of the rectangle of largest area, and that largest area.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4",
+     "label": "width"
+    },
+    {
+     "kind": "number",
+     "value": "32",
+     "label": "area"
+    }
+   ],
+   "answerTex": "\\text{width }4,\\quad\\text{height }8,\\quad\\text{area }32",
+   "hint": "<p>Let the upper-right corner be \\((x,\\,12-x^2)\\) with \\(0&lt;x&lt;\\sqrt{12}\\). By symmetry the width is \\(2x\\). Write the area as a function of \\(x\\) alone and find its critical points in that interval.</p>",
+   "solution": "<p>Area \\(A(x)=2x(12-x^2)=24x-2x^3\\) for \\(0&lt;x&lt;\\sqrt{12}\\).</p>\\[A'(x)=24-6x^2=0\\ \\Rightarrow\\ x=2\\ (\\text{only the positive root is in the domain}).\\]<p>\\(A''(x)=-12x<0\\) at \\(x=2\\), and \\(A\\to0\\) at both ends of the interval, so \\(x=2\\) gives the maximum. Width \\(=2x=4\\), height \\(=12-2^2=8\\), area \\(=32\\).</p><p>Check: a nearby rectangle with \\(x=1.5\\) has area \\(3(12-2.25)=29.25<32\\), and \\(x=2.5\\) gives \\(5(5.75)=28.75<32\\). ✓ The classic mistake is to answer \\(x=2\\) as the width.</p>",
+   "accept": [
+    [
+     "4",
+     "32"
+    ],
+    [
+     "4.0",
+     "32.0"
+    ]
+   ],
+   "reject": [
+    [
+     "2",
+     "32"
+    ],
+    [
+     "4",
+     "16"
+    ],
+    [
+     "2",
+     "16"
+    ]
+   ]
+  },
+  {
+   "id": "rates-01",
+   "topic": "rates",
+   "difficulty": 1,
+   "title": "A spreading oil slick",
+   "prompt": "<p>Oil spreads from a ruptured tank in a circle whose radius grows at 2 m/s. How fast is the area of the slick increasing when the radius is 50 m?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "200*pi",
+     "unit": "m²/s",
+     "label": "dA/dt"
+    }
+   ],
+   "answerTex": "\\frac{dA}{dt}=200\\pi\\approx628.3\\text{ m}^2/\\text{s}",
+   "hint": "<p>Write the relation that is always true, \\(A=\\pi r^2\\). Differentiate it with respect to \\(t\\), and only then substitute \\(r=50\\).</p>",
+   "solution": "<p>\\(A=\\pi r^2\\Rightarrow\\dfrac{dA}{dt}=2\\pi r\\dfrac{dr}{dt}\\).</p>\\[\\frac{dA}{dt}=2\\pi(50)(2)=200\\pi\\approx628.3\\text{ m}^2/\\text{s}.\\]<p>Check: units are (m)(m/s) = m²/s. The answer is the circumference (\\(100\\pi\\) m) times the outward speed (2 m/s).</p>",
+   "accept": [
+    [
+     "200pi"
+    ],
+    [
+     "628.3"
+    ]
+   ],
+   "reject": [
+    [
+     "100pi"
+    ],
+    [
+     "400pi"
+    ]
+   ]
+  },
+  {
+   "id": "rates-02",
+   "topic": "rates",
+   "difficulty": 2,
+   "title": "Two ships",
+   "prompt": "<p>At noon, ship A is 30 km due west of ship B. Ship A sails east at 15 km/h and ship B sails north at 20 km/h. How fast is the distance between the ships changing at 1:00 pm?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "7",
+     "unit": "km/h",
+     "label": "dD/dt"
+    }
+   ],
+   "answerTex": "\\frac{dD}{dt}=7\\text{ km/h (increasing)}",
+   "hint": "<p>Put ship B's noon position at the origin. The east–west gap and B's distance north are the legs of a right triangle whose hypotenuse is the distance between the ships.</p>",
+   "solution": "<p>Let \\(x\\) be the east–west gap between A and B's noon position, \\(y\\) be B's distance north, and \\(D\\) be the distance between the ships. Then \\(D^2=x^2+y^2\\), with \\(\\frac{dx}{dt}=-15\\) (the gap shrinks) and \\(\\frac{dy}{dt}=20\\).</p><p>At 1:00 pm: \\(x=30-15=15\\), \\(y=20\\) and \\(D=\\sqrt{15^2+20^2}=25\\).</p>\\[2D\\frac{dD}{dt}=2x\\frac{dx}{dt}+2y\\frac{dy}{dt}\\Rightarrow\\frac{dD}{dt}=\\frac{15(-15)+20(20)}{25}=\\frac{175}{25}=7\\text{ km/h}.\\]<p>The distance is increasing at 7 km/h.</p><p>Check: the sign of \\(\\frac{dx}{dt}\\) matters. Using \\(+15\\) gives 25 km/h.</p>",
+   "accept": [
+    [
+     "7"
+    ],
+    [
+     "7.0"
+    ]
+   ],
+   "reject": [
+    [
+     "25"
+    ],
+    [
+     "-7"
+    ]
+   ]
+  },
+  {
+   "id": "rates-03",
+   "topic": "rates",
+   "difficulty": 2,
+   "title": "Compressing a gas",
+   "prompt": "<p>A gas is compressed slowly at constant temperature, so its pressure \\(P\\) (kPa) and volume \\(V\\) (L) satisfy \\(PV=800\\). At the instant when \\(V=4\\) L, the volume is decreasing at 0.5 L/min. How fast is the pressure changing?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "25",
+     "unit": "kPa/min",
+     "label": "dP/dt"
+    }
+   ],
+   "answerTex": "\\frac{dP}{dt}=25\\text{ kPa/min}",
+   "hint": "<p>Differentiate \\(PV=800\\) with respect to time using the product rule. A decreasing volume means \\(\\frac{dV}{dt}\\) is negative.</p>",
+   "solution": "<p>\\(PV=800\\Rightarrow P\\dfrac{dV}{dt}+V\\dfrac{dP}{dt}=0\\).</p><p>At the instant: \\(P=\\frac{800}{4}=200\\) kPa and \\(\\frac{dV}{dt}=-0.5\\) L/min.</p>\\[\\frac{dP}{dt}=-\\frac{P}{V}\\frac{dV}{dt}=-\\frac{200}{4}(-0.5)=25\\text{ kPa/min}.\\]<p>Check: the pressure increases, as it should when a gas is squeezed.</p>",
+   "accept": [
+    [
+     "25"
+    ],
+    [
+     "25.0"
+    ]
+   ],
+   "reject": [
+    [
+     "-25"
+    ],
+    [
+     "100"
+    ]
+   ]
+  },
+  {
+   "id": "rates-04",
+   "topic": "rates",
+   "difficulty": 3,
+   "title": "Filling a hemispherical bowl",
+   "prompt": "<p>Water is poured into a hemispherical bowl of radius \\(R=5\\) cm at 10 cm³/s. When the water is \\(h\\) cm deep, its volume is \\(V=\\dfrac{\\pi h^2(3R-h)}{3}\\). When the water is 2 cm deep, how fast is (a) the depth increasing, and (b) the radius of the water surface increasing?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "5/(8*pi)",
+     "unit": "cm/s",
+     "label": "(a) dh/dt"
+    },
+    {
+     "kind": "number",
+     "value": "15/(32*pi)",
+     "unit": "cm/s",
+     "label": "(b) rate of the surface radius"
+    }
+   ],
+   "answerTex": "\\frac{dh}{dt}=\\frac{5}{8\\pi}\\approx0.199\\text{ cm/s},\\quad\\frac{da}{dt}=\\frac{15}{32\\pi}\\approx0.149\\text{ cm/s}",
+   "hint": "<p>(a) Differentiate the volume formula with \\(R=5\\) held fixed. (b) The surface radius \\(a\\) satisfies \\(a^2+(R-h)^2=R^2\\), from a right triangle drawn from the centre of the sphere.</p>",
+   "solution": "<p>(a) With \\(R=5\\): \\(V=\\frac{\\pi}{3}(15h^2-h^3)\\), so \\(\\dfrac{dV}{dt}=\\frac{\\pi}{3}(30h-3h^2)\\dfrac{dh}{dt}=\\pi(10h-h^2)\\dfrac{dh}{dt}\\).</p>\\[10=\\pi(20-4)\\frac{dh}{dt}\\Rightarrow\\frac{dh}{dt}=\\frac{10}{16\\pi}=\\frac{5}{8\\pi}\\approx0.199\\text{ cm/s}.\\]<p>(b) \\(a^2=R^2-(R-h)^2=10h-h^2\\). At \\(h=2\\), \\(a=4\\). Differentiating, \\(2a\\dfrac{da}{dt}=(10-2h)\\dfrac{dh}{dt}\\), so</p>\\[\\frac{da}{dt}=\\frac{10-4}{2(4)}\\cdot\\frac{5}{8\\pi}=\\frac{15}{32\\pi}\\approx0.149\\text{ cm/s}.\\]<p>Check: \\(\\pi(10h-h^2)=\\pi a^2\\) is the area of the water surface, so \\(\\frac{dV}{dt}=(\\text{surface area})\\frac{dh}{dt}\\), as it should be.</p>",
+   "accept": [
+    [
+     "5/(8pi)",
+     "15/(32pi)"
+    ],
+    [
+     "0.199",
+     "0.149"
+    ]
+   ],
+   "reject": [
+    [
+     "0.199",
+     "0.199"
+    ],
+    [
+     "5/(8pi)",
+     "15/(8pi)"
+    ]
+   ]
+  },
+  {
+   "id": "rates-05",
+   "topic": "rates",
+   "difficulty": 3,
+   "title": "A shadow from a streetlight",
+   "prompt": "<p>A person 2 m tall walks directly away from a streetlight 5 m tall at 1.2 m/s. (i) How fast is the length of their shadow increasing? (ii) How fast is the tip of the shadow moving along the ground?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.8",
+     "unit": "m/s",
+     "label": "(i) shadow length"
+    },
+    {
+     "kind": "number",
+     "value": "2",
+     "unit": "m/s",
+     "label": "(ii) tip of shadow"
+    }
+   ],
+   "answerTex": "\\text{(i) } 0.8\\text{ m/s},\\qquad \\text{(ii) } 2\\text{ m/s}",
+   "hint": "<p>Let \\(x\\) be the distance from the light to the person and \\(s\\) the shadow length. The light, the top of the head and the tip of the shadow line up, giving similar triangles: \\(\\dfrac{s}{x+s}=\\dfrac{2}{5}\\). Solve for \\(s\\) in terms of \\(x\\) before differentiating.</p>",
+   "solution": "<p>Similar triangles: \\(\\dfrac{s}{x+s}=\\dfrac25\\Rightarrow5s=2x+2s\\Rightarrow s=\\tfrac23x\\).</p><p>(i) \\(\\dfrac{ds}{dt}=\\tfrac23\\dfrac{dx}{dt}=\\tfrac23(1.2)=0.8\\) m/s.</p><p>(ii) The tip is at distance \\(x+s=\\tfrac53x\\) from the light, so \\(\\dfrac{d}{dt}(x+s)=1.2+0.8=2\\) m/s.</p><p>Check: the rates are constant (they do not depend on \\(x\\)), which is why the question did not need to say where the person is. The tip moves faster than the person, as a shadow tip always does when you walk away from a light.</p>",
+   "accept": [
+    [
+     "0.8",
+     "2"
+    ],
+    [
+     ".8",
+     "2.0"
+    ]
+   ],
+   "reject": [
+    [
+     "2",
+     "0.8"
+    ],
+    [
+     "0.48",
+     "1.68"
+    ],
+    [
+     "0.8",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "id": "rates-06",
+   "topic": "rates",
+   "difficulty": 3,
+   "title": "Tracking a rocket",
+   "prompt": "<p>A rocket rises vertically from a launch pad. An observer stands 400 m from the pad on level ground. When the rocket is 300 m high it is rising at 50 m/s. At that instant, (i) how fast is the angle of elevation \\(\\theta\\) from the observer to the rocket increasing, and (ii) how fast is the distance from the observer to the rocket increasing?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.08",
+     "unit": "rad/s",
+     "label": "(i) dθ/dt"
+    },
+    {
+     "kind": "number",
+     "value": "30",
+     "unit": "m/s",
+     "label": "(ii) dD/dt"
+    }
+   ],
+   "answerTex": "\\text{(i) } \\frac{d\\theta}{dt}=0.08\\text{ rad/s},\\qquad \\text{(ii) } \\frac{dD}{dt}=30\\text{ m/s}",
+   "hint": "<p>Let \\(h\\) be the height. For the angle use \\(\\tan\\theta=\\dfrac{h}{400}\\) (the 400 is constant); differentiating gives \\(\\sec^2\\theta\\). For the distance use \\(D^2=h^2+400^2\\). You will need \\(\\sec^2\\theta\\) and \\(D\\) at the instant, which come from the 300–400–500 triangle.</p>",
+   "solution": "<p>(i) \\(\\tan\\theta=\\dfrac{h}{400}\\Rightarrow\\sec^2\\theta\\,\\dfrac{d\\theta}{dt}=\\dfrac{1}{400}\\dfrac{dh}{dt}\\). When \\(h=300\\), the hypotenuse is 500, so \\(\\cos\\theta=\\tfrac{400}{500}=\\tfrac45\\) and \\(\\sec^2\\theta=\\tfrac{25}{16}\\):</p>\\[\\frac{d\\theta}{dt}=\\frac{1}{400}(50)\\cdot\\frac{16}{25}=0.08\\text{ rad/s}.\\]<p>(ii) \\(D^2=h^2+400^2\\Rightarrow2D\\dfrac{dD}{dt}=2h\\dfrac{dh}{dt}\\), so</p>\\[\\frac{dD}{dt}=\\frac{h}{D}\\frac{dh}{dt}=\\frac{300}{500}(50)=30\\text{ m/s}.\\]<p>Check: \\(dD/dt\\) must be less than \\(dh/dt=50\\) because the rocket is not moving straight away from the observer, and \\(\\sec^2\\theta>1\\) must make \\(d\\theta/dt\\) smaller than \\(\\dfrac{1}{400}\\cdot50=0.125\\). ✓ Forgetting \\(\\sec^2\\theta\\) gives 0.125 rad/s.</p>",
+   "accept": [
+    [
+     "0.08",
+     "30"
+    ],
+    [
+     "2/25",
+     "30.0"
+    ]
+   ],
+   "reject": [
+    [
+     "0.125",
+     "30"
+    ],
+    [
+     "0.08",
+     "50"
+    ],
+    [
+     "0.0512",
+     "30"
+    ]
+   ]
+  },
+  {
+   "id": "implicit-01",
+   "topic": "implicit",
+   "difficulty": 1,
+   "title": "The derivative of a conic",
+   "prompt": "<p>Find \\(\\dfrac{dy}{dx}\\) for the curve \\(x^2+xy+y^2=7\\).</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "-(2*x+y)/(x+2*y)",
+     "vars": {
+      "x": [
+       0.5,
+       2
+      ],
+      "y": [
+       0.5,
+       2
+      ]
+     },
+     "label": "dy/dx"
+    }
+   ],
+   "answerTex": "\\frac{dy}{dx}=-\\frac{2x+y}{x+2y}",
+   "hint": "<p>Differentiate both sides with respect to \\(x\\), treating \\(y\\) as a function of \\(x\\). The term \\(xy\\) needs the product rule, and \\(y^2\\) needs the chain rule.</p>",
+   "solution": "<p>Differentiate both sides with respect to \\(x\\):</p>\\[2x+\\Big(y+x\\frac{dy}{dx}\\Big)+2y\\frac{dy}{dx}=0\\;\\Rightarrow\\;\\frac{dy}{dx}(x+2y)=-(2x+y)\\;\\Rightarrow\\;\\frac{dy}{dx}=-\\frac{2x+y}{x+2y}.\\]<p>Check: \\((1,2)\\) is on the curve (\\(1+2+4=7\\)), and the formula gives a slope of \\(-\\tfrac45\\) there.</p>",
+   "accept": [
+    [
+     "-(2x+y)/(x+2y)"
+    ],
+    [
+     "dy/dx = (-2x - y)/(x + 2y)"
+    ]
+   ],
+   "reject": [
+    [
+     "-2x/(x+2y)"
+    ],
+    [
+     "(2x+y)/(x+2y)"
+    ],
+    [
+     "-(2x+y)/(2y)"
+    ]
+   ]
+  },
+  {
+   "id": "implicit-02",
+   "topic": "implicit",
+   "difficulty": 2,
+   "title": "A tangent line to a cubic curve",
+   "prompt": "<p>The point \\((1,2)\\) lies on the curve \\(x^3+y^3=9\\). Find the equation of the tangent line there, in the form \\(y=\\dots\\)</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "2 - (x-1)/4",
+     "vars": {
+      "x": [
+       -3,
+       3
+      ]
+     },
+     "label": "Tangent line"
+    }
+   ],
+   "answerTex": "y=-\\tfrac14(x-1)+2=-\\tfrac14x+\\tfrac94",
+   "hint": "<p>Find \\(\\frac{dy}{dx}\\) implicitly, evaluate it at \\((1,2)\\), then use the point-slope form \\(y-y_1=m(x-x_1)\\).</p>",
+   "solution": "<p>\\(3x^2+3y^2\\dfrac{dy}{dx}=0\\Rightarrow\\dfrac{dy}{dx}=-\\dfrac{x^2}{y^2}\\). At \\((1,2)\\) the slope is \\(m=-\\tfrac14\\).</p>\\[y-2=-\\tfrac14(x-1)\\quad\\Longrightarrow\\quad y=-\\tfrac14x+\\tfrac94.\\]<p>Check: the point is on the curve (\\(1+8=9\\)), and the line passes through it: \\(-\\tfrac14+\\tfrac94=2\\).</p>",
+   "accept": [
+    [
+     "y = 2 - (x-1)/4"
+    ],
+    [
+     "y=-0.25x+2.25"
+    ]
+   ],
+   "reject": [
+    [
+     "y = 2 + (x-1)/4"
+    ],
+    [
+     "y = -0.25x + 2"
+    ]
+   ]
+  },
+  {
+   "id": "implicit-03",
+   "topic": "implicit",
+   "difficulty": 2,
+   "title": "A slope and a tangent-line estimate",
+   "prompt": "<p>The curve \\(x\\,e^{y}+y=2\\) passes through \\((2,0)\\). Find \\(\\dfrac{dy}{dx}\\) at \\((2,0)\\), and use the tangent line to estimate \\(y\\) on the curve when \\(x=2.3\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "-1/3",
+     "label": "dy/dx at (2, 0)"
+    },
+    {
+     "kind": "number",
+     "value": "-0.1",
+     "label": "Estimate of y at x = 2.3"
+    }
+   ],
+   "answerTex": "\\frac{dy}{dx}\\Big|_{(2,0)}=-\\tfrac13,\\quad y(2.3)\\approx-0.1",
+   "hint": "<p>\\(x\\,e^{y}\\) is a product, and differentiating \\(e^{y}\\) gives \\(e^{y}\\frac{dy}{dx}\\). Then use \\(y\\approx y_0+m(x-x_0)\\).</p>",
+   "solution": "<p>\\(e^{y}+x\\,e^{y}\\dfrac{dy}{dx}+\\dfrac{dy}{dx}=0\\Rightarrow\\dfrac{dy}{dx}=-\\dfrac{e^{y}}{x\\,e^{y}+1}\\).</p><p>At \\((2,0)\\): \\(\\dfrac{dy}{dx}=-\\dfrac{1}{2+1}=-\\dfrac13\\).</p>\\[y\\approx0-\\tfrac13(2.3-2)=-0.1.\\]<p>Check: forgetting the \\(\\frac{dy}{dx}\\) that comes from the lone \\(y\\) term gives \\(-\\tfrac12\\), a common error.</p>",
+   "accept": [
+    [
+     "-1/3",
+     "-0.1"
+    ],
+    [
+     "-0.333",
+     "-0.100"
+    ]
+   ],
+   "reject": [
+    [
+     "-1/2",
+     "-0.15"
+    ],
+    [
+     "1/3",
+     "0.1"
+    ]
+   ]
+  },
+  {
+   "id": "implicit-04",
+   "topic": "implicit",
+   "difficulty": 3,
+   "title": "A horizontal tangent on the folium",
+   "prompt": "<p>The folium of Descartes is the curve \\(x^3+y^3=6xy\\). Find the point in the first quadrant, other than the origin, where the tangent line is horizontal.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "cbrt(16)",
+     "label": "x-coordinate"
+    },
+    {
+     "kind": "number",
+     "value": "cbrt(32)",
+     "label": "y-coordinate"
+    }
+   ],
+   "answerTex": "\\big(\\sqrt[3]{16},\\ \\sqrt[3]{32}\\big)\\approx(2.520,\\ 3.175)",
+   "hint": "<p>A horizontal tangent needs the numerator of \\(\\frac{dy}{dx}\\) to be zero (and the denominator not zero). That gives a relation between \\(x\\) and \\(y\\). Substitute it back into the curve.</p>",
+   "solution": "<p>\\(3x^2+3y^2y'=6y+6xy'\\Rightarrow y'(3y^2-6x)=6y-3x^2\\Rightarrow y'=\\dfrac{2y-x^2}{y^2-2x}\\).</p><p>Horizontal: \\(2y-x^2=0\\), so \\(y=\\dfrac{x^2}{2}\\). Substitute into the curve:</p>\\[x^3+\\frac{x^6}{8}=6x\\cdot\\frac{x^2}{2}=3x^3\\;\\Rightarrow\\;\\frac{x^6}{8}=2x^3\\;\\Rightarrow\\;x^3=16\\quad(x\\ne0).\\]<p>So \\(x=\\sqrt[3]{16}\\approx2.520\\) and \\(y=\\dfrac{x^2}{2}=\\sqrt[3]{32}\\approx3.175\\).</p><p>Check: the denominator there is \\(y^2-2x\\approx10.08-5.04\\ne0\\), so the tangent really is horizontal.</p>",
+   "accept": [
+    [
+     "16^(1/3)",
+     "32^(1/3)"
+    ],
+    [
+     "2.520",
+     "3.175"
+    ]
+   ],
+   "reject": [
+    [
+     "2",
+     "2"
+    ],
+    [
+     "3.175",
+     "2.520"
+    ]
+   ]
+  },
+  {
+   "id": "implicit-05",
+   "topic": "implicit",
+   "difficulty": 3,
+   "title": "All the horizontal tangents",
+   "prompt": "<p>Find all points on the curve \\(y^2=x^3-3x+3\\) where the tangent line is horizontal.</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "1",
+       "1"
+      ],
+      [
+       "1",
+       "-1"
+      ],
+      [
+       "-1",
+       "sqrt(5)"
+      ],
+      [
+       "-1",
+       "-sqrt(5)"
+      ]
+     ]
+    }
+   ],
+   "answerTex": "(1,1),\\ (1,-1),\\ (-1,\\sqrt5),\\ (-1,-\\sqrt5)",
+   "hint": "<p>Differentiate implicitly to get \\(\\dfrac{dy}{dx}=\\dfrac{3x^2-3}{2y}\\). A horizontal tangent needs the numerator to be zero and the denominator non-zero. Each \\(x\\) you find gives two \\(y\\) values from the original equation.</p>",
+   "solution": "<p>\\(2y\\,y'=3x^2-3\\Rightarrow y'=\\dfrac{3x^2-3}{2y}\\). Horizontal tangent: \\(3x^2-3=0\\Rightarrow x=\\pm1\\), provided \\(y\\ne0\\).</p><p>\\(x=1\\): \\(y^2=1-3+3=1\\Rightarrow y=\\pm1\\). \\(x=-1\\): \\(y^2=-1+3+3=5\\Rightarrow y=\\pm\\sqrt5\\).</p><p>None of these has \\(y=0\\), so all four points have horizontal tangents: \\((1,\\pm1)\\) and \\((-1,\\pm\\sqrt5)\\).</p><p>Check: the curve is symmetric about the \\(x\\)-axis, so points must come in \\(\\pm y\\) pairs. Points where \\(y=0\\) would give vertical tangents instead (here \\(x^3-3x+3=0\\) has one real root near \\(x\\approx-2.1\\)).</p>",
+   "accept": [
+    [
+     "(1,1), (1,-1), (-1,sqrt(5)), (-1,-sqrt(5))"
+    ],
+    [
+     "(-1, 2.236), (-1, -2.236), (1, 1), (1, -1)"
+    ]
+   ],
+   "reject": [
+    [
+     "(1,1), (1,-1)"
+    ],
+    [
+     "(1,1), (1,-1), (-1,sqrt(5))"
+    ],
+    [
+     "(1,1), (1,-1), (-1,5), (-1,-5)"
+    ]
+   ]
+  },
+  {
+   "id": "implicit-06",
+   "topic": "implicit",
+   "difficulty": 3,
+   "title": "A tangent line through an exponential",
+   "prompt": "<p>The curve \\(e^{xy}+x^2=y+2\\) passes through \\((0,-1)\\). (i) Find the equation of the tangent line at that point, in the form \\(y=\\dots\\). (ii) Where does this tangent line cross the \\(x\\)-axis?</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "-x-1",
+     "vars": {
+      "x": [
+       -3,
+       3
+      ]
+     },
+     "label": "(i) y ="
+    },
+    {
+     "kind": "number",
+     "value": "-1",
+     "label": "(ii) x-intercept"
+    }
+   ],
+   "answerTex": "\\text{(i) } y=-x-1,\\qquad \\text{(ii) } x=-1",
+   "hint": "<p>Differentiate both sides with respect to \\(x\\). The term \\(e^{xy}\\) needs the chain rule <em>and</em> the product rule: \\(\\frac{d}{dx}e^{xy}=e^{xy}\\,(y+xy')\\). Then substitute \\(x=0,\\ y=-1\\) before solving for \\(y'\\); most of the terms vanish.</p>",
+   "solution": "<p>First confirm the point: \\(e^{0}+0=1\\) and \\(-1+2=1\\). ✓</p><p>Differentiate: \\(e^{xy}(y+xy')+2x=y'\\). At \\((0,-1)\\): \\(e^{0}(-1+0)+0=y'\\), so \\(y'=-1\\).</p><p>(i) Tangent line: \\(y-(-1)=-1(x-0)\\), i.e. \\(y=-x-1\\).</p><p>(ii) Setting \\(y=0\\): \\(x=-1\\).</p><p>Check: the slope formula in general is \\(y'=\\dfrac{ye^{xy}+2x}{1-xe^{xy}}\\), which at \\((0,-1)\\) gives \\(\\dfrac{-1}{1}=-1\\). ✓ A common slip is to treat \\(e^{xy}\\) as \\(e^{x}\\) or to drop the \\(y\\) from the product rule.</p>",
+   "accept": [
+    [
+     "-x-1",
+     "-1"
+    ],
+    [
+     "y = -x - 1",
+     "-1.0"
+    ],
+    [
+     "-(x+1)",
+     "-1"
+    ]
+   ],
+   "reject": [
+    [
+     "x-1",
+     "1"
+    ],
+    [
+     "-x+1",
+     "-1"
+    ],
+    [
+     "-x-1",
+     "1"
+    ]
+   ]
+  },
+  {
+   "id": "slice-01",
+   "topic": "slice",
+   "difficulty": 1,
+   "title": "A parabola and a line",
+   "prompt": "<p>Find the area of the region enclosed by \\(y=x^2\\) and \\(y=2x\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4/3"
+    }
+   ],
+   "answerTex": "\\frac43",
+   "hint": "<p>Find where the graphs meet, then integrate (top − bottom) between those \\(x\\)-values. Test a point between them to see which graph is on top.</p>",
+   "solution": "<p>\\(x^2=2x\\Rightarrow x(x-2)=0\\Rightarrow x=0\\) or \\(x=2\\). At \\(x=1\\), \\(2x=2\\) is above \\(x^2=1\\), so the line is on top.</p>\\[A=\\int_0^2(2x-x^2)\\,dx=\\Big[x^2-\\frac{x^3}{3}\\Big]_0^2=4-\\frac83=\\frac43.\\]<p>Check: an area must be positive. Getting \\(-\\tfrac43\\) means the subtraction was bottom − top.</p>",
+   "accept": [
+    [
+     "4/3"
+    ],
+    [
+     "1.333"
+    ]
+   ],
+   "reject": [
+    [
+     "-4/3"
+    ],
+    [
+     "8/3"
+    ]
+   ]
+  },
+  {
+   "id": "slice-02",
+   "topic": "slice",
+   "difficulty": 2,
+   "title": "Find where they meet first",
+   "prompt": "<p>The parabola \\(y=x^2-4\\) and the line \\(y=2-x\\) enclose a region. Find the two intersection points and the area of the region.</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "-3",
+       "5"
+      ],
+      [
+       "2",
+       "0"
+      ]
+     ],
+     "label": "Intersection points"
+    },
+    {
+     "kind": "number",
+     "value": "125/6",
+     "label": "Area"
+    }
+   ],
+   "answerTex": "(-3,5),\\ (2,0);\\quad A=\\frac{125}{6}\\approx20.83",
+   "hint": "<p>Set the two expressions equal to get the \\(x\\)-values, then get each \\(y\\) from either equation. Between the intersections, the line is above the parabola.</p>",
+   "solution": "<p>\\(x^2-4=2-x\\Rightarrow x^2+x-6=0\\Rightarrow(x+3)(x-2)=0\\), so \\(x=-3\\) or \\(x=2\\). The points are \\((-3,5)\\) and \\((2,0)\\).</p>\\[A=\\int_{-3}^{2}\\big[(2-x)-(x^2-4)\\big]dx=\\Big[6x-\\frac{x^2}{2}-\\frac{x^3}{3}\\Big]_{-3}^{2}=\\frac{22}{3}-\\Big(-\\frac{27}{2}\\Big)=\\frac{125}{6}\\approx20.83.\\]<p>Check: at \\(x=0\\) the line (\\(y=2\\)) is above the parabola (\\(y=-4\\)).</p>",
+   "accept": [
+    [
+     "(-3, 5), (2, 0)",
+     "125/6"
+    ],
+    [
+     "(2,0),(-3,5)",
+     "20.83"
+    ]
+   ],
+   "reject": [
+    [
+     "(-3, 5), (2, 0)",
+     "-125/6"
+    ],
+    [
+     "(3, -1), (-2, 4)",
+     "125/6"
+    ]
+   ]
+  },
+  {
+   "id": "slice-03",
+   "topic": "slice",
+   "difficulty": 2,
+   "title": "Horizontal slices",
+   "prompt": "<p>Find the area of the region enclosed by the curves \\(x=1-y^2\\) and \\(x=y^2-1\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "8/3"
+    }
+   ],
+   "answerTex": "\\frac83",
+   "hint": "<p>Both curves are written as \\(x=\\) (a function of \\(y\\)), so use horizontal slices: integrate (right − left) with respect to \\(y\\).</p>",
+   "solution": "<p>Intersections: \\(1-y^2=y^2-1\\Rightarrow y^2=1\\Rightarrow y=\\pm1\\). At \\(y=0\\), \\(x=1-y^2=1\\) is to the right of \\(x=y^2-1=-1\\).</p>\\[A=\\int_{-1}^{1}\\big[(1-y^2)-(y^2-1)\\big]dy=\\int_{-1}^{1}(2-2y^2)\\,dy=\\Big[2y-\\frac{2y^3}{3}\\Big]_{-1}^{1}=\\frac43-\\Big(-\\frac43\\Big)=\\frac83.\\]<p>Check: the region fits inside the square \\(-1\\le x\\le1,\\ -1\\le y\\le1\\) of area 4, and \\(\\tfrac83<4\\).</p>",
+   "accept": [
+    [
+     "8/3"
+    ],
+    [
+     "2.667"
+    ]
+   ],
+   "reject": [
+    [
+     "4/3"
+    ],
+    [
+     "0"
+    ]
+   ]
+  },
+  {
+   "id": "slice-04",
+   "topic": "slice",
+   "difficulty": 3,
+   "title": "Choosing the slice direction",
+   "prompt": "<p>Find the area of the region bounded by \\(y=\\ln x\\), the \\(x\\)-axis and the line \\(x=e^2\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "e^2 + 1"
+    }
+   ],
+   "answerTex": "e^2+1\\approx8.389",
+   "hint": "<p>With vertical slices you need \\(\\int\\ln x\\,dx\\), which takes integration by parts. With horizontal slices, write the curve as \\(x=e^{y}\\) and integrate (right − left) in \\(y\\).</p>",
+   "solution": "<p>The curve meets the \\(x\\)-axis at \\(x=1\\), and meets the line \\(x=e^2\\) at \\(y=2\\).</p><p><strong>Horizontal slices</strong>, \\(0\\le y\\le2\\): the right boundary is \\(x=e^2\\) and the left boundary is \\(x=e^{y}\\).</p>\\[A=\\int_0^2\\big(e^2-e^{y}\\big)\\,dy=\\Big[e^2y-e^{y}\\Big]_0^2=(2e^2-e^2)-(0-1)=e^2+1\\approx8.389.\\]<p>Check with vertical slices: \\(\\int_1^{e^2}\\ln x\\,dx=\\big[x\\ln x-x\\big]_1^{e^2}=(2e^2-e^2)-(0-1)=e^2+1\\).</p>",
+   "accept": [
+    [
+     "e^2 + 1"
+    ],
+    [
+     "8.389"
+    ]
+   ],
+   "reject": [
+    [
+     "e^2 - 1"
+    ],
+    [
+     "e^2"
+    ]
+   ]
+  },
+  {
+   "id": "slice-05",
+   "topic": "slice",
+   "difficulty": 3,
+   "title": "Curves that cross inside the interval",
+   "prompt": "<p>Find the area of the region between \\(y=\\sin x\\) and \\(y=\\cos x\\) for \\(0\\le x\\le\\dfrac{\\pi}{2}\\). Give an exact answer.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2*sqrt(2)-2"
+    }
+   ],
+   "answerTex": "2\\sqrt2-2\\approx0.828",
+   "hint": "<p>The curves cross where \\(\\sin x=\\cos x\\), i.e. at \\(x=\\pi/4\\). Which function is on top changes there, so you need two integrals (or one integral of \\(|\\sin x-\\cos x|\\)). A single integral of \\(\\sin x-\\cos x\\) over the whole interval gives 0, which is a signed area, not the area of the region.</p>",
+   "solution": "<p>On \\([0,\\pi/4]\\), \\(\\cos x\\ge\\sin x\\); on \\([\\pi/4,\\pi/2]\\), \\(\\sin x\\ge\\cos x\\).</p>\\[A=\\int_0^{\\pi/4}(\\cos x-\\sin x)\\,dx+\\int_{\\pi/4}^{\\pi/2}(\\sin x-\\cos x)\\,dx=\\Big[\\sin x+\\cos x\\Big]_0^{\\pi/4}+\\Big[-\\cos x-\\sin x\\Big]_{\\pi/4}^{\\pi/2}.\\]\\[=\\big(\\sqrt2-1\\big)+\\big(-1+\\sqrt2\\big)=2\\sqrt2-2\\approx0.828.\\]<p>Check: the two pieces are mirror images about \\(x=\\pi/4\\), so they should be equal, and they are. ✓</p>",
+   "accept": [
+    [
+     "2sqrt(2)-2"
+    ],
+    [
+     "0.828"
+    ],
+    [
+     "2*sqrt(2) - 2"
+    ]
+   ],
+   "reject": [
+    [
+     "0"
+    ],
+    [
+     "sqrt(2)-1"
+    ],
+    [
+     "2"
+    ]
+   ]
+  },
+  {
+   "id": "slice-06",
+   "topic": "slice",
+   "difficulty": 3,
+   "title": "Three boundaries, one integral",
+   "prompt": "<p>The region \\(R\\) is bounded by \\(y=\\sqrt{x}\\), the line \\(y=x-2\\) and the \\(x\\)-axis. (i) Which slice direction lets you find the area of \\(R\\) with a single integral? (ii) Find the area of \\(R\\).</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "label": "(i)",
+     "options": [
+      "Horizontal slices (integrate in y)",
+      "Vertical slices (integrate in x)",
+      "Both directions need two integrals"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "number",
+     "value": "10/3",
+     "label": "(ii) area"
+    }
+   ],
+   "answerTex": "\\text{(i) horizontal slices},\\qquad \\text{(ii) } \\tfrac{10}{3}",
+   "hint": "<p>Sketch the three boundaries: \\(y=\\sqrt x\\) and \\(y=x-2\\) meet at \\((4,2)\\), and the line meets the axis at \\((2,0)\\). A vertical slice has a different bottom boundary for \\(x<2\\) and \\(x>2\\). A horizontal slice at height \\(y\\) runs from the curve \\(x=y^2\\) to the line \\(x=y+2\\) for every \\(y\\) in \\([0,2]\\).</p>",
+   "solution": "<p>Intersections: \\(\\sqrt x=x-2\\Rightarrow x=(x-2)^2\\Rightarrow x^2-5x+4=0\\Rightarrow x=4\\) (the root \\(x=1\\) is extraneous since \\(\\sqrt1\\ne-1\\)), giving \\((4,2)\\). The line meets the axis at \\((2,0)\\).</p><p>(i) Horizontal slices. For \\(0\\le y\\le2\\) the left edge is \\(x=y^2\\) and the right edge is \\(x=y+2\\).</p><p>(ii)</p>\\[A=\\int_0^2\\big[(y+2)-y^2\\big]\\,dy=\\Big[\\tfrac{y^2}{2}+2y-\\tfrac{y^3}{3}\\Big]_0^2=2+4-\\tfrac83=\\tfrac{10}{3}.\\]<p>Check with vertical slices: \\(\\displaystyle\\int_0^2\\sqrt x\\,dx+\\int_2^4\\big(\\sqrt x-(x-2)\\big)dx=\\tfrac{4\\sqrt2}{3}+\\Big(\\tfrac{16}{3}-\\tfrac{4\\sqrt2}{3}-2\\Big)=\\tfrac{10}{3}\\). ✓</p>",
+   "accept": [
+    [
+     "Horizontal slices (integrate in y)",
+     "10/3"
+    ],
+    [
+     "Horizontal slices (integrate in y)",
+     "3.33"
+    ]
+   ],
+   "reject": [
+    [
+     "Vertical slices (integrate in x)",
+     "10/3"
+    ],
+    [
+     "Horizontal slices (integrate in y)",
+     "16/3"
+    ],
+    [
+     "Horizontal slices (integrate in y)",
+     "2.67"
+    ]
+   ]
+  }
+ ]
+}

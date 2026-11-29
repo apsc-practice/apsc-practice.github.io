@@ -1,0 +1,796 @@
+{
+ "id": "pfe",
+ "title": "Practice Final E",
+ "level": "challenge",
+ "basis": "Challenge set: more principles per question",
+ "minutes": 180,
+ "totalMarks": 34,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 1,
+   "title": "Rotational kinetic energy",
+   "topics": [
+    "rotE"
+   ],
+   "statement": "<p>A uniform rod of mass M and length L rotates about one end so that its tip moves at speed v. Its kinetic energy is:</p>",
+   "solution": "<p>ω = v/L; K = ½(ML²/3)(v/L)² = Mv²/6.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "rotE",
+     "prompt": "",
+     "answerTex": "\\text{Mv}^2\\text{/6}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Mv²/6",
+        "Mv²/2",
+        "Mv²/3",
+        "Mv²/4",
+        "Mv²/12"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 1,
+   "title": "Rolling energy",
+   "topics": [
+    "rotE"
+   ],
+   "statement": "<p>A solid cylinder rolls without slipping down an incline of height h; a block slides down a frictionless incline of the same height. The ratio v<sub>cyl</sub>/v<sub>block</sub> at the bottom is:</p>",
+   "solution": "<p>v<sub>cyl</sub>² = 2gh/(1 + ½) = 4gh/3 and v<sub>block</sub>² = 2gh. Ratio √(2/3).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "rotE",
+     "prompt": "",
+     "answerTex": "\\sqrt{\\text{2/3}}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "√(2/3)",
+        "2/3",
+        "1",
+        "√(3/2)",
+        "1/2"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 1,
+   "title": "Static equilibrium",
+   "topics": [
+    "equil"
+   ],
+   "statement": "<p>A sign of weight W hangs from two identical cables, each making 30° with the horizontal. The tension in each cable is:</p>",
+   "solution": "<p>2T sin30° = W ⇒ T = W. Shallow cables carry more than the weight they hold.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "equil",
+     "prompt": "",
+     "answerTex": "\\text{W}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "W",
+        "W/2",
+        "W/√3",
+        "2W",
+        "W√3/2"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 1,
+   "title": "Static equilibrium",
+   "topics": [
+    "equil"
+   ],
+   "statement": "<p>A uniform 2.00 m beam of mass 10.0 kg is pinned at one end and held horizontal by a vertical upward force applied 1.50 m from the pin. That force is:</p>",
+   "solution": "<p>Torques about the pin: F(1.50) = 98.0(1.00) ⇒ F = 65.3 N.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "equil",
+     "prompt": "",
+     "answerTex": "\\text{65.3 N}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "65.3 N",
+        "98.0 N",
+        "49.0 N",
+        "130.7 N",
+        "73.5 N"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 1,
+   "title": "Centre of mass and impulse",
+   "topics": [
+    "impulse"
+   ],
+   "statement": "<p>A short burst of force gives the same impulse to a free uniform rod on frictionless ice, first at its centre and then (on an identical rod) at its end. Afterward, the centres of mass of the two rods move:</p>",
+   "solution": "<p>The CM responds only to the net external impulse: Δp = J in both cases. The end-struck rod also spins, but that doesn't change its CM velocity.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "impulse",
+     "prompt": "",
+     "answerTex": "\\text{at the same speed}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "at the same speed",
+        "the end-struck rod's CM moves faster",
+        "the centre-struck rod's CM moves faster",
+        "the end-struck rod's CM does not move",
+        "cannot tell without the rod's length"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 1,
+   "title": "Rolling race",
+   "topics": [
+    "rolling"
+   ],
+   "statement": "<p>A hoop and a solid sphere are released together at the top of an incline and roll without slipping. The ratio of their times to reach the bottom, t<sub>hoop</sub>/t<sub>sphere</sub>, is:</p>",
+   "solution": "<p>d = ½at² ⇒ t ∝ 1/√a, and a ∝ 1/(1 + I/MR²). t<sub>hoop</sub>/t<sub>sphere</sub> = √[(1 + 1)/(1 + 2/5)] = √(10/7) ≈ 1.20.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "rolling",
+     "prompt": "",
+     "answerTex": "\\sqrt{\\text{10/7}}\\text{ }\\approx \\text{ 1.20}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "√(10/7) ≈ 1.20",
+        "7/5",
+        "2",
+        "√2",
+        "5/7"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 1,
+   "title": "Power by torque",
+   "topics": [
+    "torque"
+   ],
+   "statement": "<p>A motor delivers 20.0 N·m of torque at 300 rev/min. Its power output is:</p>",
+   "solution": "<p>ω = 300 × 2π/60 = 31.4 rad/s; P = τω = 628 W.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "torque",
+     "prompt": "",
+     "answerTex": "\\text{628 W}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "628 W",
+        "6000 W",
+        "100 W",
+        "60.0 W",
+        "314 W"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 1,
+   "title": "Work–energy",
+   "topics": [
+    "energy"
+   ],
+   "statement": "<p>If a car's speed is doubled, its minimum stopping distance with the same braking force is:</p>",
+   "solution": "<p>½mv² = Fd ⇒ d ∝ v².</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "energy",
+     "prompt": "",
+     "answerTex": "\\text{4 times as far}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "4 times as far",
+        "twice as far",
+        "the same",
+        "√2 times as far",
+        "8 times as far"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 1,
+   "title": "Circular motion with friction",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>A coin sits 0.100 m from the centre of a turntable. It just begins to slip when the turntable reaches 6.00 rad/s. μ<sub>s</sub> is:</p>",
+   "solution": "<p>μ<sub>s</sub>mg = mω²r ⇒ μ<sub>s</sub> = (36)(0.1)/9.8 = 0.367.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "circ",
+     "prompt": "",
+     "answerTex": "\\text{0.367}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "0.367",
+        "0.612",
+        "0.0612",
+        "3.67",
+        "0.184"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 1,
+   "title": "Elastic collisions",
+   "topics": [
+    "coll"
+   ],
+   "statement": "<p>In a head-on elastic collision with a target at rest, the fraction of kinetic energy transferred to the target is greatest when:</p>",
+   "solution": "<p>Fraction = 4m₁m₂/(m₁ + m₂)², which peaks at 1 when m₁ = m₂ (the moderator result).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "coll",
+     "prompt": "",
+     "answerTex": "\\text{the masses are equal}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "the masses are equal",
+        "the projectile is much heavier",
+        "the projectile is much lighter",
+        "the target is exactly twice the projectile mass",
+        "it is independent of the masses"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 4.0,
+   "title": "Two-phase kinematics",
+   "topics": [
+    "kin"
+   ],
+   "statement": "<p>A model rocket is launched from rest on level ground at 70.0° above the horizontal. Its engine gives it a constant acceleration of 20.0 m/s² along its line of flight for 4.00 s, after which it is a projectile.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the rocket's position and velocity components at burnout. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the maximum height reached. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the horizontal distance from the launch point to where it lands. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> two phases. Phase 1 is straight-line constant acceleration (gravity is already included in the stated 20.0 m/s²); phase 2 is a projectile starting from the burnout state.</p>\n<div class=\"eq\">(a) s = ½at² = ½(20.0)(16.0) = 160 m along the line:  x₁ = 54.7 m, y₁ = 150 m\n    v = at = 80.0 m/s:  v_x = <span class=\"ans\">27.4 m/s</span>, v_y = <span class=\"ans\">75.2 m/s</span>                                            [1.0]\n(b) H = y₁ + v_y²/(2g) = 150 + 288 = <span class=\"ans\">439 m</span>                                                   [1.0]\n(c) from burnout: −150 = 75.18t − 4.9t²  ⇒  t = <span class=\"ans\">17.1 s</span>;   x = x₁ + v_x t = 54.7 + 27.36(17.13) = <span class=\"ans\">524 m</span>       [2.0]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">2</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.0,
+     "topic": "kin",
+     "prompt": "Find the rocket's position and velocity components at burnout.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "27.4",
+       "tol": 0.274,
+       "unit": "m/s",
+       "label": "vₓ"
+      },
+      {
+       "kind": "number",
+       "value": "75.2",
+       "tol": 0.752,
+       "unit": "m/s",
+       "label": "vᵧ"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{v}_x=27.4\\ \\text{m/s},\\quad \\text{v}_y=75.2\\ \\text{m/s}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "kin",
+     "prompt": "Find the maximum height reached.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "439",
+       "tol": 4.39,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "439\\ \\text{m}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2.0,
+     "topic": "kin",
+     "prompt": "Find the horizontal distance from the launch point to where it lands.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "524",
+       "tol": 5.24,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "524\\ \\text{m}"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "marks": 4.0,
+   "title": "Stacked blocks on a ramp",
+   "topics": [
+    "forces"
+   ],
+   "statement": "<p>Block 1 (2.00 kg) sits on block 2 (6.00 kg) on a 20.0° ramp. A motor pulls block 2 up the ramp by a cable. μ<sub>k</sub> = 0.250 on both surfaces and μ<sub>s</sub> = 0.400 between the blocks.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the maximum acceleration of block 2 up the ramp for which block 1 does not slip. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>If block 2 is instead pulled up at constant speed and block 1 slips, find block 1's acceleration (magnitude and direction). <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the cable tension in that constant-speed case while block 1 is still on block 2. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">N₁ = M₁g cos20° = 18.42 N (between blocks),  N₂ = (M₁+M₂)g cos20° = 73.67 N (ramp on block 2)\n(a) block 1 is driven up the ramp only by static friction: f − M₁g sin20° = M₁a with f ≤ μ_s N₁ = 7.367 N\n    a_max = (7.367 − 6.704)/2.00 = <span class=\"ans\">0.332 m/s²</span>                                                [1.5]\n(b) slipping: kinetic friction μ_k N₁ = 4.604 N up the ramp on block 1:  M₁a₁ = μ_k N₁ − M₁g sin20°\n    a₁ = g(μ_k cos20° − sin20°) = <span class=\"ans\">1.05 m/s² DOWN the ramp</span> (block 1 slides backward off block 2)               [1.0]\n(c) block 2 at constant speed (a = 0): T = M₂g sin20° + μ_k N₂ + μ_k N₁\n    (the last term is block 1's friction reversed, acting down-ramp on block 2)\n    T = 20.11 + 18.42 + 4.604 = <span class=\"ans\">43.1 N</span>                                                  [1.5]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.5,
+     "topic": "forces",
+     "prompt": "Find the maximum acceleration of block 2 up the ramp for which block 1 does not slip.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.332",
+       "tol": 0.00332,
+       "unit": "m/s²"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "0.332\\ \\text{m/s}^2"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "forces",
+     "prompt": "If block 2 is instead pulled up at constant speed and block 1 slips, find block 1's acceleration (magnitude and direction).",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.05",
+       "tol": 0.0105,
+       "unit": "m/s²",
+       "label": "magnitude (down the ramp)"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{magnitude (down the ramp)}=1.05\\ \\text{m/s}^2"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.5,
+     "topic": "forces",
+     "prompt": "Find the cable tension in that constant-speed case while block 1 is still on block 2.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "43.1",
+       "tol": 0.431,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "43.1\\ \\text{N}"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "marks": 4.0,
+   "title": "Energy–collision chains",
+   "topics": [
+    "coll"
+   ],
+   "statement": "<p>A spring (k = 500 N/m) is compressed 0.250 m and launches a 0.500 kg block along a frictionless track into a vertical loop of radius 0.600 m. After the loop the block strikes a 1.50 kg block at rest, elastically; the second block then slides onto a floor with μ<sub>k</sub> = 0.200.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Show that the block completes the loop, and find the normal force at the top. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the velocities of both blocks just after the collision. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>How far does the 1.50 kg block slide? <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">E = ½kx₀² = 15.62 J  ⇒  v² = 2E/m = 62.50 m²/s² on the flat\n(a) top of loop: v_top² = v² − 2g(2R) = 62.50 − 23.52 = 38.98;  need ≥ gR = 5.88 ✓\n    N_top = m(v_top²/R − g) = 0.500(64.97 − 9.8) = <span class=\"ans\">27.6 N</span> &gt; 0 ⇒ completes the loop                          [1.5]\n(b) v = 7.906 m/s into 1.50 kg at rest, elastic:  u₂ = 2m v/(m + m₂) = <span class=\"ans\">3.95 m/s</span>,  u₁ = (m − m₂)v/(m + m₂) = <span class=\"ans\">-3.95 m/s</span>    [1.5]\n(c) d = u₂²/(2μ_k g) = 15.62/3.92 = <span class=\"ans\">3.99 m</span>                                                          [1.0]</div>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": "<p>Four principles in one question: spring energy, circular dynamics, elastic collision, friction work. Label each stage.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.5,
+     "topic": "coll",
+     "prompt": "Show that the block completes the loop, and find the normal force at the top.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "27.6",
+       "tol": 0.276,
+       "unit": "N",
+       "label": "N (top)"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{N (top)}=27.6\\ \\text{N}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.5,
+     "topic": "coll",
+     "prompt": "Find the velocities of both blocks just after the collision.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-3.95",
+       "tol": 0.0395,
+       "unit": "m/s",
+       "label": "u₁ (0.500 kg)"
+      },
+      {
+       "kind": "number",
+       "value": "3.95",
+       "tol": 0.0395,
+       "unit": "m/s",
+       "label": "u₂ (1.50 kg)"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{u}_1\\text{ (0.500 kg)}=-3.95\\ \\text{m/s},\\quad \\text{u}_2\\text{ (1.50 kg)}=3.95\\ \\text{m/s}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "coll",
+     "prompt": "How far does the 1.50 kg block slide?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3.99",
+       "tol": 0.0399,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "3.99\\ \\text{m}"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "marks": 4.0,
+   "title": "Rotational dynamics: plates",
+   "topics": [
+    "torque"
+   ],
+   "statement": "<p>A uniform square plate (side 0.400 m, mass 2.00 kg) can rotate in a vertical plane about a frictionless pivot at one corner. It is released from rest with its centre at the same height as the pivot. (I<sub>cm</sub> of a square plate about a perpendicular axis through its centre is Md²/6.)</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the moment of inertia about the corner. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the angular speed when the centre is directly below the pivot. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the angular acceleration at the instant of release. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) distance pivot→centre h = d/√2 = 0.2828 m;  I = Md²/6 + Mh² = 0.05333 + 0.1600 = <span class=\"ans\">0.213 kg·m²</span>              [1.0]\n(b) energy (α not constant): Mgh = ½Iω²  ⇒  ω = √(2Mgh/I) = <span class=\"ans\">7.21 rad/s</span>                                      [1.5]\n(c) at release the weight's lever arm is h (CM level with the pivot): α = Mgh/I = 5.544/0.2133 = <span class=\"ans\">26.0 rad/s²</span>        [1.5]</div>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": "<p>AT 5B Example 6.16. Marks are lost by using the plate's half-side instead of the diagonal distance d/√2 for h.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.0,
+     "topic": "torque",
+     "prompt": "Find the moment of inertia about the corner.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.213",
+       "tol": 0.00213,
+       "unit": "kg·m²"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "0.213\\ \\text{kg}\\cdot \\text{m}^2"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.5,
+     "topic": "torque",
+     "prompt": "Find the angular speed when the centre is directly below the pivot.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "7.21",
+       "tol": 0.0721,
+       "unit": "rad/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "7.21\\ \\text{rad/s}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.5,
+     "topic": "torque",
+     "prompt": "Find the angular acceleration at the instant of release.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "26",
+       "tol": 0.26,
+       "unit": "rad/s²"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "26\\ \\text{rad/s}^2"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "marks": 4.0,
+   "title": "Rolling: string over the top",
+   "topics": [
+    "rolling"
+   ],
+   "statement": "<p>A 1.50 kg block hangs from a string that passes over an ideal pulley and is wound around a thin-walled hollow cylinder (3.00 kg) so that it unwinds from the <em>top</em> of the cylinder. The cylinder rolls without slipping on a horizontal surface.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Relate the block's speed to the cylinder's centre speed, with a one-line justification. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Use energy to find the block's speed after it has dropped 1.20 m. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the block's acceleration. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) top of a rolling cylinder moves at v_c + ωR = 2v_c  ⇒  <span class=\"ans\">v_block = 2v_c</span>                                           [1.0]\n(b) I = MR² (thin shell), ω = v_c/R = v₁/(2R):\n    m₁gh = ½m₁v₁² + ½Mv_c² + ½(MR²)ω² = ½m₁v₁² + ⅛Mv₁² + ⅛Mv₁² = v₁²(½m₁ + ¼M)\n    v₁ = √(m₁gh/(½m₁ + ¼M)) = √(17.64/1.500) = <span class=\"ans\">3.43 m/s</span>                                      [2.0]\n(c) v₁² = [m₁g/(½m₁ + ¼M)] h is of the form 2a₁h ⇒ a₁ = m₁g/(m₁ + ½M) = <span class=\"ans\">4.90 m/s²</span>                            [1.0]</div>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">2</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": "<p>For a solid cylinder the denominator would be m₁ + 3M/8; the hollow shell stores more rotational energy, so the block falls more slowly.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.0,
+     "topic": "rolling",
+     "prompt": "Relate the block's speed to the cylinder's centre speed, with a one-line justification.",
+     "fields": [],
+     "selfMark": true
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2.0,
+     "topic": "rolling",
+     "prompt": "Use energy to find the block's speed after it has dropped 1.20 m.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3.43",
+       "tol": 0.0343,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "3.43\\ \\text{m/s}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "rolling",
+     "prompt": "Find the block's acceleration.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "4.9",
+       "tol": 0.049,
+       "unit": "m/s²"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "4.9\\ \\text{m/s}^2"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "marks": 4.0,
+   "title": "Static equilibrium: beam, cable, wall friction",
+   "topics": [
+    "equil"
+   ],
+   "statement": "<p>A uniform horizontal beam of weight 1500 N has its left end pressed against a rough vertical wall (μ<sub>s</sub> = 0.250) and resting on a vertical spring. A cable attached at 0.75L from the wall runs up to the wall, making 35.0° with the beam. The spring is compressed 0.200 m and the beam is just about to slip down at the wall.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Draw the extended FBD and find the cable tension. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the normal force and the friction force at the wall. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the spring constant. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">Forces at the wall end: N (horizontal), f = μ_s N (UP, beam tends to slide down), S = kx (spring, up).\n(a) torques about the wall end (N, f, S vanish):  T sin35° (0.75L) = W(0.50L)  ⇒  T = 750/(0.75 sin35°) = <span class=\"ans\">1743 N</span>      [1.5]\n(b) ΣF_x: N = T cos35° = <span class=\"ans\">1428 N</span>;   f = 0.250 N = <span class=\"ans\">357 N upward</span>                                          [1.0]\n(c) ΣF_y: S + f + T sin35° = W  ⇒  S = 1500 − 357 − 1000 = 143 N  ⇒  k = S/x = <span class=\"ans\">715 N/m</span>                [1.5]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.5,
+     "topic": "equil",
+     "prompt": "Draw the extended FBD and find the cable tension.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1743",
+       "tol": 17.4,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "1743\\ \\text{N}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "equil",
+     "prompt": "Find the normal force and the friction force at the wall.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1428",
+       "tol": 14.3,
+       "unit": "N",
+       "label": "N"
+      },
+      {
+       "kind": "number",
+       "value": "357",
+       "tol": 3.57,
+       "unit": "N",
+       "label": "f (upward)"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{N}=1428\\ \\text{N},\\quad \\text{f (upward)}=357\\ \\text{N}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.5,
+     "topic": "equil",
+     "prompt": "Find the spring constant.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "715",
+       "tol": 7.15,
+       "unit": "N/m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "715\\ \\text{N/m}"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1203 @@
+{
+ "id": "m5",
+ "title": "Practice Midterm 5",
+ "level": "challenge",
+ "basis": "Challenge set",
+ "minutes": 120,
+ "totalMarks": 60,
+ "pdf": "/assets/pdf/APSC171_Test2_Practice_Midterm_5_Challenge.pdf",
+ "keyPdf": "/assets/pdf/APSC171_Test2_Midterm_5_Challenge_Solution_Key.pdf",
+ "questions": [
+  {
+   "n": 1,
+   "marks": 6,
+   "title": "Substitution, then parts",
+   "topics": [
+    "parts",
+    "sub"
+   ],
+   "statement": "<p>Evaluate the following integrals.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">\\displaystyle\\int \\sin\\!\\big(\\sqrt{x}\\big)\\,dx</span> <span class=\"marks\" title=\"4 marks\">[4]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\displaystyle\\int \\frac{1}{4+9x^2}\\,dx</span> <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<div class=\"sol-part\"><span class=\"sol-label\">(a)</span><p>There is no outside factor to absorb the inner derivative, but substitution still <em>simplifies</em> the integral. Let <span class=\"math inline\">w=\\sqrt x</span>, so <span class=\"math inline\">x=w^2</span> and <span class=\"math inline\">dx=2w\\,dw</span>: <span class=\"math display\">\\int\\sin(\\sqrt x)\\,dx=\\int\\sin(w)\\,2w\\,dw=2\\int w\\sin w\\,dw.</span> Now use parts with <span class=\"math inline\">u=w</span> and <span class=\"math inline\">dv=\\sin w\\,dw</span> (<span class=\"math inline\">du=dw</span>, <span class=\"math inline\">v=-\\cos w</span>): <span class=\"math display\">2\\Big(-w\\cos w+\\int\\cos w\\,dw\\Big)=2(-w\\cos w+\\sin w)+C=\\boxed{2\\sin\\sqrt x-2\\sqrt x\\cos\\sqrt x+C}</span></p></div>\n<div class=\"sol-part\"><span class=\"sol-label\">(b)</span><p>Factor out the 4 to create the arctan form <span class=\"math inline\">\\frac{1}{1+(\\ )^2}</span>:  <span class=\"math inline\">\\dfrac{1}{4+9x^2}=\\dfrac14\\cdot\\dfrac{1}{1+\\left(\\frac{3x}{2}\\right)^2}</span>. Let <span class=\"math inline\">w=\\frac{3x}{2}</span>, <span class=\"math inline\">dx=\\frac23dw</span>: <span class=\"math display\">\\frac14\\int\\frac{1}{1+w^2}\\cdot\\frac23\\,dw=\\frac16\\arctan w+C=\\boxed{\\frac 16\\arctan\\Big(\\frac{3x}{2}\\Big)+C}</span></p></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> substitution <span class=\"math inline\">w=\\sqrt x</span> with <span class=\"math inline\">dx=2w\\,dw</span>; <span class=\"mpt\">1</span> reduces to <span class=\"math inline\">2\\int w\\sin w\\,dw</span>; <span class=\"mpt\">1</span> parts done correctly; <span class=\"mpt\">1</span> back-substituted answer with <span class=\"math inline\">+C</span>. (b) <span class=\"mpt\">1</span> arctan form with the correct scaling; <span class=\"mpt\">1</span> answer.</p>",
+   "verify": "<p>(a) <span class=\"math inline\">\\frac{d}{dx}\\big[2\\sin\\sqrt x-2\\sqrt x\\cos\\sqrt x\\big]=\\frac{\\cos\\sqrt x}{\\sqrt x}-\\frac{\\cos\\sqrt x}{\\sqrt x}+2\\sqrt x\\sin\\sqrt x\\cdot\\frac{1}{2\\sqrt x}=\\sin\\sqrt x</span> ✓ (b) <span class=\"math inline\">\\frac{d}{dx}\\frac16\\arctan\\frac{3x}{2}=\\frac16\\cdot\\frac{3/2}{1+9x^2/4}=\\frac{1}{4+9x^2}</span> ✓</p>",
+   "insight": "<p>Substitution is not only for “<span class=\"math inline\">f(g(x))\\,g'(x)</span>”. Solving <span class=\"math inline\">w=\\sqrt x</span> for <span class=\"math inline\">x</span> (<span class=\"math inline\">x=w^2</span>) lets you rewrite <span class=\"math inline\">dx</span> entirely in <span class=\"math inline\">w</span>. When the new integral is a product like <span class=\"math inline\">w\\sin w</span>, move on to parts. For arctan forms, always factor the constant so that the expression reads <span class=\"math inline\">1+(\\cdot)^2</span>.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 4,
+     "topic": "parts",
+     "prompt": "\\(\\displaystyle\\int \\sin\\big(\\sqrt{x}\\big)\\,dx\\)",
+     "answerTex": "2\\sin\\sqrt x-2\\sqrt x\\cos\\sqrt x+C",
+     "fields": [
+      {
+       "kind": "antiderivative",
+       "value": "2*sin(sqrt(x))-2*sqrt(x)*cos(sqrt(x))",
+       "var": "x",
+       "domain": [
+        0.2,
+        9
+       ],
+       "requireC": true
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "2sin(sqrt(x)) - 2sqrt(x)cos(sqrt(x)) + C"
+      ],
+      [
+       "2(sin(sqrt(x)) - sqrt(x)cos(sqrt(x))) + C"
+      ]
+     ],
+     "reject": [
+      [
+       "-cos(sqrt(x)) + C"
+      ],
+      [
+       "2sin(sqrt(x)) + 2sqrt(x)cos(sqrt(x)) + C"
+      ],
+      [
+       "2sin(sqrt(x)) - 2sqrt(x)cos(sqrt(x))"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "sub",
+     "prompt": "\\(\\displaystyle\\int \\frac{1}{4+9x^2}\\,dx\\)",
+     "answerTex": "\\tfrac16\\arctan\\big(\\tfrac{3x}{2}\\big)+C",
+     "fields": [
+      {
+       "kind": "antiderivative",
+       "value": "arctan(3*x/2)/6",
+       "var": "x",
+       "domain": [
+        -3,
+        3
+       ],
+       "requireC": true
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "arctan(3x/2)/6 + C"
+      ],
+      [
+       "(1/6)tan^-1(1.5x) + C"
+      ]
+     ],
+     "reject": [
+      [
+       "arctan(3x/2)/6"
+      ],
+      [
+       "arctan(3x/2)/4 + C"
+      ],
+      [
+       "(2/3)arctan(3x/2) + C"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 7,
+   "title": "x arctan x",
+   "topics": [
+    "parts"
+   ],
+   "statement": "<p>Consider the integral <span class=\"math inline\">\\displaystyle\\int x\\arctan(x)\\,dx</span>.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Evaluate the indefinite integral. <span class=\"marks\" title=\"5 marks\">[5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Determine by differentiating whether or not your answer to (a) is correct. State your conclusion clearly. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the exact value of <span class=\"math inline\">\\displaystyle\\int_0^1x\\arctan(x)\\,dx</span>. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>We can differentiate <span class=\"math inline\">\\arctan x</span> but not integrate it easily, so take <span class=\"math inline\">u=\\arctan x</span>, <span class=\"math inline\">dv=x\\,dx</span>. Then <span class=\"math inline\">du=\\frac{dx}{1+x^2}</span>, <span class=\"math inline\">v=\\frac{x^2}{2}</span>: <span class=\"math display\">\\int x\\arctan x\\,dx=\\frac{x^2}{2}\\arctan x-\\frac12\\int\\frac{x^2}{1+x^2}\\,dx.</span> The new integrand needs <strong>algebra, not a substitution</strong>: <span class=\"math inline\">\\dfrac{x^2}{1+x^2}=\\dfrac{(1+x^2)-1}{1+x^2}=1-\\dfrac{1}{1+x^2}</span>. So <span class=\"math display\">\\int\\frac{x^2}{1+x^2}dx=x-\\arctan x,</span> <span class=\"math display\">\\begin{aligned}\n\\int x\\arctan x\\,dx&amp;=\\frac{x^2}{2}\\arctan x-\\frac12\\big(x-\\arctan x\\big)+C\\\\&amp;=\\frac{x^2}{2}\\arctan x-\\frac x2+\\frac12\\arctan x+C=\\boxed{\\frac{x^2+1}{2}\\arctan x-\\frac x2+C}\n\\end{aligned}</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\dfrac{d}{dx}\\Big[\\dfrac{x^2+1}{2}\\arctan x-\\dfrac x2\\Big]=x\\arctan x+\\dfrac{x^2+1}{2}\\cdot\\dfrac{1}{1+x^2}-\\dfrac12=x\\arctan x</span>. This is the original integrand, so <strong>(a) is correct</strong>.</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p><span class=\"math inline\">\\displaystyle\\Big[\\frac{x^2+1}{2}\\arctan x-\\frac x2\\Big]_0^1=\\frac22\\cdot\\frac\\pi4-\\frac12-0</span>  <span class=\"math inline\">=\\boxed{\\frac\\pi 4-\\frac 12\\approx 0.2854}</span></p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> correct choice <span class=\"math inline\">u=\\arctan x</span>, <span class=\"math inline\">dv=x\\,dx</span>; <span class=\"mpt\">1</span> <span class=\"math inline\">du</span>, <span class=\"math inline\">v</span> and <span class=\"math inline\">uv-\\int v\\,du</span>; <span class=\"mpt\">1</span> rewrites <span class=\"math inline\">\\frac{x^2}{1+x^2}=1-\\frac1{1+x^2}</span>; <span class=\"mpt\">1</span> integrates it; <span class=\"mpt\">1</span> final answer with <span class=\"math inline\">+C</span> (either form). (b) <span class=\"mpt\">1</span> with a stated conclusion. (c) <span class=\"mpt\">1</span>.</p>",
+   "verify": null,
+   "insight": "<p><strong>Slick alternative:</strong> you may add any constant to <span class=\"math inline\">v</span>. Choosing <span class=\"math inline\">v=\\frac{x^2+1}{2}</span> (still an antiderivative of <span class=\"math inline\">x</span>) makes <span class=\"math inline\">v\\,du=\\frac12dx</span>, and the whole problem collapses to <span class=\"math inline\">\\frac{x^2+1}{2}\\arctan x-\\int\\frac12dx</span>. The Week 8 problem set says <span class=\"math inline\">\\int\\frac{x^2}{1+x^2}dx</span> “cannot be done by simple substitution”. That is true, and algebraic division is the tool to use instead.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 5,
+     "topic": "parts",
+     "prompt": "\\(\\displaystyle\\int x\\arctan(x)\\,dx\\)",
+     "answerTex": "\\dfrac{x^2+1}{2}\\arctan x-\\dfrac x2+C",
+     "fields": [
+      {
+       "kind": "antiderivative",
+       "value": "(x^2+1)*arctan(x)/2-x/2",
+       "var": "x",
+       "domain": [
+        -3,
+        3
+       ],
+       "requireC": true
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "(x^2+1)arctan(x)/2 - x/2 + C"
+      ],
+      [
+       "x^2 arctan(x)/2 - x/2 + arctan(x)/2 + C"
+      ]
+     ],
+     "reject": [
+      [
+       "x^2 arctan(x)/2 - x/2 + C"
+      ],
+      [
+       "(x^2+1)arctan(x)/2 - x/2"
+      ],
+      [
+       "(x^2+1)arctan(x)/2 + x/2 + C"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "parts",
+     "prompt": "Differentiate your answer to (a) and state clearly whether it is correct",
+     "answerTex": "\\tfrac{d}{dx}\\Big[\\tfrac{x^2+1}{2}\\arctan x-\\tfrac x2\\Big]=x\\arctan x+\\tfrac12-\\tfrac12=x\\arctan x,\\text{ so (a) is correct}",
+     "fields": [],
+     "selfMark": true,
+     "accept": [],
+     "reject": []
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "parts",
+     "prompt": "Exact value of \\(\\displaystyle\\int_0^1x\\arctan(x)\\,dx\\) (decimals are not accepted)",
+     "answerTex": "\\dfrac\\pi4-\\dfrac12\\approx 0.2854",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "pi/4-1/2",
+       "tol": 0
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "pi/4 - 1/2"
+      ],
+      [
+       "(pi-2)/4"
+      ]
+     ],
+     "reject": [
+      [
+       "0.2854"
+      ],
+      [
+       "pi/4"
+      ],
+      [
+       "pi/4 + 1/2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 8,
+   "title": "Pipeline cost",
+   "topics": [
+    "optim"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>A straight river is 0.6 km wide. A power plant <span class=\"math inline\">P</span> is on the south bank. A refinery <span class=\"math inline\">R</span> is on the north bank, 2 km downstream from the point directly across from <span class=\"math inline\">P</span>. A pipeline will run <strong>underwater</strong> in a straight line from <span class=\"math inline\">P</span> to a point <span class=\"math inline\">Q</span> on the north bank, <span class=\"math inline\">x</span> km downstream, and then <strong>along the bank</strong> from <span class=\"math inline\">Q</span> to <span class=\"math inline\">R</span>. Underwater pipe costs $500 000 per km. Pipe along the bank costs $400 000 per km.</p>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 3\" decoding=\"async\" height=\"184\" loading=\"lazy\" src=\"/assets/figures/m5-q3-f1-eb147351d7.svg\" width=\"359\"/></figure>\n</div></div>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Write the total cost <span class=\"math inline\">C(x)</span>, in thousands of dollars, and state its domain. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the value of <span class=\"math inline\">x</span> that minimizes the cost, and the minimum cost. Justify that it is the minimum. <span class=\"marks\" title=\"4 marks\">[4]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Suppose instead the refinery is only 0.5 km downstream (everything else unchanged). Where should <span class=\"math inline\">Q</span> be now, and what is the minimum cost? Explain why the answer changes in character. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Underwater length <span class=\"math inline\">PQ=\\sqrt{0.6^2+x^2}</span>, and bank length <span class=\"math inline\">QR=2-x</span>: <span class=\"math display\">\\boxed{C(x)=500\\sqrt{0.36+x^2}+400(2-x),\\qquad 0\\le x\\le 2}</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">C'(x)=\\dfrac{500x}{\\sqrt{0.36+x^2}}-400=0\\Rightarrow 5x=4\\sqrt{0.36+x^2}\\Rightarrow25x^2=16(0.36+x^2)\\Rightarrow9x^2=5.76\\Rightarrow x=0.8</span> (we need <span class=\"math inline\">x\\ge0</span>; squaring could introduce extraneous roots, but <span class=\"math inline\">x=0.8</span> checks: <span class=\"math inline\">5(0.8)=4=4\\sqrt{1}</span> ✓).<br/>\n<strong>Closed interval method:</strong> <span class=\"math inline\">C(0)=500(0.6)+800=1100</span>,  <span class=\"math inline\">C(0.8)=500(1)+400(1.2)=980</span>,  <span class=\"math inline\">C(2)=500\\sqrt{4.36}\\approx1044.0</span>.<br/>\nThe minimum is at , with cost .</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Now <span class=\"math inline\">C(x)=500\\sqrt{0.36+x^2}+400(0.5-x)</span> on <span class=\"math inline\">[0,0.5]</span>. Its derivative is the <em>same</em> expression as before (the constant changed, not the slope), so the only critical point is still <span class=\"math inline\">x=0.8</span>, which lies <strong>outside</strong> <span class=\"math inline\">[0,0.5]</span>. In fact <span class=\"math inline\">C'(x)&lt;0</span> on the whole interval, so <span class=\"math inline\">C</span> is decreasing and the minimum is at the endpoint: <span class=\"math display\">C(0)=300+200=500,\\qquad C(0.5)=500\\sqrt{0.61}\\approx390.5.</span> So <span class=\"math inline\">Q=R</span>: run the <strong>whole pipeline underwater</strong> straight to the refinery, for about . The optimum moved from an interior critical point to an endpoint.</p></li>\n</ol>\n<div class=\"center\">\n<figure class=\"fig\"><img alt=\"Annotated figure for question 3\" decoding=\"async\" height=\"230\" loading=\"lazy\" src=\"/assets/figures/m5-q3-f2-b09e236e07.svg\" width=\"489\"/></figure>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> correct cost model; <span class=\"mpt\">1</span> domain <span class=\"math inline\">[0,2]</span>. (b) <span class=\"mpt\">1</span> <span class=\"math inline\">C'(x)</span>; <span class=\"mpt\">1</span> solves to get <span class=\"math inline\">x=0.8</span>; <span class=\"mpt\">1</span> compares the endpoints (or uses another valid argument); <span class=\"mpt\">1</span> minimum cost with units. (c) <span class=\"mpt\">1</span> recognizes the critical point is outside the domain and that <span class=\"math inline\">C</span> is decreasing; <span class=\"mpt\">1</span> endpoint <span class=\"math inline\">x=0.5</span> and its cost.</p>",
+   "verify": null,
+   "insight": "<p>The critical point <span class=\"math inline\">x=0.8</span> depends only on the river width and the cost <em>ratio</em>, not on how far downstream the refinery is. That is why (c) is a trap: the formula still gives <span class=\"math inline\">0.8</span>, but it is not in the domain. Always check that a critical point lies in the domain, then compare endpoints.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "optim",
+     "prompt": "Total cost \\(C(x)\\) in thousands of dollars (the domain is marked against the scheme)",
+     "answerTex": "C(x)=500\\sqrt{0.36+x^2}+400(2-x),\\quad 0\\le x\\le 2",
+     "fields": [
+      {
+       "kind": "expr",
+       "value": "500*sqrt(0.36+x^2)+400*(2-x)",
+       "vars": {
+        "x": [
+         0,
+         2
+        ]
+       },
+       "label": "C(x) ="
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "500sqrt(0.36+x^2) + 400(2-x)"
+      ],
+      [
+       "C(x) = 500 sqrt(x^2 + 0.36) + 800 - 400x"
+      ]
+     ],
+     "reject": [
+      [
+       "500sqrt(0.6+x^2) + 400(2-x)"
+      ],
+      [
+       "400sqrt(0.36+x^2) + 500(2-x)"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 4,
+     "topic": "optim",
+     "prompt": "The minimizing \\(x\\) and the minimum cost (your justification is marked against the scheme)",
+     "answerTex": "x=0.8\\text{ km},\\quad C_{\\min}=980\\text{ thousand dollars}=\\$980\\,000",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.8",
+       "unit": "km",
+       "label": "x"
+      },
+      {
+       "kind": "number",
+       "value": "980",
+       "unit": "thousand dollars",
+       "label": "Minimum cost (in thousands of dollars)"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "0.8",
+       "980"
+      ]
+     ],
+     "reject": [
+      [
+       "0.8",
+       "1100"
+      ],
+      [
+       "2",
+       "1044"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "optim",
+     "prompt": "New position of \\(Q\\) and the minimum cost when the refinery is 0.5 km downstream (your explanation is marked against the scheme)",
+     "answerTex": "x=0.5\\text{ (run the whole pipeline underwater)},\\quad C=500\\sqrt{0.61}\\approx 390.5\\text{ thousand dollars}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.5",
+       "unit": "km",
+       "label": "x"
+      },
+      {
+       "kind": "number",
+       "value": "500*sqrt(0.61)",
+       "unit": "thousand dollars",
+       "label": "Minimum cost (in thousands of dollars)"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "0.5",
+       "390.5"
+      ],
+      [
+       "0.5",
+       "500sqrt(0.61)"
+      ]
+     ],
+     "reject": [
+      [
+       "0.8",
+       "380"
+      ],
+      [
+       "0",
+       "500"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 7,
+   "title": "Sliding ladder",
+   "topics": [
+    "rates"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>A 5 m ladder leans against a vertical wall. Its top slides down the wall at a constant <span class=\"math inline\">0.5</span> m/s. Consider the moment when the bottom of the ladder is 3 m from the wall.</p>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 4\" decoding=\"async\" height=\"198\" loading=\"lazy\" src=\"/assets/figures/m5-q4-f1-6a605531a3.svg\" width=\"194\"/></figure>\n</div></div>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>How fast is the bottom of the ladder moving away from the wall? <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>How fast is the angle <span class=\"math inline\">\\theta</span> between the ladder and the ground changing? <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>How fast is the area of the triangle formed by the wall, the ground and the ladder changing? Is the area increasing or decreasing? <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>As the ladder continues to slide (top still falling at 0.5 m/s), at what height of the top will the triangle’s area be momentarily <em>not</em> changing? <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>Let <span class=\"math inline\">x</span> = distance from the bottom to the wall and <span class=\"math inline\">y</span> = height of the top. Always <span class=\"math inline\">x^2+y^2=25</span>, with <span class=\"math inline\">\\frac{dy}{dt}=-0.5</span>. At the moment, <span class=\"math inline\">x=3</span> and <span class=\"math inline\">y=4</span>.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">2x\\dfrac{dx}{dt}+2y\\dfrac{dy}{dt}=0\\Rightarrow\\dfrac{dx}{dt}=-\\dfrac yx\\dfrac{dy}{dt}=-\\dfrac43(-0.5)=\\boxed{\\tfrac 23\\approx 0.667\\text{ m/s}}</span> (moving away).</p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\sin\\theta=\\dfrac y5\\Rightarrow\\cos\\theta\\dfrac{d\\theta}{dt}=\\dfrac15\\dfrac{dy}{dt}</span>. With <span class=\"math inline\">\\cos\\theta=\\frac x5=\\frac35</span>:  <span class=\"math inline\">\\dfrac{d\\theta}{dt}=\\dfrac{-0.5/5}{3/5}=\\boxed{-\\tfrac 16\\text{ rad/s}}</span> (the ladder is flattening).</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p><span class=\"math inline\">A=\\tfrac12xy\\Rightarrow\\dfrac{dA}{dt}=\\tfrac12\\Big(\\dfrac{dx}{dt}y+x\\dfrac{dy}{dt}\\Big)=\\tfrac12\\Big(\\tfrac23\\cdot4+3(-0.5)\\Big)=\\tfrac12\\Big(\\tfrac{8}{3}-\\tfrac32\\Big)=\\boxed{+\\tfrac{7}{12}\\approx 0.583\\text{ m}^2/\\text{s}}</span>, so the area is <strong>increasing</strong>.</p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>Substitute <span class=\"math inline\">\\frac{dx}{dt}=-\\frac yx\\frac{dy}{dt}</span> into <span class=\"math inline\">\\frac{dA}{dt}</span>:  <span class=\"math inline\">\\dfrac{dA}{dt}=\\dfrac12\\dfrac{dy}{dt}\\Big(x-\\dfrac{y^2}{x}\\Big)=\\dfrac{1}{2x}\\dfrac{dy}{dt}\\,(x^2-y^2)</span>. This is zero when <span class=\"math inline\">x=y</span>, so <span class=\"math inline\">2y^2=25</span> and <span class=\"math inline\">y=\\boxed{\\tfrac{5}{\\sqrt 2}\\approx 3.536\\text{ m}}</span>. (Before this the area increases; afterwards it decreases.)</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> Pythagoras differentiated; <span class=\"mpt\">1</span> value with direction. (b) <span class=\"mpt\">1</span> a correct angle relation differentiated; <span class=\"mpt\">1</span> value with sign and units. (c) <span class=\"mpt\">1</span> product rule on <span class=\"math inline\">A=\\frac12xy</span>; <span class=\"mpt\">1</span> value and “increasing”. (d) <span class=\"mpt\">1</span> condition <span class=\"math inline\">x=y</span> and the height.</p>",
+   "verify": null,
+   "insight": "<p>A sign convention matters: the top falls, so <span class=\"math inline\">\\frac{dy}{dt}=-0.5</span>, not <span class=\"math inline\">+0.5</span>. In (d), the area depends on two changing lengths that move in opposite directions. It peaks when the triangle is isosceles, which is the same answer as maximizing <span class=\"math inline\">\\frac12xy</span> subject to <span class=\"math inline\">x^2+y^2=25</span>.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "rates",
+     "prompt": "How fast the bottom of the ladder moves away from the wall",
+     "answerTex": "\\dfrac{dx}{dt}=\\dfrac23\\approx 0.667\\text{ m/s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2/3",
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "2/3"
+      ],
+      [
+       "0.667"
+      ]
+     ],
+     "reject": [
+      [
+       "-2/3"
+      ],
+      [
+       "0.375"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "rates",
+     "prompt": "\\(\\dfrac{d\\theta}{dt}\\)",
+     "answerTex": "\\dfrac{d\\theta}{dt}=-\\dfrac16\\text{ rad/s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-1/6",
+       "unit": "rad/s"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "-1/6"
+      ],
+      [
+       "-0.167"
+      ]
+     ],
+     "reject": [
+      [
+       "1/6"
+      ],
+      [
+       "-0.1"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "rates",
+     "prompt": "\\(\\dfrac{dA}{dt}\\), and whether the area is increasing or decreasing",
+     "answerTex": "\\dfrac{dA}{dt}=+\\dfrac{7}{12}\\approx 0.583\\text{ m}^2/\\text{s (increasing)}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "7/12",
+       "unit": "m²/s",
+       "label": "dA/dt"
+      },
+      {
+       "kind": "choice",
+       "options": [
+        "Increasing",
+        "Decreasing"
+       ],
+       "answer": 0,
+       "label": "The area is"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "7/12",
+       "Increasing"
+      ],
+      [
+       "0.583",
+       "Increasing"
+      ]
+     ],
+     "reject": [
+      [
+       "-7/12",
+       "Decreasing"
+      ],
+      [
+       "7/12",
+       "Decreasing"
+      ]
+     ]
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1,
+     "topic": "rates",
+     "prompt": "Height of the top when the area is momentarily not changing",
+     "answerTex": "y=\\dfrac{5}{\\sqrt2}\\approx 3.536\\text{ m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "5/sqrt(2)",
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "5/sqrt(2)"
+      ],
+      [
+       "3.536"
+      ],
+      [
+       "5sqrt(2)/2"
+      ]
+     ],
+     "reject": [
+      [
+       "2.5"
+      ],
+      [
+       "5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 7,
+   "title": "River cross-section",
+   "topics": [
+    "riemann"
+   ],
+   "statement": "<p>An engineer measures the depth of a river at 2 m intervals across its 12 m width to estimate the cross-sectional area of the channel. (The figure draws depth <em>downward</em> from the water surface. As a function of <span class=\"math inline\">x</span>, the depth <span class=\"math inline\">d(x)</span> rises from 0 to a peak and falls back to 0.)</p>\n<div class=\"center\">\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: left;\">Distance from left bank (m)</th>\n<th style=\"text-align: center;\">0</th>\n<th style=\"text-align: center;\">2</th>\n<th style=\"text-align: center;\">4</th>\n<th style=\"text-align: center;\">6</th>\n<th style=\"text-align: center;\">8</th>\n<th style=\"text-align: center;\">10</th>\n<th style=\"text-align: center;\">12</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: left;\">Depth (m)</td>\n<td style=\"text-align: center;\">0</td>\n<td style=\"text-align: center;\">1.8</td>\n<td style=\"text-align: center;\">3.1</td>\n<td style=\"text-align: center;\">3.6</td>\n<td style=\"text-align: center;\">3.2</td>\n<td style=\"text-align: center;\">2.0</td>\n<td style=\"text-align: center;\">0</td>\n</tr>\n</tbody>\n</table>\n<figure class=\"fig\"><img alt=\"Figure for question 5\" decoding=\"async\" height=\"232\" loading=\"lazy\" src=\"/assets/figures/m5-q5-f1-99fbbdf8e8.svg\" width=\"482\"/></figure>\n</div>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Use TRAP(6) to estimate the cross-sectional area of the river. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Use MID(3) to estimate the cross-sectional area. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>A classmate notices that LEFT(6), RIGHT(6) and TRAP(6) all give the same value. Explain why this happens here, and whether it means the estimate is exact. Then use the shape of the riverbed (the depth is concave down as a function of <span class=\"math inline\">x</span>) to state a range that must contain the true area. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>The water flows through this cross-section at an average speed of <span class=\"math inline\">0.8</span> m/s. Using your TRAP estimate, estimate the volume flow rate in m<span class=\"math inline\">^3</span>/s. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>Cross-sectional area <span class=\"math inline\">=\\int_0^{12}d(x)\\,dx</span>, where <span class=\"math inline\">d</span> is the depth.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">\\Delta x=2</span>:  <span class=\"math inline\">\\text{TRAP}(6)=2\\Big(\\frac02+1.8+3.1+3.6+3.2+2.0+\\frac02\\Big)=2(13.7)=\\boxed{27.4\\text{ m}^2}</span>.</p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">n=3</span>, <span class=\"math inline\">\\Delta x=4</span>, midpoints <span class=\"math inline\">x=2,6,10</span>:  <span class=\"math inline\">\\text{MID}(3)=4(1.8+3.6+2.0)=4(7.4)=\\boxed{29.6\\text{ m}^2}</span>.</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>LEFT and RIGHT differ only by <span class=\"math inline\">\\Delta x\\,[d(12)-d(0)]=2(0-0)=0</span>, so they are equal, and TRAP (their average) equals both. This is a coincidence of the end values. It says <em>nothing</em> about accuracy, and the estimate is <strong>not</strong> exact. For a concave-down <span class=\"math inline\">d</span>, the chords lie below the curve, so <strong>TRAP underestimates</strong>, while <strong>MID overestimates</strong>. Hence .</p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>Flow rate <span class=\"math inline\">\\approx</span> area <span class=\"math inline\">\\times</span> speed <span class=\"math inline\">=27.4(0.8)=\\boxed{21.9\\text{ m}^3/\\text{s}}</span> (about <span class=\"math inline\">21\\,900</span> L/s).</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> TRAP weights; <span class=\"mpt\">1</span> value with units. (b) <span class=\"mpt\">1</span> uses <span class=\"math inline\">\\Delta x=4</span> with midpoints <span class=\"math inline\">2,6,10</span>; <span class=\"mpt\">1</span> value. (c) <span class=\"mpt\">1</span> reason LEFT <span class=\"math inline\">=</span> RIGHT (<span class=\"math inline\">d(0)=d(12)</span>) and “not exact”; <span class=\"mpt\">1</span> the bracket from concavity. (d) <span class=\"mpt\">1</span> with units.</p>",
+   "verify": null,
+   "insight": "<p>This is the golf-course fairway note from the Week 6 problem set (LEFT <span class=\"math inline\">=</span> RIGHT <span class=\"math inline\">=</span> TRAP whenever the first and last heights are equal). When the sums agree, it is not because they are accurate: the usual error bracket has simply collapsed. Concavity gives a genuine bracket.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "riemann",
+     "prompt": "TRAP(6) estimate of the cross-sectional area",
+     "answerTex": "\\text{TRAP}(6)=2(13.7)=27.4\\text{ m}^2",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "27.4",
+       "unit": "m²"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "27.4"
+      ]
+     ],
+     "reject": [
+      [
+       "13.7"
+      ],
+      [
+       "29.6"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "riemann",
+     "prompt": "MID(3) estimate of the cross-sectional area",
+     "answerTex": "\\text{MID}(3)=4(1.8+3.6+2.0)=29.6\\text{ m}^2",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "29.6",
+       "unit": "m²"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "29.6"
+      ]
+     ],
+     "reject": [
+      [
+       "14.8"
+      ],
+      [
+       "27.4"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "riemann",
+     "prompt": "Is the TRAP estimate exact? Then the range that must contain the true area (your explanations are marked against the scheme)",
+     "answerTex": "\\text{Not exact; concave down}\\Rightarrow 27.4<\\text{true area}<29.6\\text{ m}^2",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "answer": 1,
+       "label": "Is the estimate exact?"
+      },
+      {
+       "kind": "number",
+       "value": "27.4",
+       "unit": "m²",
+       "label": "Lower bound"
+      },
+      {
+       "kind": "number",
+       "value": "29.6",
+       "unit": "m²",
+       "label": "Upper bound"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "No",
+       "27.4",
+       "29.6"
+      ]
+     ],
+     "reject": [
+      [
+       "Yes",
+       "27.4",
+       "27.4"
+      ],
+      [
+       "No",
+       "29.6",
+       "27.4"
+      ]
+     ]
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1,
+     "topic": "riemann",
+     "prompt": "Estimated volume flow rate",
+     "answerTex": "27.4\\times 0.8\\approx 21.9\\text{ m}^3/\\text{s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "27.4*0.8",
+       "unit": "m³/s"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "21.9"
+      ],
+      [
+       "21.92"
+      ],
+      [
+       "27.4*0.8"
+      ]
+     ],
+     "reject": [
+      [
+       "34.25"
+      ],
+      [
+       "23.68"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 7,
+   "title": "sin vs cos area",
+   "topics": [
+    "slice"
+   ],
+   "statement": "<p>The graphs of <span class=\"math inline\">y=\\sin x</span> (solid) and <span class=\"math inline\">y=\\cos x</span> (dashed) are shown.</p>\n<div class=\"center\">\n<figure class=\"fig\"><img alt=\"Figure for question 6\" decoding=\"async\" height=\"254\" loading=\"lazy\" src=\"/assets/figures/m5-q6-f1-67e9a98157.svg\" width=\"755\"/></figure>\n</div>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the area of the region enclosed between the two graphs from one intersection point to the next (for example, between <span class=\"math inline\">x=\\frac{\\pi}{4}</span> and <span class=\"math inline\">x=\\frac{5\\pi}{4}</span>). <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the total area of the region between <span class=\"math inline\">y=\\sin x</span> and <span class=\"math inline\">y=\\cos x</span> for <span class=\"math inline\">0\\le x\\le\\frac\\pi2</span>. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>A student claims the answer to (b) is <span class=\"math inline\">\\displaystyle\\int_0^{\\pi/2}(\\sin x-\\cos x)\\,dx</span>. Evaluate this integral and explain why it does not give the area. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<figure class=\"fig annotated\"><img src=\"/assets/figures/m5-q6-f1a-71df9dd13f.svg\" width=\"755\" height=\"254\" alt=\"Annotated figure for question 6\" loading=\"lazy\" decoding=\"async\"><figcaption>Annotated figure</figcaption></figure>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Intersections: <span class=\"math inline\">\\sin x=\\cos x\\Leftrightarrow\\tan x=1\\Leftrightarrow x=\\frac\\pi4+k\\pi</span>. On <span class=\"math inline\">\\big[\\frac\\pi4,\\frac{5\\pi}4\\big]</span>, <span class=\"math inline\">\\sin x\\ge\\cos x</span> (test <span class=\"math inline\">x=\\frac\\pi2</span>: <span class=\"math inline\">1&gt;0</span>). <span class=\"math display\">\\int_{\\pi/4}^{5\\pi/4}(\\sin x-\\cos x)\\,dx=\\Big[-\\cos x-\\sin x\\Big]_{\\pi/4}^{5\\pi/4}=\\Big(\\tfrac{\\sqrt2}{2}+\\tfrac{\\sqrt2}{2}\\Big)-\\Big(-\\tfrac{\\sqrt2}{2}-\\tfrac{\\sqrt2}{2}\\Big)=\\boxed{2\\sqrt 2\\approx 2.828}</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The curves cross at <span class=\"math inline\">x=\\frac\\pi4</span>, so split there. On <span class=\"math inline\">[0,\\frac\\pi4]</span> cos is on top, and on <span class=\"math inline\">[\\frac\\pi4,\\frac\\pi2]</span> sin is on top: <span class=\"math display\">\\int_0^{\\pi/4}(\\cos x-\\sin x)\\,dx+\\int_{\\pi/4}^{\\pi/2}(\\sin x-\\cos x)\\,dx=\\big(\\sqrt2-1\\big)+\\big(\\sqrt2-1\\big)=\\boxed{2\\sqrt 2-2\\approx 0.828}</span> (e.g. <span class=\"math inline\">\\big[\\sin x+\\cos x\\big]_0^{\\pi/4}=\\sqrt2-1</span>; the second piece is equal by symmetry about <span class=\"math inline\">x=\\frac\\pi4</span>.)</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p><span class=\"math inline\">\\big[-\\cos x-\\sin x\\big]_0^{\\pi/2}=(0-1)-(-1-0)=0</span>. The integrand changes sign at <span class=\"math inline\">\\frac\\pi4</span>, so the two equal pieces have opposite signs and <strong>cancel</strong>. Area must use <em>top minus bottom</em> on each piece (equivalently <span class=\"math inline\">\\int|\\sin x-\\cos x|\\,dx</span>), which is never negative.</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> intersection points; <span class=\"mpt\">1</span> correct top function; <span class=\"mpt\">1</span> <span class=\"math inline\">2\\sqrt2</span>. (b) <span class=\"mpt\">1</span> split at <span class=\"math inline\">\\frac\\pi4</span> with the correct top on each piece; <span class=\"mpt\">1</span> each piece; <span class=\"mpt\">1</span> total. (c) <span class=\"mpt\">1</span> value 0 with the cancellation explanation.</p>",
+   "verify": null,
+   "insight": "<p>Signed integral <span class=\"math inline\">\\ne</span> area whenever the integrand changes sign. Always find the crossing points inside your interval first. A zero result for an “area” is a red flag.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "slice",
+     "prompt": "Area between one intersection point and the next (e.g. \\(x=\\tfrac\\pi4\\) to \\(x=\\tfrac{5\\pi}4\\))",
+     "answerTex": "2\\sqrt2\\approx 2.828",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2*sqrt(2)"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "2sqrt(2)"
+      ],
+      [
+       "2.828"
+      ],
+      [
+       "sqrt(8)"
+      ]
+     ],
+     "reject": [
+      [
+       "-2sqrt(2)"
+      ],
+      [
+       "sqrt(2)"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "slice",
+     "prompt": "Total area between \\(y=\\sin x\\) and \\(y=\\cos x\\) for \\(0\\le x\\le\\tfrac\\pi2\\)",
+     "answerTex": "2\\sqrt2-2\\approx 0.828",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2*sqrt(2)-2"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "2sqrt(2) - 2"
+      ],
+      [
+       "0.828"
+      ],
+      [
+       "0.8284"
+      ]
+     ],
+     "reject": [
+      [
+       "0"
+      ],
+      [
+       "sqrt(2)-1"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "slice",
+     "prompt": "Value of the student's integral (why it is not the area is marked against the scheme)",
+     "answerTex": "0",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "0"
+      ]
+     ],
+     "reject": [
+      [
+       "2sqrt(2)-2"
+      ],
+      [
+       "1"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 7,
+   "title": "Tangents from a point",
+   "topics": [
+    "implicit"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>Consider the circle <span class=\"math inline\">x^2+y^2=25</span> and the point <span class=\"math inline\">(7,1)</span>, which lies outside it. Two lines through <span class=\"math inline\">(7,1)</span> are tangent to the circle.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Use implicit differentiation to find the slope of the tangent line at a general point <span class=\"math inline\">(a,b)</span> on the circle. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find both points of tangency. <span class=\"marks\" title=\"4 marks\">[4]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the equations of the two tangent lines. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 7\" decoding=\"async\" height=\"291\" loading=\"lazy\" src=\"/assets/figures/m5-q7-f1-61f7c7b77d.svg\" width=\"326\"/></figure>\n</div></div>",
+   "solution": "<figure class=\"fig annotated\"><img src=\"/assets/figures/m5-q7-f1a-487a53816e.svg\" width=\"326\" height=\"291\" alt=\"Annotated figure for question 7\" loading=\"lazy\" decoding=\"async\"><figcaption>Annotated figure</figcaption></figure>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">2x+2y\\frac{dy}{dx}=0\\Rightarrow\\frac{dy}{dx}=-\\frac xy</span>, so the slope at <span class=\"math inline\">(a,b)</span> is <span class=\"math inline\">\\boxed{-\\frac ab}</span> (for <span class=\"math inline\">b\\ne0</span>).</p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The tangent at <span class=\"math inline\">(a,b)</span> passes through <span class=\"math inline\">(7,1)</span> exactly when the slope from <span class=\"math inline\">(a,b)</span> to <span class=\"math inline\">(7,1)</span> equals the tangent slope: <span class=\"math display\">\\frac{1-b}{7-a}=-\\frac ab\\ \\Longrightarrow\\ b(1-b)=-a(7-a)\\ \\Longrightarrow\\ b-b^2=-7a+a^2\\ \\Longrightarrow\\ a^2+b^2=7a+b.</span> Since <span class=\"math inline\">(a,b)</span> is on the circle, <span class=\"math inline\">a^2+b^2=25</span>, so <span class=\"math inline\">7a+b=25</span>, i.e. <span class=\"math inline\">b=25-7a</span>. Substitute into the circle: <span class=\"math display\">a^2+(25-7a)^2=25\\Rightarrow50a^2-350a+600=0\\Rightarrow a^2-7a+12=0\\Rightarrow(a-3)(a-4)=0.</span> <span class=\"math inline\">a=3\\Rightarrow b=4</span>;  <span class=\"math inline\">a=4\\Rightarrow b=-3</span>. Points of tangency: .</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>At <span class=\"math inline\">(3,4)</span>, the slope is <span class=\"math inline\">-\\frac34</span>:  <span class=\"math inline\">\\boxed{y=-\\tfrac 34(x-3)+4=-\\tfrac 34x+\\tfrac{25}{4}}</span>.<br/>\nAt <span class=\"math inline\">(4,-3)</span>, the slope is <span class=\"math inline\">\\frac43</span>:  <span class=\"math inline\">\\boxed{y=\\tfrac 43(x-4)-3=\\tfrac 43x-\\tfrac{25}{3}}</span>.<br/>\nCheck <span class=\"math inline\">(7,1)</span>: <span class=\"math inline\">-\\frac{21}{4}+\\frac{25}{4}=1</span> ✓  and  <span class=\"math inline\">\\frac{28}{3}-\\frac{25}{3}=1</span> ✓.</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span>. (b) <span class=\"mpt\">1</span> equates the two slopes; <span class=\"mpt\">1</span> uses the circle equation to simplify to a linear relation; <span class=\"mpt\">1</span> solves the resulting quadratic; <span class=\"mpt\">1</span> both points. (c) <span class=\"mpt\">1</span> each line.</p>",
+   "verify": null,
+   "insight": "<p>The unknown is the point of tangency, not the line. Write the tangency condition in terms of <span class=\"math inline\">(a,b)</span>, then use the curve’s equation to simplify. The step <span class=\"math inline\">a^2+b^2=25</span> turns a quadratic condition into a linear one. Geometric check: each radius to a tangency point is perpendicular to its tangent line (<span class=\"math inline\">\\frac43\\cdot(-\\frac34)=-1</span>).</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1,
+     "topic": "implicit",
+     "prompt": "Slope of the tangent line at \\((a,b)\\), in terms of \\(a\\) and \\(b\\)",
+     "answerTex": "-\\dfrac ab",
+     "fields": [
+      {
+       "kind": "expr",
+       "value": "-a/b",
+       "vars": {
+        "a": [
+         -4,
+         4
+        ],
+        "b": [
+         0.5,
+         4
+        ]
+       },
+       "label": "Slope ="
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "-a/b"
+      ],
+      [
+       "dy/dx = -a/b"
+      ]
+     ],
+     "reject": [
+      [
+       "a/b"
+      ],
+      [
+       "-b/a"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 4,
+     "topic": "implicit",
+     "prompt": "Both points of tangency",
+     "answerTex": "(3,4)\\text{ and }(4,-3)",
+     "fields": [
+      {
+       "kind": "points",
+       "value": [
+        [
+         "3",
+         "4"
+        ],
+        [
+         "4",
+         "-3"
+        ]
+       ]
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "(3,4), (4,-3)"
+      ],
+      [
+       "(4,-3), (3,4)"
+      ]
+     ],
+     "reject": [
+      [
+       "(3,4)"
+      ],
+      [
+       "(4,3), (3,-4)"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "implicit",
+     "prompt": "Equations of the two tangent lines",
+     "answerTex": "y=-\\tfrac34x+\\tfrac{25}{4}\\ \\text{at }(3,4),\\qquad y=\\tfrac43x-\\tfrac{25}{3}\\ \\text{at }(4,-3)",
+     "fields": [
+      {
+       "kind": "expr",
+       "value": "-3/4*x+25/4",
+       "vars": {
+        "x": [
+         -5,
+         8
+        ]
+       },
+       "label": "Tangent line at (3, 4): y ="
+      },
+      {
+       "kind": "expr",
+       "value": "4/3*x-25/3",
+       "vars": {
+        "x": [
+         -5,
+         8
+        ]
+       },
+       "label": "Tangent line at (4, −3): y ="
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "y = -(3/4)x + 25/4",
+       "y = (4/3)x - 25/3"
+      ],
+      [
+       "-0.75(x-3) + 4",
+       "(4/3)(x-4) - 3"
+      ]
+     ],
+     "reject": [
+      [
+       "y = (3/4)x + 25/4",
+       "y = -(4/3)x - 25/3"
+      ],
+      [
+       "y = -(4/3)x + 25/4",
+       "y = (3/4)x - 25/3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 7,
+   "title": "Reservoir extremes",
+   "topics": [
+    "net"
+   ],
+   "statement": "<p>The net rate at which water enters a reservoir is <span class=\"math inline\">r(t)=-t^2+6t-5</span> m<span class=\"math inline\">^3</span>/min for <span class=\"math inline\">0\\le t\\le6</span> minutes. (Negative values mean that, overall, water is leaving.) At <span class=\"math inline\">t=0</span> the reservoir holds 20 m<span class=\"math inline\">^3</span>.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>During which times is the volume of water decreasing? <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the maximum and minimum volumes of water in the reservoir during <span class=\"math inline\">0\\le t\\le6</span>, and when they occur. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>By how much did the volume decrease in total, over all the times when it was decreasing? <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>At what time <span class=\"math inline\">t</span> with <span class=\"math inline\">0&lt;t&lt;6</span> is the volume back to its starting value of 20 m<span class=\"math inline\">^3</span>? <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>Factor: <span class=\"math inline\">r(t)=-(t^2-6t+5)=-(t-1)(t-5)</span>. By the Net Change Theorem, <span class=\"math display\">V(t)=20+\\int_0^t(-s^2+6s-5)\\,ds=20-\\frac{t^3}{3}+3t^2-5t.</span></p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">V'(t)=r(t)&lt;0</span> when <span class=\"math inline\">t&lt;1</span> or <span class=\"math inline\">t&gt;5</span>:  .</p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Closed interval method: the critical points are <span class=\"math inline\">t=1,5</span> (<span class=\"math inline\">r=0</span>), and the endpoints are <span class=\"math inline\">t=0,6</span>.<br/>\n<span class=\"math inline\">V(0)=20</span>,  <span class=\"math inline\">V(1)=20-\\tfrac13+3-5=\\tfrac{53}{3}\\approx17.67</span>,  <span class=\"math inline\">V(5)=20-\\tfrac{125}{3}+75-25=\\tfrac{85}{3}\\approx28.33</span>,  <span class=\"math inline\">V(6)=20-72+108-30=26</span>.<br/>\n; .</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Total decrease <span class=\"math inline\">=\\displaystyle\\int_0^1|r|\\,dt+\\int_5^6|r|\\,dt=\\int_0^1(t^2-6t+5)\\,dt+\\int_5^6(t^2-6t+5)\\,dt=\\tfrac73+\\tfrac73=\\boxed{\\tfrac{14}{3}\\approx 4.667\\text{ m}^3}</span>.<br/>\n(Check: <span class=\"math inline\">V(0)-V(1)=\\frac73</span> and <span class=\"math inline\">V(5)-V(6)=\\frac73</span> ✓.)</p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p><span class=\"math inline\">V(t)=20\\Rightarrow-\\frac{t^3}{3}+3t^2-5t=0\\Rightarrow t\\big(t^2-9t+15\\big)=0</span> (after multiplying by <span class=\"math inline\">-3</span>) <span class=\"math inline\">\\Rightarrow t=\\dfrac{9\\pm\\sqrt{21}}{2}</span>. Only <span class=\"math inline\">\\dfrac{9-\\sqrt{21}}{2}\\approx\\boxed{2.209\\text{ min}}</span> lies in <span class=\"math inline\">(0,6)</span> (the other root is <span class=\"math inline\">6.79</span>).</p></li>\n</ol>\n<div class=\"center\">\n<figure class=\"fig\"><img alt=\"Annotated figure for question 8\" decoding=\"async\" height=\"232\" loading=\"lazy\" src=\"/assets/figures/m5-q8-f1-21b5decd71.svg\" width=\"472\"/></figure>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span>. (b) <span class=\"mpt\">1</span> <span class=\"math inline\">V(t)</span> via net change, or areas; <span class=\"mpt\">1</span> evaluates at the critical points and endpoints; <span class=\"mpt\">1</span> max and min with times. (c) <span class=\"mpt\">1</span> integrates <span class=\"math inline\">|r|</span> over the correct intervals; <span class=\"mpt\">1</span> <span class=\"math inline\">\\frac{14}{3}</span>. (d) <span class=\"mpt\">1</span>.</p>",
+   "verify": null,
+   "insight": "<p><span class=\"math inline\">V'(t)=r(t)</span>, so this is a closed-interval optimization of <span class=\"math inline\">V</span> in which the critical points are the zeros of <span class=\"math inline\">r</span>. Don’t forget the endpoints: here <span class=\"math inline\">V(6)=26</span> is not the maximum, but on other intervals an endpoint can win.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1,
+     "topic": "net",
+     "prompt": "When is the volume of water decreasing?",
+     "answerTex": "0\\le t<1\\text{ and }5<t\\le 6",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "1 < t < 5",
+        "0 ≤ t < 1 and 5 < t ≤ 6",
+        "0 ≤ t < 1 only",
+        "5 < t ≤ 6 only"
+       ],
+       "answer": 1
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "0 ≤ t < 1 and 5 < t ≤ 6"
+      ]
+     ],
+     "reject": [
+      [
+       "1 < t < 5"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "net",
+     "prompt": "Maximum and minimum volumes, and when they occur",
+     "answerTex": "\\max=\\tfrac{85}{3}\\approx 28.33\\text{ m}^3\\text{ at }t=5;\\quad\\min=\\tfrac{53}{3}\\approx 17.67\\text{ m}^3\\text{ at }t=1",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "85/3",
+       "unit": "m³",
+       "label": "Maximum volume"
+      },
+      {
+       "kind": "number",
+       "value": "5",
+       "unit": "min",
+       "label": "Time of the maximum"
+      },
+      {
+       "kind": "number",
+       "value": "53/3",
+       "unit": "m³",
+       "label": "Minimum volume"
+      },
+      {
+       "kind": "number",
+       "value": "1",
+       "unit": "min",
+       "label": "Time of the minimum"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "85/3",
+       "5",
+       "53/3",
+       "1"
+      ],
+      [
+       "28.33",
+       "5",
+       "17.67",
+       "1"
+      ]
+     ],
+     "reject": [
+      [
+       "26",
+       "6",
+       "53/3",
+       "1"
+      ],
+      [
+       "85/3",
+       "5",
+       "20",
+       "0"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "net",
+     "prompt": "Total decrease, over all the times the volume was decreasing",
+     "answerTex": "\\tfrac73+\\tfrac73=\\tfrac{14}{3}\\approx 4.667\\text{ m}^3",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "14/3",
+       "unit": "m³"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "14/3"
+      ],
+      [
+       "4.667"
+      ]
+     ],
+     "reject": [
+      [
+       "7/3"
+      ],
+      [
+       "6"
+      ]
+     ]
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1,
+     "topic": "net",
+     "prompt": "Time \\(t\\) in \\((0,6)\\) when the volume is back to 20 m³",
+     "answerTex": "t=\\tfrac{9-\\sqrt{21}}{2}\\approx 2.209\\text{ min}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "(9-sqrt(21))/2",
+       "unit": "min"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "(9-sqrt(21))/2"
+      ],
+      [
+       "2.209"
+      ],
+      [
+       "2.21"
+      ]
+     ],
+     "reject": [
+      [
+       "(9+sqrt(21))/2"
+      ],
+      [
+       "5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 4,
+   "title": "Abstract properties",
+   "topics": [
+    "props"
+   ],
+   "statement": "<p>Suppose <span class=\"math inline\">f</span> is continuous on <span class=\"math inline\">[0,4]</span>, with <span class=\"math inline\">\\displaystyle\\int_0^4f(x)\\,dx=10</span> and <span class=\"math inline\">\\displaystyle\\int_2^4f(x)\\,dx=7</span>. Find:</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">\\displaystyle\\int_0^2\\big(f(x)-2x\\big)\\,dx</span> <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\displaystyle\\int_1^2f(2x)\\,dx</span> <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p><span class=\"math inline\">\\displaystyle\\int_0^4f(4-x)\\,dx</span> <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Additivity: <span class=\"math inline\">\\int_0^2f=\\int_0^4f-\\int_2^4f=10-7=3</span>. Then <span class=\"math inline\">\\int_0^2(f(x)-2x)\\,dx=3-\\big[x^2\\big]_0^2=3-4=\\boxed{-1}</span>.</p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Substitute <span class=\"math inline\">w=2x</span>, <span class=\"math inline\">dw=2\\,dx</span>. Bounds: <span class=\"math inline\">x=1\\to w=2</span> and <span class=\"math inline\">x=2\\to w=4</span>. So <span class=\"math inline\">\\displaystyle\\int_1^2f(2x)\\,dx=\\frac12\\int_2^4f(w)\\,dw=\\frac12(7)=\\boxed{\\tfrac 72}</span>.</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Let <span class=\"math inline\">w=4-x</span>, <span class=\"math inline\">dw=-dx</span>. Bounds: <span class=\"math inline\">x=0\\to w=4</span> and <span class=\"math inline\">x=4\\to w=0</span>. So <span class=\"math inline\">\\displaystyle\\int_0^4f(4-x)\\,dx=\\int_4^0f(w)(-dw)=\\int_0^4f(w)\\,dw=\\boxed{10}</span>. (Reflecting the graph left-to-right doesn’t change the area.)</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span>. (b) <span class=\"mpt\">1</span> substitution with converted bounds; <span class=\"mpt\">1</span> <span class=\"math inline\">\\frac72</span>. (c) <span class=\"mpt\">1</span> including the sign flip from <span class=\"math inline\">dw=-dx</span> cancelling the reversed bounds.</p>",
+   "verify": null,
+   "insight": "<p>Substitution works even when <span class=\"math inline\">f</span> is unknown: the variable name inside a definite integral doesn’t matter, only the bounds do. In (b), the factor <span class=\"math inline\">\\frac12</span> (from <span class=\"math inline\">dw=2\\,dx</span>) is the most commonly lost piece.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1,
+     "topic": "props",
+     "prompt": "\\(\\displaystyle\\int_0^2\\big(f(x)-2x\\big)\\,dx\\)",
+     "answerTex": "(10-7)-4=-1",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-1"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "-1"
+      ]
+     ],
+     "reject": [
+      [
+       "1"
+      ],
+      [
+       "3"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "props",
+     "prompt": "\\(\\displaystyle\\int_1^2f(2x)\\,dx\\)",
+     "answerTex": "\\tfrac12\\displaystyle\\int_2^4 f(w)\\,dw=\\tfrac72",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "7/2"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "7/2"
+      ],
+      [
+       "3.5"
+      ]
+     ],
+     "reject": [
+      [
+       "7"
+      ],
+      [
+       "14"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "props",
+     "prompt": "\\(\\displaystyle\\int_0^4f(4-x)\\,dx\\)",
+     "answerTex": "\\displaystyle\\int_0^4 f(w)\\,dw=10",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "10"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "10"
+      ]
+     ],
+     "reject": [
+      [
+       "-10"
+      ],
+      [
+       "0"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

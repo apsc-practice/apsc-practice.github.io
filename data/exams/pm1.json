@@ -1,0 +1,600 @@
+{
+ "id": "pm1",
+ "title": "Practice Midterm 1",
+ "level": "standard",
+ "basis": "Real-exam level · F24 paper format",
+ "minutes": 120,
+ "totalMarks": 24,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 1,
+   "title": "Circular motion: flat curve",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>A car rounds a flat, unbanked curve of radius 50.0 m. If μ<sub>s</sub> = 0.600 between tyres and road, the maximum speed without skidding is closest to:</p>",
+   "solution": "<p>Toward the centre: f = mv²/r with f = μ<sub>s</sub>N and N = mg ⇒ v = √(μ<sub>s</sub>gr) = √(0.600·9.8·50) = 17.1 m/s. The mass cancels.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "circ",
+     "prompt": "",
+     "answerTex": "\\text{17.1 m/s}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "17.1 m/s",
+        "294 m/s",
+        "22.1 m/s",
+        "12.1 m/s",
+        "2.42 m/s"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 1,
+   "title": "Circular motion: vertical circle",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>A pendulum bob of mass m passes through the lowest point of its swing at speed v on a string of length L. The tension there is:</p>",
+   "solution": "<p>At the bottom the centre is above the bob: T − mg = mv²/L ⇒ T = mg + mv²/L. Tension exceeds the weight whenever the bob is moving.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "circ",
+     "prompt": "",
+     "answerTex": "\\text{mg + mv}^2\\text{/L}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "mg",
+        "mg − mv²/L",
+        "mg + mv²/L",
+        "mv²/L",
+        "2mg"
+       ],
+       "answer": 2
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 1,
+   "title": "Work by friction",
+   "topics": [
+    "energy"
+   ],
+   "statement": "<p>A 4.00 kg block is pushed 2.00 m across a horizontal floor (μ<sub>k</sub> = 0.300) at constant speed. The work done by friction on the block is:</p>",
+   "solution": "<p>W<sub>f</sub> = −μ<sub>k</sub>N d = −0.300(4.00)(9.8)(2.00) = -23.5 J. Negative because friction opposes the displacement. (The push does +23.5 J; net work is zero since speed is constant.)</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "energy",
+     "prompt": "",
+     "answerTex": "\\text{-23.5 J}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "-23.5 J",
+        "+23.5 J",
+        "-11.8 J",
+        "0 J",
+        "-78.4 J"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 1,
+   "title": "Power",
+   "topics": [
+    "power"
+   ],
+   "statement": "<p>A crane lifts a 20.0 kg load vertically at a constant 1.50 m/s. The power delivered to the load is:</p>",
+   "solution": "<p>Constant speed ⇒ F = mg. P = Fv = (20.0)(9.8)(1.50) = 294 W.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "power",
+     "prompt": "",
+     "answerTex": "\\text{294 W}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "294 W",
+        "196 W",
+        "147 W",
+        "30.0 W",
+        "588 W"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 1,
+   "title": "Elastic collisions",
+   "topics": [
+    "coll"
+   ],
+   "statement": "<p>Two identical pucks collide head-on and elastically on frictionless ice; puck 2 was at rest. After the collision:</p>",
+   "solution": "<p>Equal masses, elastic, target at rest: momentum and u₁ − u₂ = v₂ − v₁ give u₁ = 0, u₂ = v₁. The velocities are exchanged.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "coll",
+     "prompt": "",
+     "answerTex": "\\text{puck 1 stops and puck 2 moves at puck 1's original speed}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "both move off together at half the original speed",
+        "puck 1 stops and puck 2 moves at puck 1's original speed",
+        "puck 1 rebounds at its original speed and puck 2 stays at rest",
+        "both move forward at the original speed",
+        "puck 1 slows to half speed and puck 2 moves at half speed"
+       ],
+       "answer": 1
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 1,
+   "title": "Impulse",
+   "topics": [
+    "impulse"
+   ],
+   "statement": "<p>A 0.500 kg ball moving at 10.0 m/s is caught and brought to rest in 0.0500 s. The magnitude of the average force on the ball is:</p>",
+   "solution": "<p>J = Δp = m(v<sub>f</sub> − v<sub>i</sub>) = 0.500(0 − 10.0) = −5.00 N·s; F<sub>av</sub> = |J|/Δt = 5.00/0.0500 = 100 N.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "impulse",
+     "prompt": "",
+     "answerTex": "\\text{100 N}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "100 N",
+        "50.0 N",
+        "200 N",
+        "10.0 N",
+        "250 N"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 1,
+   "title": "Centre of mass",
+   "topics": [
+    "cm"
+   ],
+   "statement": "<p>A 2.00 kg mass is at x = 0 and a 6.00 kg mass is at x = 4.00 m. The centre of mass is at:</p>",
+   "solution": "<p>x<sub>cm</sub> = (2·0 + 6·4)/8 = 3.00 m, closer to the heavier mass.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "cm",
+     "prompt": "",
+     "answerTex": "\\text{3.00 m}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "3.00 m",
+        "2.00 m",
+        "1.00 m",
+        "2.50 m",
+        "3.50 m"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 1,
+   "title": "Spring energy",
+   "topics": [
+    "spring"
+   ],
+   "statement": "<p>A spring compressed by a distance x stores energy U. If it is instead compressed by 2x, it stores:</p>",
+   "solution": "<p>U = ½kx² is quadratic in x, so doubling x quadruples the stored energy.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "spring",
+     "prompt": "",
+     "answerTex": "\\text{4U}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "2U",
+        "4U",
+        "U/2",
+        "8U",
+        "U"
+       ],
+       "answer": 1
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 4.0,
+   "title": "Circular motion: conical pendulum",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>A 0.500 kg ball on a 0.800 m string moves in a horizontal circle (a conical pendulum), completing one revolution every 1.20 s.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Draw the FBD and show that the angle θ of the string from the vertical satisfies cosθ = g/(ω²L). <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find θ and the tension. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the ball's speed. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> ΣF = ma with the acceleration horizontal, toward the centre. Forces: T along the string, mg down. r = L sinθ.</p>\n<div class=\"eq\">(a) y: T cosθ = mg        x: T sinθ = m ω² r = m ω² L sinθ  ⇒  T = m ω² L\n    Divide: cosθ = mg/(m ω² L) = g/(ω² L)                                        [1.5: FBD 0.5, two equations 0.5, result 0.5]\n(b) ω = 2π/T₀ = 2π/1.20 = 5.236 rad/s;  cosθ = 9.8/(5.236²·0.800) = 0.4468  ⇒  θ = <span class=\"ans\">63.5°</span>\n    T = m ω² L = 0.500(5.236)²(0.800) = <span class=\"ans\">11.0 N</span>   (check: mg/cosθ = 11.0 N ✓)        [1.5]\n(c) r = L sinθ = 0.7157 m;  v = ωr = <span class=\"ans\">3.75 m/s</span>                                           [1.0]</div>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": "<p>Common loss: using r = L instead of L sinθ, or taking axes along the string.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.5,
+     "topic": "circ",
+     "prompt": "Draw the FBD and show that the angle θ of the string from the vertical satisfies cosθ = g/(ω²L).",
+     "fields": [],
+     "selfMark": true
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.5,
+     "topic": "circ",
+     "prompt": "Find θ and the tension.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "63.5",
+       "tol": 0.635,
+       "unit": "°",
+       "label": "θ"
+      },
+      {
+       "kind": "number",
+       "value": "11",
+       "tol": 0.11,
+       "unit": "N",
+       "label": "T"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\theta =63.5^\\circ,\\quad \\text{T}=11\\ \\text{N}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "circ",
+     "prompt": "Find the ball's speed.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3.75",
+       "tol": 0.0375,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "3.75\\ \\text{m/s}"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 4.0,
+   "title": "Energy with friction and springs",
+   "topics": [
+    "spring"
+   ],
+   "statement": "<p>A 3.00 kg block is released from rest on a 35.0° incline, 2.00 m (measured along the slope) above the free end of a spring (k = 500 N/m) fixed at the bottom. μ<sub>k</sub> = 0.150 and μ<sub>s</sub> = 0.200 everywhere on the incline.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the block's speed when it first touches the spring. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the maximum compression of the spring. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>At maximum compression, does the block stay put or get pushed back up? Justify with forces. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> W<sub>nc</sub> = ΔK + ΔU with friction as the non-conservative force; N from the FBD perpendicular to the slope.</p>\n<div class=\"eq\">N = mg cosθ = 24.08 N,  f = μ_k N = 3.612 N,  mg sinθ = 16.86 N\n(a) −f d = ½mv² − mg sinθ d  ⇒  ½mv² = (16.86 − 3.612)(2.00) = 26.50 J  ⇒  v = <span class=\"ans\">4.20 m/s</span>      [1.5]\n(b) release → max compression x (distance d + x):  (mg sinθ − f)(d + x) = ½ k x²\n    250 x² − 13.25 x − 26.50 = 0  ⇒  x = <span class=\"ans\">0.353 m</span>  (negative root rejected)                [1.5]\n(c) Spring force kx = 177 N up the slope vs gravity component 16.9 N + max static friction 4.82 N = 21.7 N down.\n    kx is larger ⇒ <span class=\"ans\">pushed back up</span>.                                                        [1.0]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.5,
+     "topic": "spring",
+     "prompt": "Find the block's speed when it first touches the spring.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "4.2",
+       "tol": 0.042,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "4.2\\ \\text{m/s}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.5,
+     "topic": "spring",
+     "prompt": "Find the maximum compression of the spring.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.353",
+       "tol": 0.00353,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "0.353\\ \\text{m}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "spring",
+     "prompt": "At maximum compression, does the block stay put or get pushed back up? Justify with forces.",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Stays put at maximum compression",
+        "Gets pushed back up the incline"
+       ],
+       "answer": 1
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{Gets pushed back up the incline}"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 4.0,
+   "title": "Momentum + energy chains",
+   "topics": [
+    "impulse"
+   ],
+   "statement": "<p>An 8.00 g bullet is fired horizontally into a 1.20 kg wooden block hanging from 1.50 m strings. The bullet embeds and the block swings up until the strings make 25.0° with the vertical.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>How high does the block rise? <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the speed of the block (with bullet) just after impact. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the bullet's speed before impact. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>What fraction of the bullet's kinetic energy is lost in the collision? <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> momentum through the (totally inelastic) collision; energy for the swing afterwards. Never one energy equation through the collision.</p>\n<div class=\"eq\">(a) h = L(1 − cos25°) = 1.50(1 − 0.9063) = <span class=\"ans\">0.141 m</span>                                   [1.0]\n(b) swing: ½(m+M)u² = (m+M)gh  ⇒  u = √(2gh) = <span class=\"ans\">1.66 m/s</span>                               [1.0]\n(c) collision: m v = (m + M) u  ⇒  v = (1.208/0.00800)(1.660) = <span class=\"ans\">251 m/s</span>                 [1.0]\n(d) K_after/K_before = m/(m+M) = 0.00800/1.208  ⇒  fraction lost = 1 − m/(m+M) = <span class=\"ans\">99.3%</span>  [1.0]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (d) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.0,
+     "topic": "impulse",
+     "prompt": "How high does the block rise?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.141",
+       "tol": 0.00141,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "0.141\\ \\text{m}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "impulse",
+     "prompt": "Find the speed of the block (with bullet) just after impact.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.66",
+       "tol": 0.0166,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "1.66\\ \\text{m/s}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "impulse",
+     "prompt": "Find the bullet's speed before impact.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "251",
+       "tol": 2.51,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "251\\ \\text{m/s}"
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1.0,
+     "topic": "impulse",
+     "prompt": "What fraction of the bullet's kinetic energy is lost in the collision?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "99.3",
+       "tol": 0.993,
+       "unit": "%",
+       "label": "fraction lost"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{fraction lost}=99.3\\%"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "marks": 4.0,
+   "title": "2-D collisions",
+   "topics": [
+    "coll"
+   ],
+   "statement": "<p>A 1200 kg car travelling north at 15.0 m/s collides at an intersection with a 1800 kg truck travelling east at 10.0 m/s. The vehicles lock together.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the velocity (magnitude and direction) of the wreck just after the collision. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The locked wheels skid with μ<sub>k</sub> = 0.700. How far does the wreck slide? <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>How much kinetic energy was lost in the collision? <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> momentum is conserved in each direction separately (external friction is negligible during the brief impact); then W<sub>nc</sub> = ΔK for the skid.</p>\n<div class=\"eq\">(a) x (east): (1800)(10.0) = 3000 v_x  ⇒  v_x = 6.00 m/s;    y (north): (1200)(15.0) = 3000 v_y  ⇒  v_y = 6.00 m/s\n    |v| = √(6.00² + 6.00²) = <span class=\"ans\">8.49 m/s at 45.0° north of east</span>                       [2.0]\n(b) −μ_k M g d = 0 − ½Mv²  ⇒  d = v²/(2μ_k g) = 72.00/(2·0.700·9.8) = <span class=\"ans\">5.25 m</span>              [1.0]\n(c) K_before = ½(1200)(15²) + ½(1800)(10²) = 225.0 kJ;  K_after = ½(3000)(72.00) = 108.0 kJ\n    lost = <span class=\"ans\">117 kJ</span> (52%)                                                       [1.0]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2.0,
+     "topic": "coll",
+     "prompt": "Find the velocity (magnitude and direction) of the wreck just after the collision.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "8.485",
+       "tol": 0.0848,
+       "unit": "m/s",
+       "label": "speed"
+      },
+      {
+       "kind": "number",
+       "value": "45",
+       "tol": 0.45,
+       "unit": "° north of east",
+       "label": "direction"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{speed}=8.485\\ \\text{m/s},\\quad \\text{direction}=45^\\circ\\ \\text{north of east}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "coll",
+     "prompt": "The locked wheels skid with μk = 0.700. How far does the wreck slide?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "5.25",
+       "tol": 0.0525,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "5.25\\ \\text{m}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "coll",
+     "prompt": "How much kinetic energy was lost in the collision?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "117",
+       "tol": 1.17,
+       "unit": "kJ"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "117\\ \\text{kJ}"
+    }
+   ]
+  }
+ ]
+}

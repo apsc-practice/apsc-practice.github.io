@@ -1,0 +1,643 @@
+{
+ "id": "pm5",
+ "title": "Practice Midterm 5",
+ "level": "challenge",
+ "basis": "Challenge set: more steps, same course material",
+ "minutes": 120,
+ "totalMarks": 24,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 1,
+   "title": "Energy + circular motion",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>A block released from rest at height h on a frictionless track must complete a vertical loop of radius R. The minimum h is:</p>",
+   "solution": "<p>At the top v² ≥ gR, and energy gives v² = 2g(h − 2R). So h ≥ 2.5R.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "circ",
+     "prompt": "",
+     "answerTex": "\\text{2.5R}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "2R",
+        "2.5R",
+        "3R",
+        "R",
+        "1.5R"
+       ],
+       "answer": 1
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 1,
+   "title": "Circular motion: conical pendulum",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>For a conical pendulum at a fixed angle θ, doubling the bob's mass changes the period by a factor of:</p>",
+   "solution": "<p>T = 2π√(L cosθ/g): the mass cancels, as in all free motion under gravity and a constraint.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "circ",
+     "prompt": "",
+     "answerTex": "\\text{1 (no change)}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "2",
+        "√2",
+        "1 (no change)",
+        "1/√2",
+        "1/2"
+       ],
+       "answer": 2
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 1,
+   "title": "Spring energy with pre-stretch",
+   "topics": [
+    "spring"
+   ],
+   "statement": "<p>A mass hanging at rest stretches a spring by x₀. It is pulled down a further x₀ and released. Its speed as it passes back through the equilibrium position is:</p>",
+   "solution": "<p>Energy from stretch 2x₀ to x₀: ½k(2x₀)² − ½kx₀² − mgx₀ = ½mv², and mg = kx₀, so ½kx₀² = ½mv² ⇒ v = x₀√(k/m).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "spring",
+     "prompt": "",
+     "answerTex": "\\text{x}_0\\sqrt{\\text{k/m}}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "x₀√(k/m)",
+        "x₀√(2k/m)",
+        "√(2gx₀)",
+        "2x₀√(k/m)",
+        "x₀√(k/2m)"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 1,
+   "title": "Power",
+   "topics": [
+    "power"
+   ],
+   "statement": "<p>A pump raises water at 2.00 kg/s through a height of 10.0 m and ejects it at 5.00 m/s. The minimum pump power is:</p>",
+   "solution": "<p>Per second: ΔU = (2)(9.8)(10) = 196 J and ΔK = ½(2)(25) = 25 J. P = 221 W.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "power",
+     "prompt": "",
+     "answerTex": "\\text{221 W}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "221 W",
+        "196 W",
+        "25.0 W",
+        "245 W",
+        "171 W"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 1,
+   "title": "Elastic collisions",
+   "topics": [
+    "coll"
+   ],
+   "statement": "<p>A ball of mass m moving at v hits a ball of mass 2m at rest, head-on and elastically. The fraction of the initial kinetic energy transferred to the 2m ball is:</p>",
+   "solution": "<p>u₂ = 2m v/(3m) = 2v/3; K₂ = ½(2m)(4v²/9) = (4/9)mv² = (8/9)(½mv²). In general 4m₁m₂/(m₁+m₂)².</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "coll",
+     "prompt": "",
+     "answerTex": "\\text{8/9}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "1/2",
+        "2/3",
+        "8/9",
+        "1/3",
+        "4/9"
+       ],
+       "answer": 2
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 1,
+   "title": "2-D elastic collisions",
+   "topics": [
+    "coll"
+   ],
+   "statement": "<p>Two identical pucks collide elastically on frictionless ice; one was at rest and the collision is not head-on. After the collision the angle between their velocities is:</p>",
+   "solution": "<p>With equal masses, momentum gives v⃗ = u⃗₁ + u⃗₂ and energy gives v² = u₁² + u₂²; together they require u⃗₁·u⃗₂ = 0.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "coll",
+     "prompt": "",
+     "answerTex": "\\text{90°}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "90°",
+        "180°",
+        "45°",
+        "60°",
+        "it depends on the impact parameter"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 1,
+   "title": "Centre of mass",
+   "topics": [
+    "cm"
+   ],
+   "statement": "<p>A uniform 1.00 m rod has a point mass equal to its own mass fixed at one end. The centre of mass is:</p>",
+   "solution": "<p>Rod's CM at 0.50 m, point mass at 0. Equal masses ⇒ midway: 0.25 m from the loaded end.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "cm",
+     "prompt": "",
+     "answerTex": "\\text{0.250 m from that end}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "0.250 m from that end",
+        "0.333 m from that end",
+        "0.500 m from that end",
+        "0.750 m from that end",
+        "at that end"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 1,
+   "title": "Impulse in 2-D",
+   "topics": [
+    "impulse"
+   ],
+   "statement": "<p>A 0.200 kg ball moving at 10.0 m/s hits a wall at 60° from the normal and rebounds at the same speed and angle. The magnitude of the impulse from the wall is:</p>",
+   "solution": "<p>Only the normal component reverses: |J| = 2mv cos60° = 2(0.2)(10)(0.5) = 2.00 N·s. The tangential component is unchanged.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "impulse",
+     "prompt": "",
+     "answerTex": "\\text{2.00 N}\\cdot \\text{s}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "2.00 N·s",
+        "4.00 N·s",
+        "3.46 N·s",
+        "1.00 N·s",
+        "zero"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 4.0,
+   "title": "Energy + vertical circle",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>A 0.200 kg ball hangs from a 1.00 m string. It is released from rest with the string horizontal. A peg is fixed a distance d directly below the pivot; when the string hits the peg the ball starts to swing in a smaller circle about the peg.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the ball's speed at the bottom of the swing. <span class=\"marks\" title=\"0.5 marks\">[0.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>For d = 0.700 m, find the ball's speed at the top of the small circle. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>For d = 0.700 m, find the string tension at the top of the small circle and state whether the ball completes the circle. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>Find the minimum d for which the ball completes the small circle with the string taut. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> energy conservation throughout (the peg does no work); ΣF<sub>toward centre</sub> = mv²/r at the top of the small circle with T ≥ 0 as the condition.</p>\n<div class=\"eq\">(a) ½mv² = mgL  ⇒  v = √(2gL) = <span class=\"ans\">4.43 m/s</span>                                                 [0.5]\n(b) small circle radius r = L − d = 0.300 m; its top is 2r = 0.600 m above the bottom, i.e. -0.400 m below the release height.\n    v_top² = 2g(L − 2r) = 2g(2d − L) = 7.840  ⇒  v_top = <span class=\"ans\">2.80 m/s</span>                               [1.0]\n(c) top: T + mg = mv²/r  ⇒  T = m(v²/r − g) = 0.200(26.13 − 9.8) = <span class=\"ans\">3.27 N</span> &gt; 0 ⇒ <span class=\"ans\">completes it</span>      [1.5]\n(d) need v_top² ≥ g r:  2g(2d − L) ≥ g(L − d)  ⇒  4d − 2L ≥ L − d  ⇒  d ≥ 3L/5 = <span class=\"ans\">0.600 m</span>                  [1.0]</div>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">0.5</span> correct statement with justification. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (d) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": "<p>For d &lt; 0.600 m the string goes slack before the top and the ball becomes a projectile.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 0.5,
+     "topic": "circ",
+     "prompt": "Find the ball's speed at the bottom of the swing.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "4.43",
+       "tol": 0.0443,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "4.43\\ \\text{m/s}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "circ",
+     "prompt": "For d = 0.700 m, find the ball's speed at the top of the small circle.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2.8",
+       "tol": 0.028,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "2.8\\ \\text{m/s}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.5,
+     "topic": "circ",
+     "prompt": "For d = 0.700 m, find the string tension at the top of the small circle and state whether the ball completes the circle.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3.27",
+       "tol": 0.0327,
+       "unit": "N",
+       "label": "T"
+      },
+      {
+       "kind": "choice",
+       "options": [
+        "Completes the circle",
+        "String goes slack before the top"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{T}=3.27\\ \\text{N},\\quad \\text{Completes the circle}"
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1.0,
+     "topic": "circ",
+     "prompt": "Find the minimum d for which the ball completes the small circle with the string taut.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.6",
+       "tol": 0.006,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "0.6\\ \\text{m}"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 4.0,
+   "title": "Energy with springs and gravity",
+   "topics": [
+    "spring"
+   ],
+   "statement": "<p>A 70.0 kg bungee jumper steps off a platform from rest. The cord has an unstretched length of 20.0 m and behaves as an ideal spring with k = 60.0 N/m. Ignore air resistance.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the jumper's speed at the instant the cord becomes taut. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the maximum distance below the platform reached by the jumper. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the magnitude of the jumper's maximum acceleration and state where it occurs. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> energy conservation (gravity + spring, no friction); the spring term only exists once the cord is taut (stretch = H − 20.0).</p>\n<div class=\"eq\">(a) free fall 20.0 m: v = √(2gL₀) = <span class=\"ans\">19.8 m/s</span>                                                   [1.0]\n(b) platform → lowest point (K = 0 at both): mgH = ½k(H − L₀)²\n    686 H = 30(H² − 40H + 400)  ⇒  30H² − 1886H + 12000 = 0  ⇒  H = <span class=\"ans\">55.7 m</span>\n    (the other root, 7.18 m, is less than 20 m and meaningless)                                                  [2.0]\n(c) largest net force at the lowest point, where the cord is stretched most: k(H − L₀) − mg = ma\n    a = 60(35.68)/70 − 9.8 = <span class=\"ans\">20.8 m/s² upward</span> (about 2.1g)                              [1.0]</div>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">2</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": "<p>Equilibrium would be at stretch mg/k = 11.4 m (H = 31.4 m); the jumper overshoots to 55.7 m, then oscillates.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.0,
+     "topic": "spring",
+     "prompt": "Find the jumper's speed at the instant the cord becomes taut.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "19.8",
+       "tol": 0.198,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "19.8\\ \\text{m/s}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2.0,
+     "topic": "spring",
+     "prompt": "Find the maximum distance below the platform reached by the jumper.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "55.7",
+       "tol": 0.557,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "55.7\\ \\text{m}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "spring",
+     "prompt": "Find the magnitude of the jumper's maximum acceleration and state where it occurs.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "20.8",
+       "tol": 0.208,
+       "unit": "m/s²",
+       "label": "a (max)"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{a (max)}=20.8\\ \\text{m/s}^2"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 4.0,
+   "title": "2-D collisions and impulse",
+   "topics": [
+    "impulse"
+   ],
+   "statement": "<p>Puck A (0.250 kg) moving at 6.00 m/s along +x strikes puck B (0.350 kg) at rest. After the collision A moves at 3.00 m/s at 50.0° above the +x axis.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the velocity of B (magnitude and direction). <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Is the collision elastic? Support your answer with numbers. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the impulse delivered to B as a vector, and the average force on B if the contact lasts 2.50 ms. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) x: 1.500 = 0.250(3.00)cos50° + 0.350 u_Bx  ⇒  u_Bx = 2.908 m/s\n    y: 0 = 0.250(3.00)sin50° + 0.350 u_By            ⇒  u_By = -1.642 m/s\n    u_B = <span class=\"ans\">3.34 m/s at 29.4° below the +x axis</span>                                              [1.5]\n(b) K_before = ½(0.250)(6.00²) = 4.50 J;  K_after = ½(0.250)(3.00²) + ½(0.350)(3.340²) = 3.08 J\n    K_after &lt; K_before ⇒ <span class=\"ans\">inelastic</span> (but not totally: different final velocities)                        [1.0]\n(c) J⃗_B = Δp⃗_B = m_B u⃗_B = (<span class=\"ans\">1.02, -0.575</span>) N·s;  |J| = 1.17 N·s;  F_av = J/Δt = <span class=\"ans\">468 N</span> along J⃗   [1.5]</div>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": "<p>By the third law A receives −J⃗: check A's momentum change: (0.25)(3cos50° − 6, 3sin50°) = (-1.02, 0.575) ✓</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.5,
+     "topic": "impulse",
+     "prompt": "Find the velocity of B (magnitude and direction).",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3.339",
+       "tol": 0.0334,
+       "unit": "m/s",
+       "label": "speed"
+      },
+      {
+       "kind": "number",
+       "value": "29.4",
+       "tol": 0.294,
+       "unit": "° below the +x axis",
+       "label": "direction"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{speed}=3.339\\ \\text{m/s},\\quad \\text{direction}=29.4^\\circ\\ \\text{below the +x axis}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "impulse",
+     "prompt": "Is the collision elastic? Support your answer with numbers.",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Elastic",
+        "Inelastic"
+       ],
+       "answer": 1
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{Inelastic}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.5,
+     "topic": "impulse",
+     "prompt": "Find the impulse delivered to B as a vector, and the average force on B if the contact lasts 2.50 ms.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.018",
+       "tol": 0.0102,
+       "unit": "N·s",
+       "label": "Jₓ"
+      },
+      {
+       "kind": "number",
+       "value": "-0.5745",
+       "tol": 0.00575,
+       "unit": "N·s",
+       "label": "Jᵧ"
+      },
+      {
+       "kind": "number",
+       "value": "468",
+       "tol": 4.68,
+       "unit": "N",
+       "label": "average force"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{J}_x=1.018\\ \\text{N}\\cdot \\text{s},\\quad \\text{J}_y=-0.5745\\ \\text{N}\\cdot \\text{s},\\quad \\text{average force}=468\\ \\text{N}"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "marks": 4.0,
+   "title": "Explosions and centre of mass",
+   "topics": [
+    "coll"
+   ],
+   "statement": "<p>A 4.00 kg shell is fired from level ground at 40.0 m/s, 50.0° above the horizontal. At the top of its path it explodes into a 1.00 kg piece and a 3.00 kg piece. The 1.00 kg piece lands exactly back at the launch point.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the range the intact shell would have had, and the position (x, y) of the explosion. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the velocity of the 1.00 kg piece just after the explosion. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find where the 3.00 kg piece lands. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>How much energy did the explosion release? <span class=\"marks\" title=\"0.5 marks\">[0.5]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> projectile kinematics to the apex; momentum conservation through the explosion (gravity's impulse is negligible in the instant); the pieces then fall from the same height in the same time.</p>\n<div class=\"eq\">v_x = 40cos50° = 25.71 m/s,  v_y0 = 40sin50° = 30.64 m/s,  t_up = v_y0/g = 3.127 s\n(a) apex at x = v_x t_up = 80.4 m, y = v_y0²/(2g) = 47.9 m;  range R = 2x_apex = <span class=\"ans\">161 m</span>          [1.0]\n(b) the 1 kg piece falls for the same t_up = 3.127 s and must cover −80.4 m: v₁ = <span class=\"ans\">25.7 m/s horizontally, backward</span>\n    (vertical component zero, like the shell's at the apex)                                                    [1.0]\n(c) momentum (x): 4.00(25.71) = 1.00(−25.71) + 3.00 v₂  ⇒  v₂ = 42.85 m/s\n    lands at x = 80.4 + 42.85(3.127) = <span class=\"ans\">214 m</span> from the launch point                              [1.5]\n    (check: CM lands at (1·0 + 3·214)/4 = 161 m = R ✓)\n(d) E = ½(1)(25.71)² + ½(3)(42.85)² − ½(4)(25.71)² = <span class=\"ans\">1.76 kJ</span>                                [0.5]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (d) <span class=\"mpt\">0.5</span> correct statement with justification.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.0,
+     "topic": "coll",
+     "prompt": "Find the range the intact shell would have had, and the position (x, y) of the explosion.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "161",
+       "tol": 1.61,
+       "unit": "m",
+       "label": "range R"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{range R}=161\\ \\text{m}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "coll",
+     "prompt": "Find the velocity of the 1.00 kg piece just after the explosion.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "25.7",
+       "tol": 0.257,
+       "unit": "m/s",
+       "label": "speed (horizontal, backward)"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{speed (horizontal, backward)}=25.7\\ \\text{m/s}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.5,
+     "topic": "coll",
+     "prompt": "Find where the 3.00 kg piece lands.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "214",
+       "tol": 2.14,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "214\\ \\text{m}"
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 0.5,
+     "topic": "coll",
+     "prompt": "How much energy did the explosion release?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.76",
+       "tol": 0.0176,
+       "unit": "kJ"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "1.76\\ \\text{kJ}"
+    }
+   ]
+  }
+ ]
+}

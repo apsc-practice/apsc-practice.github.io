@@ -1,0 +1,5361 @@
+{
+ "version": 1,
+ "scope": "final",
+ "topics": [
+  {
+   "key": "deriv",
+   "name": "Derivative rules",
+   "weeks": "Week 1"
+  },
+  {
+   "key": "vectors",
+   "name": "Vectors and the dot product",
+   "weeks": "Week 1"
+  },
+  {
+   "key": "param",
+   "name": "Parametric curves and collisions",
+   "weeks": "Week 2"
+  },
+  {
+   "key": "motion",
+   "name": "Velocity, acceleration and circular motion",
+   "weeks": "Week 3"
+  },
+  {
+   "key": "proj",
+   "name": "Projectiles and inverse trig",
+   "weeks": "Week 4"
+  },
+  {
+   "key": "linear",
+   "name": "Tangent lines and linearization",
+   "weeks": "Week 4"
+  },
+  {
+   "key": "implicit",
+   "name": "Implicit tangents and related rates",
+   "weeks": "Week 5"
+  },
+  {
+   "key": "optim",
+   "name": "Optimization",
+   "weeks": "Week 5"
+  },
+  {
+   "key": "riemann",
+   "name": "Riemann sums, tables and net change",
+   "weeks": "Weeks 6–7"
+  },
+  {
+   "key": "technique",
+   "name": "Substitution, parts and partial fractions",
+   "weeks": "Weeks 8–9"
+  },
+  {
+   "key": "volume",
+   "name": "Area and volumes of revolution",
+   "weeks": "Weeks 8–9"
+  },
+  {
+   "key": "work",
+   "name": "Work",
+   "weeks": "Week 9"
+  },
+  {
+   "key": "complex",
+   "name": "Complex numbers",
+   "weeks": "Weeks 10–11"
+  },
+  {
+   "key": "de",
+   "name": "Spring–mass differential equations",
+   "weeks": "Weeks 10–11"
+  }
+ ],
+ "problems": [
+  {
+   "id": "final-deriv-01",
+   "topic": "deriv",
+   "difficulty": 1,
+   "title": "Product rule inside a chain",
+   "prompt": "<p>Find \\(\\dfrac{d}{dx}\\big(x^2e^{3x}\\big)\\). Factor your answer.</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "x*(3*x+2)*e^(3*x)",
+     "vars": {
+      "x": [
+       -2,
+       2
+      ]
+     },
+     "label": "f'(x) ="
+    }
+   ],
+   "answerTex": "x(3x+2)e^{3x}",
+   "hint": "<p>Two factors are multiplied, so start with the product rule. The derivative of \\(e^{3x}\\) needs the chain rule: it is \\(3e^{3x}\\), not \\(e^{3x}\\).</p>",
+   "solution": "<p>Product rule with \\(u=x^2\\), \\(v=e^{3x}\\): \\(u'=2x\\), \\(v'=3e^{3x}\\).</p>\\[\\frac{d}{dx}\\big(x^2e^{3x}\\big)=2xe^{3x}+3x^2e^{3x}=x(3x+2)e^{3x}.\\]<p>Check at \\(x=0\\): the derivative should be 0 (both terms vanish), and the formula gives 0. ✓</p>",
+   "accept": [
+    [
+     "x(3x+2)e^(3x)"
+    ],
+    [
+     "2x e^(3x) + 3x^2 e^(3x)"
+    ]
+   ],
+   "reject": [
+    [
+     "x(3x+2)e^x"
+    ],
+    [
+     "(2x+x^2)e^(3x)"
+    ]
+   ]
+  },
+  {
+   "id": "final-deriv-02",
+   "topic": "deriv",
+   "difficulty": 2,
+   "title": "Quotient rule with a logarithm",
+   "prompt": "<p>Let \\(f(x)=\\dfrac{\\ln x}{1+x^2}\\). Find \\(f'(1)\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1/2",
+     "label": "f'(1)"
+    }
+   ],
+   "answerTex": "f'(1)=\\tfrac12",
+   "hint": "<p>Quotient rule: \\(\\big(\\tfrac{u}{v}\\big)'=\\dfrac{u'v-uv'}{v^2}\\) with \\(u=\\ln x\\), \\(v=1+x^2\\). Substitute \\(x=1\\) only after differentiating; \\(\\ln1=0\\) kills one term.</p>",
+   "solution": "\\[f'(x)=\\frac{\\frac1x(1+x^2)-\\ln x\\cdot2x}{(1+x^2)^2}.\\]<p>At \\(x=1\\): numerator \\(=1\\cdot2-0=2\\), denominator \\(=4\\), so \\(f'(1)=\\tfrac12\\).</p><p>Check: near \\(x=1\\), \\(f(1.01)\\approx\\frac{0.00995}{2.0201}\\approx0.004926\\) and \\(f(1)=0\\), so the slope is about \\(0.49\\). ✓</p>",
+   "accept": [
+    [
+     "1/2"
+    ],
+    [
+     "0.5"
+    ]
+   ],
+   "reject": [
+    [
+     "-1/2"
+    ],
+    [
+     "2"
+    ],
+    [
+     "1"
+    ]
+   ]
+  },
+  {
+   "id": "final-deriv-05",
+   "topic": "deriv",
+   "difficulty": 2,
+   "title": "Product with a root",
+   "prompt": "<p>Let \\(f(x)=x\\sqrt{x^2+9}\\). Find \\(f'(4)\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "41/5",
+     "label": "f'(4)"
+    }
+   ],
+   "answerTex": "f'(4)=\\tfrac{41}{5}=8.2",
+   "hint": "<p>Product rule with \\(u=x\\) and \\(v=\\sqrt{x^2+9}\\). The root needs the chain rule: \\(v'=\\dfrac{2x}{2\\sqrt{x^2+9}}=\\dfrac{x}{\\sqrt{x^2+9}}\\).</p>",
+   "solution": "\\[f'(x)=\\sqrt{x^2+9}+x\\cdot\\frac{x}{\\sqrt{x^2+9}}=\\frac{2x^2+9}{\\sqrt{x^2+9}}.\\]<p>At \\(x=4\\): \\(\\sqrt{25}=5\\), so \\(f'(4)=5+\\tfrac{16}{5}=\\tfrac{41}{5}=8.2\\).</p><p>Check: \\(f(4)=20\\), \\(f(4.01)=4.01\\sqrt{25.0801}\\approx20.082\\), slope \\(\\approx8.2\\). ✓</p>",
+   "accept": [
+    [
+     "41/5"
+    ],
+    [
+     "8.2"
+    ]
+   ],
+   "reject": [
+    [
+     "5"
+    ],
+    [
+     "21/5"
+    ],
+    [
+     "16/5"
+    ]
+   ]
+  },
+  {
+   "id": "final-deriv-06",
+   "topic": "deriv",
+   "difficulty": 2,
+   "title": "Every horizontal tangent",
+   "prompt": "<p>Find <em>every</em> point on the graph of \\(f(x)=x^2e^{-x}\\) where the tangent line is horizontal. Enter the points as \\((x,y)\\), separated by commas.</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "2",
+       "4*e^(-2)"
+      ]
+     ],
+     "label": "points"
+    }
+   ],
+   "answerTex": "(0,0)\\ \\text{and}\\ \\big(2,\\,4e^{-2}\\big)\\approx(2,\\,0.541)",
+   "hint": "<p>Horizontal tangent means \\(f'(x)=0\\). Differentiate with the product rule, factor out \\(e^{-x}\\), and remember \\(e^{-x}\\) is never zero. Don't divide by \\(x\\): that loses a solution.</p>",
+   "solution": "\\[f'(x)=2xe^{-x}-x^2e^{-x}=xe^{-x}(2-x).\\]<p>\\(e^{-x}\\ne0\\), so \\(f'(x)=0\\) exactly when \\(x=0\\) or \\(x=2\\). The points are \\((0,0)\\) and \\((2,4e^{-2})\\approx(2,0.541)\\).</p><p>Check: \\(f'\\) changes from − to + at 0 (a minimum) and from + to − at 2 (a maximum). ✓ Dividing \\(2x=x^2\\) by \\(x\\) would give only \\(x=2\\): the classic “missing one solution” error.</p>",
+   "accept": [
+    [
+     "(0,0), (2, 4e^(-2))"
+    ],
+    [
+     "(2, 0.541), (0, 0)"
+    ]
+   ],
+   "reject": [
+    [
+     "(2, 4e^(-2))"
+    ],
+    [
+     "(0,0), (2, 4)"
+    ],
+    [
+     "(0,0), (-2, 4e^2)"
+    ]
+   ]
+  },
+  {
+   "id": "final-deriv-03",
+   "topic": "deriv",
+   "difficulty": 3,
+   "title": "An exponential with another base",
+   "prompt": "<p>Let \\(g(x)=5^x\\cos(\\pi x^2)\\). Find the exact value of \\(g'(1)\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "-5*ln(5)",
+     "label": "g'(1)"
+    }
+   ],
+   "answerTex": "g'(1)=-5\\ln5\\approx-8.05",
+   "hint": "<p>Product rule. Remember \\(\\frac{d}{dx}5^x=5^x\\ln5\\) (not \\(x5^{x-1}\\)), and \\(\\cos(\\pi x^2)\\) needs the chain rule with inner derivative \\(2\\pi x\\). Then use \\(\\cos\\pi=-1\\) and \\(\\sin\\pi=0\\).</p>",
+   "solution": "\\[g'(x)=5^x\\ln5\\cos(\\pi x^2)-5^x\\sin(\\pi x^2)\\cdot2\\pi x.\\]<p>At \\(x=1\\): \\(\\cos\\pi=-1\\) and \\(\\sin\\pi=0\\), so \\(g'(1)=5\\ln5\\,(-1)-0=-5\\ln5\\approx-8.05\\).</p><p>Check the sign: \\(g(1)=-5\\) and \\(g(1.01)\\approx5.08\\cos(1.0201\\pi)\\approx5.08(-0.998)\\approx-5.07\\), so \\(g\\) is decreasing through \\(x=1\\). ✓</p>",
+   "accept": [
+    [
+     "-5ln(5)"
+    ],
+    [
+     "-8.05"
+    ],
+    [
+     "-5*ln(5)"
+    ]
+   ],
+   "reject": [
+    [
+     "5ln(5)"
+    ],
+    [
+     "-5"
+    ],
+    [
+     "-5ln(5) - 10pi"
+    ]
+   ]
+  },
+  {
+   "id": "final-deriv-04",
+   "topic": "deriv",
+   "difficulty": 3,
+   "title": "Chain inside a quotient",
+   "prompt": "<p>Let \\(h(x)=\\dfrac{\\ln(x^4+1)}{x}\\). Find the exact value of \\(h'(1)\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2-ln(2)",
+     "label": "h'(1)"
+    }
+   ],
+   "answerTex": "h'(1)=2-\\ln2\\approx1.31",
+   "hint": "<p>Quotient rule, where the numerator's derivative needs the chain rule: \\(\\frac{d}{dx}\\ln(x^4+1)=\\dfrac{4x^3}{x^4+1}\\). Evaluate at \\(x=1\\) at the end.</p>",
+   "solution": "\\[h'(x)=\\frac{\\dfrac{4x^3}{x^4+1}\\cdot x-\\ln(x^4+1)\\cdot1}{x^2}.\\]<p>At \\(x=1\\): \\(\\dfrac{\\frac42\\cdot1-\\ln2}{1}=2-\\ln2\\approx1.307\\).</p><p>Check numerically: \\(h(1)=\\ln2\\approx0.6931\\), \\(h(1.001)\\approx\\ln(1.004006)/1.001\\approx0.6944\\); slope \\(\\approx1.3\\). ✓</p>",
+   "accept": [
+    [
+     "2-ln(2)"
+    ],
+    [
+     "1.31"
+    ],
+    [
+     "2 - ln 2"
+    ]
+   ],
+   "reject": [
+    [
+     "2+ln(2)"
+    ],
+    [
+     "ln(2)-2"
+    ],
+    [
+     "2"
+    ]
+   ]
+  },
+  {
+   "id": "final-deriv-07",
+   "topic": "deriv",
+   "difficulty": 3,
+   "title": "Choosing a and b for a smooth join",
+   "prompt": "<p>Find \\(a\\) and \\(b\\) so that</p>\\[f(x)=\\begin{cases}ax^2+b, & x&lt;1\\\\ \\ln x+2x, & x\\ge1\\end{cases}\\]<p>is differentiable at \\(x=1\\) (and hence everywhere).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "3/2",
+     "label": "a ="
+    },
+    {
+     "kind": "number",
+     "value": "1/2",
+     "label": "b ="
+    }
+   ],
+   "answerTex": "a=\\tfrac32,\\qquad b=\\tfrac12",
+   "hint": "<p>Two conditions at \\(x=1\\): the pieces must meet (continuity), and their slopes must match (differentiability). That gives two equations for the two unknowns.</p>",
+   "solution": "<p>Continuity: \\(a(1)^2+b=\\ln1+2\\Rightarrow a+b=2\\).</p><p>Matching slopes: \\(\\frac{d}{dx}(ax^2+b)=2ax\\) and \\(\\frac{d}{dx}(\\ln x+2x)=\\frac1x+2\\). At \\(x=1\\): \\(2a=3\\Rightarrow a=\\tfrac32\\), so \\(b=\\tfrac12\\).</p><p>Check: left piece \\(\\tfrac32x^2+\\tfrac12\\) gives value 2 and slope 3 at \\(x=1\\); right piece gives \\(0+2=2\\) and \\(1+2=3\\). ✓ Matching slopes alone is not enough: if the values don't meet, the function isn't even continuous.</p>",
+   "accept": [
+    [
+     "3/2",
+     "1/2"
+    ],
+    [
+     "1.5",
+     "0.5"
+    ]
+   ],
+   "reject": [
+    [
+     "1",
+     "1"
+    ],
+    [
+     "3/2",
+     "2"
+    ],
+    [
+     "1/2",
+     "3/2"
+    ]
+   ]
+  },
+  {
+   "id": "final-deriv-08",
+   "topic": "deriv",
+   "difficulty": 3,
+   "title": "Chain and quotient rules from a table",
+   "prompt": "<p>Use the table to find (i) \\(\\dfrac{d}{dx}f\\big(g(x)\\big)\\) at \\(x=1\\) and (ii) \\(\\dfrac{d}{dx}\\Big(\\dfrac{f(x)}{g(x)}\\Big)\\) at \\(x=2\\).</p><table class=\"data-table small\"><tr><th>\\(x\\)</th><td>1</td><td>2</td></tr><tr><th>\\(f(x)\\)</th><td>3</td><td>5</td></tr><tr><th>\\(f'(x)\\)</th><td>−2</td><td>4</td></tr><tr><th>\\(g(x)\\)</th><td>2</td><td>1</td></tr><tr><th>\\(g'(x)\\)</th><td>−3</td><td>6</td></tr></table>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "-12",
+     "label": "(i)"
+    },
+    {
+     "kind": "number",
+     "value": "-26",
+     "label": "(ii)"
+    }
+   ],
+   "answerTex": "\\text{(i) } f'(g(1))\\,g'(1)=f'(2)(-3)=-12;\\qquad \\text{(ii) } \\frac{f'(2)g(2)-f(2)g'(2)}{g(2)^2}=-26",
+   "hint": "<p>(i) Chain rule: \\(\\big(f(g(x))\\big)'=f'\\big(g(x)\\big)\\,g'(x)\\). Evaluate the inside first: \\(g(1)=2\\), so you need \\(f'(2)\\), not \\(f'(1)\\). (ii) Quotient rule, all values at \\(x=2\\).</p>",
+   "solution": "<p>(i) \\(g(1)=2\\), so \\(\\big(f\\circ g\\big)'(1)=f'(2)\\,g'(1)=4\\cdot(-3)=-12\\).</p><p>(ii) \\(\\Big(\\dfrac fg\\Big)'(2)=\\dfrac{f'(2)g(2)-f(2)g'(2)}{g(2)^2}=\\dfrac{4\\cdot1-5\\cdot6}{1^2}=-26\\).</p><p>The common mistake in (i) is \\(f'(1)g'(1)=(-2)(-3)=6\\): that evaluates \\(f'\\) at the wrong point. Always find \\(g(1)\\) first.</p>",
+   "accept": [
+    [
+     "-12",
+     "-26"
+    ],
+    [
+     "-12.0",
+     "-26.0"
+    ]
+   ],
+   "reject": [
+    [
+     "6",
+     "-26"
+    ],
+    [
+     "-12",
+     "34"
+    ],
+    [
+     "-12",
+     "26"
+    ]
+   ]
+  },
+  {
+   "id": "final-vectors-01",
+   "topic": "vectors",
+   "difficulty": 1,
+   "title": "Length and direction",
+   "prompt": "<p>For \\(\\vec v=\\langle3,-4\\rangle\\), find (i) \\(\\|\\vec v\\|\\) and (ii) the unit vector in the direction of \\(\\vec v\\). Enter the vector as \\((a,\\,b)\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "5",
+     "label": "(i) length"
+    },
+    {
+     "kind": "points",
+     "value": [
+      [
+       "3/5",
+       "-4/5"
+      ]
+     ],
+     "label": "(ii) unit vector"
+    }
+   ],
+   "answerTex": "\\|\\vec v\\|=5,\\qquad \\hat v=\\big\\langle\\tfrac35,-\\tfrac45\\big\\rangle",
+   "hint": "<p>Length is \\(\\sqrt{v_1^2+v_2^2}\\). A unit vector in the same direction is \\(\\vec v\\) divided by its length.</p>",
+   "solution": "<p>\\(\\|\\vec v\\|=\\sqrt{9+16}=5\\), so \\(\\hat v=\\frac15\\langle3,-4\\rangle=\\langle0.6,-0.8\\rangle\\).</p><p>Check: \\(0.6^2+0.8^2=1\\). ✓</p>",
+   "accept": [
+    [
+     "5",
+     "(3/5, -4/5)"
+    ],
+    [
+     "5.0",
+     "(0.6, -0.8)"
+    ]
+   ],
+   "reject": [
+    [
+     "5",
+     "(3, -4)"
+    ],
+    [
+     "7",
+     "(3/5, -4/5)"
+    ],
+    [
+     "5",
+     "(-3/5, 4/5)"
+    ]
+   ]
+  },
+  {
+   "id": "final-vectors-02",
+   "topic": "vectors",
+   "difficulty": 2,
+   "title": "Perpendicular and parallel",
+   "prompt": "<p>(i) Find \\(c\\) so that \\(\\langle2,c,-1\\rangle\\) is perpendicular to \\(\\langle4,-3,2\\rangle\\). (ii) Find \\(k\\) so that \\(\\langle6,k\\rangle\\) is parallel to \\(\\langle-4,10\\rangle\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2",
+     "label": "(i) c"
+    },
+    {
+     "kind": "number",
+     "value": "-15",
+     "label": "(ii) k"
+    }
+   ],
+   "answerTex": "\\text{(i) } c=2,\\qquad \\text{(ii) } k=-15",
+   "hint": "<p>Perpendicular means the dot product is zero. Parallel means one vector is a scalar multiple of the other: find the multiple from the first components, then apply it to the second.</p>",
+   "solution": "<p>(i) \\(\\langle2,c,-1\\rangle\\cdot\\langle4,-3,2\\rangle=8-3c-2=0\\Rightarrow c=2\\).</p><p>(ii) \\(\\langle6,k\\rangle=\\lambda\\langle-4,10\\rangle\\) needs \\(6=-4\\lambda\\), so \\(\\lambda=-\\tfrac32\\) and \\(k=10\\lambda=-15\\).</p><p>Check (ii): \\(\\langle6,-15\\rangle=-\\tfrac32\\langle-4,10\\rangle\\). ✓ A negative multiple still counts as parallel (opposite direction).</p>",
+   "accept": [
+    [
+     "2",
+     "-15"
+    ],
+    [
+     "2.0",
+     "-15.0"
+    ]
+   ],
+   "reject": [
+    [
+     "-2",
+     "-15"
+    ],
+    [
+     "2",
+     "15"
+    ],
+    [
+     "2",
+     "-6.67"
+    ]
+   ]
+  },
+  {
+   "id": "final-vectors-05",
+   "topic": "vectors",
+   "difficulty": 2,
+   "title": "The unit vector of a combination",
+   "prompt": "<p>Let \\(\\vec a=\\langle4,-3\\rangle\\) and \\(\\vec b=\\langle-1,4\\rangle\\). Find (i) \\(\\|\\vec a+2\\vec b\\|\\) and (ii) the unit vector \\(\\hat u\\) in the direction of \\(\\vec a+2\\vec b\\), entered as \\((a,\\,b)\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "sqrt(29)",
+     "label": "(i) length"
+    },
+    {
+     "kind": "points",
+     "value": [
+      [
+       "2/sqrt(29)",
+       "5/sqrt(29)"
+      ]
+     ],
+     "label": "(ii) unit vector"
+    }
+   ],
+   "answerTex": "\\|\\vec a+2\\vec b\\|=\\sqrt{29},\\qquad \\hat u=\\frac{\\vec a+2\\vec b}{\\|\\vec a+2\\vec b\\|}=\\Big\\langle\\tfrac{2}{\\sqrt{29}},\\tfrac{5}{\\sqrt{29}}\\Big\\rangle",
+   "hint": "<p>Build \\(\\vec v=\\vec a+2\\vec b\\) first, then <strong>write the formula</strong> \\(\\hat u=\\dfrac{\\vec v}{\\|\\vec v\\|}\\) before substituting. Markers take a mark off if you compute without writing it.</p>",
+   "solution": "<p>\\(\\vec v=\\vec a+2\\vec b=\\langle4-2,\\,-3+8\\rangle=\\langle2,5\\rangle\\) and \\(\\|\\vec v\\|=\\sqrt{4+25}=\\sqrt{29}\\).</p>\\[\\hat u=\\frac{\\vec v}{\\|\\vec v\\|}=\\frac{\\langle2,5\\rangle}{\\sqrt{29}}=\\Big\\langle\\frac{2}{\\sqrt{29}},\\frac{5}{\\sqrt{29}}\\Big\\rangle\\approx\\langle0.371,0.928\\rangle.\\]<p>Check: \\(\\tfrac{4}{29}+\\tfrac{25}{29}=1\\). ✓</p>",
+   "accept": [
+    [
+     "sqrt(29)",
+     "(2/sqrt(29), 5/sqrt(29))"
+    ],
+    [
+     "5.39",
+     "(0.371, 0.928)"
+    ]
+   ],
+   "reject": [
+    [
+     "29",
+     "(2/29, 5/29)"
+    ],
+    [
+     "sqrt(29)",
+     "(2, 5)"
+    ],
+    [
+     "sqrt(13)",
+     "(0.371, 0.928)"
+    ]
+   ]
+  },
+  {
+   "id": "final-vectors-06",
+   "topic": "vectors",
+   "difficulty": 2,
+   "title": "Every value of a",
+   "prompt": "<p>Find <em>all</em> values of \\(a\\) for which \\(\\langle a,2,1\\rangle\\) and \\(\\langle a,a,-8\\rangle\\) are perpendicular. Enter the smaller value first.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "-4",
+     "label": "smaller a"
+    },
+    {
+     "kind": "number",
+     "value": "2",
+     "label": "larger a"
+    }
+   ],
+   "answerTex": "a=-4\\ \\text{or}\\ a=2",
+   "hint": "<p>Perpendicular means the dot product is zero. Here that gives a quadratic in \\(a\\), so expect two values.</p>",
+   "solution": "\\[\\langle a,2,1\\rangle\\cdot\\langle a,a,-8\\rangle=a^2+2a-8=(a+4)(a-2)=0.\\]<p>So \\(a=-4\\) or \\(a=2\\).</p><p>Check \\(a=2\\): \\(\\langle2,2,1\\rangle\\cdot\\langle2,2,-8\\rangle=4+4-8=0\\). ✓ Check \\(a=-4\\): \\(\\langle-4,2,1\\rangle\\cdot\\langle-4,-4,-8\\rangle=16-8-8=0\\). ✓</p>",
+   "accept": [
+    [
+     "-4",
+     "2"
+    ],
+    [
+     "-4.0",
+     "2.0"
+    ]
+   ],
+   "reject": [
+    [
+     "2",
+     "-4"
+    ],
+    [
+     "-2",
+     "4"
+    ],
+    [
+     "4",
+     "2"
+    ]
+   ]
+  },
+  {
+   "id": "final-vectors-03",
+   "topic": "vectors",
+   "difficulty": 3,
+   "title": "The angle between two vectors",
+   "prompt": "<p>Let \\(\\vec a=\\langle1,0,-2\\rangle\\), \\(\\vec b=\\langle1,3,0\\rangle\\) and \\(\\vec c=\\langle2,1,1\\rangle\\). (i) Compute \\(\\vec a\\cdot\\vec c\\). (ii) Find the angle between \\(\\vec b\\) and \\(\\vec c\\), in radians.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0",
+     "label": "(i) a·c"
+    },
+    {
+     "kind": "number",
+     "value": "arccos(5/sqrt(60))",
+     "unit": "rad",
+     "label": "(ii) angle"
+    }
+   ],
+   "answerTex": "\\text{(i) } 0\\ (\\vec a\\perp\\vec c),\\qquad \\text{(ii) } \\theta=\\arccos\\!\\Big(\\frac{5}{\\sqrt{60}}\\Big)\\approx0.869\\text{ rad }(49.8^\\circ)",
+   "hint": "<p>Use both forms of the dot product: \\(\\vec b\\cdot\\vec c=b_1c_1+b_2c_2+b_3c_3\\) and \\(\\vec b\\cdot\\vec c=\\|\\vec b\\|\\|\\vec c\\|\\cos\\theta\\). Solve for \\(\\cos\\theta\\).</p>",
+   "solution": "<p>(i) \\(\\vec a\\cdot\\vec c=2+0-2=0\\): the vectors are perpendicular.</p><p>(ii) \\(\\vec b\\cdot\\vec c=2+3+0=5\\), \\(\\|\\vec b\\|=\\sqrt{10}\\), \\(\\|\\vec c\\|=\\sqrt6\\), so</p>\\[\\cos\\theta=\\frac{5}{\\sqrt{10}\\sqrt6}=\\frac{5}{\\sqrt{60}}\\approx0.6455,\\qquad\\theta=\\arccos(0.6455)\\approx0.869\\text{ rad}\\approx49.8^\\circ.\\]<p>Check: a positive dot product means an angle less than \\(\\pi/2\\). ✓ Keep your calculator in radians.</p>",
+   "accept": [
+    [
+     "0",
+     "arccos(5/sqrt(60))"
+    ],
+    [
+     "0",
+     "0.869"
+    ]
+   ],
+   "reject": [
+    [
+     "0",
+     "49.8"
+    ],
+    [
+     "4",
+     "0.869"
+    ],
+    [
+     "0",
+     "0.6455"
+    ]
+   ]
+  },
+  {
+   "id": "final-vectors-04",
+   "topic": "vectors",
+   "difficulty": 3,
+   "title": "Unit vectors perpendicular to a given vector",
+   "prompt": "<p>Find <em>all</em> unit vectors in the plane that are perpendicular to \\(3\\vec i+7\\vec j\\). Enter each as \\((a,\\,b)\\), separated by commas.</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "7/sqrt(58)",
+       "-3/sqrt(58)"
+      ],
+      [
+       "-7/sqrt(58)",
+       "3/sqrt(58)"
+      ]
+     ]
+    }
+   ],
+   "answerTex": "\\pm\\Big\\langle\\frac{7}{\\sqrt{58}},-\\frac{3}{\\sqrt{58}}\\Big\\rangle",
+   "hint": "<p>Write the unknown vector as \\(\\langle a,b\\rangle\\). Perpendicular gives \\(3a+7b=0\\); unit length gives \\(a^2+b^2=1\\). Two equations, two unknowns, and expect two answers.</p>",
+   "solution": "<p>\\(3a+7b=0\\Rightarrow a=-\\tfrac73b\\). Then \\(a^2+b^2=\\tfrac{49}{9}b^2+b^2=\\tfrac{58}{9}b^2=1\\), so \\(b=\\pm\\tfrac{3}{\\sqrt{58}}\\) and \\(a=\\mp\\tfrac{7}{\\sqrt{58}}\\).</p>\\[\\Big\\langle\\tfrac{7}{\\sqrt{58}},-\\tfrac{3}{\\sqrt{58}}\\Big\\rangle\\quad\\text{and}\\quad\\Big\\langle-\\tfrac{7}{\\sqrt{58}},\\tfrac{3}{\\sqrt{58}}\\Big\\rangle.\\]<p>Check: \\(3\\cdot7-7\\cdot3=0\\) and \\(\\tfrac{49+9}{58}=1\\). ✓ The quick route: swap the components and negate one, then normalise.</p>",
+   "accept": [
+    [
+     "(7/sqrt(58), -3/sqrt(58)), (-7/sqrt(58), 3/sqrt(58))"
+    ],
+    [
+     "(0.9191, -0.3939), (-0.9191, 0.3939)"
+    ]
+   ],
+   "reject": [
+    [
+     "(7/sqrt(58), -3/sqrt(58))"
+    ],
+    [
+     "(7, -3), (-7, 3)"
+    ],
+    [
+     "(3/sqrt(58), 7/sqrt(58)), (-3/sqrt(58), -7/sqrt(58))"
+    ]
+   ]
+  },
+  {
+   "id": "final-vectors-07",
+   "topic": "vectors",
+   "difficulty": 3,
+   "title": "Angles in a triangle",
+   "prompt": "<p>A triangle has vertices \\(A(1,0,2)\\), \\(B(3,1,0)\\) and \\(C(4,1,1)\\). (i) Find the angle at \\(A\\), in radians. (ii) Which vertex, if any, has a right angle?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "arccos(3/sqrt(11))",
+     "unit": "rad",
+     "label": "(i) angle at A"
+    },
+    {
+     "kind": "choice",
+     "label": "(ii) right angle at",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "None of them"
+     ],
+     "answer": 1
+    }
+   ],
+   "answerTex": "\\text{(i) } \\arccos\\!\\big(\\tfrac{3}{\\sqrt{11}}\\big)\\approx0.441\\text{ rad};\\qquad \\text{(ii) at } B\\ (\\overrightarrow{BA}\\cdot\\overrightarrow{BC}=0)",
+   "hint": "<p>The angle at a vertex is between the two edge vectors that <em>start</em> at that vertex: at \\(A\\) use \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\). For (ii), test the dot product at each vertex the same way.</p>",
+   "solution": "<p>(i) \\(\\overrightarrow{AB}=\\langle2,1,-2\\rangle\\), \\(\\overrightarrow{AC}=\\langle3,1,-1\\rangle\\). \\(\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=6+1+2=9\\), \\(\\|\\overrightarrow{AB}\\|=3\\), \\(\\|\\overrightarrow{AC}\\|=\\sqrt{11}\\).</p>\\[\\cos A=\\frac{9}{3\\sqrt{11}}=\\frac{3}{\\sqrt{11}},\\qquad A=\\arccos\\frac{3}{\\sqrt{11}}\\approx0.441\\text{ rad}\\ (25.2^\\circ).\\]<p>(ii) At \\(B\\): \\(\\overrightarrow{BA}=\\langle-2,-1,2\\rangle\\), \\(\\overrightarrow{BC}=\\langle1,0,1\\rangle\\), dot product \\(-2+0+2=0\\). Right angle at \\(B\\).</p><p>Check: the angles must sum to \\(\\pi\\); with \\(B=\\pi/2\\) the angle at \\(C\\) is \\(\\pi/2-0.441\\approx1.130\\) rad, and \\(\\overrightarrow{CA}\\cdot\\overrightarrow{CB}=\\langle-3,-1,1\\rangle\\cdot\\langle-1,0,-1\\rangle=2\\), \\(\\cos C=\\frac{2}{\\sqrt{11}\\sqrt2}\\approx0.426\\Rightarrow C\\approx1.130\\). ✓</p>",
+   "accept": [
+    [
+     "arccos(3/sqrt(11))",
+     "B"
+    ],
+    [
+     "0.441",
+     "B"
+    ]
+   ],
+   "reject": [
+    [
+     "0.441",
+     "A"
+    ],
+    [
+     "25.2",
+     "B"
+    ],
+    [
+     "1.13",
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "final-vectors-08",
+   "topic": "vectors",
+   "difficulty": 3,
+   "title": "Unit vectors at a given angle",
+   "prompt": "<p>Find <em>all</em> unit vectors \\(\\hat u\\) in the plane that make an angle of \\(\\pi/3\\) with \\(\\vec v=\\langle1,1\\rangle\\). Enter each as \\((a,\\,b)\\), separated by commas.</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "(sqrt(6)+sqrt(2))/4",
+       "(sqrt(2)-sqrt(6))/4"
+      ],
+      [
+       "(sqrt(2)-sqrt(6))/4",
+       "(sqrt(6)+sqrt(2))/4"
+      ]
+     ]
+    }
+   ],
+   "answerTex": "\\Big\\langle\\tfrac{\\sqrt6+\\sqrt2}{4},\\tfrac{\\sqrt2-\\sqrt6}{4}\\Big\\rangle\\approx\\langle0.966,-0.259\\rangle\\ \\text{and}\\ \\Big\\langle\\tfrac{\\sqrt2-\\sqrt6}{4},\\tfrac{\\sqrt6+\\sqrt2}{4}\\Big\\rangle\\approx\\langle-0.259,0.966\\rangle",
+   "hint": "<p>Let \\(\\hat u=\\langle a,b\\rangle\\). The angle condition is \\(\\hat u\\cdot\\vec v=\\|\\hat u\\|\\|\\vec v\\|\\cos\\frac\\pi3\\), i.e. \\(a+b=\\tfrac{\\sqrt2}{2}\\). The unit condition is \\(a^2+b^2=1\\). Solve the pair; there are two answers, one on each side of \\(\\vec v\\).</p>",
+   "solution": "<p>\\(a+b=\\sqrt2\\cdot\\tfrac12=\\tfrac{\\sqrt2}{2}\\) and \\(a^2+b^2=1\\). Squaring the first: \\(a^2+2ab+b^2=\\tfrac12\\Rightarrow ab=-\\tfrac14\\). So \\(a,b\\) are the roots of \\(z^2-\\tfrac{\\sqrt2}{2}z-\\tfrac14=0\\):</p>\\[z=\\frac{\\sqrt2\\pm\\sqrt6}{4}.\\]<p>The two vectors are \\(\\big\\langle\\tfrac{\\sqrt2+\\sqrt6}{4},\\tfrac{\\sqrt2-\\sqrt6}{4}\\big\\rangle\\approx\\langle0.966,-0.259\\rangle\\) and its swap \\(\\approx\\langle-0.259,0.966\\rangle\\).</p><p>Check with angles: \\(\\vec v\\) points at \\(45^\\circ\\); \\(45^\\circ\\pm60^\\circ\\) gives \\(105^\\circ\\) and \\(-15^\\circ\\), and \\((\\cos(-15^\\circ),\\sin(-15^\\circ))\\approx(0.966,-0.259)\\). ✓</p>",
+   "accept": [
+    [
+     "(0.966, -0.259), (-0.259, 0.966)"
+    ],
+    [
+     "((sqrt(6)+sqrt(2))/4, (sqrt(2)-sqrt(6))/4), ((sqrt(2)-sqrt(6))/4, (sqrt(6)+sqrt(2))/4)"
+    ]
+   ],
+   "reject": [
+    [
+     "(0.966, -0.259)"
+    ],
+    [
+     "(0.5, 0.866), (0.866, 0.5)"
+    ],
+    [
+     "(0.966, 0.259), (0.259, 0.966)"
+    ]
+   ]
+  },
+  {
+   "id": "final-param-01",
+   "topic": "param",
+   "difficulty": 1,
+   "title": "A straight-line path",
+   "prompt": "<p>Eliminate the parameter from \\(\\vec r(t)=\\langle3t-2,\\ 4t-3\\rangle\\) to write the path as \\(y\\) in terms of \\(x\\).</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "(4*x-1)/3",
+     "vars": {
+      "x": [
+       -5,
+       5
+      ]
+     },
+     "label": "y ="
+    }
+   ],
+   "answerTex": "y=\\frac{4x-1}{3}",
+   "hint": "<p>Solve the \\(x\\)-equation for \\(t\\), then substitute into the \\(y\\)-equation.</p>",
+   "solution": "<p>\\(x=3t-2\\Rightarrow t=\\dfrac{x+2}{3}\\). Then \\(y=4\\cdot\\dfrac{x+2}{3}-3=\\dfrac{4x+8-9}{3}=\\dfrac{4x-1}{3}\\).</p><p>Check with \\(t=1\\): the point is \\((1,1)\\) and \\(\\frac{4-1}{3}=1\\). ✓ The path is a line of slope \\(\\tfrac43\\), traversed left to right as \\(t\\) increases.</p>",
+   "accept": [
+    [
+     "(4x-1)/3"
+    ],
+    [
+     "y = 4x/3 - 1/3"
+    ]
+   ],
+   "reject": [
+    [
+     "(4x+1)/3"
+    ],
+    [
+     "4x-3"
+    ],
+    [
+     "3x/4 + 1/4"
+    ]
+   ]
+  },
+  {
+   "id": "final-param-02",
+   "topic": "param",
+   "difficulty": 2,
+   "title": "A sideways parabola",
+   "prompt": "<p>The curve \\(\\vec r(t)=\\langle t^2-2t,\\ t+1\\rangle\\). (i) Eliminate the parameter to write \\(x\\) as a function of \\(y\\). (ii) Find the points where the curve crosses the \\(y\\)-axis.</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "y^2-4*y+3",
+     "vars": {
+      "y": [
+       -3,
+       5
+      ]
+     },
+     "label": "(i) x ="
+    },
+    {
+     "kind": "points",
+     "value": [
+      [
+       "0",
+       "1"
+      ],
+      [
+       "0",
+       "3"
+      ]
+     ],
+     "label": "(ii) points"
+    }
+   ],
+   "answerTex": "\\text{(i) } x=y^2-4y+3,\\qquad \\text{(ii) } (0,1)\\text{ and }(0,3)",
+   "hint": "<p>The \\(y\\)-equation is the easy one to solve for \\(t\\). The curve crosses the \\(y\\)-axis where \\(x=0\\): solve \\(t^2-2t=0\\) for \\(t\\), then find the matching \\(y\\) values.</p>",
+   "solution": "<p>(i) \\(t=y-1\\), so \\(x=(y-1)^2-2(y-1)=y^2-4y+3\\): a parabola opening in the \\(+x\\) direction with vertex at \\((-1,2)\\).</p><p>(ii) \\(x=0\\Rightarrow t(t-2)=0\\Rightarrow t=0\\) or \\(2\\), giving \\(y=1\\) or \\(3\\): the points \\((0,1)\\) and \\((0,3)\\).</p><p>Check with the eliminated form: \\(y^2-4y+3=(y-1)(y-3)=0\\) at \\(y=1,3\\). ✓</p>",
+   "accept": [
+    [
+     "y^2-4y+3",
+     "(0,1), (0,3)"
+    ],
+    [
+     "x = (y-1)(y-3)",
+     "(0,3),(0,1)"
+    ]
+   ],
+   "reject": [
+    [
+     "y^2-4y+3",
+     "(0,1)"
+    ],
+    [
+     "y^2-2y",
+     "(0,1), (0,3)"
+    ],
+    [
+     "y^2-4y+3",
+     "(1,0), (3,0)"
+    ]
+   ]
+  },
+  {
+   "id": "final-param-05",
+   "topic": "param",
+   "difficulty": 2,
+   "title": "Collision in three dimensions",
+   "prompt": "<p>Two drones fly along \\(\\vec r_1(t)=\\langle t,\\ t^2-1,\\ 2t+1\\rangle\\) and \\(\\vec r_2(t)=\\big\\langle1+\\tfrac t2,\\ \\tfrac{3t}{2},\\ 3+t\\big\\rangle\\), with \\(t\\) in seconds. (i) At what time do they collide? (ii) Their paths also cross at one other point, where they do <em>not</em> collide. Find that point.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2",
+     "unit": "s",
+     "label": "(i) collision time"
+    },
+    {
+     "kind": "choice",
+     "label": "(ii) other crossing point",
+     "options": [
+      "(1, 0, 3)",
+      "(2, 3, 5)",
+      "(0, −1, 1)",
+      "(3, 8, 7)"
+     ],
+     "answer": 0
+    }
+   ],
+   "answerTex": "\\text{(i) } t=2\\text{ s, at }(2,3,5);\\qquad \\text{(ii) } (1,0,3)\\ (\\vec r_1\\text{ at }s=1,\\ \\vec r_2\\text{ at }t=0)",
+   "hint": "<p>Collision: set \\(\\vec r_1(t)=\\vec r_2(t)\\) with the <em>same</em> \\(t\\), and check that all three components agree. Intersection: use two parameters, \\(\\vec r_1(s)=\\vec r_2(t)\\), and solve.</p>",
+   "solution": "<p>(i) Same \\(t\\): \\(x\\): \\(t=1+\\tfrac t2\\Rightarrow t=2\\). Check \\(y\\): \\(4-1=3\\) and \\(\\tfrac{3\\cdot2}{2}=3\\) ✓; \\(z\\): \\(5\\) and \\(5\\) ✓. Collision at \\(t=2\\) s, at \\((2,3,5)\\).</p><p>(ii) \\(\\vec r_1(s)=\\vec r_2(t)\\): the \\(z\\)-equation gives \\(t=2s-2\\); the \\(x\\)-equation \\(s=1+\\tfrac t2\\) is then automatic; the \\(y\\)-equation gives \\(s^2-1=3s-3\\Rightarrow s^2-3s+2=0\\Rightarrow s=1\\) or \\(2\\).</p><p>\\(s=2\\) is the collision. \\(s=1\\) gives \\(t=0\\): drone 1 is at \\((1,0,3)\\) at \\(t=1\\), drone 2 at \\(t=0\\). Different times, so the paths cross there but the drones don't meet.</p><p>Check: \\(\\vec r_2(0)=(1,0,3)\\) ✓. On a test, write both checks out (“LHS = RHS”): markers look for them.</p>",
+   "accept": [
+    [
+     "2",
+     "(1, 0, 3)"
+    ],
+    [
+     "2.0",
+     "(1, 0, 3)"
+    ]
+   ],
+   "reject": [
+    [
+     "1",
+     "(1, 0, 3)"
+    ],
+    [
+     "2",
+     "(2, 3, 5)"
+    ],
+    [
+     "0",
+     "(1, 0, 3)"
+    ]
+   ]
+  },
+  {
+   "id": "final-param-06",
+   "topic": "param",
+   "difficulty": 2,
+   "title": "Reading a circle from its parametrization",
+   "prompt": "<p>A particle moves on \\(\\vec r(t)=\\langle2-3\\sin t,\\ -1+3\\cos t\\rangle\\). Find (i) the centre of its circle and (ii) where it starts and which way it goes.</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "2",
+       "-1"
+      ]
+     ],
+     "label": "(i) centre"
+    },
+    {
+     "kind": "choice",
+     "label": "(ii)",
+     "options": [
+      "Starts at (2, 2), counterclockwise",
+      "Starts at (2, 2), clockwise",
+      "Starts at (5, −1), counterclockwise",
+      "Starts at (5, −1), clockwise"
+     ],
+     "answer": 0
+    }
+   ],
+   "answerTex": "\\text{centre }(2,-1),\\ R=3,\\ \\vec r(0)=(2,2)\\ (\\text{top}),\\ \\text{counterclockwise}",
+   "hint": "<p>Move the constants to the left: \\((x-2)^2+(y+1)^2=9\\sin^2t+9\\cos^2t\\). For the start, substitute \\(t=0\\); don't assume it starts at the rightmost point. For direction, find \\(\\vec r'(0)\\).</p>",
+   "solution": "<p>\\((x-2)^2+(y+1)^2=9(\\sin^2t+\\cos^2t)=9\\): centre \\((2,-1)\\), radius 3.</p><p>\\(\\vec r(0)=\\langle2-0,\\,-1+3\\rangle=(2,2)\\), the top of the circle.</p><p>\\(\\vec r'(t)=\\langle-3\\cos t,\\,-3\\sin t\\rangle\\), so \\(\\vec r'(0)=\\langle-3,0\\rangle\\): moving left from the top, which is counterclockwise.</p><p>Check: at \\(t=\\pi/2\\) the particle is at \\((-1,-1)\\), the leftmost point, a quarter turn counterclockwise from the top. ✓</p>",
+   "accept": [
+    [
+     "(2,-1)",
+     "Starts at (2, 2), counterclockwise"
+    ],
+    [
+     "(2, -1)",
+     "Starts at (2, 2), counterclockwise"
+    ]
+   ],
+   "reject": [
+    [
+     "(2,-1)",
+     "Starts at (5, −1), counterclockwise"
+    ],
+    [
+     "(-2,1)",
+     "Starts at (2, 2), counterclockwise"
+    ],
+    [
+     "(2,-1)",
+     "Starts at (2, 2), clockwise"
+    ]
+   ]
+  },
+  {
+   "id": "final-param-03",
+   "topic": "param",
+   "difficulty": 3,
+   "title": "Collision or just an intersection?",
+   "prompt": "<p>Two particles move along \\(\\vec r(t)=\\langle t^2,\\ 2t\\rangle\\) and \\(\\vec u(t)=\\langle4-3t,\\ 5t-7\\rangle\\). (i) Do they collide? (ii) Find every point where the two paths cross. Enter points as \\((x,y)\\), separated by commas.</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "label": "(i)",
+     "options": [
+      "Yes, they collide",
+      "No: the paths cross, but the particles reach the crossing points at different times"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "points",
+     "value": [
+      [
+       "1",
+       "-2"
+      ],
+      [
+       "1/25",
+       "-2/5"
+      ]
+     ],
+     "label": "(ii) crossing points"
+    }
+   ],
+   "answerTex": "\\text{(i) no collision;}\\qquad \\text{(ii) } (1,-2)\\text{ and }\\big(\\tfrac1{25},-\\tfrac25\\big)",
+   "hint": "<p>A collision needs the same position at the same time: solve \\(\\vec r(t)=\\vec u(t)\\) with one \\(t\\). For an intersection use different parameters, \\(\\vec r(s)=\\vec u(t)\\): two equations in \\(s\\) and \\(t\\).</p>",
+   "solution": "<p>(i) Same time: \\(t^2=4-3t\\Rightarrow t=1\\) or \\(-4\\), but \\(2t=5t-7\\Rightarrow t=\\tfrac73\\). No common \\(t\\), so no collision.</p><p>(ii) \\(\\vec r(s)=\\vec u(t)\\): \\(s^2=4-3t\\) and \\(2s=5t-7\\Rightarrow t=\\dfrac{2s+7}{5}\\). Substituting, \\(s^2=4-\\dfrac{3(2s+7)}{5}\\Rightarrow5s^2+6s+1=0\\Rightarrow s=-1\\) or \\(s=-\\tfrac15\\).</p><p>\\(s=-1\\): point \\((1,-2)\\) (reached by \\(\\vec u\\) at \\(t=1\\)). \\(s=-\\tfrac15\\): point \\(\\big(\\tfrac1{25},-\\tfrac25\\big)\\) (reached by \\(\\vec u\\) at \\(t=\\tfrac{33}{25}\\)).</p><p>Check \\((1,-2)\\) on \\(\\vec u\\): \\(4-3(1)=1\\), \\(5(1)-7=-2\\). ✓</p>",
+   "accept": [
+    [
+     "No: the paths cross, but the particles reach the crossing points at different times",
+     "(1,-2), (1/25, -2/5)"
+    ],
+    [
+     "No: the paths cross, but the particles reach the crossing points at different times",
+     "(0.04, -0.4), (1, -2)"
+    ]
+   ],
+   "reject": [
+    [
+     "Yes, they collide",
+     "(1,-2), (1/25, -2/5)"
+    ],
+    [
+     "No: the paths cross, but the particles reach the crossing points at different times",
+     "(1,-2)"
+    ],
+    [
+     "No: the paths cross, but the particles reach the crossing points at different times",
+     "(1,2), (1/25, 2/5)"
+    ]
+   ]
+  },
+  {
+   "id": "final-param-04",
+   "topic": "param",
+   "difficulty": 3,
+   "title": "Domain and direction of travel",
+   "prompt": "<p>Consider \\(\\vec r(t)=\\big\\langle\\sqrt{4-t},\\ \\ln(t-1)\\big\\rangle\\). (i) What is the domain of \\(\\vec r\\)? (ii) At \\(t=2\\), in which direction is the particle moving?</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "label": "(i) domain",
+     "options": [
+      "(1, 4]",
+      "[1, 4]",
+      "(1, 4)",
+      "(−∞, 4]"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "label": "(ii) direction at t = 2",
+     "options": [
+      "Left and up",
+      "Right and up",
+      "Left and down",
+      "Right and down"
+     ],
+     "answer": 0
+    }
+   ],
+   "answerTex": "\\text{(i) } (1,4];\\qquad \\text{(ii) left and up: } \\vec r'(2)=\\big\\langle-\\tfrac{1}{2\\sqrt2},\\,1\\big\\rangle",
+   "hint": "<p>Each component must be defined: \\(\\sqrt{4-t}\\) needs \\(t\\le4\\) and \\(\\ln(t-1)\\) needs \\(t>1\\). For the direction, differentiate each component and look at the signs of \\(x'(2)\\) and \\(y'(2)\\).</p>",
+   "solution": "<p>(i) \\(4-t\\ge0\\) and \\(t-1>0\\) together give \\(1&lt;t\\le4\\), i.e. \\((1,4]\\).</p><p>(ii) \\(x'(t)=-\\dfrac{1}{2\\sqrt{4-t}}<0\\) and \\(y'(t)=\\dfrac{1}{t-1}>0\\) for every \\(t\\) in the domain. At \\(t=2\\): \\(\\vec r'(2)=\\big\\langle-\\tfrac{1}{2\\sqrt2},1\\big\\rangle\\), so the particle moves left and up.</p><p>Check: as \\(t\\) increases \\(\\sqrt{4-t}\\) shrinks (moving left) and \\(\\ln(t-1)\\) grows (moving up). ✓ The endpoint \\(t=1\\) is excluded because \\(\\ln0\\) is undefined, while \\(t=4\\) is fine (\\(\\sqrt0=0\\)).</p>",
+   "accept": [
+    [
+     "(1, 4]",
+     "Left and up"
+    ],
+    [
+     "(1, 4]",
+     "Left and up"
+    ]
+   ],
+   "reject": [
+    [
+     "[1, 4]",
+     "Left and up"
+    ],
+    [
+     "(1, 4]",
+     "Right and up"
+    ],
+    [
+     "(1, 4)",
+     "Left and down"
+    ]
+   ]
+  },
+  {
+   "id": "final-param-07",
+   "topic": "param",
+   "difficulty": 3,
+   "title": "A segment meets a parabola",
+   "prompt": "<p>A particle moves in a straight line at constant velocity from \\((-1,4)\\) at \\(t=0\\) to \\((5,1)\\) at \\(t=3\\) s. (i) Find its velocity \\(\\vec v\\), as \\((v_x,v_y)\\), so that \\(\\vec r(t)=\\langle-1,4\\rangle+t\\,\\vec v\\). (ii) At what time is it on the parabola \\(y=x^2\\)?</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "2",
+       "-1"
+      ]
+     ],
+     "label": "(i) velocity"
+    },
+    {
+     "kind": "number",
+     "value": "(3+sqrt(57))/8",
+     "unit": "s",
+     "label": "(ii) t"
+    }
+   ],
+   "answerTex": "\\vec r(t)=\\langle-1+2t,\\ 4-t\\rangle;\\qquad t=\\frac{3+\\sqrt{57}}{8}\\approx1.32\\text{ s}",
+   "hint": "<p>Constant velocity: \\(\\vec r(t)=\\vec r(0)+t\\,\\vec v\\), with \\(\\vec v=\\dfrac{\\text{displacement}}{\\text{time}}\\). Then substitute into \\(y=x^2\\). The quadratic has two roots; only one lies in \\(0\\le t\\le3\\).</p>",
+   "solution": "<p>(i) \\(\\vec v=\\dfrac{\\langle5-(-1),\\,1-4\\rangle}{3}=\\langle2,-1\\rangle\\), so \\(\\vec r(t)=\\langle-1+2t,\\ 4-t\\rangle\\). Check: \\(\\vec r(3)=(5,1)\\). ✓</p><p>(ii) \\(4-t=(-1+2t)^2=1-4t+4t^2\\Rightarrow4t^2-3t-3=0\\Rightarrow t=\\dfrac{3\\pm\\sqrt{57}}{8}\\).</p><p>\\(t=\\frac{3-\\sqrt{57}}{8}\\approx-0.57\\) is before the motion starts, so reject it. The answer is \\(t=\\frac{3+\\sqrt{57}}{8}\\approx1.32\\) s, at about \\((1.64,2.68)\\); check \\(1.64^2\\approx2.68\\). ✓</p>",
+   "accept": [
+    [
+     "(2,-1)",
+     "1.32"
+    ],
+    [
+     "(2, -1)",
+     "(3+sqrt(57))/8"
+    ]
+   ],
+   "reject": [
+    [
+     "(6,-3)",
+     "1.32"
+    ],
+    [
+     "(2,-1)",
+     "-0.569"
+    ],
+    [
+     "(2,-1)",
+     "1.32, -0.569"
+    ]
+   ]
+  },
+  {
+   "id": "final-param-08",
+   "topic": "param",
+   "difficulty": 3,
+   "title": "Choose a so that they collide",
+   "prompt": "<p>Two particles move along \\(\\vec r_1(t)=\\langle t^2,\\ 3t-2\\rangle\\) and \\(\\vec r_2(t)=\\langle4t-a,\\ t+2\\rangle\\). (i) Find the value of \\(a\\) for which the particles collide. (ii) With that \\(a\\), the paths also cross at a second point where there is no collision. Find it.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4",
+     "label": "(i) a"
+    },
+    {
+     "kind": "points",
+     "value": [
+      [
+       "100",
+       "28"
+      ]
+     ],
+     "label": "(ii) other crossing point"
+    }
+   ],
+   "answerTex": "\\text{(i) } a=4\\ (\\text{collision at }t=2,\\ (4,4));\\qquad \\text{(ii) } (100,28)",
+   "hint": "<p>A collision needs both components equal at the same \\(t\\). The \\(y\\)-components don't involve \\(a\\), so they fix the time; the \\(x\\)-components then fix \\(a\\). For (ii), use separate parameters.</p>",
+   "solution": "<p>(i) \\(3t-2=t+2\\Rightarrow t=2\\). Then \\(x\\): \\(2^2=8-a\\Rightarrow a=4\\). Collision at \\(t=2\\), at \\((4,4)\\).</p><p>(ii) \\(\\vec r_1(s)=\\vec r_2(t)\\) with \\(a=4\\): \\(3s-2=t+2\\Rightarrow t=3s-4\\), and \\(s^2=4t-4=12s-20\\Rightarrow s^2-12s+20=0\\Rightarrow s=2\\) or \\(10\\).</p><p>\\(s=2\\) is the collision. \\(s=10\\): \\(\\vec r_1(10)=(100,28)\\), reached by \\(\\vec r_2\\) at \\(t=26\\), not at \\(t=10\\), so it's a crossing only.</p><p>Check: \\(\\vec r_2(26)=\\langle104-4,\\,28\\rangle=(100,28)\\). ✓</p>",
+   "accept": [
+    [
+     "4",
+     "(100,28)"
+    ],
+    [
+     "4.0",
+     "(100, 28)"
+    ]
+   ],
+   "reject": [
+    [
+     "-4",
+     "(100,28)"
+    ],
+    [
+     "4",
+     "(4,4)"
+    ],
+    [
+     "4",
+     "(10,28)"
+    ]
+   ]
+  },
+  {
+   "id": "final-motion-01",
+   "topic": "motion",
+   "difficulty": 1,
+   "title": "Velocity and speed",
+   "prompt": "<p>A particle's position is \\(\\vec r(t)=\\big\\langle\\ln t,\\ \\tfrac1t\\big\\rangle\\) for \\(t>0\\). Find (i) the velocity at \\(t=2\\), as \\((v_x,v_y)\\), and (ii) the speed at \\(t=2\\).</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "1/2",
+       "-1/4"
+      ]
+     ],
+     "label": "(i) velocity"
+    },
+    {
+     "kind": "number",
+     "value": "sqrt(5)/4",
+     "label": "(ii) speed"
+    }
+   ],
+   "answerTex": "\\vec v(2)=\\big\\langle\\tfrac12,-\\tfrac14\\big\\rangle,\\qquad\\text{speed }\\tfrac{\\sqrt5}{4}\\approx0.559",
+   "hint": "<p>Differentiate each component separately. Speed is the magnitude of the velocity vector.</p>",
+   "solution": "<p>\\(\\vec r'(t)=\\big\\langle\\tfrac1t,-\\tfrac1{t^2}\\big\\rangle\\), so \\(\\vec v(2)=\\big\\langle\\tfrac12,-\\tfrac14\\big\\rangle\\) and \\(\\|\\vec v(2)\\|=\\sqrt{\\tfrac14+\\tfrac1{16}}=\\tfrac{\\sqrt5}{4}\\).</p><p>Check: both components make sense: \\(\\ln t\\) increases (positive \\(v_x\\)) and \\(1/t\\) decreases (negative \\(v_y\\)).</p>",
+   "accept": [
+    [
+     "(1/2, -1/4)",
+     "sqrt(5)/4"
+    ],
+    [
+     "(0.5, -0.25)",
+     "0.559"
+    ]
+   ],
+   "reject": [
+    [
+     "(1/2, 1/4)",
+     "sqrt(5)/4"
+    ],
+    [
+     "(1/2, -1/4)",
+     "1/4"
+    ],
+    [
+     "(ln 2, 1/2)",
+     "sqrt(5)/4"
+    ]
+   ]
+  },
+  {
+   "id": "final-motion-02",
+   "topic": "motion",
+   "difficulty": 2,
+   "title": "Where is the motion vertical?",
+   "prompt": "<p>A particle moves along \\(\\vec r(t)=\\big\\langle\\tfrac13t^3-t,\\ t\\big\\rangle\\). (i) Find the positions of the particle at the instants when it is moving exactly vertically. Enter them as \\((x,y)\\), separated by commas. (ii) What is its speed at \\(t=0\\)?</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "-2/3",
+       "1"
+      ],
+      [
+       "2/3",
+       "-1"
+      ]
+     ],
+     "label": "(i) positions"
+    },
+    {
+     "kind": "number",
+     "value": "sqrt(2)",
+     "label": "(ii) speed at t = 0"
+    }
+   ],
+   "answerTex": "\\text{(i) } \\big(-\\tfrac23,1\\big)\\text{ and }\\big(\\tfrac23,-1\\big);\\qquad \\text{(ii) } \\sqrt2",
+   "hint": "<p>Vertical motion means the horizontal component of the velocity is zero (while the vertical component is not). Find those \\(t\\) values, then substitute back into \\(\\vec r\\), not into \\(\\vec v\\).</p>",
+   "solution": "<p>\\(\\vec v(t)=\\langle t^2-1,\\ 1\\rangle\\). \\(v_x=0\\) when \\(t=\\pm1\\) (and \\(v_y=1\\ne0\\), so the motion really is vertical then).</p><p>\\(\\vec r(1)=\\big\\langle\\tfrac13-1,1\\big\\rangle=\\big(-\\tfrac23,1\\big)\\) and \\(\\vec r(-1)=\\big(\\tfrac23,-1\\big)\\).</p><p>(ii) \\(\\vec v(0)=\\langle-1,1\\rangle\\), speed \\(\\sqrt2\\).</p><p>Common slip: reporting \\(t=\\pm1\\) or \\(\\vec v(\\pm1)=\\langle0,1\\rangle\\) instead of the positions.</p>",
+   "accept": [
+    [
+     "(-2/3, 1), (2/3, -1)",
+     "sqrt(2)"
+    ],
+    [
+     "(0.6667, -1), (-0.6667, 1)",
+     "1.414"
+    ]
+   ],
+   "reject": [
+    [
+     "(1, 1), (-1, -1)",
+     "sqrt(2)"
+    ],
+    [
+     "(-2/3, 1), (2/3, -1)",
+     "1"
+    ],
+    [
+     "(0, 1)",
+     "sqrt(2)"
+    ]
+   ]
+  },
+  {
+   "id": "final-motion-05",
+   "topic": "motion",
+   "difficulty": 2,
+   "title": "Velocity and acceleration from a table",
+   "prompt": "<p>A cart's position along a track is recorded:</p><table class=\"data-table small\"><tr><th>\\(t\\) (s)</th><td>0</td><td>0.5</td><td>1.0</td><td>1.5</td><td>2.0</td></tr><tr><th>\\(x\\) (m)</th><td>0</td><td>1.2</td><td>3.1</td><td>5.6</td><td>8.0</td></tr></table><p>(i) Estimate \\(v(1)\\) using the symmetric difference \\(\\dfrac{x(1.5)-x(0.5)}{1.5-0.5}\\). (ii) Estimate \\(a(1)\\) by estimating \\(v\\) at \\(t=0.75\\) and \\(t=1.25\\) from neighbouring readings, then taking the difference quotient of those.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "22/5",
+     "unit": "m/s",
+     "label": "(i) v(1)"
+    },
+    {
+     "kind": "number",
+     "value": "12/5",
+     "unit": "m/s²",
+     "label": "(ii) a(1)"
+    }
+   ],
+   "answerTex": "v(1)\\approx4.4\\text{ m/s},\\qquad a(1)\\approx2.4\\text{ m/s}^2",
+   "hint": "<p>Velocity is the rate of change of position, so estimate it with \\(\\Delta x/\\Delta t\\). Acceleration is the rate of change of velocity: estimate \\(v\\) on the intervals either side of \\(t=1\\), then do \\(\\Delta v/\\Delta t\\).</p>",
+   "solution": "<p>(i) \\(v(1)\\approx\\dfrac{5.6-1.2}{1.0}=4.4\\) m/s.</p><p>(ii) \\(v(0.75)\\approx\\dfrac{3.1-1.2}{0.5}=3.8\\) m/s and \\(v(1.25)\\approx\\dfrac{5.6-3.1}{0.5}=5.0\\) m/s, so \\(a(1)\\approx\\dfrac{5.0-3.8}{0.5}=2.4\\) m/s².</p><p>Check the units: m ÷ s for velocity, (m/s) ÷ s for acceleration. Write each quotient out, not just the number: that's where the method marks are.</p>",
+   "accept": [
+    [
+     "4.4",
+     "2.4"
+    ],
+    [
+     "22/5",
+     "12/5"
+    ]
+   ],
+   "reject": [
+    [
+     "3.1",
+     "2.4"
+    ],
+    [
+     "4.4",
+     "1.2"
+    ],
+    [
+     "8.8",
+     "2.4"
+    ]
+   ]
+  },
+  {
+   "id": "final-motion-06",
+   "topic": "motion",
+   "difficulty": 2,
+   "title": "When is the particle at rest?",
+   "prompt": "<p>A particle moves with \\(\\vec r(t)=\\langle2t-t^2,\\ t^3-3t\\rangle\\) (metres, seconds), \\(t\\) any real number. (i) At what time is it at rest? (ii) Find its acceleration at that time, as \\((a_x,a_y)\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1",
+     "unit": "s",
+     "label": "(i) t"
+    },
+    {
+     "kind": "points",
+     "value": [
+      [
+       "-2",
+       "6"
+      ]
+     ],
+     "label": "(ii) acceleration"
+    }
+   ],
+   "answerTex": "\\text{(i) } t=1;\\quad \\text{(ii) } \\vec a(1)=\\langle-2,6\\rangle\\text{ m/s}^2",
+   "hint": "<p>At rest means the whole velocity vector is zero: <em>both</em> components at the same time. Solve each component and keep only the times they share.</p>",
+   "solution": "<p>\\(\\vec v(t)=\\langle2-2t,\\ 3t^2-3\\rangle\\). \\(v_x=0\\) only at \\(t=1\\); \\(v_y=0\\) at \\(t=\\pm1\\). Both are zero only at \\(t=1\\). (At \\(t=-1\\), \\(v_x=4\\ne0\\): the particle is moving horizontally, not at rest.)</p><p>(ii) \\(\\vec a(t)=\\langle-2,\\ 6t\\rangle\\), so \\(\\vec a(1)=\\langle-2,6\\rangle\\) m/s².</p><p>Check: at \\(t=1\\) the particle is at \\((1,-2)\\) and \\(\\vec v\\) changes from pointing right-and-down to left-and-up there, consistent with a stop. ✓</p>",
+   "accept": [
+    [
+     "1",
+     "(-2, 6)"
+    ],
+    [
+     "1.0",
+     "(-2,6)"
+    ]
+   ],
+   "reject": [
+    [
+     "-1",
+     "(-2, -6)"
+    ],
+    [
+     "1",
+     "(-2, -6)"
+    ],
+    [
+     "1",
+     "(0, 0)"
+    ]
+   ]
+  },
+  {
+   "id": "final-motion-03",
+   "topic": "motion",
+   "difficulty": 3,
+   "title": "Design a circular trajectory",
+   "prompt": "<p>Design a vector function \\(\\vec r(t)=\\langle x(t),y(t)\\rangle\\) (metres, seconds) for a particle that moves on a circle of radius 5 m centred at \\((-2,3)\\) at a constant speed of 10 m/s, starting at the rightmost point of the circle at \\(t=0\\) and travelling counterclockwise.</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "-2+5*cos(2*t)",
+     "vars": {
+      "t": [
+       0,
+       3
+      ]
+     },
+     "label": "x(t) ="
+    },
+    {
+     "kind": "expr",
+     "value": "3+5*sin(2*t)",
+     "vars": {
+      "t": [
+       0,
+       3
+      ]
+     },
+     "label": "y(t) ="
+    }
+   ],
+   "answerTex": "\\vec r(t)=\\langle-2+5\\cos2t,\\ 3+5\\sin2t\\rangle",
+   "hint": "<p>Start from \\(\\langle h+R\\cos(\\omega t),\\,k+R\\sin(\\omega t)\\rangle\\), which starts at the rightmost point and goes counterclockwise. The speed of this motion is \\(R\\omega\\); choose \\(\\omega\\) to make it 10.</p>",
+   "solution": "<p>Centre \\((h,k)=(-2,3)\\), radius \\(R=5\\). With \\(\\vec r(t)=\\langle-2+5\\cos\\omega t,\\ 3+5\\sin\\omega t\\rangle\\): \\(\\vec r(0)=(3,3)\\), the rightmost point ✓, and \\(\\vec v(t)=\\langle-5\\omega\\sin\\omega t,\\ 5\\omega\\cos\\omega t\\rangle\\) has constant magnitude \\(5\\omega\\). Speed 10 needs \\(\\omega=2\\):</p>\\[\\vec r(t)=\\langle-2+5\\cos2t,\\ 3+5\\sin2t\\rangle.\\]<p>Check direction: \\(\\vec v(0)=\\langle0,10\\rangle\\), straight up from the rightmost point, which is counterclockwise. ✓ (A clockwise design would use \\(-\\sin2t\\).)</p>",
+   "accept": [
+    [
+     "-2+5cos(2t)",
+     "3+5sin(2t)"
+    ],
+    [
+     "5cos(2t)-2",
+     "5sin(2t)+3"
+    ]
+   ],
+   "reject": [
+    [
+     "-2+5cos(2t)",
+     "3-5sin(2t)"
+    ],
+    [
+     "-2+5cos(10t)",
+     "3+5sin(10t)"
+    ],
+    [
+     "-2+5cos(t)",
+     "3+5sin(t)"
+    ]
+   ]
+  },
+  {
+   "id": "final-motion-04",
+   "topic": "motion",
+   "difficulty": 3,
+   "title": "When to let go",
+   "prompt": "<p>A cart follows the track \\(\\vec r(t)=\\langle t,\\ t^2\\rangle\\) (metres, seconds). A rider who lets go at time \\(t\\) flies off in a straight line in the direction of the velocity at that instant. (i) At what time should the rider let go in order to reach the point \\((3,5)\\)? (ii) What is the rider's speed at that moment?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1",
+     "unit": "s",
+     "label": "(i) t"
+    },
+    {
+     "kind": "number",
+     "value": "sqrt(5)",
+     "unit": "m/s",
+     "label": "(ii) speed"
+    }
+   ],
+   "answerTex": "\\text{(i) } t=1\\text{ s},\\qquad \\text{(ii) } \\sqrt5\\approx2.24\\text{ m/s}",
+   "hint": "<p>The rider travels along the tangent line at the release point \\((a,a^2)\\), whose slope is \\(2a\\). Require that line to pass through \\((3,5)\\). You will get two candidate times: check which one has the rider moving <em>towards</em> \\((3,5)\\) rather than away from it.</p>",
+   "solution": "<p>Tangent line at \\(t=a\\): through \\((a,a^2)\\) with slope \\(2a\\). Passing through \\((3,5)\\): \\(5-a^2=2a(3-a)\\Rightarrow a^2-6a+5=0\\Rightarrow a=1\\) or \\(a=5\\).</p><p>At \\(a=1\\): position \\((1,1)\\), velocity \\(\\langle1,2\\rangle\\), and \\((3,5)-(1,1)=\\langle2,4\\rangle=2\\langle1,2\\rangle\\): the rider flies toward the target. ✓</p><p>At \\(a=5\\): position \\((5,25)\\), velocity \\(\\langle1,10\\rangle\\), but \\((3,5)-(5,25)=\\langle-2,-20\\rangle=-2\\langle1,10\\rangle\\): the target is <em>behind</em> the rider, who would fly away from it. ✗</p><p>So \\(t=1\\) s, and the speed then is \\(\\|\\langle1,2\\rangle\\|=\\sqrt5\\) m/s.</p>",
+   "accept": [
+    [
+     "1",
+     "sqrt(5)"
+    ],
+    [
+     "1.0",
+     "2.24"
+    ]
+   ],
+   "reject": [
+    [
+     "5",
+     "sqrt(101)"
+    ],
+    [
+     "1",
+     "5"
+    ],
+    [
+     "1",
+     "2"
+    ]
+   ]
+  },
+  {
+   "id": "final-motion-07",
+   "topic": "motion",
+   "difficulty": 3,
+   "title": "Off-centre circle, clockwise, scaled time",
+   "prompt": "<p>Design \\(\\vec r(t)=\\langle x(t),y(t)\\rangle\\) (metres, seconds) for a particle moving clockwise at a constant speed of \\(4\\sqrt3\\) m/s on the circle of radius 4 centred at \\((1,-2)\\), starting at the <em>top</em> of the circle at \\(t=0\\).</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "1+4*sin(sqrt(3)*t)",
+     "vars": {
+      "t": [
+       0,
+       4
+      ]
+     },
+     "label": "(i) x(t) ="
+    },
+    {
+     "kind": "expr",
+     "value": "-2+4*cos(sqrt(3)*t)",
+     "vars": {
+      "t": [
+       0,
+       4
+      ]
+     },
+     "label": "(ii) y(t) ="
+    }
+   ],
+   "answerTex": "\\vec r(t)=\\big\\langle1+4\\sin(\\sqrt3\\,t),\\ -2+4\\cos(\\sqrt3\\,t)\\big\\rangle,\\qquad T=\\frac{2\\pi}{\\sqrt3}\\approx3.63\\text{ s}",
+   "hint": "<p>Three separate decisions: the <strong>centre</strong> is added on (\\(1+\\dots\\), \\(-2+\\dots\\)); the <strong>start</strong> at the top means \\(\\vec r(0)=(1,2)\\); the <strong>speed</strong> \\(R\\omega=4\\sqrt3\\) fixes \\(\\omega\\). Then check the direction with \\(\\vec r'(0)\\). Markers check each one separately.</p>",
+   "solution": "<p>Try \\(\\vec r(t)=\\langle1+4\\sin\\omega t,\\ -2+4\\cos\\omega t\\rangle\\). Then \\(\\vec r(0)=(1,2)\\), the top. ✓</p><p>\\(\\vec r'(t)=\\langle4\\omega\\cos\\omega t,\\ -4\\omega\\sin\\omega t\\rangle\\) has magnitude \\(4\\omega\\), so \\(4\\omega=4\\sqrt3\\Rightarrow\\omega=\\sqrt3\\).</p><p>\\(\\vec r'(0)=\\langle4\\sqrt3,0\\rangle\\): moving right from the top, which is clockwise. ✓</p><p>One revolution takes \\(T=\\dfrac{2\\pi}{\\omega}=\\dfrac{2\\pi}{\\sqrt3}\\approx3.63\\) s (or circumference ÷ speed: \\(\\frac{8\\pi}{4\\sqrt3}\\), the same).</p><p>The usual wrong answer is \\(\\langle4\\cos t,4\\sin t\\rangle\\): centred at the origin, starting on the right, counterclockwise, and too slow.</p>",
+   "accept": [
+    [
+     "1+4sin(sqrt(3)t)",
+     "-2+4cos(sqrt(3)t)"
+    ],
+    [
+     "1+4cos(sqrt(3)t - pi/2)",
+     "4cos(sqrt(3)t)-2"
+    ]
+   ],
+   "reject": [
+    [
+     "4sin(sqrt(3)t)",
+     "4cos(sqrt(3)t)"
+    ],
+    [
+     "1-4sin(sqrt(3)t)",
+     "-2+4cos(sqrt(3)t)"
+    ],
+    [
+     "1+4sin(t)",
+     "-2+4cos(t)"
+    ]
+   ]
+  },
+  {
+   "id": "final-motion-08",
+   "topic": "motion",
+   "difficulty": 3,
+   "title": "Acceleration on a circular track",
+   "prompt": "<p>A car drives at constant speed around a circular track of radius 50 m centred at the origin. The magnitude of its acceleration is 8 m/s². (i) Find its speed. (ii) When the car is at \\((0,50)\\), what is its acceleration vector?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "20",
+     "unit": "m/s",
+     "label": "(i) speed"
+    },
+    {
+     "kind": "points",
+     "value": [
+      [
+       "0",
+       "-8"
+      ]
+     ],
+     "label": "(ii) acceleration"
+    }
+   ],
+   "answerTex": "v=20\\text{ m/s},\\quad T=5\\pi\\approx15.7\\text{ s},\\quad \\vec a=\\langle0,-8\\rangle\\text{ m/s}^2",
+   "hint": "<p>For \\(\\vec r=\\langle R\\cos\\omega t,R\\sin\\omega t\\rangle\\): speed \\(R\\omega\\), acceleration \\(\\vec a=-\\omega^2\\vec r\\), magnitude \\(R\\omega^2=v^2/R\\), pointing at the centre.</p>",
+   "solution": "<p>(i) \\(\\|\\vec a\\|=\\dfrac{v^2}{R}\\Rightarrow v^2=8\\cdot50=400\\Rightarrow v=20\\) m/s.</p><p>(ii) \\(\\vec a=-\\omega^2\\vec r\\) with \\(\\omega=v/R=0.4\\): \\(\\vec a=-0.16\\langle0,50\\rangle=\\langle0,-8\\rangle\\) m/s², straight down towards the centre. (A lap takes \\(\\frac{2\\pi R}{v}=5\\pi\\approx15.7\\) s.)</p><p>Check: the direction doesn't depend on which way the car goes round; acceleration always points to the centre for uniform circular motion. ✓</p>",
+   "accept": [
+    [
+     "20",
+     "(0,-8)"
+    ],
+    [
+     "20.0",
+     "(0, -8)"
+    ]
+   ],
+   "reject": [
+    [
+     "20",
+     "(0,8)"
+    ],
+    [
+     "400",
+     "(0,-8)"
+    ],
+    [
+     "20",
+     "(-8,0)"
+    ]
+   ]
+  },
+  {
+   "id": "final-proj-01",
+   "topic": "proj",
+   "difficulty": 1,
+   "title": "Inverse trig by hand",
+   "prompt": "<p>(i) Find the exact value of \\(\\arcsin\\!\\big(\\sin\\tfrac{8\\pi}{3}\\big)\\). (ii) Simplify \\(\\cos(\\arctan x)\\) to an algebraic expression in \\(x\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "pi/3",
+     "label": "(i)"
+    },
+    {
+     "kind": "expr",
+     "value": "1/sqrt(1+x^2)",
+     "vars": {
+      "x": [
+       -3,
+       3
+      ]
+     },
+     "label": "(ii)"
+    }
+   ],
+   "answerTex": "\\text{(i) } \\tfrac{\\pi}{3},\\qquad \\text{(ii) } \\frac{1}{\\sqrt{1+x^2}}",
+   "hint": "<p>(i) \\(\\arcsin\\) only returns angles in \\([-\\tfrac{\\pi}{2},\\tfrac{\\pi}{2}]\\), so the answer is not \\(\\tfrac{8\\pi}{3}\\). Find \\(\\sin\\tfrac{8\\pi}{3}\\) first. (ii) Draw a right triangle with \\(\\tan\\theta=x\\) (opposite \\(x\\), adjacent 1) and read off \\(\\cos\\theta\\).</p>",
+   "solution": "<p>(i) \\(\\tfrac{8\\pi}{3}=2\\pi+\\tfrac{2\\pi}{3}\\), so \\(\\sin\\tfrac{8\\pi}{3}=\\sin\\tfrac{2\\pi}{3}=\\tfrac{\\sqrt3}{2}\\), and \\(\\arcsin\\tfrac{\\sqrt3}{2}=\\tfrac{\\pi}{3}\\) (the one angle in \\([-\\tfrac\\pi2,\\tfrac\\pi2]\\) with that sine).</p><p>(ii) Let \\(\\theta=\\arctan x\\), so \\(\\tan\\theta=x\\) with \\(\\theta\\in(-\\tfrac\\pi2,\\tfrac\\pi2)\\). In a right triangle with opposite side \\(x\\) and adjacent side 1 the hypotenuse is \\(\\sqrt{1+x^2}\\), so \\(\\cos\\theta=\\dfrac{1}{\\sqrt{1+x^2}}\\). This is positive, matching \\(\\cos\\theta>0\\) on \\((-\\tfrac\\pi2,\\tfrac\\pi2)\\) for negative \\(x\\) too.</p><p>Check (ii) at \\(x=1\\): \\(\\cos\\tfrac\\pi4=\\tfrac{1}{\\sqrt2}\\). ✓</p>",
+   "accept": [
+    [
+     "pi/3",
+     "1/sqrt(1+x^2)"
+    ],
+    [
+     "1.047",
+     "(1+x^2)^(-1/2)"
+    ]
+   ],
+   "reject": [
+    [
+     "8pi/3",
+     "1/sqrt(1+x^2)"
+    ],
+    [
+     "2pi/3",
+     "1/sqrt(1+x^2)"
+    ],
+    [
+     "pi/3",
+     "x/sqrt(1+x^2)"
+    ]
+   ]
+  },
+  {
+   "id": "final-proj-02",
+   "topic": "proj",
+   "difficulty": 2,
+   "title": "Derivatives of inverse trig functions",
+   "prompt": "<p>(i) Find \\(\\dfrac{d}{dx}\\arcsin(x^2)\\). (ii) Find the value of \\(\\dfrac{d}{dx}\\arctan(\\sqrt x)\\) at \\(x=4\\).</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "2*x/sqrt(1-x^4)",
+     "vars": {
+      "x": [
+       -0.9,
+       0.9
+      ]
+     },
+     "label": "(i)"
+    },
+    {
+     "kind": "number",
+     "value": "1/20",
+     "label": "(ii)"
+    }
+   ],
+   "answerTex": "\\text{(i) } \\frac{2x}{\\sqrt{1-x^4}},\\qquad \\text{(ii) } \\frac1{20}",
+   "hint": "<p>\\(\\frac{d}{du}\\arcsin u=\\dfrac{1}{\\sqrt{1-u^2}}\\) and \\(\\frac{d}{du}\\arctan u=\\dfrac{1}{1+u^2}\\); then multiply by the inner derivative (chain rule).</p>",
+   "solution": "<p>(i) With \\(u=x^2\\): \\(\\dfrac{1}{\\sqrt{1-x^4}}\\cdot2x=\\dfrac{2x}{\\sqrt{1-x^4}}\\).</p><p>(ii) With \\(u=\\sqrt x\\): \\(\\dfrac{1}{1+x}\\cdot\\dfrac{1}{2\\sqrt x}\\). At \\(x=4\\): \\(\\dfrac15\\cdot\\dfrac14=\\dfrac1{20}\\).</p><p>Check (ii) numerically: \\(\\arctan\\sqrt{4.01}-\\arctan2\\approx0.0005\\), divided by \\(0.01\\) gives \\(0.05\\). ✓</p>",
+   "accept": [
+    [
+     "2x/sqrt(1-x^4)",
+     "1/20"
+    ],
+    [
+     "2x(1-x^4)^(-1/2)",
+     "0.05"
+    ]
+   ],
+   "reject": [
+    [
+     "1/sqrt(1-x^4)",
+     "1/20"
+    ],
+    [
+     "2x/sqrt(1-x^2)",
+     "1/20"
+    ],
+    [
+     "2x/sqrt(1-x^4)",
+     "1/5"
+    ]
+   ]
+  },
+  {
+   "id": "final-proj-05",
+   "topic": "proj",
+   "difficulty": 2,
+   "title": "Undoing a trig function",
+   "prompt": "<p>(i) Find \\(\\arccos\\!\\big(\\cos\\tfrac{5\\pi}{3}\\big)\\). (ii) Simplify \\(\\sin(2\\arctan x)\\) to an algebraic expression.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "pi/3",
+     "label": "(i)"
+    },
+    {
+     "kind": "expr",
+     "value": "2*x/(1+x^2)",
+     "vars": {
+      "x": [
+       -3,
+       3
+      ]
+     },
+     "label": "(ii)"
+    }
+   ],
+   "answerTex": "\\text{(i) }\\tfrac\\pi3,\\quad\\text{(ii) }\\frac{2x}{1+x^2}",
+   "hint": "<p>\\(\\arccos\\) returns angles in \\([0,\\pi]\\): find the angle in that range with the same cosine. For (ii), let \\(\\theta=\\arctan x\\), draw the triangle, and use \\(\\sin2\\theta=2\\sin\\theta\\cos\\theta\\).</p>",
+   "solution": "<p>(i) \\(\\cos\\frac{5\\pi}{3}=\\frac12\\), and the angle in \\([0,\\pi]\\) with cosine \\(\\frac12\\) is \\(\\frac\\pi3\\).</p><p>(ii) \\(\\theta=\\arctan x\\): opposite \\(x\\), adjacent 1, hypotenuse \\(\\sqrt{1+x^2}\\). \\(\\sin2\\theta=2\\cdot\\frac{x}{\\sqrt{1+x^2}}\\cdot\\frac{1}{\\sqrt{1+x^2}}=\\frac{2x}{1+x^2}\\).</p><p>The same idea with arctan: \\(\\arctan(\\tan\\frac{3\\pi}{4})=-\\frac\\pi4\\), since arctan returns angles in \\((-\\frac\\pi2,\\frac\\pi2)\\). Check (ii) at \\(x=1\\): \\(\\sin(2\\cdot\\frac\\pi4)=1\\) and \\(\\frac{2}{2}=1\\). ✓</p>",
+   "accept": [
+    [
+     "pi/3",
+     "2x/(1+x^2)"
+    ],
+    [
+     "1.047",
+     "2x/(x^2+1)"
+    ]
+   ],
+   "reject": [
+    [
+     "5pi/3",
+     "2x/(1+x^2)"
+    ],
+    [
+     "-pi/3",
+     "2x/(1+x^2)"
+    ],
+    [
+     "pi/3",
+     "2x/sqrt(1+x^2)"
+    ]
+   ]
+  },
+  {
+   "id": "final-proj-06",
+   "topic": "proj",
+   "difficulty": 2,
+   "title": "A kick from level ground",
+   "prompt": "<p>A ball is kicked from level ground at 25 m/s, \\(30^\\circ\\) above the horizontal. Take \\(g=9.8\\) m/s² and ignore air resistance. Find (i) the maximum height and (ii) the range.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "3125/392",
+     "unit": "m",
+     "label": "(i) max height"
+    },
+    {
+     "kind": "number",
+     "value": "25*cos(pi/6)*125/49",
+     "unit": "m",
+     "label": "(ii) range"
+    }
+   ],
+   "answerTex": "h_{\\max}\\approx7.97\\text{ m},\\quad R\\approx55.2\\text{ m}",
+   "hint": "<p>Split the launch velocity: \\(v_x=25\\cos30^\\circ\\), \\(v_y=25\\sin30^\\circ=12.5\\). Then \\(y(t)=12.5t-4.9t^2\\). Landing: \\(y=0\\), \\(t>0\\). Top: \\(y'(t)=0\\).</p>",
+   "solution": "<p>Flight time: \\(12.5t-4.9t^2=0\\Rightarrow T=\\dfrac{12.5}{4.9}\\approx2.55\\) s.</p><p>(i) \\(y'(t)=12.5-9.8t=0\\) at \\(t\\approx1.276\\) s; \\(h_{\\max}=\\dfrac{12.5^2}{2(9.8)}\\approx7.97\\) m.</p><p>(ii) \\(x(T)=25\\cos30^\\circ\\cdot2.551\\approx21.65\\cdot2.551\\approx55.2\\) m.</p><p>Check: the peak is at half the flight time, as it must be on level ground. ✓</p>",
+   "accept": [
+    [
+     "7.97",
+     "55.2"
+    ],
+    [
+     "3125/392",
+     "55.23"
+    ]
+   ],
+   "reject": [
+    [
+     "31.9",
+     "55.2"
+    ],
+    [
+     "7.97",
+     "63.8"
+    ],
+    [
+     "2.55",
+     "55.2"
+    ]
+   ]
+  },
+  {
+   "id": "final-proj-03",
+   "topic": "proj",
+   "difficulty": 3,
+   "title": "Launched from a cliff",
+   "prompt": "<p>A ball is thrown from the top of a 20 m cliff with initial velocity \\(\\langle12,16\\rangle\\) m/s (horizontal, vertical). Take \\(g=9.8\\) m/s² and ignore air resistance. (i) When does it hit the ground (\\(y=0\\))? (ii) What is its speed on impact? Give 3 significant figures.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "(80+90*sqrt(2))/49",
+     "unit": "s",
+     "label": "(i) t"
+    },
+    {
+     "kind": "number",
+     "value": "sqrt(144+(16-9.8*(80+90*sqrt(2))/49)^2)",
+     "unit": "m/s",
+     "label": "(ii) speed"
+    }
+   ],
+   "answerTex": "\\text{(i) } t=\\frac{80+90\\sqrt2}{49}\\approx4.23\\text{ s},\\qquad \\text{(ii) } \\approx28.1\\text{ m/s}",
+   "hint": "<p>With constant acceleration \\(\\langle0,-9.8\\rangle\\), \\(\\vec r(t)=\\langle12t,\\ 20+16t-4.9t^2\\rangle\\). Set the \\(y\\)-component to zero (take the positive root). Speed on impact is \\(\\|\\vec v\\|\\) at that time, with \\(\\vec v(t)=\\langle12,\\ 16-9.8t\\rangle\\).</p>",
+   "solution": "<p>\\(\\vec v(t)=\\langle12,\\ 16-9.8t\\rangle\\), \\(\\vec r(t)=\\langle12t,\\ 20+16t-4.9t^2\\rangle\\).</p><p>(i) \\(4.9t^2-16t-20=0\\Rightarrow t=\\dfrac{16+\\sqrt{256+392}}{9.8}=\\dfrac{16+18\\sqrt2}{9.8}\\approx4.23\\) s (the negative root is before the throw).</p><p>(ii) \\(v_y(4.23)=16-9.8(4.23)\\approx-25.5\\) m/s, so speed \\(=\\sqrt{12^2+25.5^2}\\approx28.1\\) m/s.</p><p>Check with energy: \\(\\tfrac12v^2=\\tfrac12(12^2+16^2)+9.8(20)\\Rightarrow v^2=400+392=792\\), \\(v\\approx28.1\\). ✓</p>",
+   "accept": [
+    [
+     "4.23",
+     "28.1"
+    ],
+    [
+     "(16+18sqrt(2))/9.8",
+     "sqrt(792)"
+    ]
+   ],
+   "reject": [
+    [
+     "0.965",
+     "28.1"
+    ],
+    [
+     "4.23",
+     "25.5"
+    ],
+    [
+     "3.27",
+     "28.1"
+    ]
+   ]
+  },
+  {
+   "id": "final-proj-04",
+   "topic": "proj",
+   "difficulty": 3,
+   "title": "Two launch angles for one range",
+   "prompt": "<p>A projectile is fired from ground level at 60 m/s and lands 300 m down range on level ground (\\(g=9.8\\) m/s²). Find both possible launch angles, in radians to 3 significant figures: (i) the lower angle and (ii) the higher angle.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "arcsin(49/60)/2",
+     "unit": "rad",
+     "label": "(i) lower angle"
+    },
+    {
+     "kind": "number",
+     "value": "(pi-arcsin(49/60))/2",
+     "unit": "rad",
+     "label": "(ii) higher angle"
+    }
+   ],
+   "answerTex": "\\text{(i) } \\alpha=\\tfrac12\\arcsin\\!\\big(\\tfrac{49}{60}\\big)\\approx0.478\\text{ rad},\\qquad \\text{(ii) } \\tfrac{\\pi}{2}-0.478\\approx1.09\\text{ rad}",
+   "hint": "<p>Range \\(=\\dfrac{v_0^2\\sin2\\alpha}{g}\\) (from \\(\\vec r(t)=\\langle60\\cos\\alpha\\,t,\\ 60\\sin\\alpha\\,t-4.9t^2\\rangle\\) and the landing time). Solving \\(\\sin2\\alpha=k\\) with a calculator gives one angle, but \\(\\sin\\) also equals \\(k\\) at \\(\\pi-2\\alpha\\).</p>",
+   "solution": "<p>Landing time: \\(60\\sin\\alpha\\,t-4.9t^2=0\\Rightarrow t=\\dfrac{60\\sin\\alpha}{4.9}\\). Range \\(=60\\cos\\alpha\\cdot t=\\dfrac{3600\\cdot2\\sin\\alpha\\cos\\alpha}{9.8}=\\dfrac{3600\\sin2\\alpha}{9.8}\\).</p>\\[\\frac{3600\\sin2\\alpha}{9.8}=300\\Rightarrow\\sin2\\alpha=\\frac{2940}{3600}=\\frac{49}{60}\\approx0.8167.\\]<p>\\(2\\alpha=\\arcsin(0.8167)\\approx0.9556\\) or \\(2\\alpha=\\pi-0.9556\\approx2.186\\). So \\(\\alpha\\approx0.478\\) rad (\\(27.4^\\circ\\)) or \\(\\alpha\\approx1.093\\) rad (\\(62.6^\\circ\\)).</p><p>Check: the two angles are symmetric about \\(\\pi/4\\) (\\(0.478+1.093=1.571\\)), as they must be since \\(\\sin2\\alpha\\) is symmetric about \\(2\\alpha=\\pi/2\\). ✓</p>",
+   "accept": [
+    [
+     "0.478",
+     "1.09"
+    ],
+    [
+     "arcsin(49/60)/2",
+     "pi/2 - arcsin(49/60)/2"
+    ]
+   ],
+   "reject": [
+    [
+     "0.956",
+     "2.19"
+    ],
+    [
+     "0.478",
+     "0.478"
+    ],
+    [
+     "27.4",
+     "62.6"
+    ]
+   ]
+  },
+  {
+   "id": "final-proj-07",
+   "topic": "proj",
+   "difficulty": 3,
+   "title": "Two angles that hit the target",
+   "prompt": "<p>A ball is launched from the ground at 20 m/s and must pass through a point 30 m away horizontally and 5 m up (\\(g=9.8\\) m/s²). Find both possible launch angles, in radians. Enter the smaller first.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "atan((200-11*sqrt(71))/147)",
+     "unit": "rad",
+     "label": "smaller angle"
+    },
+    {
+     "kind": "number",
+     "value": "atan((200+11*sqrt(71))/147)",
+     "unit": "rad",
+     "label": "larger angle"
+    }
+   ],
+   "answerTex": "\\theta\\approx0.631\\text{ rad }(36.1^\\circ)\\ \\text{or}\\ \\theta\\approx1.105\\text{ rad }(63.3^\\circ)",
+   "hint": "<p>Eliminate time: \\(t=\\dfrac{30}{20\\cos\\theta}\\), then \\(y=30\\tan\\theta-\\dfrac{9.8\\cdot30^2}{2\\cdot20^2\\cos^2\\theta}\\). Use \\(\\dfrac{1}{\\cos^2\\theta}=1+\\tan^2\\theta\\) to get a quadratic in \\(\\tan\\theta\\). Two roots, two angles.</p>",
+   "solution": "<p>With \\(T=\\tan\\theta\\): \\(5=30T-11.025(1+T^2)\\Rightarrow11.025T^2-30T+16.025=0\\).</p>\\[T=\\frac{30\\pm\\sqrt{900-706.7}}{22.05}\\approx0.7300\\ \\text{or}\\ 1.9911.\\]<p>So \\(\\theta=\\arctan(0.7300)\\approx0.631\\) rad or \\(\\theta=\\arctan(1.9911)\\approx1.105\\) rad.</p><p>Check the low shot: \\(\\cos\\theta\\approx0.808\\), \\(t=30/(20\\cdot0.808)\\approx1.857\\) s, \\(y=20(0.590)(1.857)-4.9(1.857)^2\\approx21.9-16.9=5.0\\) m. ✓ Both angles work; leaving one out is a missed solution.</p>",
+   "accept": [
+    [
+     "0.631",
+     "1.105"
+    ],
+    [
+     "0.6306",
+     "1.1054"
+    ]
+   ],
+   "reject": [
+    [
+     "0.631",
+     "0.631"
+    ],
+    [
+     "36.1",
+     "63.3"
+    ],
+    [
+     "1.105",
+     "0.631"
+    ]
+   ]
+  },
+  {
+   "id": "final-proj-08",
+   "topic": "proj",
+   "difficulty": 3,
+   "title": "Tracking a rocket's angle",
+   "prompt": "<p>A camera on the ground 100 m from a launch pad tracks a rocket rising vertically with height \\(h(t)=5t^2\\) m. Let \\(\\theta\\) be the camera's angle of elevation. Find (i) \\(\\theta\\) at \\(t=4\\) s and (ii) \\(\\dfrac{d\\theta}{dt}\\) at \\(t=4\\) s.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "atan(4/5)",
+     "unit": "rad",
+     "label": "(i) θ"
+    },
+    {
+     "kind": "number",
+     "value": "10/41",
+     "unit": "rad/s",
+     "label": "(ii) dθ/dt"
+    }
+   ],
+   "answerTex": "\\theta=\\arctan0.8\\approx0.675\\text{ rad},\\qquad \\frac{d\\theta}{dt}=\\frac{10}{41}\\approx0.244\\text{ rad/s}",
+   "hint": "<p>\\(\\theta(t)=\\arctan\\!\\Big(\\dfrac{h(t)}{100}\\Big)\\). Differentiate with \\(\\dfrac{d}{du}\\arctan u=\\dfrac{1}{1+u^2}\\) and the chain rule.</p>",
+   "solution": "<p>At \\(t=4\\): \\(h=80\\), \\(h'(t)=10t=40\\).</p><p>(i) \\(\\theta=\\arctan(0.8)\\approx0.675\\) rad.</p><p>(ii) \\(\\dfrac{d\\theta}{dt}=\\dfrac{1}{1+(h/100)^2}\\cdot\\dfrac{h'}{100}=\\dfrac{1}{1.64}\\cdot0.4=\\dfrac{10}{41}\\approx0.244\\) rad/s.</p><p>Check: \\(\\theta(4.01)=\\arctan(80.4005/100)\\approx0.67718\\) vs \\(0.67474\\), so the rate is about \\(0.244\\). ✓</p>",
+   "accept": [
+    [
+     "0.675",
+     "0.244"
+    ],
+    [
+     "atan(0.8)",
+     "10/41"
+    ]
+   ],
+   "reject": [
+    [
+     "38.7",
+     "0.244"
+    ],
+    [
+     "0.675",
+     "0.4"
+    ],
+    [
+     "0.675",
+     "0.0244"
+    ]
+   ]
+  },
+  {
+   "id": "final-linear-01",
+   "topic": "linear",
+   "difficulty": 1,
+   "title": "A linear approximation of a cube root",
+   "prompt": "<p>(i) Find the linearization \\(L(x)\\) of \\(f(x)=\\sqrt[3]{x}\\) at \\(a=27\\). (ii) Use it to estimate \\(\\sqrt[3]{28}\\).</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "3+(x-27)/27",
+     "vars": {
+      "x": [
+       20,
+       35
+      ]
+     },
+     "label": "(i) L(x) ="
+    },
+    {
+     "kind": "number",
+     "value": "82/27",
+     "label": "(ii)"
+    }
+   ],
+   "answerTex": "\\text{(i) } L(x)=3+\\tfrac{1}{27}(x-27),\\qquad \\text{(ii) } \\sqrt[3]{28}\\approx\\tfrac{82}{27}\\approx3.037",
+   "hint": "<p>\\(L(x)=f(a)+f'(a)(x-a)\\). Here \\(f'(x)=\\tfrac13x^{-2/3}\\), and \\(27^{-2/3}=\\tfrac19\\).</p>",
+   "solution": "<p>\\(f(27)=3\\), \\(f'(27)=\\tfrac13\\cdot27^{-2/3}=\\tfrac13\\cdot\\tfrac19=\\tfrac1{27}\\). So \\(L(x)=3+\\tfrac{1}{27}(x-27)\\).</p><p>(ii) \\(L(28)=3+\\tfrac1{27}=\\tfrac{82}{27}\\approx3.0370\\). (Actual value \\(3.0366\\); the estimate is slightly high because \\(\\sqrt[3]{x}\\) is concave down there.)</p>",
+   "accept": [
+    [
+     "3+(x-27)/27",
+     "82/27"
+    ],
+    [
+     "x/27 + 2",
+     "3.037"
+    ]
+   ],
+   "reject": [
+    [
+     "3+(x-27)/9",
+     "82/27"
+    ],
+    [
+     "3+(x-27)/27",
+     "3.11"
+    ],
+    [
+     "(x-27)/27",
+     "3.037"
+    ]
+   ]
+  },
+  {
+   "id": "final-linear-02",
+   "topic": "linear",
+   "difficulty": 2,
+   "title": "Reading a derivative in context",
+   "prompt": "<p>The revenue of a company, \\(R=f(A)\\) thousand dollars, depends on its monthly advertising spend \\(A\\) (also in thousands). Suppose \\(f(200)=1500\\) and \\(f'(200)=1.8\\). (i) Estimate the revenue if spending is cut to \\(A=190\\). (ii) If \\(f\\) is concave down near \\(A=200\\), is your estimate an overestimate or an underestimate of the true revenue?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1482",
+     "label": "(i) revenue (thousands)"
+    },
+    {
+     "kind": "choice",
+     "label": "(ii)",
+     "options": [
+      "Overestimate",
+      "Underestimate"
+     ],
+     "answer": 0
+    }
+   ],
+   "answerTex": "\\text{(i) } \\approx1482\\text{ thousand dollars},\\qquad \\text{(ii) overestimate}",
+   "hint": "<p>\\(\\Delta R\\approx f'(200)\\,\\Delta A\\) with \\(\\Delta A=-10\\). For (ii), sketch a concave-down curve and its tangent line: which one is on top?</p>",
+   "solution": "<p>(i) \\(R\\approx1500+1.8(190-200)=1500-18=1482\\) thousand dollars.</p><p>(ii) For a concave-down function the tangent line lies <em>above</em> the curve on both sides of the point of tangency, so the linear estimate is an overestimate.</p><p>Check the units: \\(f'(200)=1.8\\) means about 1.8 thousand dollars of extra revenue per extra thousand spent, so a 10-thousand cut costs about 18 thousand. ✓</p>",
+   "accept": [
+    [
+     "1482",
+     "Overestimate"
+    ],
+    [
+     "1482.0",
+     "Overestimate"
+    ]
+   ],
+   "reject": [
+    [
+     "1518",
+     "Overestimate"
+    ],
+    [
+     "1482",
+     "Underestimate"
+    ],
+    [
+     "1498.2",
+     "Overestimate"
+    ]
+   ]
+  },
+  {
+   "id": "final-linear-05",
+   "topic": "linear",
+   "difficulty": 2,
+   "title": "Tangent line and its x-intercept",
+   "prompt": "<p>(i) Find the tangent line to \\(y=x\\ln x\\) at \\(x=e\\). (ii) Where does that tangent line cross the \\(x\\)-axis?</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "2*x-e",
+     "vars": {
+      "x": [
+       0,
+       5
+      ]
+     },
+     "label": "(i) y ="
+    },
+    {
+     "kind": "number",
+     "value": "e/2",
+     "label": "(ii) x"
+    }
+   ],
+   "answerTex": "y=2x-e,\\qquad x=\\tfrac e2\\approx1.36",
+   "hint": "<p>You need a point and a slope. Point: \\(y(e)=e\\ln e\\). Slope: product rule, \\(y'=\\ln x+1\\).</p>",
+   "solution": "<p>Point \\((e,e)\\); slope \\(y'(e)=\\ln e+1=2\\). Tangent: \\(y-e=2(x-e)\\Rightarrow y=2x-e\\).</p><p>(ii) \\(0=2x-e\\Rightarrow x=\\tfrac e2\\approx1.36\\).</p><p>Check: the line passes through \\((e,e)\\): \\(2e-e=e\\). ✓</p>",
+   "accept": [
+    [
+     "2x-e",
+     "e/2"
+    ],
+    [
+     "-(e-2x)",
+     "1.36"
+    ]
+   ],
+   "reject": [
+    [
+     "2x+e",
+     "e/2"
+    ],
+    [
+     "x",
+     "e/2"
+    ],
+    [
+     "2x-e",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "final-linear-06",
+   "topic": "linear",
+   "difficulty": 2,
+   "title": "Estimate tan 0.8",
+   "prompt": "<p>(i) Use the linearization of \\(\\tan x\\) at \\(a=\\pi/4\\) to estimate \\(\\tan0.8\\). (ii) Is the estimate too high or too low?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1+2*(4/5-pi/4)",
+     "label": "(i) estimate"
+    },
+    {
+     "kind": "choice",
+     "label": "(ii)",
+     "options": [
+      "Too high (overestimate)",
+      "Too low (underestimate)"
+     ],
+     "answer": 1
+    }
+   ],
+   "answerTex": "L(0.8)=1+2\\big(0.8-\\tfrac\\pi4\\big)\\approx1.0292;\\ \\text{underestimate (true value }\\approx1.0296)",
+   "hint": "<p>\\(L(x)=f(a)+f'(a)(x-a)\\) with \\(f'(x)=\\sec^2x\\). For (ii), look at concavity on \\((0,\\pi/2)\\): \\(f''=2\\sec^2x\\tan x\\).</p>",
+   "solution": "<p>\\(f(\\pi/4)=1\\), \\(f'(\\pi/4)=\\sec^2(\\pi/4)=2\\). So \\(L(x)=1+2(x-\\tfrac\\pi4)\\) and \\(L(0.8)=1+2(0.0146)\\approx1.0292\\).</p><p>(ii) \\(f''(x)=2\\sec^2x\\tan x>0\\) on \\((0,\\pi/2)\\): concave up, so the tangent line lies <em>below</em> the curve and the estimate is too low. Indeed \\(\\tan0.8\\approx1.0296\\).</p>",
+   "accept": [
+    [
+     "1.029",
+     "Too low (underestimate)"
+    ],
+    [
+     "1+2(0.8-pi/4)",
+     "Too low (underestimate)"
+    ]
+   ],
+   "reject": [
+    [
+     "1.029",
+     "Too high (overestimate)"
+    ],
+    [
+     "1.6",
+     "Too low (underestimate)"
+    ],
+    [
+     "0.8",
+     "Too low (underestimate)"
+    ]
+   ]
+  },
+  {
+   "id": "final-linear-03",
+   "topic": "linear",
+   "difficulty": 3,
+   "title": "Tangent lines through a given point",
+   "prompt": "<p>Find the points on the parabola \\(y=x^2+3\\) at which the tangent line passes through the origin. (i) Enter the points as \\((x,y)\\), separated by commas. (ii) Give the slope of the tangent line at the point with \\(x>0\\).</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "sqrt(3)",
+       "6"
+      ],
+      [
+       "-sqrt(3)",
+       "6"
+      ]
+     ],
+     "label": "(i) points"
+    },
+    {
+     "kind": "number",
+     "value": "2*sqrt(3)",
+     "label": "(ii) slope"
+    }
+   ],
+   "answerTex": "\\text{(i) } (\\sqrt3,6)\\text{ and }(-\\sqrt3,6),\\qquad \\text{(ii) } 2\\sqrt3",
+   "hint": "<p>Call the point of tangency \\((a,a^2+3)\\). The tangent slope there is \\(2a\\). The line through that point and the origin has slope \\(\\dfrac{a^2+3}{a}\\). Set the two slopes equal.</p>",
+   "solution": "<p>Slope two ways: \\(2a=\\dfrac{a^2+3-0}{a-0}\\Rightarrow2a^2=a^2+3\\Rightarrow a^2=3\\Rightarrow a=\\pm\\sqrt3\\).</p><p>Points: \\((\\sqrt3,6)\\) and \\((-\\sqrt3,6)\\). Slopes \\(\\pm2\\sqrt3\\); the one with \\(x>0\\) is \\(2\\sqrt3\\).</p><p>Check: the line \\(y=2\\sqrt3x\\) passes through \\((\\sqrt3,6)\\) since \\(2\\sqrt3\\cdot\\sqrt3=6\\). ✓</p>",
+   "accept": [
+    [
+     "(sqrt(3), 6), (-sqrt(3), 6)",
+     "2sqrt(3)"
+    ],
+    [
+     "(1.732, 6), (-1.732, 6)",
+     "3.46"
+    ]
+   ],
+   "reject": [
+    [
+     "(sqrt(3), 6)",
+     "2sqrt(3)"
+    ],
+    [
+     "(sqrt(3), 6), (-sqrt(3), 6)",
+     "sqrt(3)"
+    ],
+    [
+     "(0, 3)",
+     "0"
+    ]
+   ]
+  },
+  {
+   "id": "final-linear-04",
+   "topic": "linear",
+   "difficulty": 3,
+   "title": "Estimate, then judge the estimate",
+   "prompt": "<p>The pressure drop \\(p(q)\\) (kPa) across a filter depends on the flow rate \\(q\\) (L/min). Measurements give \\(p(40)=12\\) kPa and \\(p'(40)=0.9\\) kPa per L/min, and \\(p\\) is known to be concave up. (i) Use a tangent-line approximation to estimate \\(p(43)\\). (ii) Is the true value of \\(p(43)\\) larger or smaller than your estimate?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "14.7",
+     "unit": "kPa",
+     "label": "(i) p(43)"
+    },
+    {
+     "kind": "choice",
+     "label": "(ii)",
+     "options": [
+      "Larger (the estimate is an underestimate)",
+      "Smaller (the estimate is an overestimate)"
+     ],
+     "answer": 0
+    }
+   ],
+   "answerTex": "\\text{(i) } p(43)\\approx14.7\\text{ kPa},\\qquad \\text{(ii) larger: concave up means the tangent line lies below the curve}",
+   "hint": "<p>\\(p(43)\\approx p(40)+p'(40)(43-40)\\). For (ii), the tangent line of a concave-up function lies below the curve.</p>",
+   "solution": "<p>(i) \\(p(43)\\approx12+0.9(3)=14.7\\) kPa.</p><p>(ii) Concave up: the curve bends upward away from its tangent line, so the tangent-line estimate is below the true value. The true \\(p(43)\\) is larger than 14.7 kPa.</p><p>(Physically reasonable: pressure drop through a filter grows faster than linearly with flow rate.)</p>",
+   "accept": [
+    [
+     "14.7",
+     "Larger (the estimate is an underestimate)"
+    ],
+    [
+     "14.70",
+     "Larger (the estimate is an underestimate)"
+    ]
+   ],
+   "reject": [
+    [
+     "14.7",
+     "Smaller (the estimate is an overestimate)"
+    ],
+    [
+     "12.9",
+     "Larger (the estimate is an underestimate)"
+    ],
+    [
+     "38.7",
+     "Larger (the estimate is an underestimate)"
+    ]
+   ]
+  },
+  {
+   "id": "final-linear-07",
+   "topic": "linear",
+   "difficulty": 3,
+   "title": "Tangents to a parametric curve",
+   "prompt": "<p>The curve \\(\\vec r(t)=\\langle t^2-1,\\ t^3-3t\\rangle\\). (i) Find the tangent line at \\(t=2\\), as \\(y=\\dots\\). (ii) Find every point where the tangent line is horizontal.</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "9*x/4-19/4",
+     "vars": {
+      "x": [
+       -2,
+       6
+      ]
+     },
+     "label": "(i) y ="
+    },
+    {
+     "kind": "points",
+     "value": [
+      [
+       "0",
+       "-2"
+      ],
+      [
+       "0",
+       "2"
+      ]
+     ],
+     "label": "(ii) points"
+    }
+   ],
+   "answerTex": "y=\\tfrac94x-\\tfrac{19}{4};\\qquad (0,-2)\\ \\text{and}\\ (0,2)",
+   "hint": "<p>Slope of a parametric curve: \\(\\dfrac{dy}{dx}=\\dfrac{y'(t)}{x'(t)}\\). Horizontal tangent: \\(y'(t)=0\\) with \\(x'(t)\\ne0\\). Convert the \\(t\\) values to points.</p>",
+   "solution": "<p>\\(x'=2t\\), \\(y'=3t^2-3\\). (i) At \\(t=2\\): point \\((3,2)\\), slope \\(\\frac{9}{4}\\). \\(y=2+\\frac94(x-3)=\\frac94x-\\frac{19}{4}\\).</p><p>(ii) \\(3t^2-3=0\\Rightarrow t=\\pm1\\), where \\(x'=\\pm2\\ne0\\). \\(t=1\\): \\((0,-2)\\); \\(t=-1\\): \\((0,2)\\).</p><p>Both points have \\(x=0\\), one above the other. Check \\(t=-1\\): \\(x=1-1=0\\), \\(y=-1+3=2\\). ✓</p>",
+   "accept": [
+    [
+     "9x/4 - 19/4",
+     "(0,-2), (0,2)"
+    ],
+    [
+     "(9x-19)/4",
+     "(0,2),(0,-2)"
+    ]
+   ],
+   "reject": [
+    [
+     "9x/4 - 19/4",
+     "(0,-2)"
+    ],
+    [
+     "4x/9 + 2/3",
+     "(0,-2), (0,2)"
+    ],
+    [
+     "9x/4 - 19/4",
+     "(-2,0), (2,0)"
+    ]
+   ]
+  },
+  {
+   "id": "final-linear-08",
+   "topic": "linear",
+   "difficulty": 3,
+   "title": "Error in a measured sphere",
+   "prompt": "<p>A sphere's radius is measured as 10 cm with a possible error of \\(\\pm0.05\\) cm. Use differentials to estimate (i) the maximum error in the computed volume and (ii) the relative error in the volume, as a percentage.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "20*pi",
+     "unit": "cm³",
+     "label": "(i) error in V"
+    },
+    {
+     "kind": "number",
+     "value": "1.5",
+     "unit": "%",
+     "label": "(ii) relative error"
+    }
+   ],
+   "answerTex": "dV=4\\pi r^2\\,dr=20\\pi\\approx62.8\\text{ cm}^3,\\qquad \\frac{dV}{V}=3\\frac{dr}{r}=1.5\\%",
+   "hint": "<p>\\(V=\\tfrac43\\pi r^3\\), so \\(dV=4\\pi r^2\\,dr\\). For the relative error divide by \\(V\\): the \\(\\pi\\) and most powers of \\(r\\) cancel.</p>",
+   "solution": "<p>(i) \\(dV=4\\pi(10)^2(0.05)=20\\pi\\approx62.8\\) cm³.</p><p>(ii) \\(\\dfrac{dV}{V}=\\dfrac{4\\pi r^2\\,dr}{\\frac43\\pi r^3}=3\\dfrac{dr}{r}=3(0.005)=0.015=1.5\\%\\).</p><p>Check: \\(V=\\frac{4000\\pi}{3}\\approx4189\\) and \\(62.8/4189\\approx0.015\\). ✓ Note how a 0.5% error in \\(r\\) triples in \\(V\\).</p>",
+   "accept": [
+    [
+     "20pi",
+     "1.5"
+    ],
+    [
+     "62.8",
+     "1.50"
+    ]
+   ],
+   "reject": [
+    [
+     "0.05",
+     "1.5"
+    ],
+    [
+     "62.8",
+     "0.5"
+    ],
+    [
+     "20",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "id": "final-implicit-01",
+   "topic": "implicit",
+   "difficulty": 1,
+   "title": "A tangent to an implicit curve",
+   "prompt": "<p>The point \\((3,1)\\) lies on the curve \\(x^2y+y^3=10\\). Find the equation of the tangent line there, in the form \\(y=\\dots\\)</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "1-(x-3)/2",
+     "vars": {
+      "x": [
+       -3,
+       6
+      ]
+     },
+     "label": "y ="
+    }
+   ],
+   "answerTex": "y=1-\\tfrac12(x-3)=-\\tfrac12x+\\tfrac52",
+   "hint": "<p>Differentiate both sides with respect to \\(x\\), treating \\(y\\) as \\(y(x)\\): \\(x^2y\\) needs the product rule and \\(y^3\\) needs the chain rule. Substitute the point before solving for \\(y'\\).</p>",
+   "solution": "<p>\\(2xy+x^2y'+3y^2y'=0\\). At \\((3,1)\\): \\(6+9y'+3y'=0\\Rightarrow y'=-\\tfrac12\\).</p><p>Tangent: \\(y-1=-\\tfrac12(x-3)\\), i.e. \\(y=-\\tfrac12x+\\tfrac52\\).</p><p>Check the point is on the curve: \\(9(1)+1=10\\). ✓</p>",
+   "accept": [
+    [
+     "1-(x-3)/2"
+    ],
+    [
+     "y = -x/2 + 5/2"
+    ]
+   ],
+   "reject": [
+    [
+     "1+(x-3)/2"
+    ],
+    [
+     "-x/2 + 1"
+    ],
+    [
+     "-2x + 7"
+    ]
+   ]
+  },
+  {
+   "id": "final-implicit-02",
+   "topic": "implicit",
+   "difficulty": 2,
+   "title": "The sliding ladder",
+   "prompt": "<p>A 5 m ladder leans against a vertical wall. Its base slides away from the wall at 0.4 m/s. How fast is the top of the ladder moving when the base is 3 m from the wall? Give \\(\\dfrac{dy}{dt}\\) with the usual sign (negative means moving down).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "-0.3",
+     "unit": "m/s",
+     "label": "dy/dt"
+    }
+   ],
+   "answerTex": "\\frac{dy}{dt}=-0.3\\text{ m/s (the top slides down at 0.3 m/s)}",
+   "hint": "<p>Let \\(x\\) be the base distance and \\(y\\) the height of the top: \\(x^2+y^2=25\\) at all times. Differentiate with respect to \\(t\\), then substitute \\(x=3\\), \\(y=4\\), \\(\\frac{dx}{dt}=0.4\\).</p>",
+   "solution": "<p>\\(2x\\dfrac{dx}{dt}+2y\\dfrac{dy}{dt}=0\\Rightarrow\\dfrac{dy}{dt}=-\\dfrac{x}{y}\\dfrac{dx}{dt}\\). When \\(x=3\\), \\(y=\\sqrt{25-9}=4\\):</p>\\[\\frac{dy}{dt}=-\\frac34(0.4)=-0.3\\text{ m/s}.\\]<p>Check: the top moves more slowly than the base here because \\(y>x\\); the roles swap once the base passes \\(x=\\tfrac{5}{\\sqrt2}\\).</p>",
+   "accept": [
+    [
+     "-0.3"
+    ],
+    [
+     "-.30"
+    ]
+   ],
+   "reject": [
+    [
+     "0.3"
+    ],
+    [
+     "-0.533"
+    ],
+    [
+     "-0.4"
+    ]
+   ]
+  },
+  {
+   "id": "final-implicit-05",
+   "topic": "implicit",
+   "difficulty": 2,
+   "title": "An ellipse: tangent and horizontal tangents",
+   "prompt": "<p>The curve \\(x^2+xy+y^2=7\\) passes through \\((1,2)\\). (i) Find the tangent line there, as \\(y=\\dots\\). (ii) Find every point on the curve with a horizontal tangent.</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "2-4*(x-1)/5",
+     "vars": {
+      "x": [
+       -2,
+       3
+      ]
+     },
+     "label": "(i) y ="
+    },
+    {
+     "kind": "points",
+     "value": [
+      [
+       "sqrt(7/3)",
+       "-2*sqrt(7/3)"
+      ],
+      [
+       "-sqrt(7/3)",
+       "2*sqrt(7/3)"
+      ]
+     ],
+     "label": "(ii) points"
+    }
+   ],
+   "answerTex": "y=2-\\tfrac45(x-1);\\qquad \\big(\\sqrt{7/3},-2\\sqrt{7/3}\\big),\\ \\big(-\\sqrt{7/3},2\\sqrt{7/3}\\big)",
+   "hint": "<p>Differentiate both sides, using the product rule on \\(xy\\) and the chain rule on \\(y^2\\): \\(2x+y+xy'+2yy'=0\\). Horizontal tangent: numerator \\(2x+y=0\\); substitute \\(y=-2x\\) back into the curve.</p>",
+   "solution": "\\[y'=-\\frac{2x+y}{x+2y}.\\]<p>(i) At \\((1,2)\\): \\(y'=-\\frac45\\), so \\(y=2-\\frac45(x-1)\\).</p><p>(ii) \\(y'=0\\) needs \\(2x+y=0\\Rightarrow y=-2x\\). Then \\(x^2-2x^2+4x^2=3x^2=7\\Rightarrow x=\\pm\\sqrt{7/3}\\approx\\pm1.528\\), with \\(y=\\mp2\\sqrt{7/3}\\approx\\mp3.055\\). The denominator \\(x+2y=-3x\\ne0\\) there. ✓</p><p>Two points, one for each sign of \\(x\\).</p>",
+   "accept": [
+    [
+     "2-0.8(x-1)",
+     "(1.5275, -3.0551), (-1.5275, 3.0551)"
+    ],
+    [
+     "-4x/5 + 14/5",
+     "(sqrt(7/3), -2sqrt(7/3)), (-sqrt(7/3), 2sqrt(7/3))"
+    ]
+   ],
+   "reject": [
+    [
+     "2-0.8(x-1)",
+     "(1.528, -3.055)"
+    ],
+    [
+     "2+1.25(x-1)",
+     "(1.5275, -3.0551), (-1.5275, 3.0551)"
+    ],
+    [
+     "2-0.8(x-1)",
+     "(1.528, 3.055), (-1.528, -3.055)"
+    ]
+   ]
+  },
+  {
+   "id": "final-implicit-06",
+   "topic": "implicit",
+   "difficulty": 2,
+   "title": "Two cars and a closing distance",
+   "prompt": "<p>Car A is 3 km north of an intersection, driving towards it at 60 km/h. Car B is 4 km east of the intersection, driving away from it at 80 km/h. How fast is the distance between them changing at that moment?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "28",
+     "unit": "km/h",
+     "label": "dD/dt"
+    }
+   ],
+   "answerTex": "\\frac{dD}{dt}=28\\text{ km/h (increasing)}",
+   "hint": "<p>\\(D^2=x^2+y^2\\). Differentiate with respect to \\(t\\). Signs matter: A is getting closer to the intersection, so \\(dy/dt=-60\\).</p>",
+   "solution": "<p>\\(x=4\\), \\(y=3\\), \\(D=5\\), \\(x'=80\\), \\(y'=-60\\).</p>\\[2DD'=2xx'+2yy'\\Rightarrow D'=\\frac{4(80)+3(-60)}{5}=\\frac{140}{5}=28\\text{ km/h}.\\]<p>Positive: the cars are separating. Check: with \\(y'=+60\\) by mistake you'd get 100, a common sign error.</p>",
+   "accept": [
+    [
+     "28"
+    ],
+    [
+     "28.0"
+    ]
+   ],
+   "reject": [
+    [
+     "100"
+    ],
+    [
+     "-28"
+    ],
+    [
+     "20"
+    ]
+   ]
+  },
+  {
+   "id": "final-implicit-03",
+   "topic": "implicit",
+   "difficulty": 3,
+   "title": "An adiabatic compression",
+   "prompt": "<p>A gas is compressed quickly, so that \\(PV^{1.4}=C\\) (constant), with \\(P\\) in kPa and \\(V\\) in litres. At the instant when \\(P=100\\) kPa and \\(V=2\\) L, the volume is decreasing at 0.1 L/s. How fast is the pressure changing at that instant?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "7",
+     "unit": "kPa/s",
+     "label": "dP/dt"
+    }
+   ],
+   "answerTex": "\\frac{dP}{dt}=7\\text{ kPa/s}",
+   "hint": "<p>Differentiate \\(PV^{1.4}=C\\) with respect to \\(t\\): product rule on \\(P\\cdot V^{1.4}\\), chain rule on \\(V^{1.4}\\). You never need the value of \\(C\\).</p>",
+   "solution": "\\[\\frac{dP}{dt}V^{1.4}+P\\cdot1.4V^{0.4}\\frac{dV}{dt}=0\\ \\Rightarrow\\ \\frac{dP}{dt}=-1.4\\frac{P}{V}\\frac{dV}{dt}.\\]<p>With \\(P=100\\), \\(V=2\\), \\(\\frac{dV}{dt}=-0.1\\): \\(\\dfrac{dP}{dt}=-1.4\\cdot\\dfrac{100}{2}\\cdot(-0.1)=7\\) kPa/s.</p><p>Check the sign: compressing a gas raises its pressure. ✓ Note that \\(V^{1.4}\\) cancels after dividing through, which is why the answer is so clean.</p>",
+   "accept": [
+    [
+     "7"
+    ],
+    [
+     "7.0"
+    ]
+   ],
+   "reject": [
+    [
+     "-7"
+    ],
+    [
+     "5"
+    ],
+    [
+     "0.07"
+    ]
+   ]
+  },
+  {
+   "id": "final-implicit-04",
+   "topic": "implicit",
+   "difficulty": 3,
+   "title": "A growing sand pile",
+   "prompt": "<p>Sand pours onto a conical pile at 0.5 m³/min. The pile keeps the shape of a cone whose height is always twice its base radius. When the pile is 3 m high, how fast are (i) the height and (ii) the radius increasing? (Volume of a cone: \\(V=\\tfrac13\\pi r^2h\\).)</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2/(9*pi)",
+     "unit": "m/min",
+     "label": "(i) dh/dt"
+    },
+    {
+     "kind": "number",
+     "value": "1/(9*pi)",
+     "unit": "m/min",
+     "label": "(ii) dr/dt"
+    }
+   ],
+   "answerTex": "\\text{(i) } \\frac{dh}{dt}=\\frac{2}{9\\pi}\\approx0.0707\\text{ m/min},\\qquad \\text{(ii) } \\frac{dr}{dt}=\\frac{1}{9\\pi}\\approx0.0354\\text{ m/min}",
+   "hint": "<p>Use the shape constraint \\(h=2r\\) to write \\(V\\) in terms of \\(h\\) alone before differentiating. Then \\(\\frac{dr}{dt}=\\tfrac12\\frac{dh}{dt}\\).</p>",
+   "solution": "<p>\\(r=\\tfrac h2\\Rightarrow V=\\tfrac13\\pi\\big(\\tfrac h2\\big)^2h=\\dfrac{\\pi h^3}{12}\\), so \\(\\dfrac{dV}{dt}=\\dfrac{\\pi h^2}{4}\\dfrac{dh}{dt}\\).</p><p>(i) At \\(h=3\\): \\(0.5=\\dfrac{9\\pi}{4}\\dfrac{dh}{dt}\\Rightarrow\\dfrac{dh}{dt}=\\dfrac{2}{9\\pi}\\approx0.0707\\) m/min.</p><p>(ii) \\(\\dfrac{dr}{dt}=\\tfrac12\\dfrac{dh}{dt}=\\dfrac{1}{9\\pi}\\approx0.0354\\) m/min.</p><p>Check: when the pile is 3 m high its base radius is 1.5 m, so the top surface area is small and the height should rise at a few centimetres per minute. ✓</p>",
+   "accept": [
+    [
+     "2/(9pi)",
+     "1/(9pi)"
+    ],
+    [
+     "0.0707",
+     "0.0354"
+    ]
+   ],
+   "reject": [
+    [
+     "0.0354",
+     "0.0707"
+    ],
+    [
+     "2/(9pi)",
+     "2/(9pi)"
+    ],
+    [
+     "0.212",
+     "0.106"
+    ]
+   ]
+  },
+  {
+   "id": "final-implicit-07",
+   "topic": "implicit",
+   "difficulty": 3,
+   "title": "A walker's shadow",
+   "prompt": "<p>A 1.8 m tall person walks away from a 6 m street light at 1.5 m/s. (i) How fast is the length of their shadow changing? (ii) How fast is the tip of the shadow moving?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "9/14",
+     "unit": "m/s",
+     "label": "(i) shadow length"
+    },
+    {
+     "kind": "number",
+     "value": "15/7",
+     "unit": "m/s",
+     "label": "(ii) tip"
+    }
+   ],
+   "answerTex": "\\text{(i) } \\tfrac{9}{14}\\approx0.643\\text{ m/s};\\qquad \\text{(ii) } \\tfrac{15}{7}\\approx2.14\\text{ m/s}",
+   "hint": "<p>Let \\(x\\) be the person's distance from the pole and \\(s\\) the shadow length. Similar triangles: \\(\\dfrac{s}{1.8}=\\dfrac{x+s}{6}\\). Solve for \\(s\\) in terms of \\(x\\) before differentiating. The tip is at \\(x+s\\).</p>",
+   "solution": "<p>\\(6s=1.8x+1.8s\\Rightarrow4.2s=1.8x\\Rightarrow s=\\tfrac37x\\).</p><p>(i) \\(s'=\\tfrac37x'=\\tfrac37(1.5)=\\tfrac{9}{14}\\approx0.643\\) m/s.</p><p>(ii) Tip position \\(x+s=\\tfrac{10}{7}x\\), so its speed is \\(\\tfrac{10}{7}(1.5)=\\tfrac{15}{7}\\approx2.14\\) m/s.</p><p>Neither rate depends on how far away the person is: the triangles stay similar. ✓</p>",
+   "accept": [
+    [
+     "9/14",
+     "15/7"
+    ],
+    [
+     "0.643",
+     "2.14"
+    ]
+   ],
+   "reject": [
+    [
+     "15/7",
+     "9/14"
+    ],
+    [
+     "0.643",
+     "1.5"
+    ],
+    [
+     "0.45",
+     "1.95"
+    ]
+   ]
+  },
+  {
+   "id": "final-implicit-08",
+   "topic": "implicit",
+   "difficulty": 3,
+   "title": "A kite's string angle",
+   "prompt": "<p>A kite flies at a constant height of 40 m and the wind carries it horizontally away from you at 3 m/s. When 50 m of string is out (assume the string is straight), find (i) how fast the string must be let out and (ii) how fast the angle \\(\\theta\\) between the string and the ground is changing.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "9/5",
+     "unit": "m/s",
+     "label": "(i) dL/dt"
+    },
+    {
+     "kind": "number",
+     "value": "-6/125",
+     "unit": "rad/s",
+     "label": "(ii) dθ/dt"
+    }
+   ],
+   "answerTex": "\\frac{dL}{dt}=1.8\\text{ m/s},\\qquad \\frac{d\\theta}{dt}=-0.048\\text{ rad/s}",
+   "hint": "<p>Horizontal distance \\(x\\): \\(L^2=x^2+40^2\\) and \\(\\tan\\theta=\\dfrac{40}{x}\\). When \\(L=50\\), \\(x=30\\). Differentiate each relation with respect to \\(t\\).</p>",
+   "solution": "<p>(i) \\(LL'=xx'\\Rightarrow L'=\\dfrac{30\\cdot3}{50}=1.8\\) m/s.</p><p>(ii) \\(\\sec^2\\theta\\,\\theta'=-\\dfrac{40}{x^2}x'\\Rightarrow\\theta'=-\\dfrac{40\\cdot3}{900}\\cos^2\\theta=-\\dfrac{2}{15}\\Big(\\dfrac{30}{50}\\Big)^2=-0.048\\) rad/s.</p><p>Negative: the kite is moving away, so the string gets flatter. ✓</p>",
+   "accept": [
+    [
+     "1.8",
+     "-0.048"
+    ],
+    [
+     "9/5",
+     "-6/125"
+    ]
+   ],
+   "reject": [
+    [
+     "1.8",
+     "0.048"
+    ],
+    [
+     "3",
+     "-0.048"
+    ],
+    [
+     "1.8",
+     "-0.133"
+    ]
+   ]
+  },
+  {
+   "id": "final-optim-01",
+   "topic": "optim",
+   "difficulty": 1,
+   "title": "Absolute extremes on a closed interval",
+   "prompt": "<p>Find the absolute maximum and absolute minimum values of \\(f(x)=x^3-3x^2+1\\) on \\([-1,3]\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1",
+     "label": "maximum value"
+    },
+    {
+     "kind": "number",
+     "value": "-3",
+     "label": "minimum value"
+    }
+   ],
+   "answerTex": "\\max f=1\\ (\\text{at }x=0\\text{ and }x=3),\\qquad \\min f=-3\\ (\\text{at }x=-1\\text{ and }x=2)",
+   "hint": "<p>Closed interval method: evaluate \\(f\\) at the critical points inside the interval and at both endpoints; the largest and smallest values win.</p>",
+   "solution": "<p>\\(f'(x)=3x^2-6x=3x(x-2)=0\\Rightarrow x=0,2\\) (both in \\([-1,3]\\)).</p><p>\\(f(-1)=-3,\\ f(0)=1,\\ f(2)=-3,\\ f(3)=1\\).</p><p>Absolute maximum \\(1\\) (attained at \\(x=0\\) and \\(x=3\\)); absolute minimum \\(-3\\) (at \\(x=-1\\) and \\(x=2\\)). Note that ties are allowed: the <em>value</em> is what the question asks for.</p>",
+   "accept": [
+    [
+     "1",
+     "-3"
+    ],
+    [
+     "1.0",
+     "-3.0"
+    ]
+   ],
+   "reject": [
+    [
+     "1",
+     "-2"
+    ],
+    [
+     "3",
+     "-3"
+    ],
+    [
+     "0",
+     "2"
+    ]
+   ]
+  },
+  {
+   "id": "final-optim-02",
+   "topic": "optim",
+   "difficulty": 2,
+   "title": "The least material for an open box",
+   "prompt": "<p>An open-top box with a square base must have a volume of 32 000 cm³. Find the base side \\(x\\) and height \\(h\\) that minimise the amount of material (surface area).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "40",
+     "unit": "cm",
+     "label": "x"
+    },
+    {
+     "kind": "number",
+     "value": "20",
+     "unit": "cm",
+     "label": "h"
+    }
+   ],
+   "answerTex": "x=40\\text{ cm},\\qquad h=20\\text{ cm}",
+   "hint": "<p>Surface area \\(S=x^2+4xh\\) (no top). Use \\(x^2h=32000\\) to eliminate \\(h\\), then minimise \\(S(x)\\) for \\(x>0\\) and confirm it is a minimum.</p>",
+   "solution": "<p>\\(h=\\dfrac{32000}{x^2}\\), so \\(S(x)=x^2+\\dfrac{128000}{x}\\).</p>\\[S'(x)=2x-\\frac{128000}{x^2}=0\\Rightarrow x^3=64000\\Rightarrow x=40.\\]<p>\\(S''(x)=2+\\dfrac{256000}{x^3}>0\\), so \\(x=40\\) is the minimum. Then \\(h=\\dfrac{32000}{1600}=20\\) cm.</p><p>Check: for an open box the optimal height is half the base side, which matches.</p>",
+   "accept": [
+    [
+     "40",
+     "20"
+    ],
+    [
+     "40.0",
+     "20.0"
+    ]
+   ],
+   "reject": [
+    [
+     "20",
+     "40"
+    ],
+    [
+     "40",
+     "40"
+    ],
+    [
+     "31.7",
+     "31.7"
+    ]
+   ]
+  },
+  {
+   "id": "final-optim-05",
+   "topic": "optim",
+   "difficulty": 2,
+   "title": "Fencing beside a river",
+   "prompt": "<p>A farmer has 1200 m of fence for a rectangular field along a straight river; no fence is needed on the river side. Find (i) the length of the side parallel to the river and (ii) the maximum area.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "600",
+     "unit": "m",
+     "label": "(i) parallel side"
+    },
+    {
+     "kind": "number",
+     "value": "180000",
+     "unit": "m²",
+     "label": "(ii) area"
+    }
+   ],
+   "answerTex": "600\\text{ m}\\times300\\text{ m},\\qquad A_{\\max}=180\\,000\\text{ m}^2",
+   "hint": "<p>Let \\(x\\) be the parallel side and \\(y\\) each perpendicular side: constraint \\(x+2y=1200\\). Write \\(A\\) in one variable, find the critical point, and justify it is a maximum.</p>",
+   "solution": "<p>\\(x=1200-2y\\), \\(A(y)=y(1200-2y)=1200y-2y^2\\), \\(0\\le y\\le600\\).</p><p>\\(A'(y)=1200-4y=0\\Rightarrow y=300\\), \\(x=600\\), \\(A=180\\,000\\) m². \\(A''=-4&lt;0\\), and \\(A=0\\) at both endpoints, so this is the maximum.</p><p>Summary: the field is 600 m along the river and 300 m deep. (Markers take a mark off for a missing summary line: always end with one.)</p>",
+   "accept": [
+    [
+     "600",
+     "180000"
+    ],
+    [
+     "600.0",
+     "180000.0"
+    ]
+   ],
+   "reject": [
+    [
+     "300",
+     "180000"
+    ],
+    [
+     "400",
+     "160000"
+    ],
+    [
+     "600",
+     "360000"
+    ]
+   ]
+  },
+  {
+   "id": "final-optim-06",
+   "topic": "optim",
+   "difficulty": 2,
+   "title": "Extremes with an exponential",
+   "prompt": "<p>Find the absolute maximum and minimum of \\(f(x)=xe^{-x/2}\\) on \\([0,5]\\): give (i) the maximum value and (ii) the minimum value.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2/e",
+     "label": "(i) max value"
+    },
+    {
+     "kind": "number",
+     "value": "0",
+     "label": "(ii) min value"
+    }
+   ],
+   "answerTex": "\\max f=f(2)=\\tfrac2e\\approx0.736,\\qquad \\min f=f(0)=0",
+   "hint": "<p>Closed interval method: find the critical points inside \\((0,5)\\), then compare \\(f\\) there with \\(f\\) at both endpoints.</p>",
+   "solution": "<p>\\(f'(x)=e^{-x/2}-\\tfrac x2e^{-x/2}=e^{-x/2}\\big(1-\\tfrac x2\\big)=0\\Rightarrow x=2\\).</p><p>Candidates: \\(f(0)=0\\), \\(f(2)=2e^{-1}\\approx0.736\\), \\(f(5)=5e^{-2.5}\\approx0.410\\).</p><p>Maximum \\(\\frac2e\\) at \\(x=2\\); minimum \\(0\\) at \\(x=0\\). Forgetting the endpoint check would leave you with no minimum at all.</p>",
+   "accept": [
+    [
+     "2/e",
+     "0"
+    ],
+    [
+     "0.736",
+     "0.0"
+    ]
+   ],
+   "reject": [
+    [
+     "0.736",
+     "0.410"
+    ],
+    [
+     "2",
+     "0"
+    ],
+    [
+     "0.410",
+     "0"
+    ]
+   ]
+  },
+  {
+   "id": "final-optim-03",
+   "topic": "optim",
+   "difficulty": 3,
+   "title": "The closest points on a parabola",
+   "prompt": "<p>(i) Find the point(s) on the parabola \\(y=x^2\\) closest to \\((0,3)\\). Enter them as \\((x,y)\\), separated by commas. (ii) What is that minimum distance?</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "sqrt(5/2)",
+       "5/2"
+      ],
+      [
+       "-sqrt(5/2)",
+       "5/2"
+      ]
+     ],
+     "label": "(i) points"
+    },
+    {
+     "kind": "number",
+     "value": "sqrt(11)/2",
+     "label": "(ii) distance"
+    }
+   ],
+   "answerTex": "\\text{(i) } \\big(\\pm\\sqrt{5/2},\\ \\tfrac52\\big),\\qquad \\text{(ii) } \\tfrac{\\sqrt{11}}{2}\\approx1.66",
+   "hint": "<p>Minimise the <em>squared</em> distance \\(D(x)=x^2+(x^2-3)^2\\) (same minimiser, no square root). Expect a critical point at \\(x=0\\) that is not the minimum.</p>",
+   "solution": "<p>\\(D(x)=x^2+(x^2-3)^2\\), \\(D'(x)=2x+2(x^2-3)(2x)=2x(2x^2-5)\\). Critical points: \\(x=0\\) and \\(x=\\pm\\sqrt{5/2}\\).</p><p>\\(D(0)=9\\) and \\(D(\\pm\\sqrt{5/2})=\\tfrac52+\\tfrac14=\\tfrac{11}{4}\\), so \\(x=0\\) is a local <em>maximum</em> of the distance and the closest points are \\(\\big(\\pm\\sqrt{5/2},\\tfrac52\\big)\\), at distance \\(\\sqrt{11/4}=\\tfrac{\\sqrt{11}}{2}\\approx1.66\\).</p><p>Check: the segment from \\((0,3)\\) to \\((\\sqrt{5/2},\\tfrac52)\\) has direction \\(\\langle\\sqrt{5/2},-\\tfrac12\\rangle\\), and the tangent there has direction \\(\\langle1,2\\sqrt{5/2}\\rangle\\); their dot product is \\(\\sqrt{5/2}-\\sqrt{5/2}=0\\), so the segment is perpendicular to the curve, as the shortest segment must be. ✓</p>",
+   "accept": [
+    [
+     "(sqrt(5/2), 5/2), (-sqrt(5/2), 5/2)",
+     "sqrt(11)/2"
+    ],
+    [
+     "(1.581, 2.5), (-1.581, 2.5)",
+     "1.66"
+    ]
+   ],
+   "reject": [
+    [
+     "(0, 0)",
+     "3"
+    ],
+    [
+     "(sqrt(5/2), 5/2)",
+     "sqrt(11)/2"
+    ],
+    [
+     "(sqrt(5/2), 5/2), (-sqrt(5/2), 5/2)",
+     "11/4"
+    ]
+   ]
+  },
+  {
+   "id": "final-optim-04",
+   "topic": "optim",
+   "difficulty": 3,
+   "title": "The biggest cylinder in a sphere",
+   "prompt": "<p>A right circular cylinder is inscribed in a sphere of radius \\(\\sqrt3\\). Find (i) the height \\(h\\) and (ii) the volume of the cylinder of largest volume.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2",
+     "label": "(i) h"
+    },
+    {
+     "kind": "number",
+     "value": "4*pi",
+     "label": "(ii) volume"
+    }
+   ],
+   "answerTex": "\\text{(i) } h=2,\\qquad \\text{(ii) } V_{\\max}=4\\pi",
+   "hint": "<p>Slice the sphere through its centre: the cylinder's radius \\(r\\) and half-height \\(h/2\\) form a right triangle with the sphere's radius, so \\(r^2+\\tfrac{h^2}{4}=3\\). Write \\(V=\\pi r^2h\\) in terms of \\(h\\) alone, with \\(0&lt;h&lt;2\\sqrt3\\).</p>",
+   "solution": "<p>\\(r^2=3-\\tfrac{h^2}{4}\\), so \\(V(h)=\\pi\\big(3h-\\tfrac{h^3}{4}\\big)\\) on \\((0,2\\sqrt3)\\).</p>\\[V'(h)=\\pi\\Big(3-\\tfrac{3h^2}{4}\\Big)=0\\Rightarrow h=2.\\]<p>\\(V''(h)=-\\tfrac{3\\pi h}{2}<0\\) at \\(h=2\\), and \\(V\\to0\\) at both ends, so this is the maximum. Then \\(r^2=3-1=2\\) and \\(V=\\pi\\cdot2\\cdot2=4\\pi\\).</p><p>Check: the sphere's volume is \\(\\tfrac43\\pi(\\sqrt3)^3\\approx21.8\\) and \\(4\\pi\\approx12.6\\) is about 58% of it, the known optimum ratio \\(1/\\sqrt3\\). ✓</p>",
+   "accept": [
+    [
+     "2",
+     "4pi"
+    ],
+    [
+     "2.0",
+     "12.57"
+    ]
+   ],
+   "reject": [
+    [
+     "sqrt(2)",
+     "4pi"
+    ],
+    [
+     "2",
+     "2pi"
+    ],
+    [
+     "2sqrt(3)",
+     "0"
+    ]
+   ]
+  },
+  {
+   "id": "final-optim-07",
+   "topic": "optim",
+   "difficulty": 3,
+   "title": "The cheapest pipeline",
+   "prompt": "<p>A pipeline runs from a pump on one bank of a 3 km wide river to a refinery on the other bank, 8 km downstream. Pipe under the river costs $5M per km; pipe along the bank costs $3M per km. The pipe crosses the river to a point \\(x\\) km downstream, then follows the bank. Find (i) the best \\(x\\) and (ii) the minimum cost, in $M.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "9/4",
+     "unit": "km",
+     "label": "(i) x"
+    },
+    {
+     "kind": "number",
+     "value": "36",
+     "unit": "$M",
+     "label": "(ii) cost"
+    }
+   ],
+   "answerTex": "x=\\tfrac94=2.25\\text{ km},\\qquad C_{\\min}=\\$36\\text{M}",
+   "hint": "<p>Underwater length \\(\\sqrt{9+x^2}\\), bank length \\(8-x\\). Minimise \\(C(x)=5\\sqrt{9+x^2}+3(8-x)\\) on \\([0,8]\\) and compare with the endpoints.</p>",
+   "solution": "<p>\\(C'(x)=\\dfrac{5x}{\\sqrt{9+x^2}}-3=0\\Rightarrow5x=3\\sqrt{9+x^2}\\Rightarrow25x^2=81+9x^2\\Rightarrow x=\\tfrac94\\) (taking \\(x>0\\), since squaring could add a false root).</p><p>\\(C(\\tfrac94)=5(3.75)+3(5.75)=18.75+17.25=36\\).</p><p>Endpoints: \\(C(0)=15+24=39\\), \\(C(8)=5\\sqrt{73}\\approx42.7\\). So the minimum is $36M at \\(x=2.25\\) km.</p>",
+   "accept": [
+    [
+     "9/4",
+     "36"
+    ],
+    [
+     "2.25",
+     "36.0"
+    ]
+   ],
+   "reject": [
+    [
+     "0",
+     "39"
+    ],
+    [
+     "8",
+     "42.7"
+    ],
+    [
+     "2.25",
+     "18.75"
+    ]
+   ]
+  },
+  {
+   "id": "final-optim-08",
+   "topic": "optim",
+   "difficulty": 3,
+   "title": "A can with expensive ends",
+   "prompt": "<p>A closed cylindrical can must hold 500 cm³. Material for the top and bottom costs twice as much per cm² as material for the side. Find (i) the radius and (ii) the height that minimise the cost.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "5/cbrt(pi)",
+     "unit": "cm",
+     "label": "(i) r"
+    },
+    {
+     "kind": "number",
+     "value": "20/cbrt(pi)",
+     "unit": "cm",
+     "label": "(ii) h"
+    }
+   ],
+   "answerTex": "r=\\frac{5}{\\sqrt[3]\\pi}\\approx3.41\\text{ cm},\\qquad h=4r\\approx13.7\\text{ cm}",
+   "hint": "<p>Cost (in units of the side's price): \\(C=2\\cdot2\\pi r^2+2\\pi rh\\). Use \\(\\pi r^2h=500\\) to remove \\(h\\), then minimise \\(C(r)\\) for \\(r>0\\).</p>",
+   "solution": "<p>\\(h=\\dfrac{500}{\\pi r^2}\\), so \\(C(r)=4\\pi r^2+\\dfrac{1000}{r}\\).</p><p>\\(C'(r)=8\\pi r-\\dfrac{1000}{r^2}=0\\Rightarrow r^3=\\dfrac{125}{\\pi}\\Rightarrow r=\\dfrac{5}{\\sqrt[3]\\pi}\\approx3.41\\) cm. \\(C''=8\\pi+\\frac{2000}{r^3}>0\\): a minimum.</p><p>\\(h=\\dfrac{500}{\\pi r^2}=\\dfrac{500}{\\pi}\\cdot\\dfrac{\\pi^{2/3}}{25}=\\dfrac{20}{\\sqrt[3]\\pi}\\approx13.7\\) cm, so \\(h=4r\\).</p><p>Check volume: \\(\\pi(3.414)^2(13.656)\\approx500\\). ✓ (With equal prices the answer would be \\(h=2r\\).)</p>",
+   "accept": [
+    [
+     "3.41",
+     "13.7"
+    ],
+    [
+     "5/cbrt(pi)",
+     "20/cbrt(pi)"
+    ]
+   ],
+   "reject": [
+    [
+     "4.30",
+     "8.60"
+    ],
+    [
+     "13.7",
+     "3.41"
+    ],
+    [
+     "3.41",
+     "6.83"
+    ]
+   ]
+  },
+  {
+   "id": "final-riemann-01",
+   "topic": "riemann",
+   "difficulty": 1,
+   "title": "Left and right sums from a table",
+   "prompt": "<p>A car accelerates from rest. Its speed is recorded every 5 seconds:</p><table class=\"data-table small\"><tr><th>\\(t\\) (s)</th><td>0</td><td>5</td><td>10</td><td>15</td><td>20</td></tr><tr><th>\\(v\\) (m/s)</th><td>0</td><td>8</td><td>14</td><td>18</td><td>20</td></tr></table><p>Estimate the distance travelled in the 20 seconds using (i) LEFT(4) and (ii) RIGHT(4).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "200",
+     "unit": "m",
+     "label": "(i) LEFT(4)"
+    },
+    {
+     "kind": "number",
+     "value": "300",
+     "unit": "m",
+     "label": "(ii) RIGHT(4)"
+    }
+   ],
+   "answerTex": "\\text{LEFT(4)}=200\\text{ m},\\qquad \\text{RIGHT(4)}=300\\text{ m}",
+   "hint": "<p>\\(\\Delta t=5\\) s. LEFT uses the first four speeds, RIGHT the last four. Distance is the integral of speed, so each rectangle is \\(v\\,\\Delta t\\).</p>",
+   "solution": "<p>LEFT(4) \\(=5(0+8+14+18)=200\\) m; RIGHT(4) \\(=5(8+14+18+20)=300\\) m.</p><p>Because the speed is increasing, the true distance lies between them: \\(200\\le d\\le300\\) m. TRAP(4), their average, is 250 m.</p>",
+   "accept": [
+    [
+     "200",
+     "300"
+    ],
+    [
+     "200.0",
+     "300.0"
+    ]
+   ],
+   "reject": [
+    [
+     "300",
+     "200"
+    ],
+    [
+     "40",
+     "60"
+    ],
+    [
+     "250",
+     "250"
+    ]
+   ]
+  },
+  {
+   "id": "final-riemann-02",
+   "topic": "riemann",
+   "difficulty": 2,
+   "title": "The trapezoid rule on a quarter circle",
+   "prompt": "<p>Let \\(f(x)=\\sqrt{16-x^2}\\) on \\([0,4]\\). (i) Compute TRAP(4), to 3 significant figures. (ii) Is TRAP(4) an overestimate or an underestimate of \\(\\displaystyle\\int_0^4 f(x)\\,dx\\)?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2+sqrt(15)+sqrt(12)+sqrt(7)",
+     "label": "(i) TRAP(4)"
+    },
+    {
+     "kind": "choice",
+     "label": "(ii)",
+     "options": [
+      "Overestimate",
+      "Underestimate"
+     ],
+     "answer": 1
+    }
+   ],
+   "answerTex": "\\text{(i) TRAP(4)}=2+\\sqrt{15}+\\sqrt{12}+\\sqrt7\\approx12.0;\\qquad \\text{(ii) underestimate (exact value }4\\pi\\approx12.57)",
+   "hint": "<p>\\(\\Delta x=1\\): TRAP(4) \\(=\\Delta x\\big[\\tfrac12f(0)+f(1)+f(2)+f(3)+\\tfrac12f(4)\\big]\\). The graph is a quarter circle, which is concave down everywhere, so the chords of the trapezoids lie below the curve.</p>",
+   "solution": "<p>\\(f(0)=4,\\ f(1)=\\sqrt{15},\\ f(2)=\\sqrt{12},\\ f(3)=\\sqrt7,\\ f(4)=0\\).</p>\\[\\text{TRAP}(4)=1\\cdot\\Big[\\tfrac{4+0}{2}+\\sqrt{15}+\\sqrt{12}+\\sqrt7\\Big]\\approx11.98.\\]<p>(ii) The quarter circle is concave down, so every trapezoid lies under the arc: TRAP(4) is an underestimate. The exact value is the area of a quarter circle of radius 4, \\(\\tfrac14\\pi(4)^2=4\\pi\\approx12.57\\), which confirms it.</p>",
+   "accept": [
+    [
+     "12.0",
+     "Underestimate"
+    ],
+    [
+     "2+sqrt(15)+sqrt(12)+sqrt(7)",
+     "Underestimate"
+    ]
+   ],
+   "reject": [
+    [
+     "12.0",
+     "Overestimate"
+    ],
+    [
+     "12.57",
+     "Underestimate"
+    ],
+    [
+     "10.0",
+     "Underestimate"
+    ]
+   ]
+  },
+  {
+   "id": "final-riemann-05",
+   "topic": "riemann",
+   "difficulty": 2,
+   "title": "Water in from a rate table",
+   "prompt": "<p>Water flows into a tank at rate \\(r(t)\\):</p><table class=\"data-table small\"><tr><th>\\(t\\) (min)</th><td>0</td><td>2</td><td>4</td><td>6</td><td>8</td></tr><tr><th>\\(r(t)\\) (L/min)</th><td>5</td><td>7</td><td>8</td><td>7</td><td>4</td></tr></table><p>Estimate the total water added over \\(0\\le t\\le8\\) using (i) MID(2) and (ii) TRAP(4).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "56",
+     "unit": "L",
+     "label": "(i) MID(2)"
+    },
+    {
+     "kind": "number",
+     "value": "53",
+     "unit": "L",
+     "label": "(ii) TRAP(4)"
+    }
+   ],
+   "answerTex": "\\text{MID(2)}=56\\text{ L},\\qquad \\text{TRAP(4)}=53\\text{ L}",
+   "hint": "<p>MID(2): two intervals of width 4, \\([0,4]\\) and \\([4,8]\\), with midpoints 2 and 6. TRAP(4): width 2, \\(\\Delta t\\big[\\tfrac12r_0+r_1+r_2+r_3+\\tfrac12r_4\\big]\\).</p>",
+   "solution": "<p>(i) MID(2) \\(=4\\big(r(2)+r(6)\\big)=4(7+7)=56\\) L.</p><p>(ii) TRAP(4) \\(=2\\big[\\tfrac52+7+8+7+\\tfrac42\\big]=2(26.5)=53\\) L.</p><p>Check: both use the same data range \\(0\\) to \\(8\\); a common slip is to use width 2 in MID(2).</p>",
+   "accept": [
+    [
+     "56",
+     "53"
+    ],
+    [
+     "56.0",
+     "53.0"
+    ]
+   ],
+   "reject": [
+    [
+     "28",
+     "53"
+    ],
+    [
+     "56",
+     "58"
+    ],
+    [
+     "56",
+     "106"
+    ]
+   ]
+  },
+  {
+   "id": "final-riemann-06",
+   "topic": "riemann",
+   "difficulty": 2,
+   "title": "Displacement versus distance",
+   "prompt": "<p>A particle moves on a line with velocity \\(v(t)=t^2-4t+3\\) m/s for \\(0\\le t\\le4\\). Find (i) its displacement and (ii) the total distance travelled.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4/3",
+     "unit": "m",
+     "label": "(i) displacement"
+    },
+    {
+     "kind": "number",
+     "value": "4",
+     "unit": "m",
+     "label": "(ii) distance"
+    }
+   ],
+   "answerTex": "\\text{displacement}=\\tfrac43\\text{ m},\\qquad \\text{distance}=4\\text{ m}",
+   "hint": "<p>Displacement is \\(\\int_0^4v\\,dt\\). Distance is \\(\\int_0^4|v|\\,dt\\): find where \\(v\\) changes sign (\\(v=(t-1)(t-3)\\)) and add the pieces as positive amounts.</p>",
+   "solution": "<p>Antiderivative \\(F(t)=\\tfrac{t^3}{3}-2t^2+3t\\). \\(F(0)=0\\), \\(F(1)=\\tfrac43\\), \\(F(3)=0\\), \\(F(4)=\\tfrac43\\).</p><p>(i) Displacement \\(F(4)-F(0)=\\tfrac43\\) m.</p><p>(ii) \\(\\int_0^1=\\tfrac43\\), \\(\\int_1^3=-\\tfrac43\\), \\(\\int_3^4=\\tfrac43\\). Distance \\(=\\tfrac43+\\tfrac43+\\tfrac43=4\\) m.</p>",
+   "accept": [
+    [
+     "4/3",
+     "4"
+    ],
+    [
+     "1.33",
+     "4.0"
+    ]
+   ],
+   "reject": [
+    [
+     "4/3",
+     "4/3"
+    ],
+    [
+     "4",
+     "4"
+    ],
+    [
+     "4/3",
+     "8/3"
+    ]
+   ]
+  },
+  {
+   "id": "final-riemann-03",
+   "topic": "riemann",
+   "difficulty": 3,
+   "title": "Energy from a power curve",
+   "prompt": "<p>A machine draws power \\(P(t)=2+0.1t^2\\) kilowatts, where \\(t\\) is in minutes, for \\(0\\le t\\le10\\). (i) How much energy does it use over the 10 minutes, in kilojoules? (1 kW·min = 60 kJ.) (ii) If instead you only had readings of \\(P\\) every 2 minutes, would LEFT(5) overestimate or underestimate the energy?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "3200",
+     "unit": "kJ",
+     "label": "(i) energy"
+    },
+    {
+     "kind": "choice",
+     "label": "(ii) LEFT(5) is an",
+     "options": [
+      "Overestimate",
+      "Underestimate"
+     ],
+     "answer": 1
+    }
+   ],
+   "answerTex": "\\text{(i) } \\int_0^{10}P\\,dt=\\tfrac{160}{3}\\text{ kW·min}=3200\\text{ kJ};\\qquad \\text{(ii) underestimate}",
+   "hint": "<p>Energy is the integral of power (net change theorem). Integrate in kW·min first, then convert. For (ii), \\(P\\) is increasing on \\([0,10]\\).</p>",
+   "solution": "\\[\\int_0^{10}(2+0.1t^2)\\,dt=\\Big[2t+\\tfrac{0.1}{3}t^3\\Big]_0^{10}=20+\\tfrac{100}{3}=\\tfrac{160}{3}\\text{ kW·min}.\\]<p>Converting: \\(\\tfrac{160}{3}\\times60=3200\\) kJ.</p><p>(ii) \\(P\\) is increasing, so left-endpoint rectangles sit below the curve: LEFT(5) is an underestimate. (It gives \\(2(2+2.4+3.6+5.6+8.4)=44\\) kW·min \\(=2640\\) kJ.)</p>",
+   "accept": [
+    [
+     "3200",
+     "Underestimate"
+    ],
+    [
+     "3200.0",
+     "Underestimate"
+    ]
+   ],
+   "reject": [
+    [
+     "53.3",
+     "Underestimate"
+    ],
+    [
+     "3200",
+     "Overestimate"
+    ],
+    [
+     "2640",
+     "Underestimate"
+    ]
+   ]
+  },
+  {
+   "id": "final-riemann-04",
+   "topic": "riemann",
+   "difficulty": 3,
+   "title": "Braking: distance and deceleration from data",
+   "prompt": "<p>A car brakes. Its speed is recorded every 2 seconds:</p><table class=\"data-table small\"><tr><th>\\(t\\) (s)</th><td>0</td><td>2</td><td>4</td><td>6</td><td>8</td></tr><tr><th>\\(v\\) (m/s)</th><td>30</td><td>26</td><td>23</td><td>21</td><td>20</td></tr></table><p>(i) Use TRAP(4) to estimate the distance travelled during the 8 seconds. (ii) Estimate the acceleration at \\(t=4\\) s using the readings at \\(t=2\\) and \\(t=6\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "190",
+     "unit": "m",
+     "label": "(i) TRAP(4)"
+    },
+    {
+     "kind": "number",
+     "value": "-5/4",
+     "unit": "m/s²",
+     "label": "(ii) a(4)"
+    }
+   ],
+   "answerTex": "\\text{(i) TRAP(4)}=190\\text{ m};\\qquad \\text{(ii) } a(4)\\approx\\frac{21-26}{6-2}=-1.25\\text{ m/s}^2",
+   "hint": "<p>TRAP(4) is the average of LEFT(4) and RIGHT(4), or \\(\\Delta t\\big[\\tfrac12v_0+v_1+v_2+v_3+\\tfrac12v_4\\big]\\). Acceleration is the derivative of speed: estimate it with a difference quotient across \\(t=4\\).</p>",
+   "solution": "<p>(i) LEFT(4) \\(=2(30+26+23+21)=200\\), RIGHT(4) \\(=2(26+23+21+20)=180\\), so TRAP(4) \\(=\\tfrac{200+180}{2}=190\\) m. Since \\(v\\) is decreasing, the true distance is between 180 and 200 m.</p><p>(ii) \\(a(4)\\approx\\dfrac{v(6)-v(2)}{6-2}=\\dfrac{21-26}{4}=-1.25\\) m/s² (negative: slowing down).</p><p>Check: the one-sided estimates \\(\\frac{23-26}{2}=-1.5\\) and \\(\\frac{21-23}{2}=-1\\) bracket \\(-1.25\\). ✓</p>",
+   "accept": [
+    [
+     "190",
+     "-1.25"
+    ],
+    [
+     "190.0",
+     "-5/4"
+    ]
+   ],
+   "reject": [
+    [
+     "200",
+     "-1.25"
+    ],
+    [
+     "190",
+     "1.25"
+    ],
+    [
+     "190",
+     "-1.5"
+    ]
+   ]
+  },
+  {
+   "id": "final-riemann-07",
+   "topic": "riemann",
+   "difficulty": 3,
+   "title": "Which integral is this limit?",
+   "prompt": "<p>(i) Evaluate \\(\\displaystyle\\lim_{n\\to\\infty}\\sum_{i=1}^{n}\\frac3n\\Big(1+\\frac{3i}{n}\\Big)^2\\) by recognising it as a definite integral. (ii) Compute the \\(n=3\\) term of the sequence (a right-hand sum).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "21",
+     "label": "(i) limit"
+    },
+    {
+     "kind": "number",
+     "value": "29",
+     "label": "(ii) n = 3 sum"
+    }
+   ],
+   "answerTex": "\\int_1^4x^2\\,dx=21;\\qquad \\text{RIGHT}(3)=29,\\ \\text{an overestimate}",
+   "hint": "<p>Match \\(\\sum f(x_i)\\,\\Delta x\\): \\(\\Delta x=\\frac3n\\) means an interval of length 3, and \\(x_i=1+\\frac{3i}{n}\\) runs from just above 1 up to 4. So \\(f(x)=x^2\\) on \\([1,4]\\).</p>",
+   "solution": "<p>(i) \\(\\displaystyle\\int_1^4x^2\\,dx=\\frac{64-1}{3}=21\\).</p><p>(ii) \\(n=3\\): \\(\\Delta x=1\\), \\(x_i=2,3,4\\): \\(1\\cdot(4+9+16)=29\\).</p><p>\\(x^2\\) is increasing on \\([1,4]\\), so right endpoints give the tallest height in each strip: overestimate (29 > 21). ✓</p>",
+   "accept": [
+    [
+     "21",
+     "29"
+    ],
+    [
+     "21.0",
+     "29.0"
+    ]
+   ],
+   "reject": [
+    [
+     "63",
+     "29"
+    ],
+    [
+     "21",
+     "14"
+    ],
+    [
+     "7",
+     "29"
+    ]
+   ]
+  },
+  {
+   "id": "final-riemann-08",
+   "topic": "riemann",
+   "difficulty": 3,
+   "title": "Net change from in-and-out rates",
+   "prompt": "<p>A tank holds 200 L at \\(t=0\\). The net flow rate into it, \\(r(t)\\), is measured (negative means draining):</p><table class=\"data-table small\"><tr><th>\\(t\\) (min)</th><td>0</td><td>3</td><td>6</td><td>9</td><td>12</td></tr><tr><th>\\(r(t)\\) (L/min)</th><td>10</td><td>4</td><td>−2</td><td>−6</td><td>−8</td></tr></table><p>(i) Use TRAP(4) to estimate the volume at \\(t=12\\) min. (ii) In which interval is the volume largest?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "191",
+     "unit": "L",
+     "label": "(i) V(12)"
+    },
+    {
+     "kind": "choice",
+     "label": "(ii)",
+     "options": [
+      "Between t = 0 and t = 3",
+      "Between t = 3 and t = 6",
+      "Between t = 6 and t = 9",
+      "At t = 12"
+     ],
+     "answer": 1
+    }
+   ],
+   "answerTex": "V(12)\\approx200+\\text{TRAP}(4)=200-9=191\\text{ L};\\ \\text{max between }t=3\\text{ and }t=6",
+   "hint": "<p>Net change: \\(V(12)=V(0)+\\int_0^{12}r(t)\\,dt\\). TRAP(4) with \\(\\Delta t=3\\). The volume rises while \\(r>0\\) and falls while \\(r&lt;0\\), so it peaks where \\(r\\) changes sign.</p>",
+   "solution": "<p>(i) TRAP(4) \\(=3\\big[\\tfrac{10}{2}+4-2-6-\\tfrac82\\big]=3(-3)=-9\\) L, so \\(V(12)\\approx191\\) L.</p><p>(ii) \\(r\\) goes from \\(+4\\) at \\(t=3\\) to \\(-2\\) at \\(t=6\\), so the volume stops rising and starts falling somewhere in \\((3,6)\\): that's the maximum.</p><p>Check (i): the early inflow (about \\(3\\cdot\\frac{10+4}{2}=21\\) L) is outweighed by the later outflow (about \\(-30\\) L). ✓</p>",
+   "accept": [
+    [
+     "191",
+     "Between t = 3 and t = 6"
+    ],
+    [
+     "191.0",
+     "Between t = 3 and t = 6"
+    ]
+   ],
+   "reject": [
+    [
+     "-9",
+     "Between t = 3 and t = 6"
+    ],
+    [
+     "191",
+     "Between t = 0 and t = 3"
+    ],
+    [
+     "209",
+     "Between t = 3 and t = 6"
+    ]
+   ]
+  },
+  {
+   "id": "final-technique-01",
+   "topic": "technique",
+   "difficulty": 1,
+   "title": "Spotting the substitution",
+   "prompt": "<p>Find \\(\\displaystyle\\int\\frac{x}{x^2+1}\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "antiderivative",
+     "value": "(1/2)*ln(x^2+1)",
+     "var": "x",
+     "domain": [
+      -3,
+      3
+     ],
+     "requireC": true
+    }
+   ],
+   "answerTex": "\\tfrac12\\ln(x^2+1)+C",
+   "hint": "<p>The numerator is (up to a constant) the derivative of the denominator, so substitute \\(u=x^2+1\\). This is not a partial-fractions problem: \\(x^2+1\\) does not factor.</p>",
+   "solution": "<p>\\(u=x^2+1\\), \\(du=2x\\,dx\\): \\(\\displaystyle\\int\\frac{x\\,dx}{x^2+1}=\\tfrac12\\int\\frac{du}{u}=\\tfrac12\\ln|u|+C=\\tfrac12\\ln(x^2+1)+C\\) (no absolute value needed since \\(x^2+1>0\\)).</p><p>Check: \\(\\frac{d}{dx}\\tfrac12\\ln(x^2+1)=\\tfrac12\\cdot\\dfrac{2x}{x^2+1}\\). ✓ Compare with \\(\\int\\frac{dx}{x^2+1}=\\arctan x+C\\): the extra \\(x\\) on top changes the method completely.</p>",
+   "accept": [
+    [
+     "(1/2)ln(x^2+1) + C"
+    ],
+    [
+     "ln(sqrt(x^2+1)) + C"
+    ]
+   ],
+   "reject": [
+    [
+     "(1/2)ln(x^2+1)"
+    ],
+    [
+     "ln(x^2+1) + C"
+    ],
+    [
+     "arctan(x) + C"
+    ]
+   ]
+  },
+  {
+   "id": "final-technique-02",
+   "topic": "technique",
+   "difficulty": 2,
+   "title": "Partial fractions with distinct linear factors",
+   "prompt": "<p>Find \\(\\displaystyle\\int\\frac{x+5}{x^2+x-2}\\,dx\\) for \\(x>1\\).</p>",
+   "fields": [
+    {
+     "kind": "antiderivative",
+     "value": "2*ln(x-1) - ln(x+2)",
+     "var": "x",
+     "domain": [
+      1.5,
+      6
+     ],
+     "requireC": true
+    }
+   ],
+   "answerTex": "2\\ln|x-1|-\\ln|x+2|+C",
+   "hint": "<p>Factor the denominator: \\(x^2+x-2=(x+2)(x-1)\\). Write \\(\\dfrac{x+5}{(x+2)(x-1)}=\\dfrac{A}{x+2}+\\dfrac{B}{x-1}\\) and find \\(A\\), \\(B\\) by substituting \\(x=1\\) and \\(x=-2\\) into \\(x+5=A(x-1)+B(x+2)\\).</p>",
+   "solution": "<p>\\(x+5=A(x-1)+B(x+2)\\). At \\(x=1\\): \\(6=3B\\Rightarrow B=2\\). At \\(x=-2\\): \\(3=-3A\\Rightarrow A=-1\\).</p>\\[\\int\\Big(\\frac{-1}{x+2}+\\frac{2}{x-1}\\Big)dx=-\\ln|x+2|+2\\ln|x-1|+C.\\]<p>Check by differentiating: \\(\\dfrac{2}{x-1}-\\dfrac{1}{x+2}=\\dfrac{2(x+2)-(x-1)}{(x-1)(x+2)}=\\dfrac{x+5}{x^2+x-2}\\). ✓</p>",
+   "accept": [
+    [
+     "2ln(x-1) - ln(x+2) + C"
+    ],
+    [
+     "2ln(abs(x-1)) - ln(abs(x+2)) + C"
+    ],
+    [
+     "ln((x-1)^2/(x+2)) + C"
+    ]
+   ],
+   "reject": [
+    [
+     "2ln(x-1) - ln(x+2)"
+    ],
+    [
+     "2ln(x+2) - ln(x-1) + C"
+    ],
+    [
+     "ln(x-1) + ln(x+2) + C"
+    ]
+   ]
+  },
+  {
+   "id": "final-technique-05",
+   "topic": "technique",
+   "difficulty": 2,
+   "title": "Substitution with new limits",
+   "prompt": "<p>Evaluate \\(\\displaystyle\\int_0^2x\\sqrt{x^2+5}\\,dx\\) exactly.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "9-5*sqrt(5)/3",
+     "label": "value"
+    }
+   ],
+   "answerTex": "9-\\frac{5\\sqrt5}{3}\\approx5.27",
+   "hint": "<p>Let \\(u=x^2+5\\), \\(du=2x\\,dx\\). Change the limits too: \\(x=0\\to u=5\\), \\(x=2\\to u=9\\).</p>",
+   "solution": "\\[\\int_0^2x\\sqrt{x^2+5}\\,dx=\\frac12\\int_5^9u^{1/2}\\,du=\\frac13\\Big[u^{3/2}\\Big]_5^9=\\frac13\\big(27-5\\sqrt5\\big)=9-\\frac{5\\sqrt5}{3}\\approx5.273.\\]<p>Check: MID(2) gives \\(1\\cdot\\big(0.5\\sqrt{5.25}+1.5\\sqrt{7.25}\\big)\\approx5.18\\), close to 5.27. ✓ The classic error is keeping the old limits \\(0\\) and \\(2\\) with the new variable \\(u\\).</p>",
+   "accept": [
+    [
+     "9-5sqrt(5)/3"
+    ],
+    [
+     "5.27"
+    ]
+   ],
+   "reject": [
+    [
+     "(27-5sqrt(5))/2"
+    ],
+    [
+     "9"
+    ],
+    [
+     "2(27-5sqrt(5))/3"
+    ]
+   ]
+  },
+  {
+   "id": "final-technique-06",
+   "topic": "technique",
+   "difficulty": 2,
+   "title": "Parts with an exponential",
+   "prompt": "<p>Find \\(\\displaystyle\\int xe^{-2x}\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "antiderivative",
+     "value": "-x*e^(-2*x)/2 - e^(-2*x)/4",
+     "var": "x",
+     "domain": [
+      -2,
+      3
+     ],
+     "requireC": true
+    }
+   ],
+   "answerTex": "-\\frac{x}{2}e^{-2x}-\\frac14e^{-2x}+C",
+   "hint": "<p>Integration by parts, \\(\\int u\\,dv=uv-\\int v\\,du\\), with \\(u=x\\) (it gets simpler when differentiated) and \\(dv=e^{-2x}dx\\), so \\(v=-\\tfrac12e^{-2x}\\).</p>",
+   "solution": "\\[\\int xe^{-2x}dx=-\\frac x2e^{-2x}+\\frac12\\int e^{-2x}dx=-\\frac x2e^{-2x}-\\frac14e^{-2x}+C.\\]<p>Check by differentiating: \\(-\\tfrac12e^{-2x}+xe^{-2x}+\\tfrac12e^{-2x}=xe^{-2x}\\). ✓</p>",
+   "accept": [
+    [
+     "-x e^(-2x)/2 - e^(-2x)/4 + C"
+    ],
+    [
+     "-(2x+1)e^(-2x)/4 + C"
+    ]
+   ],
+   "reject": [
+    [
+     "-x e^(-2x)/2 - e^(-2x)/4"
+    ],
+    [
+     "-x e^(-2x)/2 + e^(-2x)/4 + C"
+    ],
+    [
+     "x^2 e^(-2x)/2 + C"
+    ]
+   ]
+  },
+  {
+   "id": "final-technique-03",
+   "topic": "technique",
+   "difficulty": 3,
+   "title": "Parts with a power and a log, with limits",
+   "prompt": "<p>Evaluate \\(\\displaystyle\\int_1^{e}x^2\\ln x\\,dx\\) exactly.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "(2*e^3+1)/9"
+    }
+   ],
+   "answerTex": "\\frac{2e^3+1}{9}\\approx4.57",
+   "hint": "<p>Take \\(u=\\ln x\\) and \\(dv=x^2dx\\), so the logarithm disappears after one round. Keep the limits on every term; \\(\\ln1=0\\) and \\(\\ln e=1\\) simplify the evaluation.</p>",
+   "solution": "<p>\\(u=\\ln x\\Rightarrow du=\\dfrac{dx}{x}\\); \\(dv=x^2dx\\Rightarrow v=\\tfrac{x^3}{3}\\).</p>\\[\\int_1^e x^2\\ln x\\,dx=\\Big[\\tfrac{x^3}{3}\\ln x\\Big]_1^e-\\int_1^e\\tfrac{x^3}{3}\\cdot\\frac1x\\,dx=\\tfrac{e^3}{3}-\\Big[\\tfrac{x^3}{9}\\Big]_1^e=\\tfrac{e^3}{3}-\\tfrac{e^3}{9}+\\tfrac19=\\frac{2e^3+1}{9}.\\]<p>Check: the integrand is between 0 and \\(e^2\\approx7.4\\) on \\([1,e]\\) (length 1.72), and \\(4.57\\) sits comfortably in that range; a midpoint estimate with one interval gives \\(1.72\\times(1.86)^2\\ln1.86\\approx3.7\\), the right ballpark for a convex increasing integrand. ✓</p>",
+   "accept": [
+    [
+     "(2e^3+1)/9"
+    ],
+    [
+     "4.57"
+    ],
+    [
+     "2e^3/9 + 1/9"
+    ]
+   ],
+   "reject": [
+    [
+     "(2e^3-1)/9"
+    ],
+    [
+     "e^3/3"
+    ],
+    [
+     "4.0"
+    ]
+   ]
+  },
+  {
+   "id": "final-technique-04",
+   "topic": "technique",
+   "difficulty": 3,
+   "title": "A repeated linear factor",
+   "prompt": "<p>Find \\(\\displaystyle\\int\\frac{3x+1}{(x-1)^2(x+2)}\\,dx\\) for \\(x>1\\).</p>",
+   "fields": [
+    {
+     "kind": "antiderivative",
+     "value": "(5/9)*ln(x-1) - (5/9)*ln(x+2) - 4/(3*(x-1))",
+     "var": "x",
+     "domain": [
+      1.5,
+      6
+     ],
+     "requireC": true
+    }
+   ],
+   "answerTex": "\\tfrac59\\ln|x-1|-\\tfrac59\\ln|x+2|-\\frac{4}{3(x-1)}+C",
+   "hint": "<p>The repeated factor needs two terms: \\(\\dfrac{A}{x-1}+\\dfrac{B}{(x-1)^2}+\\dfrac{C}{x+2}\\). Clear denominators, then substitute \\(x=1\\) (gives \\(B\\)) and \\(x=-2\\) (gives \\(C\\)); compare another coefficient, or use \\(x=0\\), to get \\(A\\).</p>",
+   "solution": "<p>\\(3x+1=A(x-1)(x+2)+B(x+2)+C(x-1)^2\\).</p><p>\\(x=1\\): \\(4=3B\\Rightarrow B=\\tfrac43\\). \\(x=-2\\): \\(-5=9C\\Rightarrow C=-\\tfrac59\\). Coefficient of \\(x^2\\): \\(0=A+C\\Rightarrow A=\\tfrac59\\).</p>\\[\\int\\Big(\\frac{5/9}{x-1}+\\frac{4/3}{(x-1)^2}-\\frac{5/9}{x+2}\\Big)dx=\\tfrac59\\ln|x-1|-\\frac{4}{3(x-1)}-\\tfrac59\\ln|x+2|+C.\\]<p>Check at \\(x=0\\): \\(1=A(-1)(2)+2B+C(1)=-\\tfrac{10}{9}+\\tfrac83-\\tfrac59=\\tfrac{-10+24-5}{9}=1\\). ✓</p>",
+   "accept": [
+    [
+     "(5/9)ln(x-1) - (5/9)ln(x+2) - 4/(3(x-1)) + C"
+    ],
+    [
+     "5/9 ln((x-1)/(x+2)) - 4/(3x-3) + C"
+    ]
+   ],
+   "reject": [
+    [
+     "(5/9)ln(x-1) - (5/9)ln(x+2) - 4/(3(x-1))"
+    ],
+    [
+     "(5/9)ln(x-1) - (5/9)ln(x+2) + 4/(3(x-1)) + C"
+    ],
+    [
+     "(5/9)ln(x-1) - (5/9)ln(x+2) + C"
+    ]
+   ]
+  },
+  {
+   "id": "final-technique-07",
+   "topic": "technique",
+   "difficulty": 3,
+   "title": "Parts twice, with limits",
+   "prompt": "<p>Evaluate \\(\\displaystyle\\int_0^{\\pi}x^2\\sin x\\,dx\\) exactly.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "pi^2-4",
+     "label": "value"
+    }
+   ],
+   "answerTex": "\\pi^2-4\\approx5.87",
+   "hint": "<p>Parts twice. First \\(u=x^2\\), \\(dv=\\sin x\\,dx\\); the new integral \\(\\int2x\\cos x\\,dx\\) needs parts again with \\(u=2x\\). Watch every sign.</p>",
+   "solution": "<p>\\(\\int x^2\\sin x\\,dx=-x^2\\cos x+\\int2x\\cos x\\,dx=-x^2\\cos x+2x\\sin x-2\\int\\sin x\\,dx=-x^2\\cos x+2x\\sin x+2\\cos x\\).</p><p>At \\(\\pi\\): \\(-\\pi^2(-1)+0+2(-1)=\\pi^2-2\\). At 0: \\(0+0+2=2\\). Value \\(\\pi^2-4\\approx5.87\\).</p><p>Check: the integrand is positive on \\((0,\\pi)\\) and peaks at about 3.9 near \\(x\\approx2.3\\); over an interval of length \\(\\pi\\), a value near 6 is reasonable. ✓</p>",
+   "accept": [
+    [
+     "pi^2-4"
+    ],
+    [
+     "5.87"
+    ]
+   ],
+   "reject": [
+    [
+     "pi^2"
+    ],
+    [
+     "pi^2-2"
+    ],
+    [
+     "pi^2+4"
+    ]
+   ]
+  },
+  {
+   "id": "final-technique-08",
+   "topic": "technique",
+   "difficulty": 3,
+   "title": "Divide first, then partial fractions",
+   "prompt": "<p>Find \\(\\displaystyle\\int\\frac{x^3+2}{x^2-1}\\,dx\\) for \\(x>1\\).</p>",
+   "fields": [
+    {
+     "kind": "antiderivative",
+     "value": "x^2/2 + 3*ln(x-1)/2 - ln(x+1)/2",
+     "var": "x",
+     "domain": [
+      1.5,
+      6
+     ],
+     "requireC": true
+    }
+   ],
+   "answerTex": "\\frac{x^2}{2}+\\frac32\\ln(x-1)-\\frac12\\ln(x+1)+C",
+   "hint": "<p>The numerator's degree is higher than the denominator's, so do polynomial long division first: \\(\\dfrac{x^3+2}{x^2-1}=x+\\dfrac{x+2}{x^2-1}\\). Then split \\(\\dfrac{x+2}{(x-1)(x+1)}\\).</p>",
+   "solution": "<p>\\(\\dfrac{x+2}{(x-1)(x+1)}=\\dfrac{A}{x-1}+\\dfrac{B}{x+1}\\): at \\(x=1\\), \\(3=2A\\Rightarrow A=\\tfrac32\\); at \\(x=-1\\), \\(1=-2B\\Rightarrow B=-\\tfrac12\\).</p>\\[\\int\\Big(x+\\frac{3/2}{x-1}-\\frac{1/2}{x+1}\\Big)dx=\\frac{x^2}{2}+\\frac32\\ln(x-1)-\\frac12\\ln(x+1)+C.\\]<p>Check at \\(x=2\\): integrand \\(\\frac{10}{3}\\); derivative \\(2+\\frac32-\\frac16=\\frac{10}{3}\\). ✓</p>",
+   "accept": [
+    [
+     "x^2/2 + 3ln(x-1)/2 - ln(x+1)/2 + C"
+    ],
+    [
+     "x^2/2 + 1.5 ln(x-1) - 0.5 ln(x+1) + C"
+    ]
+   ],
+   "reject": [
+    [
+     "x^2/2 + 3ln(x-1)/2 - ln(x+1)/2"
+    ],
+    [
+     "3ln(x-1)/2 - ln(x+1)/2 + C"
+    ],
+    [
+     "x^2/2 + ln(x-1)/2 + ln(x+1)/2 + C"
+    ]
+   ]
+  },
+  {
+   "id": "final-volume-01",
+   "topic": "volume",
+   "difficulty": 1,
+   "title": "Discs about the x-axis",
+   "prompt": "<p>The region under \\(y=e^{-x}\\) from \\(x=0\\) to \\(x=3\\) is rotated about the \\(x\\)-axis. Find the exact volume of the solid.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "pi/2*(1-e^(-6))"
+    }
+   ],
+   "answerTex": "V=\\pi\\int_0^3e^{-2x}\\,dx=\\frac{\\pi}{2}\\big(1-e^{-6}\\big)\\approx1.567",
+   "hint": "<p>Slices perpendicular to the \\(x\\)-axis are discs of radius \\(y=e^{-x}\\), so \\(dV=\\pi(e^{-x})^2\\,dx\\).</p>",
+   "solution": "\\[V=\\int_0^3\\pi\\big(e^{-x}\\big)^2dx=\\pi\\int_0^3e^{-2x}dx=\\pi\\Big[-\\tfrac12e^{-2x}\\Big]_0^3=\\frac{\\pi}{2}\\big(1-e^{-6}\\big)\\approx1.567.\\]<p>Check: the solid fits inside a cylinder of radius 1 and length 3 (volume \\(3\\pi\\approx9.4\\)) and most of it is near \\(x=0\\); \\(1.57\\) is plausible. Squaring \\(e^{-x}\\) gives \\(e^{-2x}\\), not \\(e^{-x^2}\\).</p>",
+   "accept": [
+    [
+     "pi/2*(1-e^(-6))"
+    ],
+    [
+     "1.567"
+    ],
+    [
+     "(pi/2)(1 - e^-6)"
+    ]
+   ],
+   "reject": [
+    [
+     "pi(1-e^(-3))"
+    ],
+    [
+     "pi/2"
+    ],
+    [
+     "3.13"
+    ]
+   ]
+  },
+  {
+   "id": "final-volume-02",
+   "topic": "volume",
+   "difficulty": 2,
+   "title": "Washers about the y-axis",
+   "prompt": "<p>The region bounded by \\(y=\\sqrt x\\), \\(y=0\\) and \\(x=4\\) is rotated about the \\(y\\)-axis. (i) What shape is a slice perpendicular to the \\(y\\)-axis? (ii) Find the exact volume.</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "label": "(i) slice shape",
+     "options": [
+      "Disc",
+      "Ring (washer)",
+      "Rectangle"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "number",
+     "value": "128*pi/5",
+     "label": "(ii) volume"
+    }
+   ],
+   "answerTex": "\\text{(i) rings;}\\qquad \\text{(ii) } V=\\pi\\int_0^2\\big(4^2-(y^2)^2\\big)dy=\\frac{128\\pi}{5}",
+   "hint": "<p>A horizontal slice at height \\(y\\) runs from the curve (\\(x=y^2\\)) out to the line \\(x=4\\), so spinning it gives a ring with outer radius 4 and inner radius \\(y^2\\). Integrate in \\(y\\) from 0 to 2.</p>",
+   "solution": "\\[V=\\int_0^2\\pi\\big(4^2-(y^2)^2\\big)dy=\\pi\\Big[16y-\\tfrac{y^5}{5}\\Big]_0^2=\\pi\\Big(32-\\tfrac{32}{5}\\Big)=\\frac{128\\pi}{5}\\approx80.4.\\]<p>Check: the full cylinder of radius 4 and height 2 has volume \\(32\\pi\\approx100.5\\); removing the hole leaves 80%, sensible since the hole is narrow near the bottom. Writing \\(\\pi(4-y^2)^2\\) instead of \\(\\pi(16-y^4)\\) is the classic error.</p>",
+   "accept": [
+    [
+     "Ring (washer)",
+     "128pi/5"
+    ],
+    [
+     "Ring (washer)",
+     "80.4"
+    ]
+   ],
+   "reject": [
+    [
+     "Disc",
+     "128pi/5"
+    ],
+    [
+     "Ring (washer)",
+     "32pi"
+    ],
+    [
+     "Ring (washer)",
+     "16pi/5"
+    ]
+   ]
+  },
+  {
+   "id": "final-volume-05",
+   "topic": "volume",
+   "difficulty": 2,
+   "title": "Area between a parabola and a line",
+   "prompt": "<p>Find the area of the region bounded by \\(y=x^2\\) and \\(y=2x+3\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "32/3",
+     "label": "area"
+    }
+   ],
+   "answerTex": "\\frac{32}{3}\\approx10.7",
+   "hint": "<p>Find where the curves meet, then integrate (top − bottom). Test a point between the intersections to see which curve is on top.</p>",
+   "solution": "<p>\\(x^2=2x+3\\Rightarrow(x-3)(x+1)=0\\Rightarrow x=-1,3\\). At \\(x=0\\) the line (3) is above the parabola (0).</p>\\[A=\\int_{-1}^{3}(2x+3-x^2)\\,dx=\\Big[x^2+3x-\\frac{x^3}{3}\\Big]_{-1}^{3}=9-\\Big(-\\frac53\\Big)=\\frac{32}{3}.\\]<p>Check: a parabolic segment has area \\(\\frac{(b-a)^3}{6}=\\frac{64}{6}=\\frac{32}{3}\\) for leading coefficient 1. ✓</p>",
+   "accept": [
+    [
+     "32/3"
+    ],
+    [
+     "10.7"
+    ]
+   ],
+   "reject": [
+    [
+     "-32/3"
+    ],
+    [
+     "9"
+    ],
+    [
+     "64/3"
+    ]
+   ]
+  },
+  {
+   "id": "final-volume-06",
+   "topic": "volume",
+   "difficulty": 2,
+   "title": "Washers between a root and a line",
+   "prompt": "<p>The region between \\(y=\\sqrt x\\) and \\(y=\\tfrac x2\\) is rotated about the \\(x\\)-axis. Find the exact volume.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "8*pi/3",
+     "label": "volume"
+    }
+   ],
+   "answerTex": "\\frac{8\\pi}{3}\\approx8.38",
+   "hint": "<p>Intersections first. On that interval \\(\\sqrt x\\) is on top, so it is the outer radius: \\(V=\\pi\\int(R^2-r^2)\\,dx\\), not \\(\\pi\\int(R-r)^2\\,dx\\).</p>",
+   "solution": "<p>\\(\\sqrt x=\\tfrac x2\\Rightarrow x=0\\) or \\(4\\). Outer radius \\(\\sqrt x\\), inner \\(\\tfrac x2\\).</p>\\[V=\\pi\\int_0^4\\Big(x-\\frac{x^2}{4}\\Big)dx=\\pi\\Big[\\frac{x^2}{2}-\\frac{x^3}{12}\\Big]_0^4=\\pi\\Big(8-\\frac{16}{3}\\Big)=\\frac{8\\pi}{3}.\\]<p>Check: \\(\\pi\\int(R-r)^2\\) would give \\(\\pi\\int_0^4(x-x^{3/2}+\\frac{x^2}{4})dx=\\pi(8-12.8+5.33)\\approx0.53\\pi\\): much smaller, the wrong formula.</p>",
+   "accept": [
+    [
+     "8pi/3"
+    ],
+    [
+     "8.38"
+    ]
+   ],
+   "reject": [
+    [
+     "8/3"
+    ],
+    [
+     "16pi/3"
+    ],
+    [
+     "0.533pi"
+    ]
+   ]
+  },
+  {
+   "id": "final-volume-03",
+   "topic": "volume",
+   "difficulty": 3,
+   "title": "The same region, two axes",
+   "prompt": "<p>Let \\(R\\) be the region between \\(y=x\\) and \\(y=x^2\\) for \\(0\\le x\\le1\\). Find the exact volume when \\(R\\) is rotated (i) about the \\(x\\)-axis and (ii) about the line \\(y=-1\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2*pi/15",
+     "label": "(i) about the x-axis"
+    },
+    {
+     "kind": "number",
+     "value": "7*pi/15",
+     "label": "(ii) about y = −1"
+    }
+   ],
+   "answerTex": "\\text{(i) } \\pi\\int_0^1(x^2-x^4)\\,dx=\\frac{2\\pi}{15},\\qquad \\text{(ii) } \\pi\\int_0^1\\big[(x+1)^2-(x^2+1)^2\\big]dx=\\frac{7\\pi}{15}",
+   "hint": "<p>Washers with vertical slices. The radii are distances from the <em>axis</em>: about the \\(x\\)-axis they are \\(x\\) and \\(x^2\\); about \\(y=-1\\) each radius grows by 1, giving \\(x+1\\) and \\(x^2+1\\). Then \\(dV=\\pi(R_{\\text{out}}^2-R_{\\text{in}}^2)\\,dx\\).</p>",
+   "solution": "<p>On \\([0,1]\\), \\(x\\ge x^2\\), so the line is the outer edge.</p><p>(i) \\(V=\\pi\\displaystyle\\int_0^1\\big(x^2-x^4\\big)dx=\\pi\\Big(\\tfrac13-\\tfrac15\\Big)=\\frac{2\\pi}{15}\\).</p><p>(ii) Outer radius \\(x-(-1)=x+1\\), inner radius \\(x^2+1\\):</p>\\[V=\\pi\\int_0^1\\big[(x+1)^2-(x^2+1)^2\\big]dx=\\pi\\int_0^1\\big(2x-x^4-x^2\\big)dx=\\pi\\Big(1-\\tfrac15-\\tfrac13\\Big)=\\frac{7\\pi}{15}.\\]<p>Check: moving the axis away from the region makes every slice a bigger ring, so (ii) must exceed (i). ✓ The trap is \\(\\pi\\int(x-x^2+1)^2dx\\): you cannot shift the <em>difference</em> of the radii.</p>",
+   "accept": [
+    [
+     "2pi/15",
+     "7pi/15"
+    ],
+    [
+     "0.419",
+     "1.47"
+    ]
+   ],
+   "reject": [
+    [
+     "7pi/15",
+     "2pi/15"
+    ],
+    [
+     "2pi/15",
+     "2pi/15"
+    ],
+    [
+     "pi/6",
+     "7pi/15"
+    ]
+   ]
+  },
+  {
+   "id": "final-volume-04",
+   "topic": "volume",
+   "difficulty": 3,
+   "title": "Rotating about the top edge",
+   "prompt": "<p>Let \\(R\\) be the region bounded by \\(y=x^2\\) and \\(y=4\\). (i) Find the area of \\(R\\). (ii) Find the exact volume of the solid formed by rotating \\(R\\) about the line \\(y=4\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "32/3",
+     "label": "(i) area"
+    },
+    {
+     "kind": "number",
+     "value": "512*pi/15",
+     "label": "(ii) volume"
+    }
+   ],
+   "answerTex": "\\text{(i) } \\int_{-2}^{2}(4-x^2)\\,dx=\\frac{32}{3},\\qquad \\text{(ii) } \\pi\\int_{-2}^{2}(4-x^2)^2dx=\\frac{512\\pi}{15}",
+   "hint": "<p>The curves meet at \\(x=\\pm2\\). For the volume, a vertical slice at \\(x\\) rotated about \\(y=4\\) sweeps a solid disc (the region touches the axis), with radius equal to the distance from the parabola up to the line: \\(4-x^2\\).</p>",
+   "solution": "<p>(i) \\(A=\\displaystyle\\int_{-2}^{2}(4-x^2)\\,dx=2\\Big[4x-\\tfrac{x^3}{3}\\Big]_0^2=2\\Big(8-\\tfrac83\\Big)=\\frac{32}{3}\\).</p><p>(ii) Discs of radius \\(4-x^2\\):</p>\\[V=\\pi\\int_{-2}^{2}(4-x^2)^2dx=2\\pi\\int_0^2\\big(16-8x^2+x^4\\big)dx=2\\pi\\Big(32-\\tfrac{64}{3}+\\tfrac{32}{5}\\Big)=\\frac{512\\pi}{15}\\approx107.2.\\]<p>Check: the solid fits in a cylinder of radius 4 and length 4 (\\(64\\pi\\approx201\\)), and is about half of it. ✓ Rotating about the \\(x\\)-axis instead would need washers with radii 4 and \\(x^2\\); about \\(y=4\\) there is no hole.</p>",
+   "accept": [
+    [
+     "32/3",
+     "512pi/15"
+    ],
+    [
+     "10.67",
+     "107.2"
+    ]
+   ],
+   "reject": [
+    [
+     "32/3",
+     "256pi/15"
+    ],
+    [
+     "16/3",
+     "512pi/15"
+    ],
+    [
+     "32/3",
+     "64pi"
+    ]
+   ]
+  },
+  {
+   "id": "final-volume-07",
+   "topic": "volume",
+   "difficulty": 3,
+   "title": "Rotating about x = −1",
+   "prompt": "<p>The region bounded by \\(y=x^2\\), \\(y=0\\) and \\(x=2\\) is rotated about the line \\(x=-1\\). Find the exact volume (use washers with horizontal slices).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "40*pi/3",
+     "label": "volume"
+    }
+   ],
+   "answerTex": "\\frac{40\\pi}{3}\\approx41.9",
+   "hint": "<p>Slices perpendicular to the axis are horizontal, so integrate in \\(y\\) from 0 to 4. At height \\(y\\) the region runs from \\(x=\\sqrt y\\) to \\(x=2\\). Radii are distances to \\(x=-1\\): add 1 to each \\(x\\).</p>",
+   "solution": "<p>Outer radius \\(2-(-1)=3\\); inner radius \\(\\sqrt y+1\\).</p>\\[V=\\pi\\int_0^4\\big[9-(\\sqrt y+1)^2\\big]dy=\\pi\\int_0^4\\big(8-y-2\\sqrt y\\big)dy=\\pi\\Big[8y-\\frac{y^2}{2}-\\frac43y^{3/2}\\Big]_0^4=\\pi\\Big(32-8-\\frac{32}{3}\\Big)=\\frac{40\\pi}{3}.\\]<p>Check with shells (if you've seen them): \\(2\\pi\\int_0^2(x+1)x^2dx=2\\pi(4+\\frac83)=\\frac{40\\pi}{3}\\). ✓</p>",
+   "accept": [
+    [
+     "40pi/3"
+    ],
+    [
+     "41.9"
+    ]
+   ],
+   "reject": [
+    [
+     "16pi/3"
+    ],
+    [
+     "56pi/3"
+    ],
+    [
+     "24pi"
+    ]
+   ]
+  },
+  {
+   "id": "final-volume-08",
+   "topic": "volume",
+   "difficulty": 3,
+   "title": "Discs about the line y = 1",
+   "prompt": "<p>Let \\(R\\) be the region bounded by \\(y=e^x\\), \\(y=1\\) and \\(x=1\\). Find (i) the area of \\(R\\) and (ii) the exact volume when \\(R\\) is rotated about the line \\(y=1\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "e-2",
+     "label": "(i) area"
+    },
+    {
+     "kind": "number",
+     "value": "pi*(e^2/2-2*e+5/2)",
+     "label": "(ii) volume"
+    }
+   ],
+   "answerTex": "A=e-2\\approx0.718,\\qquad V=\\pi\\Big(\\frac{e^2}{2}-2e+\\frac52\\Big)\\approx2.38",
+   "hint": "<p>The region runs from \\(x=0\\) (where \\(e^x=1\\)) to \\(x=1\\). Rotating about \\(y=1\\) gives discs of radius \\(e^x-1\\), the distance from the curve to the axis.</p>",
+   "solution": "<p>(i) \\(\\int_0^1(e^x-1)\\,dx=(e-1)-1=e-2\\approx0.718\\).</p><p>(ii) \\(V=\\pi\\int_0^1(e^x-1)^2dx=\\pi\\int_0^1(e^{2x}-2e^x+1)dx=\\pi\\Big[\\frac{e^2-1}{2}-2(e-1)+1\\Big]=\\pi\\Big(\\frac{e^2}{2}-2e+\\frac52\\Big)\\approx2.38\\).</p><p>A common error is radius \\(e^x\\) (measuring to the \\(x\\)-axis instead of to \\(y=1\\)).</p>",
+   "accept": [
+    [
+     "e-2",
+     "pi(e^2/2 - 2e + 5/2)"
+    ],
+    [
+     "0.718",
+     "2.38"
+    ]
+   ],
+   "reject": [
+    [
+     "e-2",
+     "pi(e^2-1)/2"
+    ],
+    [
+     "e-1",
+     "2.38"
+    ],
+    [
+     "0.718",
+     "0.758"
+    ]
+   ]
+  },
+  {
+   "id": "final-work-01",
+   "topic": "work",
+   "difficulty": 1,
+   "title": "A force that fades",
+   "prompt": "<p>You pull an object along a line with a force \\(F(x)=5-0.1x\\) newtons when it is \\(x\\) metres from the start. How much work do you do moving it from \\(x=0\\) to \\(x=15\\) m?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "255/4",
+     "unit": "J",
+     "label": "work"
+    }
+   ],
+   "answerTex": "W=\\int_0^{15}(5-0.1x)\\,dx=63.75\\text{ J}",
+   "hint": "<p>With a variable force, work is \\(\\int F\\,dx\\): each small displacement \\(\\Delta x\\) contributes \\(F(x)\\,\\Delta x\\).</p>",
+   "solution": "\\[W=\\int_0^{15}(5-0.1x)\\,dx=\\Big[5x-0.05x^2\\Big]_0^{15}=75-11.25=63.75\\text{ J}.\\]<p>Check: the force falls linearly from 5 N to 3.5 N, so the average force is 4.25 N and \\(4.25\\times15=63.75\\). ✓</p>",
+   "accept": [
+    [
+     "63.75"
+    ],
+    [
+     "255/4"
+    ]
+   ],
+   "reject": [
+    [
+     "75"
+    ],
+    [
+     "52.5"
+    ],
+    [
+     "3.5"
+    ]
+   ]
+  },
+  {
+   "id": "final-work-02",
+   "topic": "work",
+   "difficulty": 2,
+   "title": "Lifting a hanging chain",
+   "prompt": "<p>A 20 m chain with mass 3 kg per metre hangs vertically from a winch. How much work is needed to wind the whole chain up to the winch? Take \\(g=9.8\\) m/s².</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "5880",
+     "unit": "J",
+     "label": "work"
+    }
+   ],
+   "answerTex": "W=\\int_0^{20}(3\\cdot9.8)\\,y\\,dy=5880\\text{ J}",
+   "hint": "<p>Slice the chain: the piece of length \\(\\Delta y\\) hanging \\(y\\) metres below the winch weighs \\(3(9.8)\\Delta y\\) newtons and must be lifted a distance \\(y\\). Add up (integrate) over \\(0\\le y\\le20\\).</p>",
+   "solution": "\\[W=\\int_0^{20}\\underbrace{(3)(9.8)\\,dy}_{\\text{weight of slice}}\\cdot\\underbrace{y}_{\\text{distance lifted}}=29.4\\Big[\\tfrac{y^2}{2}\\Big]_0^{20}=29.4(200)=5880\\text{ J}.\\]<p>Check: the chain weighs \\(60\\times9.8=588\\) N and its centre of mass rises 10 m: \\(588\\times10=5880\\) J. ✓</p>",
+   "accept": [
+    [
+     "5880"
+    ],
+    [
+     "5880.0"
+    ]
+   ],
+   "reject": [
+    [
+     "11760"
+    ],
+    [
+     "588"
+    ],
+    [
+     "2940"
+    ]
+   ]
+  },
+  {
+   "id": "final-work-05",
+   "topic": "work",
+   "difficulty": 2,
+   "title": "Stretching a spring",
+   "prompt": "<p>A force of 10 N holds a spring stretched 0.04 m beyond its natural length. How much work does it take to stretch it from 0.05 m to 0.15 m beyond natural length?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "5/2",
+     "unit": "J",
+     "label": "work"
+    }
+   ],
+   "answerTex": "k=250\\text{ N/m},\\qquad W=\\int_{0.05}^{0.15}250x\\,dx=2.5\\text{ J}",
+   "hint": "<p>Hooke's law \\(F=kx\\), with \\(x\\) measured from the natural length. Find \\(k\\) from the given data, then integrate \\(F\\) over the stretch.</p>",
+   "solution": "<p>\\(10=k(0.04)\\Rightarrow k=250\\) N/m.</p>\\[W=\\int_{0.05}^{0.15}250x\\,dx=125\\big(0.15^2-0.05^2\\big)=125(0.02)=2.5\\text{ J}.\\]<p>Check: the force grows from 12.5 N to 37.5 N, average 25 N, over 0.1 m: 2.5 J. ✓</p>",
+   "accept": [
+    [
+     "2.5"
+    ],
+    [
+     "5/2"
+    ]
+   ],
+   "reject": [
+    [
+     "1.25"
+    ],
+    [
+     "2.81"
+    ],
+    [
+     "25"
+    ]
+   ]
+  },
+  {
+   "id": "final-work-06",
+   "topic": "work",
+   "difficulty": 2,
+   "title": "Bucket and rope",
+   "prompt": "<p>A 4 kg bucket hangs from a 10 m rope of mass 0.5 kg/m at the bottom of a 10 m shaft. How much work does it take to lift the bucket to the top, winding up all the rope? (\\(g=9.8\\) m/s².)</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "637",
+     "unit": "J",
+     "label": "work"
+    }
+   ],
+   "answerTex": "W=\\underbrace{4(9.8)(10)}_{392}+\\underbrace{\\int_0^{10}0.5(9.8)y\\,dy}_{245}=637\\text{ J}",
+   "hint": "<p>Split it: the bucket is a single mass lifted 10 m. For the rope, a piece at depth \\(y\\) has weight \\(0.5(9.8)\\,dy\\) and is lifted \\(y\\) metres.</p>",
+   "solution": "<p>Bucket: \\(mgh=4\\cdot9.8\\cdot10=392\\) J.</p><p>Rope: \\(\\displaystyle\\int_0^{10}4.9y\\,dy=4.9\\cdot50=245\\) J.</p><p>Total \\(637\\) J. Check the rope part: total rope weight 49 N, centre of mass 5 m down, \\(49\\times5=245\\). ✓</p>",
+   "accept": [
+    [
+     "637"
+    ],
+    [
+     "637.0"
+    ]
+   ],
+   "reject": [
+    [
+     "392"
+    ],
+    [
+     "882"
+    ],
+    [
+     "441"
+    ]
+   ]
+  },
+  {
+   "id": "final-work-03",
+   "topic": "work",
+   "difficulty": 3,
+   "title": "Pumping out the top of a tank",
+   "prompt": "<p>A rectangular tank is 3 m long, 1 m wide and 1.2 m deep, and full of water (\\(\\rho=1000\\) kg/m³, \\(g=9.8\\) m/s²). Find the minimum work needed to pump the top 0.6 m of water out over the top edge of the tank.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "5292",
+     "unit": "J",
+     "label": "work"
+    }
+   ],
+   "answerTex": "W=\\int_0^{0.6}\\rho g\\,(3)(1)\\,y\\,dy=5292\\text{ J}",
+   "hint": "<p>Measure \\(y\\) downward from the top. A horizontal slab at depth \\(y\\) has volume \\(3\\cdot1\\cdot\\Delta y\\), weighs \\(\\rho g\\cdot3\\Delta y\\), and is lifted a distance \\(y\\). Only the slabs with \\(0\\le y\\le0.6\\) are removed.</p>",
+   "solution": "\\[W=\\int_0^{0.6}\\rho g\\,(3\\,dy)\\,y=3\\rho g\\Big[\\tfrac{y^2}{2}\\Big]_0^{0.6}=3(9800)(0.18)=5292\\text{ J}.\\]<p>Check: the removed water has mass \\(1800\\) kg and its centre of mass is 0.3 m below the rim; \\(1800\\times9.8\\times0.3=5292\\) J. ✓ Pumping the <em>bottom</em> half out would cost far more, because that water must rise 0.6–1.2 m.</p>",
+   "accept": [
+    [
+     "5292"
+    ],
+    [
+     "5292.0"
+    ]
+   ],
+   "reject": [
+    [
+     "21168"
+    ],
+    [
+     "15876"
+    ],
+    [
+     "2646"
+    ]
+   ]
+  },
+  {
+   "id": "final-work-04",
+   "topic": "work",
+   "difficulty": 3,
+   "title": "Emptying a parabolic bowl",
+   "prompt": "<p>A bowl is formed by rotating \\(y=x^2\\) (metres) about the \\(y\\)-axis. It is filled with water to the level \\(y=2\\). Find the work needed to pump all the water out through an outlet at height \\(y=3\\). Use \\(\\rho=1000\\) kg/m³ and \\(g=9.8\\) m/s², and give your answer in joules to 3 significant figures.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "(10/3)*pi*9800",
+     "unit": "J",
+     "label": "work"
+    }
+   ],
+   "answerTex": "W=\\rho g\\int_0^2\\pi y\\,(3-y)\\,dy=\\frac{10\\pi}{3}\\rho g\\approx1.03\\times10^5\\text{ J}",
+   "hint": "<p>A horizontal slice at height \\(y\\) is a disc of radius \\(x=\\sqrt y\\), so its volume is \\(\\pi(\\sqrt y)^2\\Delta y=\\pi y\\,\\Delta y\\). It must be lifted \\(3-y\\). Integrate from \\(y=0\\) to the water level \\(y=2\\), not to 3.</p>",
+   "solution": "\\[W=\\int_0^2\\rho g\\,\\pi y\\,(3-y)\\,dy=\\pi\\rho g\\Big[\\tfrac{3y^2}{2}-\\tfrac{y^3}{3}\\Big]_0^2=\\pi\\rho g\\Big(6-\\tfrac83\\Big)=\\frac{10\\pi}{3}\\rho g\\approx1.03\\times10^5\\text{ J}.\\]<p>Check: the water volume is \\(\\int_0^2\\pi y\\,dy=2\\pi\\) m³ (mass \\(\\approx6283\\) kg) and its centre of mass is at \\(y=\\tfrac43\\), so it rises \\(\\tfrac53\\) m on average: \\(6283\\times9.8\\times\\tfrac53\\approx1.03\\times10^5\\) J. ✓</p>",
+   "accept": [
+    [
+     "102600"
+    ],
+    [
+     "(10/3)pi*9800"
+    ],
+    [
+     "103000"
+    ]
+   ],
+   "reject": [
+    [
+     "277000"
+    ],
+    [
+     "61600"
+    ],
+    [
+     "10470"
+    ]
+   ]
+  },
+  {
+   "id": "final-work-07",
+   "topic": "work",
+   "difficulty": 3,
+   "title": "Pumping through a spout",
+   "prompt": "<p>A cylindrical tank of radius 2 m and height 5 m stands upright and holds water to a depth of 4 m. Find the work needed to pump all the water out through a spout 1 m above the top of the tank. (\\(\\rho=1000\\) kg/m³, \\(g=9.8\\) m/s².)</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "627200*pi",
+     "unit": "J",
+     "label": "work"
+    }
+   ],
+   "answerTex": "W=9800\\pi(4)\\int_0^4(6-y)\\,dy=627\\,200\\pi\\approx1.97\\times10^6\\text{ J}",
+   "hint": "<p>Measure \\(y\\) up from the bottom. A slice at height \\(y\\) has volume \\(\\pi(2)^2dy\\) and must rise to \\(5+1=6\\) m, a distance \\(6-y\\). Integrate only where there is water: \\(0\\le y\\le4\\).</p>",
+   "solution": "\\[W=\\int_0^4\\rho g\\,\\pi(2)^2(6-y)\\,dy=9800\\cdot4\\pi\\Big[6y-\\frac{y^2}{2}\\Big]_0^4=39200\\pi(24-8)=627\\,200\\pi\\approx1.97\\times10^6\\text{ J}.\\]<p>Check: water weight \\(9800\\cdot16\\pi\\) N, centre of mass at 2 m, lifted 4 m: \\(9800\\cdot16\\pi\\cdot4=627\\,200\\pi\\). ✓</p>",
+   "accept": [
+    [
+     "627200pi"
+    ],
+    [
+     "1970000"
+    ]
+   ],
+   "reject": [
+    [
+     "156800pi"
+    ],
+    [
+     "784000pi"
+    ],
+    [
+     "470400pi"
+    ]
+   ]
+  },
+  {
+   "id": "final-work-08",
+   "topic": "work",
+   "difficulty": 3,
+   "title": "A leaking bucket on a heavy rope",
+   "prompt": "<p>A bucket of water with total mass 15 kg is lifted 12 m at constant speed. Water leaks out steadily, so the mass falls linearly to 9 kg at the top. The rope has mass 0.2 kg/m and is 12 m long at the start. Find (i) the work done on the bucket and water, and (ii) the total work including the rope. (\\(g=9.8\\) m/s².)</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "7056/5",
+     "unit": "J",
+     "label": "(i) bucket"
+    },
+    {
+     "kind": "number",
+     "value": "38808/25",
+     "unit": "J",
+     "label": "(ii) total"
+    }
+   ],
+   "answerTex": "\\text{(i) } 9.8\\int_0^{12}\\Big(15-\\frac y2\\Big)dy=1411.2\\text{ J};\\qquad \\text{(ii) } 1411.2+141.12=1552.32\\text{ J}",
+   "hint": "<p>When the bucket has risen \\(y\\) m its mass is \\(m(y)=15-\\tfrac y2\\) (it loses 6 kg over 12 m). The force varies, so \\(W=\\int mg\\,dy\\). The rope at height \\(y\\) still has \\(12-y\\) m hanging.</p>",
+   "solution": "<p>(i) \\(9.8\\displaystyle\\int_0^{12}\\Big(15-\\frac y2\\Big)dy=9.8(180-36)=1411.2\\) J.</p><p>(ii) Rope: the force needed is its remaining weight \\(0.2(9.8)(12-y)\\), so \\(\\displaystyle\\int_0^{12}1.96(12-y)\\,dy=1.96(72)=141.12\\) J. Total \\(1552.32\\) J.</p><p>Check (i): the average mass is 12 kg, and \\(12\\cdot9.8\\cdot12=1411.2\\). ✓</p>",
+   "accept": [
+    [
+     "1411.2",
+     "1552.32"
+    ],
+    [
+     "1410",
+     "1550"
+    ]
+   ],
+   "reject": [
+    [
+     "1764",
+     "1905.12"
+    ],
+    [
+     "1411.2",
+     "1411.2"
+    ],
+    [
+     "1058.4",
+     "1199.52"
+    ]
+   ]
+  },
+  {
+   "id": "final-complex-01",
+   "topic": "complex",
+   "difficulty": 1,
+   "title": "Multiplying in Cartesian form",
+   "prompt": "<p>Compute \\((3+2i)(-1+5i)\\). Give the real and imaginary parts.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "-13",
+     "label": "real part"
+    },
+    {
+     "kind": "number",
+     "value": "13",
+     "label": "imaginary part"
+    }
+   ],
+   "answerTex": "(3+2i)(-1+5i)=-13+13i",
+   "hint": "<p>Expand like binomials and use \\(i^2=-1\\).</p>",
+   "solution": "<p>\\((3+2i)(-1+5i)=-3+15i-2i+10i^2=-3+13i-10=-13+13i\\).</p><p>Check with moduli: \\(|3+2i|\\,|-1+5i|=\\sqrt{13}\\sqrt{26}=\\sqrt{338}\\) and \\(|-13+13i|=\\sqrt{338}\\). ✓</p>",
+   "accept": [
+    [
+     "-13",
+     "13"
+    ],
+    [
+     "-13.0",
+     "13.0"
+    ]
+   ],
+   "reject": [
+    [
+     "-13",
+     "-13"
+    ],
+    [
+     "7",
+     "13"
+    ],
+    [
+     "-3",
+     "13"
+    ]
+   ]
+  },
+  {
+   "id": "final-complex-02",
+   "topic": "complex",
+   "difficulty": 2,
+   "title": "Into polar form",
+   "prompt": "<p>Write \\(z=2-2i\\) in the form \\(re^{i\\theta}\\): give (i) \\(r=|z|\\) and (ii) the argument \\(\\theta\\) in \\((-\\pi,\\pi]\\), in radians.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2*sqrt(2)",
+     "label": "(i) r"
+    },
+    {
+     "kind": "number",
+     "value": "-pi/4",
+     "unit": "rad",
+     "label": "(ii) θ"
+    }
+   ],
+   "answerTex": "z=2\\sqrt2\\,e^{-i\\pi/4}",
+   "hint": "<p>\\(r=\\sqrt{a^2+b^2}\\). For the angle, plot the point first: \\(2-2i\\) is in the fourth quadrant, so the angle is negative (or, equivalently, \\(7\\pi/4\\)).</p>",
+   "solution": "<p>\\(r=\\sqrt{4+4}=2\\sqrt2\\). The point \\((2,-2)\\) lies on the line \\(y=-x\\) in the fourth quadrant, so \\(\\theta=-\\tfrac\\pi4\\) (reference angle \\(\\arctan\\tfrac22=\\tfrac\\pi4\\), measured clockwise).</p><p>Check with Euler's formula: \\(2\\sqrt2\\big(\\cos(-\\tfrac\\pi4)+i\\sin(-\\tfrac\\pi4)\\big)=2\\sqrt2\\big(\\tfrac{1}{\\sqrt2}-\\tfrac{i}{\\sqrt2}\\big)=2-2i\\). ✓</p>",
+   "accept": [
+    [
+     "2sqrt(2)",
+     "-pi/4"
+    ],
+    [
+     "2.83",
+     "-0.785"
+    ]
+   ],
+   "reject": [
+    [
+     "2sqrt(2)",
+     "pi/4"
+    ],
+    [
+     "4",
+     "-pi/4"
+    ],
+    [
+     "2sqrt(2)",
+     "3pi/4"
+    ]
+   ]
+  },
+  {
+   "id": "final-complex-05",
+   "topic": "complex",
+   "difficulty": 2,
+   "title": "Division by the conjugate",
+   "prompt": "<p>Write \\(\\dfrac{3+4i}{1-2i}\\) in the form \\(a+bi\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "-1",
+     "label": "Re"
+    },
+    {
+     "kind": "number",
+     "value": "2",
+     "label": "Im"
+    }
+   ],
+   "answerTex": "\\frac{3+4i}{1-2i}=-1+2i",
+   "hint": "<p>Multiply the top and bottom by the conjugate of the denominator, \\(1+2i\\). The denominator becomes real: \\((1-2i)(1+2i)=1+4\\).</p>",
+   "solution": "\\[\\frac{(3+4i)(1+2i)}{(1-2i)(1+2i)}=\\frac{3+6i+4i+8i^2}{5}=\\frac{-5+10i}{5}=-1+2i.\\]<p>Check: \\((-1+2i)(1-2i)=-1+2i+2i-4i^2=3+4i\\). ✓</p>",
+   "accept": [
+    [
+     "-1",
+     "2"
+    ],
+    [
+     "-1.0",
+     "2.0"
+    ]
+   ],
+   "reject": [
+    [
+     "11/5",
+     "2"
+    ],
+    [
+     "-1",
+     "-2"
+    ],
+    [
+     "3",
+     "-2"
+    ]
+   ]
+  },
+  {
+   "id": "final-complex-06",
+   "topic": "complex",
+   "difficulty": 2,
+   "title": "A power by polar form",
+   "prompt": "<p>Compute \\((1+i)^6\\) using polar form. Give the real and imaginary parts.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0",
+     "label": "Re"
+    },
+    {
+     "kind": "number",
+     "value": "-8",
+     "label": "Im"
+    }
+   ],
+   "answerTex": "(1+i)^6=\\big(\\sqrt2e^{i\\pi/4}\\big)^6=8e^{i3\\pi/2}=-8i",
+   "hint": "<p>\\(1+i=\\sqrt2\\,e^{i\\pi/4}\\). Raising to the 6th power: modulus to the 6th, argument times 6.</p>",
+   "solution": "<p>\\((\\sqrt2)^6=8\\) and \\(6\\cdot\\frac\\pi4=\\frac{3\\pi}{2}\\). So \\((1+i)^6=8\\big(\\cos\\frac{3\\pi}{2}+i\\sin\\frac{3\\pi}{2}\\big)=-8i\\).</p><p>Check by hand: \\((1+i)^2=2i\\), so \\((1+i)^6=(2i)^3=8i^3=-8i\\). ✓</p>",
+   "accept": [
+    [
+     "0",
+     "-8"
+    ],
+    [
+     "0.0",
+     "-8.0"
+    ]
+   ],
+   "reject": [
+    [
+     "0",
+     "8"
+    ],
+    [
+     "-8",
+     "0"
+    ],
+    [
+     "8",
+     "0"
+    ]
+   ]
+  },
+  {
+   "id": "final-complex-03",
+   "topic": "complex",
+   "difficulty": 3,
+   "title": "A product two ways",
+   "prompt": "<p>Let \\(z=\\sqrt3+i\\) and \\(w=-1+i\\). (i) Compute \\(zw\\) in Cartesian form; enter it as \\((\\text{Re},\\,\\text{Im})\\). (ii) Give the argument of \\(zw\\) in \\((-\\pi,\\pi]\\), in radians, found by adding the arguments of \\(z\\) and \\(w\\).</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "-sqrt(3)-1",
+       "sqrt(3)-1"
+      ]
+     ],
+     "label": "(i) zw as (Re, Im)"
+    },
+    {
+     "kind": "number",
+     "value": "11*pi/12",
+     "unit": "rad",
+     "label": "(ii) arg(zw)"
+    }
+   ],
+   "answerTex": "\\text{(i) } zw=(-\\sqrt3-1)+(\\sqrt3-1)i,\\qquad \\text{(ii) } \\arg(zw)=\\tfrac{\\pi}{6}+\\tfrac{3\\pi}{4}=\\tfrac{11\\pi}{12}",
+   "hint": "<p>(i) Expand directly. (ii) \\(z=2e^{i\\pi/6}\\) and \\(w=\\sqrt2e^{i3\\pi/4}\\); multiplying adds the angles and multiplies the moduli. Check that the two forms agree.</p>",
+   "solution": "<p>(i) \\((\\sqrt3+i)(-1+i)=-\\sqrt3+\\sqrt3i-i+i^2=(-\\sqrt3-1)+(\\sqrt3-1)i\\approx-2.73+0.73i\\).</p><p>(ii) \\(|z|=2\\), \\(\\arg z=\\tfrac\\pi6\\); \\(|w|=\\sqrt2\\), \\(\\arg w=\\tfrac{3\\pi}{4}\\) (second quadrant). So \\(zw=2\\sqrt2\\,e^{i(\\pi/6+3\\pi/4)}=2\\sqrt2\\,e^{i11\\pi/12}\\), and \\(\\arg(zw)=\\tfrac{11\\pi}{12}\\approx2.88\\) rad.</p><p>Check: \\(2\\sqrt2\\cos\\tfrac{11\\pi}{12}\\approx2.828(-0.9659)=-2.73\\) and \\(2\\sqrt2\\sin\\tfrac{11\\pi}{12}\\approx0.73\\), matching part (i). ✓</p>",
+   "accept": [
+    [
+     "(-sqrt(3)-1, sqrt(3)-1)",
+     "11pi/12"
+    ],
+    [
+     "(-2.732, 0.732)",
+     "2.88"
+    ]
+   ],
+   "reject": [
+    [
+     "(-sqrt(3)-1, sqrt(3)-1)",
+     "pi/12"
+    ],
+    [
+     "(-sqrt(3)+1, sqrt(3)+1)",
+     "11pi/12"
+    ],
+    [
+     "(-sqrt(3)-1, sqrt(3)-1)",
+     "-11pi/12"
+    ]
+   ]
+  },
+  {
+   "id": "final-complex-04",
+   "topic": "complex",
+   "difficulty": 3,
+   "title": "Conjugate roots",
+   "prompt": "<p>(i) Solve \\(x^2-4x+13=0\\). Enter the roots as \\((\\text{Re},\\,\\text{Im})\\) pairs, separated by commas. (ii) For either root \\(z\\), compute \\(z\\bar z\\).</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "2",
+       "3"
+      ],
+      [
+       "2",
+       "-3"
+      ]
+     ],
+     "label": "(i) roots"
+    },
+    {
+     "kind": "number",
+     "value": "13",
+     "label": "(ii) z·z̄"
+    }
+   ],
+   "answerTex": "\\text{(i) } x=2\\pm3i,\\qquad \\text{(ii) } z\\bar z=|z|^2=13",
+   "hint": "<p>Quadratic formula: the discriminant is negative, so \\(\\sqrt{-36}=6i\\). The roots are a conjugate pair, and \\(z\\bar z=a^2+b^2\\) for \\(z=a+bi\\).</p>",
+   "solution": "<p>(i) \\(x=\\dfrac{4\\pm\\sqrt{16-52}}{2}=\\dfrac{4\\pm6i}{2}=2\\pm3i\\).</p><p>(ii) \\((2+3i)(2-3i)=4-9i^2=13=|z|^2\\).</p><p>Check: the product of the roots of \\(x^2-4x+13\\) is the constant term, 13, and their sum is 4. ✓</p>",
+   "accept": [
+    [
+     "(2,3), (2,-3)",
+     "13"
+    ],
+    [
+     "(2, -3), (2, 3)",
+     "13.0"
+    ]
+   ],
+   "reject": [
+    [
+     "(2,3)",
+     "13"
+    ],
+    [
+     "(2,3), (2,-3)",
+     "sqrt(13)"
+    ],
+    [
+     "(-2,3), (-2,-3)",
+     "13"
+    ]
+   ]
+  },
+  {
+   "id": "final-complex-07",
+   "topic": "complex",
+   "difficulty": 3,
+   "title": "Both square roots",
+   "prompt": "<p>Find <em>all</em> complex numbers \\(z\\) with \\(z^2=2i\\). Enter each as \\((\\text{Re},\\,\\text{Im})\\), separated by commas.</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "1",
+       "1"
+      ],
+      [
+       "-1",
+       "-1"
+      ]
+     ]
+    }
+   ],
+   "answerTex": "z=1+i\\ \\text{or}\\ z=-1-i",
+   "hint": "<p>Write \\(2i=2e^{i\\pi/2}\\) and \\(z=re^{i\\theta}\\). Then \\(r^2=2\\) and \\(2\\theta=\\frac\\pi2+2\\pi k\\). Two different \\(k\\) values give two different roots. (Or: let \\(z=a+bi\\) and match real and imaginary parts.)</p>",
+   "solution": "<p>\\(r=\\sqrt2\\), \\(\\theta=\\frac\\pi4\\) or \\(\\frac\\pi4+\\pi=\\frac{5\\pi}{4}\\). So \\(z=\\sqrt2e^{i\\pi/4}=1+i\\) and \\(z=\\sqrt2e^{i5\\pi/4}=-1-i\\).</p><p>Cartesian check: \\((a+bi)^2=a^2-b^2+2abi=2i\\Rightarrow a^2=b^2,\\ ab=1\\Rightarrow a=b=\\pm1\\). ✓ Every nonzero number has exactly two square roots, negatives of each other.</p>",
+   "accept": [
+    [
+     "(1,1), (-1,-1)"
+    ],
+    [
+     "(-1, -1), (1, 1)"
+    ]
+   ],
+   "reject": [
+    [
+     "(1,1)"
+    ],
+    [
+     "(1,1), (-1,1)"
+    ],
+    [
+     "(1,-1), (-1,1)"
+    ]
+   ]
+  },
+  {
+   "id": "final-complex-08",
+   "topic": "complex",
+   "difficulty": 3,
+   "title": "A fourth power and its argument",
+   "prompt": "<p>Let \\(z=2e^{i\\pi/3}\\). (i) Write \\(z^4\\) in Cartesian form as \\((\\text{Re},\\,\\text{Im})\\). (ii) Give its argument in \\((-\\pi,\\pi]\\).</p>",
+   "fields": [
+    {
+     "kind": "points",
+     "value": [
+      [
+       "-8",
+       "-8*sqrt(3)"
+      ]
+     ],
+     "label": "(i) z⁴"
+    },
+    {
+     "kind": "number",
+     "value": "-2*pi/3",
+     "unit": "rad",
+     "label": "(ii) argument"
+    }
+   ],
+   "answerTex": "z^4=16e^{i4\\pi/3}=-8-8\\sqrt3\\,i,\\qquad \\arg z^4=-\\tfrac{2\\pi}{3}",
+   "hint": "<p>De Moivre: \\(z^4=2^4e^{i\\cdot4\\pi/3}\\). Then \\(\\frac{4\\pi}{3}\\) is outside \\((-\\pi,\\pi]\\): subtract \\(2\\pi\\).</p>",
+   "solution": "<p>(i) \\(z^4=16\\big(\\cos\\frac{4\\pi}{3}+i\\sin\\frac{4\\pi}{3}\\big)=16\\big(-\\frac12-\\frac{\\sqrt3}{2}i\\big)=-8-8\\sqrt3\\,i\\approx-8-13.86i\\).</p><p>(ii) \\(\\frac{4\\pi}{3}-2\\pi=-\\frac{2\\pi}{3}\\).</p><p>Check: the point \\((-8,-13.86)\\) is in the third quadrant, and \\(-\\frac{2\\pi}{3}\\approx-120^\\circ\\) is too. ✓</p>",
+   "accept": [
+    [
+     "(-8, -8sqrt(3))",
+     "-2pi/3"
+    ],
+    [
+     "(-8, -13.86)",
+     "-2.094"
+    ]
+   ],
+   "reject": [
+    [
+     "(-8, -8sqrt(3))",
+     "4pi/3"
+    ],
+    [
+     "(-8, 8sqrt(3))",
+     "-2pi/3"
+    ],
+    [
+     "(8, -8sqrt(3))",
+     "-2pi/3"
+    ]
+   ]
+  },
+  {
+   "id": "final-de-01",
+   "topic": "de",
+   "difficulty": 1,
+   "title": "Which function solves it, and how fast does it oscillate?",
+   "prompt": "<p>(i) Which of the following is a solution of \\(x''(t)=-36x(t)\\)? (ii) A 2 kg mass on a spring with \\(k=50\\) N/m oscillates without friction. What is the period of the motion, in seconds?</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "label": "(i)",
+     "options": [
+      "x(t) = cos(6t)",
+      "x(t) = e^(−6t)",
+      "x(t) = −6t³",
+      "x(t) = cos(36t)"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "number",
+     "value": "2*pi/5",
+     "unit": "s",
+     "label": "(ii) period"
+    }
+   ],
+   "answerTex": "\\text{(i) } \\cos6t;\\qquad \\text{(ii) } T=2\\pi\\sqrt{m/k}=\\tfrac{2\\pi}{5}\\approx1.26\\text{ s}",
+   "hint": "<p>(i) Differentiate each candidate twice and compare with \\(-36\\) times the function. (ii) From \\(mx''=-kx\\), the solutions are \\(\\cos(\\omega t)\\) and \\(\\sin(\\omega t)\\) with \\(\\omega=\\sqrt{k/m}\\); the period is \\(2\\pi/\\omega\\).</p>",
+   "solution": "<p>(i) \\(\\frac{d^2}{dt^2}\\cos6t=-36\\cos6t\\). ✓ (\\(e^{-6t}\\) gives \\(+36e^{-6t}\\); \\(-6t^3\\) gives \\(-36t\\), not \\(-36\\cdot(-6t^3)\\); \\(\\cos36t\\) gives \\(-1296\\cos36t\\).)</p><p>(ii) \\(2x''=-50x\\Rightarrow x''=-25x\\), so \\(\\omega=5\\) rad/s and \\(T=\\dfrac{2\\pi}{5}\\approx1.26\\) s.</p>",
+   "accept": [
+    [
+     "x(t) = cos(6t)",
+     "2pi/5"
+    ],
+    [
+     "x(t) = cos(6t)",
+     "1.26"
+    ]
+   ],
+   "reject": [
+    [
+     "x(t) = e^(−6t)",
+     "2pi/5"
+    ],
+    [
+     "x(t) = cos(6t)",
+     "2pi/25"
+    ],
+    [
+     "x(t) = cos(6t)",
+     "5"
+    ]
+   ]
+  },
+  {
+   "id": "final-de-02",
+   "topic": "de",
+   "difficulty": 2,
+   "title": "Two real solutions of a damped system",
+   "prompt": "<p>A mass–spring system satisfies \\(x''+6x'+25x=0\\). Assume \\(x=e^{\\lambda t}\\), find \\(\\lambda\\), and give the two purely real solutions: (i) the one with \\(x(0)=1\\) and (ii) the one with \\(x(0)=0\\).</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "e^(-3*t)*cos(4*t)",
+     "vars": {
+      "t": [
+       0,
+       2
+      ]
+     },
+     "label": "(i) x₁(t) ="
+    },
+    {
+     "kind": "expr",
+     "value": "e^(-3*t)*sin(4*t)",
+     "vars": {
+      "t": [
+       0,
+       2
+      ]
+     },
+     "label": "(ii) x₂(t) ="
+    }
+   ],
+   "answerTex": "\\lambda=-3\\pm4i:\\qquad x_1=e^{-3t}\\cos4t,\\quad x_2=e^{-3t}\\sin4t",
+   "hint": "<p>Substituting \\(e^{\\lambda t}\\) gives \\(\\lambda^2+6\\lambda+25=0\\). With complex \\(\\lambda=a\\pm bi\\), Euler's formula turns \\(e^{\\lambda t}\\) into \\(e^{at}(\\cos bt\\pm i\\sin bt)\\), and the real building blocks are \\(e^{at}\\cos bt\\) and \\(e^{at}\\sin bt\\).</p>",
+   "solution": "<p>\\(\\lambda^2+6\\lambda+25=0\\Rightarrow\\lambda=\\dfrac{-6\\pm\\sqrt{36-100}}{2}=-3\\pm4i\\).</p><p>\\(e^{(-3+4i)t}=e^{-3t}(\\cos4t+i\\sin4t)\\), so the real solutions are \\(x_1=e^{-3t}\\cos4t\\) (which has \\(x_1(0)=1\\)) and \\(x_2=e^{-3t}\\sin4t\\) (which has \\(x_2(0)=0\\)).</p><p>Check \\(x_2\\): \\(x_2'=e^{-3t}(-3\\sin4t+4\\cos4t)\\), \\(x_2''=e^{-3t}(-7\\sin4t-24\\cos4t)\\); then \\(x_2''+6x_2'+25x_2=e^{-3t}\\big[(-7-18+25)\\sin4t+(-24+24)\\cos4t\\big]=0\\). ✓</p>",
+   "accept": [
+    [
+     "e^(-3t)cos(4t)",
+     "e^(-3t)sin(4t)"
+    ],
+    [
+     "exp(-3t)*cos(4t)",
+     "exp(-3t)*sin(4t)"
+    ]
+   ],
+   "reject": [
+    [
+     "e^(-3t)sin(4t)",
+     "e^(-3t)cos(4t)"
+    ],
+    [
+     "e^(3t)cos(4t)",
+     "e^(3t)sin(4t)"
+    ],
+    [
+     "e^(-3t)cos(5t)",
+     "e^(-3t)sin(5t)"
+    ]
+   ]
+  },
+  {
+   "id": "final-de-05",
+   "topic": "de",
+   "difficulty": 2,
+   "title": "An undamped initial-value problem",
+   "prompt": "<p>Solve \\(x''+9x=0\\) with \\(x(0)=2\\) and \\(x'(0)=-6\\). Then give the amplitude of the motion.</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "2*cos(3*t)-2*sin(3*t)",
+     "vars": {
+      "t": [
+       0,
+       3
+      ]
+     },
+     "label": "x(t) ="
+    },
+    {
+     "kind": "number",
+     "value": "2*sqrt(2)",
+     "label": "amplitude"
+    }
+   ],
+   "answerTex": "x(t)=2\\cos3t-2\\sin3t,\\qquad \\text{amplitude }2\\sqrt2\\approx2.83",
+   "hint": "<p>Characteristic equation \\(\\lambda^2+9=0\\Rightarrow\\lambda=\\pm3i\\), so \\(x=A\\cos3t+B\\sin3t\\). Use \\(x(0)\\) for \\(A\\) and \\(x'(0)=3B\\) for \\(B\\). Amplitude \\(\\sqrt{A^2+B^2}\\).</p>",
+   "solution": "<p>\\(A=x(0)=2\\); \\(x'(t)=-3A\\sin3t+3B\\cos3t\\), so \\(x'(0)=3B=-6\\Rightarrow B=-2\\).</p><p>\\(x(t)=2\\cos3t-2\\sin3t\\), amplitude \\(\\sqrt{4+4}=2\\sqrt2\\approx2.83\\).</p><p>Check: \\(x''=-18\\cos3t+18\\sin3t=-9x\\). ✓</p>",
+   "accept": [
+    [
+     "2cos(3t)-2sin(3t)",
+     "2sqrt(2)"
+    ],
+    [
+     "2cos(3t) - 2sin(3t)",
+     "2.83"
+    ]
+   ],
+   "reject": [
+    [
+     "2cos(3t)-6sin(3t)",
+     "2sqrt(2)"
+    ],
+    [
+     "2cos(3t)+2sin(3t)",
+     "2sqrt(2)"
+    ],
+    [
+     "2cos(3t)-2sin(3t)",
+     "4"
+    ]
+   ]
+  },
+  {
+   "id": "final-de-06",
+   "topic": "de",
+   "difficulty": 2,
+   "title": "Classify the damping",
+   "prompt": "<p>Classify each system \\(mx''+cx'+kx=0\\): (i) \\(m=2,\\ c=8,\\ k=8\\); (ii) \\(m=1,\\ c=2,\\ k=10\\).</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "label": "(i)",
+     "options": [
+      "Underdamped",
+      "Critically damped",
+      "Overdamped"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "label": "(ii)",
+     "options": [
+      "Underdamped",
+      "Critically damped",
+      "Overdamped"
+     ],
+     "answer": 0
+    }
+   ],
+   "answerTex": "c^2-4mk:\\ \\text{(i) }0\\ \\text{critical};\\ \\text{(ii) }-36\\ \\text{under}",
+   "hint": "<p>The roots of \\(m\\lambda^2+c\\lambda+k=0\\) decide it. Look at the discriminant \\(c^2-4mk\\): negative means complex roots (oscillation), zero a repeated root, positive two real roots.</p>",
+   "solution": "<p>(i) \\(64-64=0\\): repeated root \\(\\lambda=-2\\), critically damped.</p><p>(ii) \\(4-40=-36&lt;0\\): \\(\\lambda=-1\\pm3i\\), underdamped (decaying oscillation).</p><p>For comparison, \\(m=1,c=5,k=4\\) gives \\(25-16=9>0\\): \\(\\lambda=-1,-4\\), overdamped.</p>",
+   "accept": [
+    [
+     "Critically damped",
+     "Underdamped"
+    ],
+    [
+     "Critically damped",
+     "Underdamped"
+    ]
+   ],
+   "reject": [
+    [
+     "Overdamped",
+     "Underdamped"
+    ],
+    [
+     "Critically damped",
+     "Overdamped"
+    ],
+    [
+     "Underdamped",
+     "Underdamped"
+    ]
+   ]
+  },
+  {
+   "id": "final-de-03",
+   "topic": "de",
+   "difficulty": 3,
+   "title": "An initial-value problem",
+   "prompt": "<p>A 1 kg mass on a spring (\\(k=13\\) N/m) with damping coefficient \\(c=4\\) N·s/m is pulled to \\(x(0)=2\\) m and released from rest, so \\(x'(0)=0\\). Find \\(x(t)\\).</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "e^(-2*t)*(2*cos(3*t)+(4/3)*sin(3*t))",
+     "vars": {
+      "t": [
+       0,
+       2
+      ]
+     },
+     "label": "x(t) ="
+    }
+   ],
+   "answerTex": "x(t)=e^{-2t}\\Big(2\\cos3t+\\tfrac43\\sin3t\\Big)",
+   "hint": "<p>The equation is \\(x''+4x'+13x=0\\), so \\(\\lambda=-2\\pm3i\\) and \\(x=e^{-2t}(A\\cos3t+B\\sin3t)\\). Use \\(x(0)=2\\) to get \\(A\\), then differentiate (product rule!) and use \\(x'(0)=0\\) to get \\(B\\).</p>",
+   "solution": "<p>\\(mx''+cx'+kx=0\\Rightarrow x''+4x'+13x=0\\); \\(\\lambda=\\dfrac{-4\\pm\\sqrt{16-52}}{2}=-2\\pm3i\\).</p><p>General real solution: \\(x=e^{-2t}(A\\cos3t+B\\sin3t)\\). \\(x(0)=A=2\\).</p><p>\\(x'=e^{-2t}\\big[(-2A+3B)\\cos3t+(-2B-3A)\\sin3t\\big]\\), so \\(x'(0)=-2A+3B=-4+3B=0\\Rightarrow B=\\tfrac43\\).</p>\\[x(t)=e^{-2t}\\Big(2\\cos3t+\\tfrac43\\sin3t\\Big).\\]<p>Check: the mass is released from rest at a positive displacement, so it should start by moving back toward 0: \\(x'(0)=0\\) and \\(x''(0)=-4x'(0)-13x(0)=-26<0\\). ✓ The sine term is what makes \\(x'(0)=0\\); forgetting the product rule gives \\(B=0\\).</p>",
+   "accept": [
+    [
+     "e^(-2t)(2cos(3t) + (4/3)sin(3t))"
+    ],
+    [
+     "exp(-2t)*(2*cos(3t)+4/3*sin(3t))"
+    ]
+   ],
+   "reject": [
+    [
+     "2e^(-2t)cos(3t)"
+    ],
+    [
+     "e^(-2t)(2cos(3t) - (4/3)sin(3t))"
+    ],
+    [
+     "e^(-2t)(2cos(3t) + 4sin(3t))"
+    ]
+   ]
+  },
+  {
+   "id": "final-de-04",
+   "topic": "de",
+   "difficulty": 3,
+   "title": "Critical damping",
+   "prompt": "<p>A 3 kg mass is attached to a spring with \\(k=12\\) N/m and a damper with coefficient \\(c\\). (i) For what value of \\(c\\) is the system critically damped? (ii) With \\(c=15\\) N·s/m, which statement describes the motion after the mass is displaced and released?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "12",
+     "unit": "N·s/m",
+     "label": "(i) c"
+    },
+    {
+     "kind": "choice",
+     "label": "(ii) with c = 15",
+     "options": [
+      "It returns toward equilibrium without oscillating (overdamped)",
+      "It oscillates with a decaying amplitude (underdamped)",
+      "It oscillates forever with constant amplitude"
+     ],
+     "answer": 0
+    }
+   ],
+   "answerTex": "\\text{(i) } c=\\sqrt{4km}=12;\\qquad \\text{(ii) overdamped: } \\lambda=-1,-4\\text{, both real and negative}",
+   "hint": "<p>With \\(x=e^{\\lambda t}\\): \\(3\\lambda^2+c\\lambda+12=0\\). Critical damping is where the discriminant \\(c^2-4km\\) is zero. Larger \\(c\\) gives two real negative \\(\\lambda\\) (no oscillation); smaller \\(c\\) gives complex \\(\\lambda\\) (oscillation).</p>",
+   "solution": "<p>(i) \\(c^2-4km=0\\Rightarrow c=\\sqrt{4\\cdot12\\cdot3}=\\sqrt{144}=12\\) N·s/m.</p><p>(ii) With \\(c=15\\): \\(3\\lambda^2+15\\lambda+12=0\\Rightarrow\\lambda^2+5\\lambda+4=0\\Rightarrow\\lambda=-1,-4\\). Two real negative roots: \\(x=Ae^{-t}+Be^{-4t}\\), which decays to 0 without oscillating (overdamped).</p><p>Check: \\(15>12\\), so the damping is above critical, consistent with no oscillation. For \\(c<12\\) the roots would be complex and the mass would oscillate with decaying amplitude.</p>",
+   "accept": [
+    [
+     "12",
+     "It returns toward equilibrium without oscillating (overdamped)"
+    ],
+    [
+     "12.0",
+     "It returns toward equilibrium without oscillating (overdamped)"
+    ]
+   ],
+   "reject": [
+    [
+     "144",
+     "It returns toward equilibrium without oscillating (overdamped)"
+    ],
+    [
+     "12",
+     "It oscillates with a decaying amplitude (underdamped)"
+    ],
+    [
+     "6",
+     "It returns toward equilibrium without oscillating (overdamped)"
+    ]
+   ]
+  },
+  {
+   "id": "final-de-07",
+   "topic": "de",
+   "difficulty": 3,
+   "title": "Overdamped: when is it furthest out?",
+   "prompt": "<p>A system satisfies \\(x''+5x'+4x=0\\), \\(x(0)=1\\), \\(x'(0)=2\\). (i) Find \\(x(t)\\). (ii) At what time is the displacement largest?</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "value": "2*e^(-t)-e^(-4*t)",
+     "vars": {
+      "t": [
+       0,
+       3
+      ]
+     },
+     "label": "(i) x(t) ="
+    },
+    {
+     "kind": "number",
+     "value": "ln(2)/3",
+     "unit": "s",
+     "label": "(ii) t"
+    }
+   ],
+   "answerTex": "x(t)=2e^{-t}-e^{-4t},\\qquad t=\\frac{\\ln2}{3}\\approx0.231\\text{ s}",
+   "hint": "<p>\\(\\lambda^2+5\\lambda+4=(\\lambda+1)(\\lambda+4)\\), so \\(x=Ae^{-t}+Be^{-4t}\\). Two conditions for \\(A\\) and \\(B\\). For (ii), it's an optimization: set \\(x'(t)=0\\).</p>",
+   "solution": "<p>(i) \\(A+B=1\\) and \\(-A-4B=2\\). Adding: \\(-3B=3\\Rightarrow B=-1\\), \\(A=2\\). \\(x=2e^{-t}-e^{-4t}\\).</p><p>(ii) \\(x'=-2e^{-t}+4e^{-4t}=0\\Rightarrow e^{3t}=2\\Rightarrow t=\\frac{\\ln2}{3}\\approx0.231\\) s. \\(x'>0\\) before and \\(&lt;0\\) after, so it's the maximum; \\(x\\approx1.19\\) m there.</p><p>Check: \\(x(0)=2-1=1\\) ✓, \\(x'(0)=-2+4=2\\) ✓.</p>",
+   "accept": [
+    [
+     "2e^(-t)-e^(-4t)",
+     "ln(2)/3"
+    ],
+    [
+     "2exp(-t)-exp(-4t)",
+     "0.231"
+    ]
+   ],
+   "reject": [
+    [
+     "e^(-t)",
+     "ln(2)/3"
+    ],
+    [
+     "2e^(-t)-e^(-4t)",
+     "ln(2)"
+    ],
+    [
+     "-2e^(-t)+3e^(-4t)",
+     "0.231"
+    ]
+   ]
+  },
+  {
+   "id": "final-de-08",
+   "topic": "de",
+   "difficulty": 3,
+   "title": "Find the spring constant from the motion",
+   "prompt": "<p>A 2 kg mass with damping coefficient \\(c=4\\) N·s/m oscillates with \\(x(t)=e^{-t}(A\\cos3t+B\\sin3t)\\). (i) Find the spring constant \\(k\\). (ii) Find \\(x(t)\\) if \\(x(0)=0\\) and \\(x'(0)=6\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "20",
+     "unit": "N/m",
+     "label": "(i) k"
+    },
+    {
+     "kind": "expr",
+     "value": "2*e^(-t)*sin(3*t)",
+     "vars": {
+      "t": [
+       0,
+       3
+      ]
+     },
+     "label": "(ii) x(t) ="
+    }
+   ],
+   "answerTex": "k=20\\text{ N/m},\\qquad x(t)=2e^{-t}\\sin3t",
+   "hint": "<p>The given form means the roots of \\(2\\lambda^2+4\\lambda+k=0\\) are \\(-1\\pm3i\\). Either use the quadratic formula, or expand \\(2(\\lambda+1-3i)(\\lambda+1+3i)\\) and match.</p>",
+   "solution": "<p>(i) \\(2\\big[(\\lambda+1)^2+9\\big]=2\\lambda^2+4\\lambda+20\\), so \\(k=20\\). (Quadratic formula: \\(\\lambda=-1\\pm\\sqrt{1-k/2}\\); \\(\\sqrt{1-k/2}=3i\\Rightarrow k=20\\).)</p><p>(ii) \\(x(0)=A=0\\). Then \\(x=Be^{-t}\\sin3t\\), \\(x'(0)=3B=6\\Rightarrow B=2\\): \\(x(t)=2e^{-t}\\sin3t\\).</p><p>Check: \\(2x''+4x'+20x\\) with \\(x=2e^{-t}\\sin3t\\) is 0 (the roots match). ✓</p>",
+   "accept": [
+    [
+     "20",
+     "2e^(-t)sin(3t)"
+    ],
+    [
+     "20.0",
+     "2exp(-t)sin(3t)"
+    ]
+   ],
+   "reject": [
+    [
+     "18",
+     "2e^(-t)sin(3t)"
+    ],
+    [
+     "20",
+     "6e^(-t)sin(3t)"
+    ],
+    [
+     "20",
+     "2e^(-t)cos(3t)"
+    ]
+   ]
+  }
+ ]
+}

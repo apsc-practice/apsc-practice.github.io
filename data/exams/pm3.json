@@ -1,0 +1,616 @@
+{
+ "id": "pm3",
+ "title": "Practice Midterm 3",
+ "level": "standard",
+ "basis": "Real-exam level · F24 paper format",
+ "minutes": 120,
+ "totalMarks": 24,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 1,
+   "title": "Circular motion: vertical circle",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>A roller-coaster loop has radius 8.00 m. The minimum speed at the top for the car to stay on the track (no safety wheels) is:</p>",
+   "solution": "<p>At the top with N = 0: mg = mv²/r ⇒ v = √(gr) = 8.85 m/s.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "circ",
+     "prompt": "",
+     "answerTex": "\\text{8.85 m/s}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "8.85 m/s",
+        "12.5 m/s",
+        "19.8 m/s",
+        "78.4 m/s",
+        "0 m/s if the track is frictionless"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 1,
+   "title": "Circular motion: pendulum",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>A simple pendulum is at its extreme position, 30.0° from the vertical, momentarily at rest. The tension in the string is:</p>",
+   "solution": "<p>v = 0 so the radial acceleration is zero: T − mg cos30° = 0. The acceleration is purely tangential (g sin30°).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "circ",
+     "prompt": "",
+     "answerTex": "\\text{mg cos30°}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "mg",
+        "mg cos30°",
+        "mg/cos30°",
+        "mg sin30°",
+        "zero"
+       ],
+       "answer": 1
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 1,
+   "title": "Work by a variable force",
+   "topics": [
+    "energy"
+   ],
+   "statement": "<p>A force along x grows linearly from 0 at x = 0 to 20.0 N at x = 4.00 m, then stays at 20.0 N until x = 6.00 m. The work done from 0 to 6.00 m is:</p>",
+   "solution": "<p>W = area under F–x: triangle ½(4)(20) = 40 J plus rectangle (2)(20) = 40 J. Total 80.0 J.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "energy",
+     "prompt": "",
+     "answerTex": "\\text{80.0 J}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "80.0 J",
+        "120 J",
+        "40.0 J",
+        "60.0 J",
+        "100 J"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 1,
+   "title": "Power",
+   "topics": [
+    "power"
+   ],
+   "statement": "<p>A 1000 kg car accelerates at 2.00 m/s² on a level road with negligible resistance. At the instant its speed is 10.0 m/s, the engine's power output is:</p>",
+   "solution": "<p>F = ma = 2000 N; P = Fv = 2000(10) = 20 kW. Power grows with speed at constant acceleration.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "power",
+     "prompt": "",
+     "answerTex": "\\text{20.0 kW}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "20.0 kW",
+        "10.0 kW",
+        "2.00 kW",
+        "100 kW",
+        "5.00 kW"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 1,
+   "title": "Impulse",
+   "topics": [
+    "impulse"
+   ],
+   "statement": "<p>The force on a 0.200 kg ball during a kick rises linearly from 0 to 500 N and back to 0 over 0.0400 s (a triangular F–t graph). The impulse delivered is:</p>",
+   "solution": "<p>Impulse = area under F–t = ½(0.0400)(500) = 10.0 N·s. (The ball leaves at 50.0 m/s.)</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "impulse",
+     "prompt": "",
+     "answerTex": "\\text{10.0 N}\\cdot \\text{s}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "10.0 N·s",
+        "20.0 N·s",
+        "5.00 N·s",
+        "12 500 N·s",
+        "2.00 N·s"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 1,
+   "title": "Elastic collisions",
+   "topics": [
+    "coll"
+   ],
+   "statement": "<p>Ball 1 strikes ball 2 (at rest) head-on and elastically and rebounds with half its original speed. Then m₂ equals:</p>",
+   "solution": "<p>u₁ = (m₁ − m₂)/(m₁ + m₂) v₁ = −v₁/2 ⇒ 2m₁ − 2m₂ = −m₁ − m₂ ⇒ m₂ = 3m₁.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "coll",
+     "prompt": "",
+     "answerTex": "\\text{3m}_1",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "m₁/3",
+        "2m₁",
+        "3m₁",
+        "m₁/2",
+        "4m₁"
+       ],
+       "answer": 2
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 1,
+   "title": "Centre of mass",
+   "topics": [
+    "cm"
+   ],
+   "statement": "<p>A 60.0 kg person walks 3.00 m toward the bow of a 90.0 kg canoe (relative to the canoe), initially at rest on still water. Neglect water resistance. The canoe moves:</p>",
+   "solution": "<p>CM stays fixed: 60 d<sub>p</sub> = 90 d<sub>c</sub> with d<sub>p</sub> + d<sub>c</sub> = 3.00 (ground displacements are in opposite directions). d<sub>c</sub> = 180/150 = 1.20 m.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "cm",
+     "prompt": "",
+     "answerTex": "\\text{1.20 m backward}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "1.20 m backward",
+        "2.00 m backward",
+        "3.00 m backward",
+        "1.80 m backward",
+        "it does not move"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 1,
+   "title": "Forces with drag",
+   "topics": [
+    "forces"
+   ],
+   "statement": "<p>An 80.0 kg skydiver feels a drag force F<sub>D</sub> = 0.250v² (N, v in m/s). Terminal speed:</p>",
+   "solution": "<p>Terminal ⇒ a = 0 ⇒ 0.250v² = mg ⇒ v = √(784/0.250) = 56.0 m/s.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "forces",
+     "prompt": "",
+     "answerTex": "\\text{56.0 m/s}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "56.0 m/s",
+        "3136 m/s",
+        "28.0 m/s",
+        "28.0 m/s",
+        "79.2 m/s"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 4.0,
+   "title": "Circular motion: hills and dips",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>A 1100 kg car drives over a hill whose crest is a circular arc of radius 60.0 m, then through a dip of radius 40.0 m.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>At what speed over the crest would the car just leave the road? <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the normal force on the car at the crest at 15.0 m/s. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the normal force at the bottom of the dip at 15.0 m/s. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>At what crest speed is the normal force half the car's weight? <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> ΣF<sub>toward centre</sub> = mv²/r. At the crest the centre is below the car; in the dip it is above.</p>\n<div class=\"eq\">(a) crest, N = 0: mg = mv²/r  ⇒  v = √(gr) = √(9.8·60) = <span class=\"ans\">24.2 m/s</span>                         [1.0]\n(b) crest: mg − N = mv²/r  ⇒  N = m(g − v²/r) = 1100(9.8 − 3.750) = <span class=\"ans\">6.66 kN</span>              [1.0]\n(c) dip:   N − mg = mv²/r  ⇒  N = m(g + v²/r) = 1100(9.8 + 5.625) = <span class=\"ans\">17.0 kN</span>             [1.0]\n(d) N = mg/2:  mg − mg/2 = mv²/r  ⇒  v = √(gr/2) = <span class=\"ans\">17.1 m/s</span>                                 [1.0]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (d) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.0,
+     "topic": "circ",
+     "prompt": "At what speed over the crest would the car just leave the road?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "24.2",
+       "tol": 0.242,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "24.2\\ \\text{m/s}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "circ",
+     "prompt": "Find the normal force on the car at the crest at 15.0 m/s.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "6.66",
+       "tol": 0.0666,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "6.66\\ \\text{kN}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "circ",
+     "prompt": "Find the normal force at the bottom of the dip at 15.0 m/s.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "17",
+       "tol": 0.17,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "17\\ \\text{kN}"
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1.0,
+     "topic": "circ",
+     "prompt": "At what crest speed is the normal force half the car's weight?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "17.1",
+       "tol": 0.171,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "17.1\\ \\text{m/s}"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 4.0,
+   "title": "Momentum + energy chains",
+   "topics": [
+    "impulse"
+   ],
+   "statement": "<p>A 2.00 kg block hangs at rest from two identical vertical springs (k = 150 N/m each) attached to a beam. A 0.500 kg ball is dropped from 2.00 m above the block, hits it centrally, and rebounds straight up at 1.00 m/s. The block moves down at speed u just after the impact.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>How much is each spring stretched before the impact? <span class=\"marks\" title=\"0.5 marks\">[0.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find u. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>How far does the block descend below the impact point before momentarily stopping? <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> equilibrium (forces) → free fall (energy) → collision (momentum, not totally inelastic since the ball rebounds) → descent (energy with the pre-stretched springs).</p>\n<div class=\"eq\">(a) 2k x_i = Mg  ⇒  x_i = 19.6/300 = <span class=\"ans\">0.06533 m</span>                                               [0.5]\n(b) ball speed at impact v = √(2gh) = 6.261 m/s (down).  Down positive:\n    m v = m(−1.00) + M u  ⇒  u = (0.500·6.261 + 0.500·1.00)/2.00 = <span class=\"ans\">1.82 m/s</span>                     [1.5]\n(c) two springs: U_s = 2(½k x²) = k x².  From just after impact (U_g = 0 there) to rest at stretch x_f, dropped x_f − x_i:\n    ½Mu² + k x_i² = k x_f² − Mg(x_f − x_i)\n    3.295 + 0.6403 = 150 x_f² − 19.6 x_f + 1.281\n    150 x_f² − 19.6 x_f − 5.216 = 0  ⇒  x_f = 0.2629 m  ⇒  descent = x_f − x_i = <span class=\"ans\">0.198 m</span>    [2.0]</div>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">0.5</span> correct statement with justification. (b) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">2</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": "<p>Two traps in one: the ball's rebound velocity is negative in the momentum line, and the springs were already stretched.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 0.5,
+     "topic": "impulse",
+     "prompt": "How much is each spring stretched before the impact?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.06533",
+       "tol": 0.000653,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "0.06533\\ \\text{m}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.5,
+     "topic": "impulse",
+     "prompt": "Find u.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.82",
+       "tol": 0.0182,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "1.82\\ \\text{m/s}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2.0,
+     "topic": "impulse",
+     "prompt": "How far does the block descend below the impact point before momentarily stopping?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.198",
+       "tol": 0.00198,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "0.198\\ \\text{m}"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 4.0,
+   "title": "Momentum + energy chains",
+   "topics": [
+    "impulse"
+   ],
+   "statement": "<p>Block A (1.00 kg) is released from rest at the top of a frictionless quarter-circle track of radius 1.20 m. At the bottom it strikes block B (2.00 kg), at rest, head-on and elastically. B then slides along a horizontal floor with μ<sub>k</sub> = 0.300.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find A's speed at the bottom of the track. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the velocities of A and B just after the collision. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>How far does B slide before stopping? <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) energy: mgR = ½mv²  ⇒  v_A = √(2gR) = √(2·9.8·1.20) = <span class=\"ans\">4.85 m/s</span>                    [1.0]\n(b) momentum: m_A v_A = m_A u_A + m_B u_B;   elastic: u_A − u_B = 0 − v_A\n    ⇒ u_B = 2m_A v_A/(m_A + m_B) = <span class=\"ans\">3.23 m/s</span>,  u_A = (m_A − m_B)v_A/(m_A + m_B) = <span class=\"ans\">-1.62 m/s</span> (rebounds)   [2.0]\n(c) −μ_k m_B g d = 0 − ½m_B u_B²  ⇒  d = u_B²/(2μ_k g) = 10.45/5.88 = <span class=\"ans\">1.78 m</span>              [1.0]</div>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">2</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": "<p>Mass of B cancels in (c); A's rebound means it will go back up the track to a height u_A²/(2g) = 0.133 m.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.0,
+     "topic": "impulse",
+     "prompt": "Find A's speed at the bottom of the track.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "4.85",
+       "tol": 0.0485,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "4.85\\ \\text{m/s}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2.0,
+     "topic": "impulse",
+     "prompt": "Find the velocities of A and B just after the collision.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-1.62",
+       "tol": 0.0162,
+       "unit": "m/s",
+       "label": "u (A) (+ = original direction)"
+      },
+      {
+       "kind": "number",
+       "value": "3.23",
+       "tol": 0.0323,
+       "unit": "m/s",
+       "label": "u (B)"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{u (A) (+ = original direction)}=-1.62\\ \\text{m/s},\\quad \\text{u (B)}=3.23\\ \\text{m/s}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "impulse",
+     "prompt": "How far does B slide before stopping?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.78",
+       "tol": 0.0178,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "1.78\\ \\text{m}"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "marks": 4.0,
+   "title": "Power and energy with resistance",
+   "topics": [
+    "power"
+   ],
+   "statement": "<p>A truck tows a 1500 kg car up an 8.00° incline at a constant 12.0 m/s. Rolling resistance on the car is a constant 400 N.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the tension in the tow cable. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the power the cable delivers to the car. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The cable snaps. How far up the incline does the car travel before stopping (resistance still 400 N)? <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>Will the car then roll back down? Explain briefly. <span class=\"marks\" title=\"0.5 marks\">[0.5]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) constant velocity, along the slope: T − mg sinθ − F_r = 0  ⇒  T = 2046 + 400 = <span class=\"ans\">2446 N</span>      [1.0]\n(b) P = Tv = 2446(12.0) = <span class=\"ans\">29.4 kW</span>                                                      [1.0]\n(c) W_nc = ΔK + ΔU:  −F_r d = 0 − ½mv² + mg sinθ d  ⇒  d = ½mv²/(mg sinθ + F_r) = 108000/2446 = <span class=\"ans\">44.2 m</span>  [1.5]\n(d) at rest, mg sinθ = 2046 N exceeds the 400 N resistance ⇒ <span class=\"ans\">yes, it rolls back</span>.                     [0.5]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (d) <span class=\"mpt\">0.5</span> correct statement with justification.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.0,
+     "topic": "power",
+     "prompt": "Find the tension in the tow cable.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2446",
+       "tol": 24.5,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "2446\\ \\text{N}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "power",
+     "prompt": "Find the power the cable delivers to the car.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "29.4",
+       "tol": 0.294,
+       "unit": "kW"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "29.4\\ \\text{kW}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.5,
+     "topic": "power",
+     "prompt": "The cable snaps. How far up the incline does the car travel before stopping (resistance still 400 N)?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "44.2",
+       "tol": 0.442,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "44.2\\ \\text{m}"
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 0.5,
+     "topic": "power",
+     "prompt": "Will the car then roll back down? Explain briefly.",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Yes, it rolls back",
+        "No, it stays put"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{Yes, it rolls back}"
+    }
+   ]
+  }
+ ]
+}

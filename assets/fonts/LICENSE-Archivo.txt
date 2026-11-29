@@ -1,0 +1,3 @@
+Archivo (weight 800, subset to letters and digits for the element tiles)
+Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+Licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org

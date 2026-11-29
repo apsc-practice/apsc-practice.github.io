@@ -1,0 +1,771 @@
+{
+ "id": "pfb",
+ "title": "Practice Final B",
+ "level": "standard",
+ "basis": "Real-exam level · recent final format",
+ "minutes": 180,
+ "totalMarks": 34,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 1,
+   "title": "Rotational kinematics",
+   "topics": [
+    "rotk"
+   ],
+   "statement": "<p>A record turns at 33⅓ rev/min. Its angular speed is:</p>",
+   "solution": "<p>ω = 33.33 × 2π/60 = 3.49 rad/s.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "rotk",
+     "prompt": "",
+     "answerTex": "\\text{3.49 rad/s}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "3.49 rad/s",
+        "33.3 rad/s",
+        "0.555 rad/s",
+        "209 rad/s",
+        "5.24 rad/s"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 1,
+   "title": "Rolling without slipping",
+   "topics": [
+    "rolling"
+   ],
+   "statement": "<p>A solid sphere and a hollow sphere of equal mass and radius are released together at the top of an incline and roll without slipping. Which reaches the bottom first?</p>",
+   "solution": "<p>a = g sinθ/(1 + I/MR²): solid ⅖ beats hollow ⅔. Shape alone decides.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "rolling",
+     "prompt": "",
+     "answerTex": "\\text{the solid sphere}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "the solid sphere",
+        "the hollow sphere",
+        "they tie",
+        "the heavier one (not determined)",
+        "depends on the incline angle"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 1,
+   "title": "Parallel-axis theorem",
+   "topics": [
+    "inertia"
+   ],
+   "statement": "<p>The moment of inertia of a uniform solid sphere (mass M, radius R) about an axis tangent to its surface is:</p>",
+   "solution": "<p>Parallel axis: I = ⅖MR² + MR² = 7MR²/5.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "inertia",
+     "prompt": "",
+     "answerTex": "\\text{7MR}^2\\text{/5}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "7MR²/5",
+        "2MR²/5",
+        "MR²",
+        "3MR²/5",
+        "12MR²/5"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 1,
+   "title": "Torque and angular acceleration",
+   "topics": [
+    "torque"
+   ],
+   "statement": "<p>A flywheel with I = 0.500 kg·m² is spun from rest to 10.0 rad/s in 5.00 s by a constant torque. The torque is:</p>",
+   "solution": "<p>α = Δω/Δt = 2.00 rad/s²; τ = Iα = 1.00 N·m.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "torque",
+     "prompt": "",
+     "answerTex": "\\text{1.00 N}\\cdot \\text{m}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "1.00 N·m",
+        "2.00 N·m",
+        "0.500 N·m",
+        "5.00 N·m",
+        "25.0 N·m"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 1,
+   "title": "Static equilibrium: ladders",
+   "topics": [
+    "equil"
+   ],
+   "statement": "<p>A ladder leans against a frictionless wall. Compared with a steep ladder, a ladder at a shallower angle to the floor is:</p>",
+   "solution": "<p>Torques about the foot: N<sub>wall</sub> L sinθ = W(L/2)cosθ ⇒ N<sub>wall</sub> = W/(2 tanθ), which grows as θ falls. Floor friction must equal N<sub>wall</sub>.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "equil",
+     "prompt": "",
+     "answerTex": "\\text{more likely to slip, because the wall force and the required floor fri}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "more likely to slip, because the wall force and the required floor friction are larger",
+        "less likely to slip, because the normal force from the floor is larger",
+        "equally likely to slip; only μ matters",
+        "less likely to slip, because its weight has a smaller lever arm",
+        "more likely to slip only if someone is on it"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 1,
+   "title": "Relative velocity",
+   "topics": [
+    "kin"
+   ],
+   "statement": "<p>A boat heads straight across a river at 4.00 m/s relative to the water; the current flows at 3.00 m/s. The boat's speed relative to the shore is:</p>",
+   "solution": "<p>V⃗<sub>BS</sub> = V⃗<sub>BW</sub> + V⃗<sub>WS</sub>: perpendicular components, √(16 + 9) = 5.00 m/s.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "kin",
+     "prompt": "",
+     "answerTex": "\\text{5.00 m/s}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "5.00 m/s",
+        "7.00 m/s",
+        "1.00 m/s",
+        "3.50 m/s",
+        "4.00 m/s"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 1,
+   "title": "Circular motion",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>A car rounds a flat curve at speed v with friction force f providing the centre-seeking force. At speed 2v on the same curve the required friction is:</p>",
+   "solution": "<p>f = mv²/r ∝ v².</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "circ",
+     "prompt": "",
+     "answerTex": "\\text{4f}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "4f",
+        "2f",
+        "f",
+        "f/2",
+        "8f"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 1,
+   "title": "Power",
+   "topics": [
+    "power"
+   ],
+   "statement": "<p>A 1200 kg car maintains a constant 25.0 m/s on a level road against a total resistive force of 600 N. The engine power delivered is:</p>",
+   "solution": "<p>Constant speed ⇒ driving force = 600 N; P = Fv = 15.0 kW.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "power",
+     "prompt": "",
+     "answerTex": "\\text{15.0 kW}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "15.0 kW",
+        "7.50 kW",
+        "30.0 kW",
+        "294 kW",
+        "24.0 kW"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 1,
+   "title": "Inelastic collisions",
+   "topics": [
+    "coll"
+   ],
+   "statement": "<p>A 2.00 kg cart moving at 3.00 m/s collides with and sticks to a 1.00 kg cart moving toward it at 3.00 m/s. Their common velocity is:</p>",
+   "solution": "<p>p = 6 − 3 = 3 kg·m/s; shared by 3 kg ⇒ 1.00 m/s, in the direction of the larger initial momentum.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "coll",
+     "prompt": "",
+     "answerTex": "\\text{1.00 m/s in the 2 kg cart's original direction}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "1.00 m/s in the 2 kg cart's original direction",
+        "zero",
+        "3.00 m/s",
+        "2.00 m/s",
+        "1.00 m/s in the 1 kg cart's original direction"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 1,
+   "title": "Centre of mass",
+   "topics": [
+    "cm"
+   ],
+   "statement": "<p>Three equal masses sit at (0, 0), (4.00, 0) and (0, 3.00) m. The centre of mass is at:</p>",
+   "solution": "<p>x = (0 + 4 + 0)/3 = 1.33 m, y = (0 + 0 + 3)/3 = 1.00 m.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "cm",
+     "prompt": "",
+     "answerTex": "\\text{(1.33, 1.00) m}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "(1.33, 1.00) m",
+        "(2.00, 1.50) m",
+        "(1.33, 1.50) m",
+        "(2.00, 1.00) m",
+        "(1.00, 1.33) m"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 4.0,
+   "title": "Circular motion: banked turn",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>A 1200 kg aeroplane flies in a horizontal circle at 60.0 m/s with its wings banked at 25.0°. The lift force acts perpendicular to the wings.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Draw the FBD and explain why the plane can turn without any sideways force from the air other than lift. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the lift force. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the radius of the turn. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> identical to a frictionless banked curve, with lift L playing the role of N.</p>\n<div class=\"eq\">(a) Banking tilts the lift so it has a horizontal component toward the centre; the vertical component balances weight.  [1.0]\n(b) y: L cos25° = mg  ⇒  L = 11760/cos25° = <span class=\"ans\">13.0 kN</span>                                        [1.5]\n(c) x: L sin25° = mv²/r  ⇒  mg tan25° = mv²/r  ⇒  r = v²/(g tan25°) = 3600/(4.570) = <span class=\"ans\">788 m</span>           [1.5]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.0,
+     "topic": "circ",
+     "prompt": "Draw the FBD and explain why the plane can turn without any sideways force from the air other than lift.",
+     "fields": [],
+     "selfMark": true
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.5,
+     "topic": "circ",
+     "prompt": "Find the lift force.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "13",
+       "tol": 0.13,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "13\\ \\text{kN}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.5,
+     "topic": "circ",
+     "prompt": "Find the radius of the turn.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "788",
+       "tol": 7.88,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "788\\ \\text{m}"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "marks": 4.0,
+   "title": "Stacked blocks",
+   "topics": [
+    "forces"
+   ],
+   "statement": "<p>A 2.00 kg block rests on top of a 5.00 kg block, which sits on a floor with μ<sub>k</sub> = 0.100. μ<sub>s</sub> between the blocks is 0.400. A horizontal force F pulls the bottom block.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Draw FBDs for both blocks, labelling the friction forces and their third-law partners. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the maximum acceleration the top block can be given by friction. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the largest F for which the blocks move together. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) Top block: weight, N₁ from the bottom block, static friction f₁ forward. Bottom block: F forward, N₁ and f₁ reversed (third law), its weight, N₂ = (m_t + m_b)g from the floor, kinetic friction μ_k N₂ backward.  [1.5]\n(b) top block is driven only by f₁ ≤ μ_s m_t g  ⇒  a_max = μ_s g = <span class=\"ans\">3.92 m/s²</span>                                 [1.0]\n(c) whole system at a_max: F − μ_k(m_t + m_b)g = (m_t + m_b)a_max  ⇒  F = 7.00(3.92) + 6.86 = <span class=\"ans\">34.3 N</span>        [1.5]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.5,
+     "topic": "forces",
+     "prompt": "Draw FBDs for both blocks, labelling the friction forces and their third-law partners.",
+     "fields": [],
+     "selfMark": true
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "forces",
+     "prompt": "Find the maximum acceleration the top block can be given by friction.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3.92",
+       "tol": 0.0392,
+       "unit": "m/s²"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "3.92\\ \\text{m/s}^2"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.5,
+     "topic": "forces",
+     "prompt": "Find the largest F for which the blocks move together.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "34.3",
+       "tol": 0.343,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "34.3\\ \\text{N}"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "marks": 4.0,
+   "title": "Energy + vertical circle",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>A 0.500 kg block is released from rest at height h on a frictionless track that leads into a vertical loop of radius 0.400 m.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the minimum h for the block to stay on the track all the way round. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>For h = 1.50 m, find the normal force on the block at the top of the loop. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>For h = 1.50 m, find the normal force at the bottom of the loop. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) top: N + mg = mv²/R with N ≥ 0 ⇒ v_top² ≥ gR.  Energy: v_top² = 2g(h − 2R).  ⇒ h ≥ 2.5R = <span class=\"ans\">1.00 m</span>      [1.5]\n(b) v_top² = 2g(1.50 − 0.800) = 13.72 m²/s²;  N = m(v²/R − g) = 0.500(34.30 − 9.8) = <span class=\"ans\">12.2 N</span>            [1.5]\n(c) v_bot² = 2gh = 29.40;  N = m(v²/R + g) = 0.500(73.50 + 9.8) = <span class=\"ans\">41.6 N</span>                           [1.0]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.5,
+     "topic": "circ",
+     "prompt": "Find the minimum h for the block to stay on the track all the way round.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1",
+       "tol": 0.01,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "1\\ \\text{m}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.5,
+     "topic": "circ",
+     "prompt": "For h = 1.50 m, find the normal force on the block at the top of the loop.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "12.2",
+       "tol": 0.122,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "12.2\\ \\text{N}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "circ",
+     "prompt": "For h = 1.50 m, find the normal force at the bottom of the loop.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "41.6",
+       "tol": 0.416,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "41.6\\ \\text{N}"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "marks": 4.0,
+   "title": "Rotational energy",
+   "topics": [
+    "rotE"
+   ],
+   "statement": "<p>A uniform rod (1.50 kg, 1.00 m) with a 0.500 kg point mass fixed at its far end is pivoted at the other end and released from rest in the horizontal position.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the moment of inertia about the pivot. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the angular speed as the rod passes through the vertical. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the speed of the point mass at that instant. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> α is not constant, so use energy for ω. Each body's potential-energy drop is its own weight times its own CM drop.</p>\n<div class=\"eq\">(a) I = ⅓M_r L² + m_p L² = 0.5000 + 0.5000 = <span class=\"ans\">1.00 kg·m²</span>                                    [1.0]\n(b) ΔU = M_r g(L/2) + m_p g L = 7.350 + 4.900 = 12.25 J = ½Iω²  ⇒  ω = <span class=\"ans\">4.95 rad/s</span>                 [2.0]\n(c) v = ωL = <span class=\"ans\">4.95 m/s</span>                                                                    [1.0]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">2</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.0,
+     "topic": "rotE",
+     "prompt": "Find the moment of inertia about the pivot.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1",
+       "tol": 0.01,
+       "unit": "kg·m²"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "1\\ \\text{kg}\\cdot \\text{m}^2"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2.0,
+     "topic": "rotE",
+     "prompt": "Find the angular speed as the rod passes through the vertical.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "4.95",
+       "tol": 0.0495,
+       "unit": "rad/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "4.95\\ \\text{rad/s}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "rotE",
+     "prompt": "Find the speed of the point mass at that instant.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "4.95",
+       "tol": 0.0495,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "4.95\\ \\text{m/s}"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "marks": 4.0,
+   "title": "Rotation: yo-yo",
+   "topics": [
+    "rolling"
+   ],
+   "statement": "<p>A yo-yo of mass 0.300 kg is a uniform disk of radius 3.50 cm with a thin axle of radius 1.00 cm. The string is held fixed and the yo-yo is released from rest, unwinding from the axle as it falls.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Draw the FBD and write ΣF = ma and Στ = Iα about the centre. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the acceleration of the centre. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the string tension, and the speed after falling 0.500 m. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">I_cm = ½MR² = 0.0001838 kg·m²;  the string unwinds from the AXLE, so a = αr with r = 0.0100 m.\n(a) Mg − T = Ma;   T r = I α = I a/r                                                                 [1.5]\n(b) T = Ia/r²  ⇒  Mg = a(M + I/r²)  ⇒  a = g/(1 + I/(Mr²)) = 9.8/(1 + 6.125) = <span class=\"ans\">1.38 m/s²</span>                [1.5]\n(c) T = M(g − a) = <span class=\"ans\">2.53 N</span>;   v = √(2a·0.500) = <span class=\"ans\">1.17 m/s</span>  (energy: Mgh = ½Mv² + ½I(v/r)² gives the same)   [1.0]</div>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": "<p>Because r ≪ R, almost all the energy goes into spinning: the yo-yo falls at only 14% of g.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.5,
+     "topic": "rolling",
+     "prompt": "Draw the FBD and write ΣF = ma and Στ = Iα about the centre.",
+     "fields": [],
+     "selfMark": true
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.5,
+     "topic": "rolling",
+     "prompt": "Find the acceleration of the centre.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.38",
+       "tol": 0.0138,
+       "unit": "m/s²"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "1.38\\ \\text{m/s}^2"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "rolling",
+     "prompt": "Find the string tension, and the speed after falling 0.500 m.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2.53",
+       "tol": 0.0253,
+       "unit": "N",
+       "label": "T"
+      },
+      {
+       "kind": "number",
+       "value": "1.17",
+       "tol": 0.0117,
+       "unit": "m/s",
+       "label": "v"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{T}=2.53\\ \\text{N},\\quad \\text{v}=1.17\\ \\text{m/s}"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "marks": 4.0,
+   "title": "Static equilibrium: ladders",
+   "topics": [
+    "equil"
+   ],
+   "statement": "<p>A uniform 6.00 m ladder of mass 15.0 kg leans against a frictionless wall at 65.0° to the horizontal floor. An 80.0 kg person stands 4.00 m up the ladder (measured along it).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Draw the FBD and find the force from the wall. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the normal and friction forces from the floor. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the minimum coefficient of static friction at the floor. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) torques about the foot: N_w (L sinθ) = m_l g (L/2) cosθ + m_p g (x) cosθ\n    N_w = (186.4 + 1325)/(6.00 sin65°) = <span class=\"ans\">278 N</span>                                        [2.0]\n(b) ΣF_y: N_f = (m_l + m_p)g = <span class=\"ans\">931 N</span>;   ΣF_x: f = N_w = <span class=\"ans\">278 N</span> (toward the wall)                     [1.0]\n(c) μ_s ≥ f/N_f = <span class=\"ans\">0.299</span>                                                                       [1.0]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2.0,
+     "topic": "equil",
+     "prompt": "Draw the FBD and find the force from the wall.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "278",
+       "tol": 2.78,
+       "unit": "N",
+       "label": "N (wall)"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{N (wall)}=278\\ \\text{N}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "equil",
+     "prompt": "Find the normal and friction forces from the floor.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "931",
+       "tol": 9.31,
+       "unit": "N",
+       "label": "N (floor)"
+      },
+      {
+       "kind": "number",
+       "value": "278",
+       "tol": 2.78,
+       "unit": "N",
+       "label": "friction"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{N (floor)}=931\\ \\text{N},\\quad \\text{friction}=278\\ \\text{N}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "equil",
+     "prompt": "Find the minimum coefficient of static friction at the floor.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.299",
+       "tol": 0.00299,
+       "label": "μₛ"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\mu _s=0.299"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,924 @@
+{
+ "id": "m4",
+ "title": "Practice Midterm 4",
+ "level": "challenge",
+ "basis": "Challenge set",
+ "minutes": 120,
+ "totalMarks": 60,
+ "pdf": "/assets/pdf/APSC171_Test2_Practice_Midterm_4_Challenge.pdf",
+ "keyPdf": "/assets/pdf/APSC171_Test2_Midterm_4_Challenge_Solution_Key.pdf",
+ "questions": [
+  {
+   "n": 1,
+   "marks": 8,
+   "title": "Composite integrals",
+   "topics": [
+    "parts",
+    "sub"
+   ],
+   "statement": "<p>Evaluate the following integrals. Each one needs a little more than a single standard step.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">\\displaystyle\\int x^3e^{x^2}\\,dx</span> <span class=\"marks\" title=\"4 marks\">[4]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\displaystyle\\int \\frac{e^x}{1+e^{2x}}\\,dx</span> <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p><span class=\"math inline\">\\displaystyle\\int_0^1 \\frac{x}{1+x^4}\\,dx</span> <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<div class=\"sol-part\"><span class=\"sol-label\">(a)</span><p>Neither substitution nor parts works directly: <span class=\"math inline\">\\int e^{x^2}dx</span> has no elementary antiderivative, so we can’t take <span class=\"math inline\">dv=e^{x^2}dx</span>. The trick is to <strong>package one <span class=\"math inline\">x</span> with <span class=\"math inline\">e^{x^2}</span></strong>, because <span class=\"math inline\">xe^{x^2}</span> <em>can</em> be integrated: <span class=\"math inline\">\\int xe^{x^2}dx=\\tfrac12e^{x^2}</span> (substitute <span class=\"math inline\">w=x^2</span>).</p>\n<p>Integration by parts with <span class=\"math inline\">u=x^2</span> (<span class=\"math inline\">du=2x\\,dx</span>) and <span class=\"math inline\">dv=xe^{x^2}dx</span> (<span class=\"math inline\">v=\\tfrac12e^{x^2}</span>): <span class=\"math display\">\\int x^3e^{x^2}dx=\\tfrac12x^2e^{x^2}-\\int\\tfrac12e^{x^2}\\cdot2x\\,dx=\\tfrac12x^2e^{x^2}-\\tfrac12e^{x^2}+C=\\boxed{\\tfrac 12(x^2-1)e^{x^2}+C}</span> <em>Alternative:</em> substitute <span class=\"math inline\">w=x^2</span> first (<span class=\"math inline\">x\\,dx=\\tfrac12dw</span>) to get <span class=\"math inline\">\\tfrac12\\int we^w\\,dw</span>, then use parts.</p></div>\n<div class=\"sol-part\"><span class=\"sol-label\">(b)</span><p>Note <span class=\"math inline\">e^{2x}=(e^x)^2</span>. Let <span class=\"math inline\">w=e^x</span>, <span class=\"math inline\">dw=e^x\\,dx</span>:  <span class=\"math inline\">\\displaystyle\\int\\frac{dw}{1+w^2}=\\arctan w+C=\\boxed{\\arctan(e^x)+C}</span>.</p></div>\n<div class=\"sol-part\"><span class=\"sol-label\">(c)</span><p>Write <span class=\"math inline\">x^4=(x^2)^2</span> and let <span class=\"math inline\">w=x^2</span>, <span class=\"math inline\">dw=2x\\,dx</span>. Bounds: <span class=\"math inline\">0\\to0</span>, <span class=\"math inline\">1\\to1</span>. <span class=\"math display\">\\int_0^1\\frac{x}{1+(x^2)^2}dx=\\frac12\\int_0^1\\frac{dw}{1+w^2}=\\frac12\\Big[\\arctan w\\Big]_0^1=\\boxed{\\frac{\\pi}{8}\\approx 0.3927}</span></p></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> recognizes that the integral must be split as <span class=\"math inline\">x^2\\cdot xe^{x^2}</span> (or substitutes <span class=\"math inline\">w=x^2</span> first); <span class=\"mpt\">1</span> correct <span class=\"math inline\">u,du,dv,v</span>; <span class=\"mpt\">1</span> correct <span class=\"math inline\">uv-\\int v\\,du</span>; <span class=\"mpt\">1</span> final answer with <span class=\"math inline\">+C</span>. (b) <span class=\"mpt\">1</span> substitution <span class=\"math inline\">w=e^x</span>; <span class=\"mpt\">1</span> answer. (c) <span class=\"mpt\">1</span> substitution <span class=\"math inline\">w=x^2</span> with bounds; <span class=\"mpt\">1</span> answer.</p>",
+   "verify": "<p>(a) <span class=\"math inline\">\\frac{d}{dx}\\big[\\tfrac12(x^2-1)e^{x^2}\\big]=xe^{x^2}+\\tfrac12(x^2-1)(2x)e^{x^2}=x^3e^{x^2}</span> ✓ (b) <span class=\"math inline\">\\frac{d}{dx}\\arctan(e^x)=\\frac{e^x}{1+e^{2x}}</span> ✓ (c) the integrand is between 0 and 0.5 on <span class=\"math inline\">[0,1]</span> and <span class=\"math inline\">0.39</span> is plausible.</p>",
+   "insight": "<p>When an integrand contains a composite like <span class=\"math inline\">e^{x^2}</span> or <span class=\"math inline\">\\frac{1}{1+(\\text{stuff})^2}</span>, ask what the inside function is and whether its derivative is available. In (b) and (c), the denominators are disguised squares (<span class=\"math inline\">e^{2x}=(e^x)^2</span>, <span class=\"math inline\">x^4=(x^2)^2</span>), turning them into arctan forms.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 4,
+     "topic": "parts",
+     "prompt": "\\(\\displaystyle\\int x^3e^{x^2}\\,dx\\)",
+     "answerTex": "\\tfrac12(x^2-1)e^{x^2}+C",
+     "fields": [
+      {
+       "kind": "antiderivative",
+       "value": "(x^2-1)*e^(x^2)/2",
+       "var": "x",
+       "domain": [
+        -1.5,
+        1.5
+       ],
+       "requireC": true
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "(x^2-1)e^(x^2)/2 + C"
+      ],
+      [
+       "x^2 e^(x^2)/2 - e^(x^2)/2 + C"
+      ],
+      [
+       "0.5(x^2-1)exp(x^2) + C"
+      ]
+     ],
+     "reject": [
+      [
+       "(x^2-1)e^(x^2)/2"
+      ],
+      [
+       "(x^2+1)e^(x^2)/2 + C"
+      ],
+      [
+       "x^4 e^(x^2)/4 + C"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "sub",
+     "prompt": "\\(\\displaystyle\\int \\frac{e^x}{1+e^{2x}}\\,dx\\)",
+     "answerTex": "\\arctan(e^x)+C",
+     "fields": [
+      {
+       "kind": "antiderivative",
+       "value": "arctan(e^x)",
+       "var": "x",
+       "domain": [
+        -3,
+        3
+       ],
+       "requireC": true
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "arctan(e^x) + C"
+      ],
+      [
+       "tan^-1(e^x) + C"
+      ]
+     ],
+     "reject": [
+      [
+       "arctan(x) + C"
+      ],
+      [
+       "arctan(e^x)"
+      ],
+      [
+       "e^x arctan(e^x) + C"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "sub",
+     "prompt": "\\(\\displaystyle\\int_0^1 \\frac{x}{1+x^4}\\,dx\\)",
+     "answerTex": "\\tfrac{\\pi}{8}\\approx 0.3927",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "pi/8"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "pi/8"
+      ],
+      [
+       "0.3927"
+      ],
+      [
+       "0.393"
+      ]
+     ],
+     "reject": [
+      [
+       "pi/4"
+      ],
+      [
+       "pi/2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 7,
+   "title": "Cyclic parts",
+   "topics": [
+    "parts"
+   ],
+   "statement": "<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Evaluate <span class=\"math inline\">\\displaystyle\\int e^{2x}\\cos x\\,dx</span>. <span class=\"marks\" title=\"5 marks\">[5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Hence find the exact value of <span class=\"math inline\">\\displaystyle\\int_0^{\\pi/2}e^{2x}\\cos x\\,dx</span>, and give a decimal approximation. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Call the integral <span class=\"math inline\">I</span>. Parts never makes <span class=\"math inline\">e^{2x}</span> or <span class=\"math inline\">\\cos x</span> simpler, but two applications bring the original integral back, and then we can solve for it.<br/>\n<strong>First parts:</strong> <span class=\"math inline\">u=\\cos x</span>, <span class=\"math inline\">dv=e^{2x}dx</span>, so <span class=\"math inline\">du=-\\sin x\\,dx</span>, <span class=\"math inline\">v=\\tfrac12e^{2x}</span>: <span class=\"math display\">I=\\tfrac12e^{2x}\\cos x+\\tfrac12\\int e^{2x}\\sin x\\,dx.</span> <strong>Second parts</strong> (same roles: trig <span class=\"math inline\">=u</span>, exponential <span class=\"math inline\">=dv</span>): <span class=\"math inline\">u=\\sin x</span>, <span class=\"math inline\">dv=e^{2x}dx</span>, so <span class=\"math inline\">du=\\cos x\\,dx</span>, <span class=\"math inline\">v=\\tfrac12e^{2x}</span>: <span class=\"math display\">\\int e^{2x}\\sin x\\,dx=\\tfrac12e^{2x}\\sin x-\\tfrac12\\underbrace{\\int e^{2x}\\cos x\\,dx}_{I}.</span> <strong>Combine:</strong> <span class=\"math inline\">I=\\tfrac12e^{2x}\\cos x+\\tfrac14e^{2x}\\sin x-\\tfrac14I</span>, so <span class=\"math inline\">\\tfrac54I=\\tfrac14e^{2x}(2\\cos x+\\sin x)</span> and <span class=\"math display\">I=\\boxed{\\tfrac 15e^{2x}(2\\cos x+\\sin x)+C}</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\displaystyle\\Big[\\tfrac15e^{2x}(2\\cos x+\\sin x)\\Big]_0^{\\pi/2}=\\tfrac15e^{\\pi}(0+1)-\\tfrac15(1)(2+0)=\\boxed{\\frac{e^{\\pi}-2}{5}\\approx 4.228}</span></p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> first parts step; <span class=\"mpt\">1</span> second parts step with consistent choices; <span class=\"mpt\">1</span> recognizes <span class=\"math inline\">I</span> reappearing; <span class=\"mpt\">1</span> solves algebraically for <span class=\"math inline\">I</span>; <span class=\"mpt\">1</span> final answer with <span class=\"math inline\">+C</span>. (b) <span class=\"mpt\">1</span> correct evaluation at both limits; <span class=\"mpt\">1</span> exact and decimal value.</p>",
+   "verify": "<p><span class=\"math inline\">\\frac{d}{dx}\\big[\\tfrac15e^{2x}(2\\cos x+\\sin x)\\big]=\\tfrac25e^{2x}(2\\cos x+\\sin x)+\\tfrac15e^{2x}(-2\\sin x+\\cos x)=\\tfrac15e^{2x}(5\\cos x)=e^{2x}\\cos x</span> ✓.  Numerical integration also gives <span class=\"math inline\">4.2281</span>.</p>",
+   "insight": "<p>If you switch roles in the second step (<span class=\"math inline\">u=e^{2x}</span>), you undo the first step and get the useless identity <span class=\"math inline\">I=I</span>. Keep the same type of function as <span class=\"math inline\">u</span> both times. This “cyclic” pattern is in the Week 8 problem set (<span class=\"math inline\">\\int e^x\\sin x\\,dx</span>).</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 5,
+     "topic": "parts",
+     "prompt": "\\(\\displaystyle\\int e^{2x}\\cos x\\,dx\\)",
+     "answerTex": "\\tfrac15e^{2x}(2\\cos x+\\sin x)+C",
+     "fields": [
+      {
+       "kind": "antiderivative",
+       "value": "e^(2*x)*(2*cos(x)+sin(x))/5",
+       "var": "x",
+       "domain": [
+        -3,
+        3
+       ],
+       "requireC": true
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "e^(2x)(2cos(x) + sin(x))/5 + C"
+      ],
+      [
+       "(2/5)e^(2x)cos(x) + (1/5)e^(2x)sin(x) + C"
+      ]
+     ],
+     "reject": [
+      [
+       "e^(2x)(2cos(x) - sin(x))/5 + C"
+      ],
+      [
+       "e^(2x)(2cos(x) + sin(x))/5"
+      ],
+      [
+       "e^(2x)(2cos(x) + sin(x))/3 + C"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "parts",
+     "prompt": "Exact value of \\(\\displaystyle\\int_0^{\\pi/2}e^{2x}\\cos x\\,dx\\) (or its decimal approximation)",
+     "answerTex": "\\dfrac{e^{\\pi}-2}{5}\\approx 4.228",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "(e^pi-2)/5"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "(e^pi - 2)/5"
+      ],
+      [
+       "4.228"
+      ],
+      [
+       "4.23"
+      ]
+     ],
+     "reject": [
+      [
+       "(e^pi + 2)/5"
+      ],
+      [
+       "e^pi/5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 6,
+   "title": "Riemann theory",
+   "topics": [
+    "riemann"
+   ],
+   "statement": "<p>Let <span class=\"math inline\">f(x)=\\sqrt{1+x^3}</span> on the interval <span class=\"math inline\">[0,2]</span>. The integral <span class=\"math inline\">\\int_0^2 f(x)\\,dx</span> cannot be evaluated exactly with our methods, so we estimate it with Riemann sums. (Part (c) is separate.)</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Show that, for every <span class=\"math inline\">n</span>,  <span class=\"math inline\">\\text{RIGHT}(n)-\\text{LEFT}(n)=\\dfrac{4}{n}</span>. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the smallest <span class=\"math inline\">n</span> for which <span class=\"math inline\">\\text{RIGHT}(n)-\\text{LEFT}(n)&lt;0.01</span>. Explain why, for this <span class=\"math inline\">n</span>, LEFT(<span class=\"math inline\">n</span>) is <em>guaranteed</em> to be within <span class=\"math inline\">0.01</span> of <span class=\"math inline\">\\int_0^2f(x)\\,dx</span>. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Express the following limit as a definite integral, and evaluate it exactly:<span class=\"math inline\">\\displaystyle\\lim_{n\\to\\infty}\\sum_{i=1}^{n}\\frac{3}{n}\\sqrt{1+\\frac{3i}{n}}</span>. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>With <span class=\"math inline\">\\Delta x=\\frac2n</span> and <span class=\"math inline\">x_i=i\\Delta x</span>: <span class=\"math display\">\\begin{aligned}\n\\text{RIGHT}(n)-\\text{LEFT}(n)&amp;=\\Delta x\\big[(f(x_1)+\\dots+f(x_n))-(f(x_0)+\\dots+f(x_{n-1}))\\big]\\\\&amp;=\\Delta x\\,[f(x_n)-f(x_0)].\n\\end{aligned}</span> All the middle terms cancel (a telescoping sum). So the difference is <span class=\"math inline\">\\frac2n\\big(f(2)-f(0)\\big)=\\frac2n(\\sqrt9-\\sqrt1)=\\boxed{\\frac 4n}</span>.</p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\frac4n&lt;0.01\\Leftrightarrow n&gt;400</span>, so the smallest is <span class=\"math inline\">\\boxed{n=401}</span>.<br/>\n<span class=\"math inline\">f'(x)=\\frac{3x^2}{2\\sqrt{1+x^3}}\\ge0</span>, so <span class=\"math inline\">f</span> is <strong>increasing</strong>. Then LEFT<span class=\"math inline\">(n)\\le\\int_0^2f\\,dx\\le</span> RIGHT<span class=\"math inline\">(n)</span>, and the exact value lies in an interval of width less than <span class=\"math inline\">0.01</span> that starts at LEFT(<span class=\"math inline\">n</span>). So <span class=\"math inline\">\\big|\\int_0^2f-\\text{LEFT}(n)\\big|&lt;0.01</span>.</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Match it to a Riemann sum <span class=\"math inline\">\\sum f(x_i)\\Delta x</span>:  <span class=\"math inline\">\\Delta x=\\frac3n</span> suggests an interval of length 3, and <span class=\"math inline\">x_i=\\frac{3i}{n}</span> are right endpoints starting from 0. So <span class=\"math inline\">f(x)=\\sqrt{1+x}</span> on <span class=\"math inline\">[0,3]</span>: <span class=\"math display\">\\lim_{n\\to\\infty}\\sum_{i=1}^{n}\\frac3n\\sqrt{1+\\frac{3i}{n}}=\\int_0^3\\sqrt{1+x}\\,dx=\\Big[\\tfrac23(1+x)^{3/2}\\Big]_0^3=\\tfrac23(8-1)=\\boxed{\\tfrac{14}{3}}</span> (Equivalently <span class=\"math inline\">\\int_1^4\\sqrt{x}\\,dx</span>, using <span class=\"math inline\">x_i=1+\\frac{3i}{n}</span> on <span class=\"math inline\">[1,4]</span>.)</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> writes both sums and shows the cancellation; <span class=\"mpt\">1</span> evaluates <span class=\"math inline\">f(2)-f(0)</span> to get <span class=\"math inline\">\\frac4n</span>. (b) <span class=\"mpt\">1</span> <span class=\"math inline\">n=401</span>; <span class=\"mpt\">1</span> justification that <span class=\"math inline\">f</span> is increasing, so the true value is trapped between the sums. (c) <span class=\"mpt\">1</span> correct integral, with consistent function and limits; <span class=\"mpt\">1</span> value.</p>",
+   "verify": "<p>A computer sum with <span class=\"math inline\">n=2000</span> gives <span class=\"math inline\">4.6674</span>, approaching <span class=\"math inline\">\\frac{14}{3}=4.6667</span> from above, as RIGHT should for an increasing function.</p>",
+   "insight": "<p>These facts come straight from the Week 6 notes: RIGHT <span class=\"math inline\">-</span> LEFT <span class=\"math inline\">=\\Delta x\\,[f(b)-f(a)]</span>, and the definite integral is the limit of Riemann sums. To read a limit of sums, identify <span class=\"math inline\">\\Delta x</span> (the width), then the sample points <span class=\"math inline\">x_i</span> (they reveal <span class=\"math inline\">a</span>), then <span class=\"math inline\">f</span>.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "riemann",
+     "prompt": "Show that \\(\\text{RIGHT}(n)-\\text{LEFT}(n)=\\dfrac4n\\) for every \\(n\\)",
+     "answerTex": "\\text{RIGHT}(n)-\\text{LEFT}(n)=\\Delta x\\,[f(2)-f(0)]=\\tfrac2n(3-1)=\\tfrac4n",
+     "fields": [],
+     "selfMark": true,
+     "accept": [],
+     "reject": []
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "riemann",
+     "prompt": "Smallest \\(n\\) with \\(\\text{RIGHT}(n)-\\text{LEFT}(n)<0.01\\) (your explanation of the guarantee is marked against the scheme)",
+     "answerTex": "n=401\\ (f\\text{ increasing, so LEFT}\\le\\textstyle\\int_0^2 f\\le\\text{RIGHT})",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "401"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "401"
+      ]
+     ],
+     "reject": [
+      [
+       "400"
+      ],
+      [
+       "200"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "riemann",
+     "prompt": "Exact value of the limit (decimals are not accepted; the integral you write is marked against the scheme)",
+     "answerTex": "\\displaystyle\\int_0^3\\sqrt{1+x}\\,dx=\\tfrac{14}{3}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "14/3",
+       "tol": 0
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "14/3"
+      ],
+      [
+       "4 + 2/3"
+      ]
+     ],
+     "reject": [
+      [
+       "4.667"
+      ],
+      [
+       "7"
+      ],
+      [
+       "16/3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 8,
+   "title": "Ladder over a fence",
+   "topics": [
+    "optim"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>A 2 m tall fence stands on level ground, parallel to the wall of a tall building and 1 m away from it. A ladder is placed with its foot on the ground on the far side of the fence. It rests on the top of the fence and leans against the building wall (see figure).</p>\n<p>Find the length of the <strong>shortest</strong> ladder that can reach from the ground, over the fence, to the wall. Also give the distance from the foot of the ladder to the fence. Justify that your answer is a minimum.<br/>\n<em>Suggestion:</em> let <span class=\"math inline\">x</span> be the distance from the foot of the ladder to the fence.</p>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 4\" decoding=\"async\" height=\"300\" loading=\"lazy\" src=\"/assets/figures/m4-q4-f1-5d6edeedc3.svg\" width=\"297\"/></figure>\n</div></div>\n<p class=\"marks-line\"><span class=\"marks\">[8 marks]</span></p>",
+   "solution": "<p><strong>Variables:</strong> <span class=\"math inline\">x</span> = distance from the foot to the fence (m, <span class=\"math inline\">x&gt;0</span>), <span class=\"math inline\">y</span> = height where the ladder meets the wall, <span class=\"math inline\">L</span> = ladder length.<br/>\n<strong>Constraint (similar triangles):</strong> the ladder passes through the top of the fence, so the small triangle (base <span class=\"math inline\">x</span>, height 2) is similar to the big one (base <span class=\"math inline\">x+1</span>, height <span class=\"math inline\">y</span>): <span class=\"math display\">\\frac{y}{x+1}=\\frac{2}{x}\\quad\\Longrightarrow\\quad y=\\frac{2(x+1)}{x}.</span> <strong>Objective:</strong> <span class=\"math inline\">L^2=(x+1)^2+y^2=(x+1)^2\\Big(1+\\dfrac{4}{x^2}\\Big)</span>. Minimizing <span class=\"math inline\">L</span> is equivalent to minimizing <span class=\"math inline\">f(x)=L^2</span>, because <span class=\"math inline\">\\sqrt{\\ }</span> is increasing.<br/>\n<strong>Derivative</strong> (product rule, then factor): <span class=\"math display\">f'(x)=2(x+1)\\Big(1+\\frac4{x^2}\\Big)+(x+1)^2\\Big(-\\frac{8}{x^3}\\Big)=\\frac{2(x+1)}{x^3}\\Big[x^3+4x-4(x+1)\\Big]=\\frac{2(x+1)(x^3-4)}{x^3}.</span> <strong>Critical point:</strong> for <span class=\"math inline\">x&gt;0</span>, <span class=\"math inline\">f'(x)=0\\Leftrightarrow x^3=4\\Leftrightarrow x=\\sqrt[3]4\\approx1.5874</span> m.<br/>\n<strong>Global minimum (first derivative test on <span class=\"math inline\">(0,\\infty)</span>):</strong> <span class=\"math inline\">f'&lt;0</span> for <span class=\"math inline\">0&lt;x&lt;\\sqrt[3]4</span> and <span class=\"math inline\">f'&gt;0</span> for <span class=\"math inline\">x&gt;\\sqrt[3]4</span>, so <span class=\"math inline\">f</span> decreases and then increases. The single critical point is therefore the global minimum. (Also <span class=\"math inline\">f\\to\\infty</span> as <span class=\"math inline\">x\\to0^+</span> and as <span class=\"math inline\">x\\to\\infty</span>.)<br/>\n<strong>Length:</strong> at <span class=\"math inline\">x=\\sqrt[3]4</span>, <span class=\"math inline\">\\frac{4}{x^2}=\\frac{4}{4^{2/3}}=4^{1/3}=x</span>, so <span class=\"math inline\">L^2=(x+1)^2(1+x)=(1+x)^3</span>: <span class=\"math display\">L_{\\min}=(1+\\sqrt[3]4)^{3/2}\\approx(2.5874)^{1.5}\\approx\\boxed{4.162\\text{ m}},\\qquad\\text{foot}\\ \\boxed{\\sqrt[3]4\\approx 1.587\\text{ m}}\\text{ from the fence}</span> (The ladder then meets the wall at height <span class=\"math inline\">y=\\frac{2(2.5874)}{1.5874}\\approx3.260</span> m.)</p>\n<div class=\"center\">\n<figure class=\"fig\"><img alt=\"Annotated figure for question 4\" decoding=\"async\" height=\"230\" loading=\"lazy\" src=\"/assets/figures/m4-q4-f2-1cfa3dca7e.svg\" width=\"442\"/></figure>\n</div>",
+   "marking": "<p><span class=\"mpt\">1</span> variables and diagram <span class=\"mpt\">1</span> similar-triangle constraint <span class=\"mpt\">1</span> <span class=\"math inline\">L</span> (or <span class=\"math inline\">L^2</span>) as a function of <span class=\"math inline\">x</span> alone <span class=\"mpt\">1</span> correct derivative <span class=\"mpt\">1</span> simplifies to find <span class=\"math inline\">x=\\sqrt[3]4</span> <span class=\"mpt\">1</span> justifies the global minimum <span class=\"mpt\">1</span> <span class=\"math inline\">L_{\\min}</span> <span class=\"mpt\">1</span> foot distance, with units throughout.</p>",
+   "verify": "<p><span class=\"math inline\">x=1.5</span>: <span class=\"math inline\">L=2.5\\sqrt{1+4/2.25}=4.167</span>;  <span class=\"math inline\">x=1.7</span>: <span class=\"math inline\">L=2.7\\sqrt{1+4/2.89}=4.168</span>. Both are above <span class=\"math inline\">4.162</span> ✓.</p>",
+   "insight": "<p>The difficulty is the model, not the calculus: you have to see that the ladder line passes through the fence top. Squaring before differentiating avoids a messy chain rule. Factoring <span class=\"math inline\">f'(x)</span> fully, rather than expanding it, makes the sign analysis immediate.</p>",
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 8,
+     "topic": "optim",
+     "prompt": "Distance from the foot of the ladder to the fence, and the shortest ladder length (your justification of the minimum is marked against the scheme)",
+     "answerTex": "x=\\sqrt[3]{4}\\approx 1.587\\text{ m},\\quad L_{\\min}=(1+\\sqrt[3]{4})^{3/2}\\approx 4.162\\text{ m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "4^(1/3)",
+       "unit": "m",
+       "label": "Distance from foot to fence"
+      },
+      {
+       "kind": "number",
+       "value": "(1+4^(1/3))^(3/2)",
+       "unit": "m",
+       "label": "Shortest ladder length"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "1.587",
+       "4.162"
+      ],
+      [
+       "4^(1/3)",
+       "(1+4^(1/3))^(3/2)"
+      ],
+      [
+       "cbrt(4)",
+       "4.16"
+      ]
+     ],
+     "reject": [
+      [
+       "4.162",
+       "1.587"
+      ],
+      [
+       "1",
+       "4.472"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 7,
+   "title": "Two tanks",
+   "topics": [
+    "rates"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>Water drains from an inverted conical tank (top radius 2 m, height 6 m) through a small hole at its vertex. It falls into a cylindrical tank with radius 1.5 m directly below. No water is lost.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>At a certain moment the water in the cone is 3 m deep, and its depth is decreasing at <span class=\"math inline\">0.1</span> m/min. How fast is the water level in the cylinder rising at that moment? <span class=\"marks\" title=\"5 marks\">[5]</span></p></li>\n</ol>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 5\" decoding=\"async\" height=\"477\" loading=\"lazy\" src=\"/assets/figures/m4-q5-f1-e24f78a578.svg\" width=\"231\"/></figure>\n</div></div>\n<ol class=\"parts\">\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p> Suppose the cone’s water level always falls at <span class=\"math inline\">0.1</span> m/min. At what depth of water in the cone would the cylinder’s level be rising at <em>twice</em> the rate you found in (a)? <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p><strong>Variables:</strong> <span class=\"math inline\">h</span> = water depth in the cone, <span class=\"math inline\">r</span> = radius of its surface, <span class=\"math inline\">V</span> = volume in the cone; <span class=\"math inline\">H</span> = depth in the cylinder, <span class=\"math inline\">W</span> = volume in the cylinder.<br/>\n<strong>Cone (similar triangles):</strong> <span class=\"math inline\">\\frac{r}{h}=\\frac26\\Rightarrow r=\\frac h3</span>, so <span class=\"math inline\">V=\\frac13\\pi r^2h=\\frac{\\pi h^3}{27}</span> and <span class=\"math inline\">\\frac{dV}{dt}=\\frac{\\pi h^2}{9}\\frac{dh}{dt}</span>.<br/>\n<strong>Conservation:</strong> water leaving the cone enters the cylinder: <span class=\"math inline\">\\frac{dW}{dt}=-\\frac{dV}{dt}</span>.<br/>\n<strong>Cylinder:</strong> <span class=\"math inline\">W=\\pi(1.5)^2H=2.25\\pi H</span>, so <span class=\"math inline\">\\frac{dW}{dt}=2.25\\pi\\frac{dH}{dt}</span>.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>At <span class=\"math inline\">h=3</span>, <span class=\"math inline\">\\frac{dh}{dt}=-0.1</span>:  <span class=\"math inline\">\\frac{dV}{dt}=\\frac{\\pi(9)}{9}(-0.1)=-0.1\\pi</span> m<span class=\"math inline\">^3</span>/min. Then <span class=\"math display\">2.25\\pi\\frac{dH}{dt}=0.1\\pi\\quad\\Longrightarrow\\quad\\frac{dH}{dt}=\\frac{0.1}{2.25}=\\boxed{\\tfrac{2}{45}\\approx 0.0444\\text{ m/min}}</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>In general <span class=\"math inline\">\\frac{dH}{dt}=\\frac{1}{2.25\\pi}\\cdot\\frac{\\pi h^2}{9}(0.1)=\\frac{h^2}{202.5}</span>. Setting this equal to <span class=\"math inline\">2\\cdot\\frac{2}{45}</span> gives <span class=\"math inline\">h^2=18</span>, so <span class=\"math inline\">h=\\boxed{3\\sqrt 2\\approx 4.243\\text{ m}}</span>. (The rate scales like <span class=\"math inline\">h^2</span>, so doubling it requires multiplying <span class=\"math inline\">h</span> by <span class=\"math inline\">\\sqrt2</span>.)</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> <span class=\"math inline\">r=h/3</span> from similar triangles; <span class=\"mpt\">1</span> <span class=\"math inline\">V=\\pi h^3/27</span> differentiated correctly; <span class=\"mpt\">1</span> conservation <span class=\"math inline\">\\frac{dW}{dt}=-\\frac{dV}{dt}</span>; <span class=\"mpt\">1</span> cylinder relation; <span class=\"mpt\">1</span> value with units. (b) <span class=\"mpt\">1</span> general expression in <span class=\"math inline\">h</span>; <span class=\"mpt\">1</span> <span class=\"math inline\">h=3\\sqrt2</span> m.</p>",
+   "verify": null,
+   "insight": "<p>Two containers means two volume relations linked by one conservation equation. Watch the signs: the cone’s volume decreases (<span class=\"math inline\">dV/dt&lt;0</span>) while the cylinder’s increases. A positive answer for a rising level is a good sanity check.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 5,
+     "topic": "rates",
+     "prompt": "How fast the water level in the cylinder is rising",
+     "answerTex": "\\dfrac{dH}{dt}=\\dfrac{2}{45}\\approx 0.0444\\text{ m/min}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2/45",
+       "unit": "m/min"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "2/45"
+      ],
+      [
+       "0.0444"
+      ],
+      [
+       "0.1/2.25"
+      ]
+     ],
+     "reject": [
+      [
+       "-2/45"
+      ],
+      [
+       "0.178"
+      ],
+      [
+       "0.133"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "rates",
+     "prompt": "Depth of water in the cone when the cylinder's level rises twice as fast",
+     "answerTex": "h=3\\sqrt2\\approx 4.243\\text{ m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3*sqrt(2)",
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "3sqrt(2)"
+      ],
+      [
+       "4.243"
+      ],
+      [
+       "sqrt(18)"
+      ]
+     ],
+     "reject": [
+      [
+       "6"
+      ],
+      [
+       "3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 6,
+   "title": "Vertical vs horizontal slices",
+   "topics": [
+    "slice"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>Consider the finite region <span class=\"math inline\">R</span> bounded by the curve <span class=\"math inline\">y=\\sqrt{x}</span>, the line <span class=\"math inline\">y=x-2</span>, and the <span class=\"math inline\">x</span>-axis.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Add the line <span class=\"math inline\">y=x-2</span> to the graph and shade <span class=\"math inline\">R</span>. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Write (but do <strong>not</strong> evaluate) an expression for the area of <span class=\"math inline\">R</span> using <strong>vertical</strong> slices. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Write an expression for the area of <span class=\"math inline\">R</span> using <strong>horizontal</strong> slices, and evaluate it. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n</ol>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 6\" decoding=\"async\" height=\"266\" loading=\"lazy\" src=\"/assets/figures/m4-q6-f1-5dd76ebc81.svg\" width=\"362\"/></figure>\n</div></div>",
+   "solution": "<figure class=\"fig annotated\"><img src=\"/assets/figures/m4-q6-f1a-4cfbdbac5b.svg\" width=\"372\" height=\"266\" alt=\"Annotated figure for question 6\" loading=\"lazy\" decoding=\"async\"><figcaption>Annotated figure</figcaption></figure>\n<p><strong>Intersection</strong> of the curve and the line: <span class=\"math inline\">\\sqrt x=x-2</span>. With <span class=\"math inline\">x\\ge2</span>, squaring gives <span class=\"math inline\">x=x^2-4x+4</span>, so <span class=\"math inline\">x^2-5x+4=0</span> and <span class=\"math inline\">x=1</span> or <span class=\"math inline\">4</span>. Since <span class=\"math inline\">x=1</span> fails the original equation (<span class=\"math inline\">1\\ne-1</span>), the point is <span class=\"math inline\">(4,2)</span>. The line meets the <span class=\"math inline\">x</span>-axis at <span class=\"math inline\">(2,0)</span>, and the curve meets it at <span class=\"math inline\">(0,0)</span>.</p>\n<ol class=\"parts\" start=\"2\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Vertical slices: the top is always <span class=\"math inline\">\\sqrt x</span>, but the bottom changes at <span class=\"math inline\">x=2</span> (the <span class=\"math inline\">x</span>-axis, then the line). This takes two integrals: <span class=\"math display\">A=\\int_0^2\\sqrt x\\,dx+\\int_2^4\\big(\\sqrt x-(x-2)\\big)\\,dx\\qquad\\Big(\\text{or }\\int_0^4\\sqrt x\\,dx-\\int_2^4(x-2)\\,dx\\Big).</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Horizontal slices: for <span class=\"math inline\">0\\le y\\le2</span> the left boundary is the curve <span class=\"math inline\">x=y^2</span> and the right boundary is the line <span class=\"math inline\">x=y+2</span>: <span class=\"math display\">A=\\int_0^2\\big[(y+2)-y^2\\big]\\,dy=\\Big[\\tfrac{y^2}{2}+2y-\\tfrac{y^3}{3}\\Big]_0^2=2+4-\\tfrac83=\\boxed{\\tfrac{10}{3}\\text{ square units}}</span></p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> correct region. (b) <span class=\"mpt\">1</span> split at <span class=\"math inline\">x=2</span> with correct limits; <span class=\"mpt\">1</span> correct integrands. (c) <span class=\"mpt\">1</span> boundaries as functions of <span class=\"math inline\">y</span> (<span class=\"math inline\">x=y^2</span>, <span class=\"math inline\">x=y+2</span>); <span class=\"mpt\">1</span> limits <span class=\"math inline\">0</span> to <span class=\"math inline\">2</span>; <span class=\"mpt\">1</span> value <span class=\"math inline\">\\frac{10}{3}</span>.</p>",
+   "verify": "<p>Vertical: <span class=\"math inline\">\\int_0^4\\sqrt x\\,dx-\\int_2^4(x-2)dx=\\frac{16}{3}-2=\\frac{10}{3}</span> ✓. When squaring in the intersection step, the extraneous root <span class=\"math inline\">x=1</span> must be rejected.</p>",
+   "insight": "<p>Pick the slicing direction in which one curve is always the “right” (or “top”) boundary and another is always the “left” (or “bottom”). If a boundary changes partway, either split or switch directions.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1,
+     "topic": "slice",
+     "prompt": "Add the line \\(y=x-2\\) and shade \\(R\\)",
+     "answerTex": "R\\text{ is bounded by }y=\\sqrt x\\text{ (top), the }x\\text{-axis on }[0,2]\\text{ and the line on }[2,4]",
+     "fields": [],
+     "selfMark": true,
+     "accept": [],
+     "reject": []
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "slice",
+     "prompt": "An expression for the area of \\(R\\) using vertical slices (do not evaluate)",
+     "answerTex": "\\displaystyle\\int_0^2\\sqrt x\\,dx+\\int_2^4\\big(\\sqrt x-(x-2)\\big)\\,dx\\ \\Big(\\text{or }\\int_0^4\\sqrt x\\,dx-\\int_2^4(x-2)\\,dx\\Big)",
+     "fields": [],
+     "selfMark": true,
+     "accept": [],
+     "reject": []
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 3,
+     "topic": "slice",
+     "prompt": "Horizontal slices: the limits, the integrand, and the area",
+     "answerTex": "\\displaystyle\\int_0^2\\big[(y+2)-y^2\\big]\\,dy=\\tfrac{10}{3}\\text{ square units}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0",
+       "label": "Lower limit (y)"
+      },
+      {
+       "kind": "number",
+       "value": "2",
+       "label": "Upper limit (y)"
+      },
+      {
+       "kind": "expr",
+       "value": "(y+2)-y^2",
+       "vars": {
+        "y": [
+         0,
+         2
+        ]
+       },
+       "label": "Integrand (right minus left)"
+      },
+      {
+       "kind": "number",
+       "value": "10/3",
+       "label": "Area"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "0",
+       "2",
+       "(y+2) - y^2",
+       "10/3"
+      ],
+      [
+       "0",
+       "2",
+       "y + 2 - y^2",
+       "3.333"
+      ]
+     ],
+     "reject": [
+      [
+       "0",
+       "4",
+       "(y+2) - y^2",
+       "-16/3"
+      ],
+      [
+       "0",
+       "2",
+       "y^2 - (y+2)",
+       "-10/3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 7,
+   "title": "Tilted ellipse",
+   "topics": [
+    "implicit"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>The relation <span class=\"math inline\">x^2-2xy+4y^2=12</span> defines the tilted ellipse shown at the right.</p>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 7\" decoding=\"async\" height=\"219\" loading=\"lazy\" src=\"/assets/figures/m4-q7-f1-9ecac1f8ac.svg\" width=\"337\"/></figure>\n</div></div>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find <span class=\"math inline\">\\dfrac{dy}{dx}</span>. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find all points on the ellipse where the tangent line is horizontal, and all points where it is vertical. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Show that <strong>no</strong> tangent line to this ellipse passes through the origin. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<figure class=\"fig annotated\"><img src=\"/assets/figures/m4-q7-f1a-1d8e30392f.svg\" width=\"337\" height=\"219\" alt=\"Annotated figure for question 7\" loading=\"lazy\" decoding=\"async\"><figcaption>Annotated figure</figcaption></figure>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">2x-2\\Big(y+x\\dfrac{dy}{dx}\\Big)+8y\\dfrac{dy}{dx}=0\\Rightarrow\\dfrac{dy}{dx}(8y-2x)=2y-2x\\Rightarrow\\boxed{\\dfrac{dy}{dx}=\\dfrac{y-x}{4y-x}}</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><strong>Horizontal:</strong> numerator <span class=\"math inline\">0\\Rightarrow y=x</span>. Substitute: <span class=\"math inline\">x^2-2x^2+4x^2=3x^2=12\\Rightarrow x=\\pm2</span>. Points .<br/>\n<strong>Vertical:</strong> denominator <span class=\"math inline\">0\\Rightarrow x=4y</span>. Substitute: <span class=\"math inline\">16y^2-8y^2+4y^2=12y^2=12\\Rightarrow y=\\pm1</span>. Points .<br/>\n(At none of these points are the numerator and denominator both zero, since that would need <span class=\"math inline\">x=y=0</span>, which is not on the curve.)</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Suppose the tangent at a point <span class=\"math inline\">(a,b)</span> on the ellipse passes through <span class=\"math inline\">(0,0)</span>. The vertical tangents are the lines <span class=\"math inline\">x=\\pm4</span>, which miss the origin. For a non-vertical tangent, the slope from <span class=\"math inline\">(0,0)</span> to <span class=\"math inline\">(a,b)</span> must equal the tangent slope: <span class=\"math display\">\\frac{b}{a}=\\frac{b-a}{4b-a}\\ \\Longrightarrow\\ b(4b-a)=a(b-a)\\ \\Longrightarrow\\ a^2-2ab+4b^2=0.</span> But <span class=\"math inline\">(a,b)</span> is on the ellipse, so <span class=\"math inline\">a^2-2ab+4b^2=12</span>. This is a contradiction (<span class=\"math inline\">0\\neq12</span>), so <strong>no tangent line passes through the origin</strong>. (Geometrically, the origin is <em>inside</em> the ellipse, and tangent lines never cross the interior.)</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> product rule on <span class=\"math inline\">-2xy</span> and chain rule; <span class=\"mpt\">1</span> solved for <span class=\"math inline\">\\frac{dy}{dx}</span>. (b) <span class=\"mpt\">1</span> horizontal condition and points; <span class=\"mpt\">1</span> vertical condition; <span class=\"mpt\">1</span> vertical points. (c) <span class=\"mpt\">1</span> sets up the through-origin condition; <span class=\"mpt\">1</span> derives the contradiction with the curve equation.</p>",
+   "verify": null,
+   "insight": "<p>Horizontal tangent: numerator <span class=\"math inline\">=0</span>. Vertical tangent: denominator <span class=\"math inline\">=0</span>. Then <em>substitute back</em> into the curve. In (c), the key move is to use the curve’s own equation to rule out the condition. “Show that no…” questions are usually won by contradiction.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "implicit",
+     "prompt": "\\(\\dfrac{dy}{dx}\\) in terms of \\(x\\) and \\(y\\)",
+     "answerTex": "\\dfrac{dy}{dx}=\\dfrac{y-x}{4y-x}",
+     "fields": [
+      {
+       "kind": "expr",
+       "value": "(y-x)/(4*y-x)",
+       "vars": {
+        "x": [
+         -3,
+         1.5
+        ],
+        "y": [
+         0.5,
+         2
+        ]
+       },
+       "label": "dy/dx ="
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "(y-x)/(4y-x)"
+      ],
+      [
+       "(x-y)/(x-4y)"
+      ],
+      [
+       "dy/dx = (2y-2x)/(8y-2x)"
+      ]
+     ],
+     "reject": [
+      [
+       "(x-y)/(4y-x)"
+      ],
+      [
+       "(y-x)/(4y)"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "implicit",
+     "prompt": "All points with a horizontal tangent, and all points with a vertical tangent",
+     "answerTex": "\\text{horizontal: }(2,2),\\ (-2,-2);\\quad\\text{vertical: }(4,1),\\ (-4,-1)",
+     "fields": [
+      {
+       "kind": "points",
+       "value": [
+        [
+         "2",
+         "2"
+        ],
+        [
+         "-2",
+         "-2"
+        ]
+       ],
+       "label": "Horizontal tangents"
+      },
+      {
+       "kind": "points",
+       "value": [
+        [
+         "4",
+         "1"
+        ],
+        [
+         "-4",
+         "-1"
+        ]
+       ],
+       "label": "Vertical tangents"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "(2,2), (-2,-2)",
+       "(4,1), (-4,-1)"
+      ]
+     ],
+     "reject": [
+      [
+       "(4,1), (-4,-1)",
+       "(2,2), (-2,-2)"
+      ],
+      [
+       "(2,2)",
+       "(4,1)"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "implicit",
+     "prompt": "Show that no tangent line to the ellipse passes through the origin",
+     "answerTex": "\\tfrac ba=\\tfrac{b-a}{4b-a}\\Rightarrow a^2-2ab+4b^2=0\\ne 12\\text{, a contradiction (vertical tangents }x=\\pm4\\text{ miss the origin)}",
+     "fields": [],
+     "selfMark": true,
+     "accept": [],
+     "reject": []
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 6,
+   "title": "Tank rate graph",
+   "topics": [
+    "net"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>Water flows into and out of a tank. The <strong>net</strong> rate of flow into the tank, <span class=\"math inline\">r(t)</span> in L/min, is graphed for <span class=\"math inline\">0\\le t\\le10</span> minutes. (Positive means the volume is increasing.) The graph consists of straight line segments. At <span class=\"math inline\">t=0</span> the tank holds 50 L.</p>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 8\" decoding=\"async\" height=\"250\" loading=\"lazy\" src=\"/assets/figures/m4-q8-f1-87a466b324.svg\" width=\"494\"/></figure>\n</div></div>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>At what time in <span class=\"math inline\">[0,10]</span> is the volume of water greatest, and what is that volume? <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>What is the <em>least</em> volume of water in the tank during <span class=\"math inline\">[0,10]</span>, and when does it occur? <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>At what time <span class=\"math inline\">t&gt;0</span> is the volume first back to 50 L? <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>By how many litres did the volume <strong>decrease</strong> in total, adding up all the times when it was decreasing? <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<figure class=\"fig annotated\"><img src=\"/assets/figures/m4-q8-f1a-d215b307c6.svg\" width=\"494\" height=\"250\" alt=\"Annotated figure for question 8\" loading=\"lazy\" decoding=\"async\"><figcaption>Annotated figure</figcaption></figure>\n<p>By the Net Change Theorem, <span class=\"math inline\">V(t)=50+\\int_0^tr(s)\\,ds</span>, so <span class=\"math inline\">V</span> increases while <span class=\"math inline\">r&gt;0</span> and decreases while <span class=\"math inline\">r&lt;0</span>. The graph crosses zero at <span class=\"math inline\">t=4</span> (the line from <span class=\"math inline\">(2,6)</span> to <span class=\"math inline\">(6,-6)</span>) and at <span class=\"math inline\">t=9.5</span> (the line from <span class=\"math inline\">(8,-6)</span> to <span class=\"math inline\">(10,2)</span> has slope 4).<br/>\nSigned areas: <span class=\"math inline\">[0,2]</span>: <span class=\"math inline\">+12</span>;  <span class=\"math inline\">[2,4]</span>: <span class=\"math inline\">+6</span>;  <span class=\"math inline\">[4,6]</span>: <span class=\"math inline\">-6</span>;  <span class=\"math inline\">[6,8]</span>: <span class=\"math inline\">-12</span>;  <span class=\"math inline\">[8,9.5]</span>: <span class=\"math inline\">-4.5</span>;  <span class=\"math inline\">[9.5,10]</span>: <span class=\"math inline\">+0.5</span>.<br/>\nVolumes: <span class=\"math inline\">V(2)=62</span>, <span class=\"math inline\">V(4)=68</span>, <span class=\"math inline\">V(6)=62</span>, <span class=\"math inline\">V(8)=50</span>, <span class=\"math inline\">V(9.5)=45.5</span>, <span class=\"math inline\">V(10)=46</span>.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">r</span> changes from <span class=\"math inline\">+</span> to <span class=\"math inline\">-</span> at <span class=\"math inline\">t=4</span>, so <span class=\"math inline\">V</span> has its maximum there: .</p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Candidates are where <span class=\"math inline\">r</span> changes from <span class=\"math inline\">-</span> to <span class=\"math inline\">+</span>, plus the endpoints: <span class=\"math inline\">V(0)=50</span>, <span class=\"math inline\">V(9.5)=45.5</span>, <span class=\"math inline\">V(10)=46</span>. Least: .</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p><span class=\"math inline\">V</span> rises to 68, then falls back through 50 when the accumulated area returns to 0, at .</p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>The total decrease is the total area <em>below</em> the axis: <span class=\"math inline\">6+12+4.5=\\boxed{22.5\\text{ L}}</span>. (The total increase is <span class=\"math inline\">18.5</span> L, and <span class=\"math inline\">50+18.5-22.5=46</span> ✓.) Since <span class=\"math inline\">r</span> is a <em>net</em> rate, this counts net outflow. The tank’s separate in- and out-flows cannot be recovered from it.</p></li>\n</ol>\n<div class=\"center\">\n<figure class=\"fig\"><img alt=\"Annotated figure for question 8\" decoding=\"async\" height=\"230\" loading=\"lazy\" src=\"/assets/figures/m4-q8-f2-8f9d1faf7e.svg\" width=\"505\"/></figure>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> identifies <span class=\"math inline\">t=4</span> from the sign change of <span class=\"math inline\">r</span>; <span class=\"mpt\">1</span> <span class=\"math inline\">V=68</span> L. (b) <span class=\"mpt\">1</span> checks the interior candidate and both endpoints; <span class=\"mpt\">1</span> <span class=\"math inline\">45.5</span> L at <span class=\"math inline\">9.5</span> min. (c) <span class=\"mpt\">1</span>. (d) <span class=\"mpt\">1</span>.</p>",
+   "verify": null,
+   "insight": "<p>This is optimization on an accumulation function. Its derivative is the rate <span class=\"math inline\">r(t)</span>, so its extremes occur where <span class=\"math inline\">r</span> changes sign or at the endpoints. You never need a formula for <span class=\"math inline\">V</span>; signed areas are enough.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "net",
+     "prompt": "When the volume is greatest, and that volume",
+     "answerTex": "t=4\\text{ min},\\ V=68\\text{ L}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "4",
+       "unit": "min",
+       "label": "Time"
+      },
+      {
+       "kind": "number",
+       "value": "68",
+       "unit": "L",
+       "label": "Greatest volume"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "4",
+       "68"
+      ]
+     ],
+     "reject": [
+      [
+       "2",
+       "62"
+      ],
+      [
+       "4",
+       "18"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "net",
+     "prompt": "The least volume, and when it occurs",
+     "answerTex": "45.5\\text{ L at }t=9.5\\text{ min}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "45.5",
+       "unit": "L",
+       "label": "Least volume"
+      },
+      {
+       "kind": "number",
+       "value": "9.5",
+       "unit": "min",
+       "label": "Time"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "45.5",
+       "9.5"
+      ]
+     ],
+     "reject": [
+      [
+       "46",
+       "10"
+      ],
+      [
+       "50",
+       "0"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "net",
+     "prompt": "First time \\(t>0\\) the volume is back to 50 L",
+     "answerTex": "t=8\\text{ min}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "8",
+       "unit": "min"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "8"
+      ]
+     ],
+     "reject": [
+      [
+       "4"
+      ],
+      [
+       "9.5"
+      ]
+     ]
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1,
+     "topic": "net",
+     "prompt": "Total decrease in volume, adding up all the times it was decreasing",
+     "answerTex": "6+12+4.5=22.5\\text{ L}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "22.5",
+       "unit": "L"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "22.5"
+      ]
+     ],
+     "reject": [
+      [
+       "4"
+      ],
+      [
+       "-22.5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 5,
+   "title": "Spot the error",
+   "topics": [
+    "props",
+    "sub"
+   ],
+   "statement": "<p>Each part below shows a student’s work or a claim. Answer as asked.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>A student writes: <span class=\"math inline\">\\displaystyle\\int_{-1}^{2}\\frac{1}{x^2}\\,dx=\\Big[-\\frac1x\\Big]_{-1}^{2}=-\\frac12-1=-\\frac32.</span><br/>\nWithout computing anything, explain why this answer <em>must</em> be wrong, and identify the error in the method. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>A student evaluates <span class=\"math inline\">\\displaystyle\\int_0^2x(x^2+1)^3\\,dx</span> by letting <span class=\"math inline\">w=x^2+1</span> and writing <span class=\"math inline\">\\displaystyle\\frac12\\int_0^2w^3\\,dw=\\frac12\\Big[\\frac{w^4}{4}\\Big]_0^2=2</span>. Identify the error and find the correct value. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Show that <span class=\"math inline\">\\displaystyle\\int_{-\\pi}^{\\pi}\\big(x^3\\cos x+3\\big)\\,dx=6\\pi</span> <strong>without</strong> finding an antiderivative of <span class=\"math inline\">x^3\\cos x</span>. <em>Hint:</em> compare the graph of <span class=\"math inline\">x^3\\cos x</span> at <span class=\"math inline\">x</span> and at <span class=\"math inline\">-x</span>. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The integrand <span class=\"math inline\">\\frac1{x^2}</span> is <strong>positive</strong> wherever it is defined, so an integral of it from left to right cannot be negative. The error: the FTC requires <span class=\"math inline\">f</span> to be <strong>continuous on <span class=\"math inline\">[a,b]</span></strong>, but <span class=\"math inline\">\\frac{1}{x^2}</span> has an infinite discontinuity at <span class=\"math inline\">x=0\\in[-1,2]</span>. The FTC cannot be applied across that point. (The region actually has infinite area.)</p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The student changed variables but kept the <span class=\"math inline\">x</span>-bounds. With <span class=\"math inline\">w=x^2+1</span>: <span class=\"math inline\">x=0\\Rightarrow w=1</span> and <span class=\"math inline\">x=2\\Rightarrow w=5</span>. Correct: <span class=\"math display\">\\frac12\\int_1^5w^3\\,dw=\\frac12\\Big[\\frac{w^4}{4}\\Big]_1^5=\\frac18(625-1)=\\boxed{78}</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p><span class=\"math inline\">g(x)=x^3\\cos x</span> is <strong>odd</strong>: <span class=\"math inline\">g(-x)=(-x)^3\\cos(-x)=-x^3\\cos x=-g(x)</span>. Over the symmetric interval <span class=\"math inline\">[-\\pi,\\pi]</span> its positive and negative areas cancel, so its integral is 0. Then <span class=\"math inline\">\\int_{-\\pi}^{\\pi}3\\,dx=3(2\\pi)=6\\pi</span>, giving a total of <span class=\"math inline\">0+6\\pi=6\\pi</span>. ✓</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> sign argument; <span class=\"mpt\">1</span> discontinuity/FTC hypothesis. (b) <span class=\"mpt\">1</span> identifies the unconverted bounds; <span class=\"mpt\">1</span> 78. (c) <span class=\"mpt\">1</span> odd-function argument plus <span class=\"math inline\">6\\pi</span>.</p>",
+   "verify": null,
+   "insight": "<p>Before trusting any computed integral, run a quick sanity check: the sign of the integrand, symmetry, or a rough size estimate. The FTC has a hypothesis (continuity on <span class=\"math inline\">[a,b]</span>), and checking hypotheses is part of the method.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "props",
+     "prompt": "Why the student's answer must be wrong, and the error in the method",
+     "answerTex": "\\tfrac{1}{x^2}>0\\text{, so the integral cannot be negative; the FTC needs continuity on }[-1,2]\\text{, but }\\tfrac{1}{x^2}\\text{ is discontinuous at }0",
+     "fields": [],
+     "selfMark": true,
+     "accept": [],
+     "reject": []
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "sub",
+     "prompt": "Correct value of \\(\\displaystyle\\int_0^2x(x^2+1)^3\\,dx\\) (identifying the error is marked against the scheme)",
+     "answerTex": "\\tfrac12\\displaystyle\\int_1^5w^3\\,dw=78",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "78"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "78"
+      ]
+     ],
+     "reject": [
+      [
+       "2"
+      ],
+      [
+       "156"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "props",
+     "prompt": "Show the integral equals \\(6\\pi\\) without antidifferentiating \\(x^3\\cos x\\)",
+     "answerTex": "x^3\\cos x\\text{ is odd, so its integral over }[-\\pi,\\pi]\\text{ is }0;\\ \\textstyle\\int_{-\\pi}^{\\pi}3\\,dx=6\\pi",
+     "fields": [],
+     "selfMark": true,
+     "accept": [],
+     "reject": []
+    }
+   ]
+  }
+ ]
+}

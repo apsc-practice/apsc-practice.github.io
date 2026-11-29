@@ -1,0 +1,1013 @@
+{
+ "id": "m3",
+ "title": "Practice Midterm 3",
+ "level": "standard",
+ "basis": "2025 Midterm 2 layout",
+ "minutes": 120,
+ "totalMarks": 55,
+ "pdf": "/assets/pdf/APSC171_Test2_Practice_Midterm_3.pdf",
+ "keyPdf": "/assets/pdf/APSC171_Test2_Midterm_3_Solution_Key.pdf",
+ "questions": [
+  {
+   "n": 1,
+   "marks": 8,
+   "title": "FTC evaluations",
+   "topics": [
+    "net"
+   ],
+   "statement": "<p>Evaluate the following definite integrals using the Fundamental Theorem of Calculus (i.e. using antiderivatives).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">\\displaystyle\\int_1^8\\Big(\\sqrt[3]{x}-\\frac{2}{x}\\Big)\\,dx</span> <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\displaystyle\\int_{-2}^{-1}\\frac{x^3+1}{x^2}\\,dx</span> <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p><span class=\"math inline\">\\displaystyle\\int_0^{\\sqrt3}\\frac{2}{1+t^2}\\,dt</span> <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Rewrite with exponents: <span class=\"math inline\">x^{1/3}-2x^{-1}</span>. Then <span class=\"math display\">\\Big[\\tfrac34x^{4/3}-2\\ln|x|\\Big]_1^8=\\Big(\\tfrac34(16)-2\\ln8\\Big)-\\Big(\\tfrac34-0\\Big)=\\boxed{\\tfrac{45}{4}-6\\ln 2\\approx 7.091}</span> using <span class=\"math inline\">8^{4/3}=(8^{1/3})^4=16</span> and <span class=\"math inline\">\\ln8=3\\ln2</span>.</p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Divide term by term first: <span class=\"math inline\">\\dfrac{x^3+1}{x^2}=x+x^{-2}</span>. <span class=\"math display\">\\Big[\\tfrac{x^2}{2}-\\tfrac1x\\Big]_{-2}^{-1}=\\Big(\\tfrac12+1\\Big)-\\Big(2+\\tfrac12\\Big)=\\boxed{-1}</span> (The interval <span class=\"math inline\">[-2,-1]</span> avoids <span class=\"math inline\">x=0</span>, so the FTC applies.)</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p><span class=\"math inline\">\\displaystyle 2\\Big[\\arctan t\\Big]_0^{\\sqrt3}=2\\Big(\\frac\\pi3-0\\Big)=\\boxed{\\frac{2\\pi}{3}\\approx 2.094}</span>.</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> power rule on <span class=\"math inline\">x^{1/3}</span>; <span class=\"mpt\">1</span> <span class=\"math inline\">\\ln|x|</span> term; <span class=\"mpt\">1</span> evaluation. (b) <span class=\"mpt\">1</span> algebraic split; <span class=\"mpt\">1</span> antiderivative of <span class=\"math inline\">x^{-2}</span> is <span class=\"math inline\">-x^{-1}</span>; <span class=\"mpt\">1</span> evaluation with negative bounds handled correctly. (c) <span class=\"mpt\">1</span> arctan antiderivative; <span class=\"mpt\">1</span> <span class=\"math inline\">\\arctan\\sqrt3=\\frac\\pi3</span>.</p>",
+   "verify": null,
+   "insight": "<p>Rewrite before integrating: roots become fractional powers, and fractions with a single-term denominator split into separate powers. In (b) a sign check helps: on <span class=\"math inline\">[-2,-1]</span> the integrand <span class=\"math inline\">x+\\frac1{x^2}</span> is negative (e.g. <span class=\"math inline\">-1.5+0.44</span>), so the answer must be negative.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "net",
+     "prompt": "\\(\\displaystyle\\int_1^8\\Big(\\sqrt[3]{x}-\\frac{2}{x}\\Big)\\,dx\\)",
+     "answerTex": "\\tfrac{45}{4}-6\\ln2\\approx 7.091",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "45/4-6*ln(2)"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "45/4 - 6ln(2)"
+      ],
+      [
+       "7.091"
+      ],
+      [
+       "7.09"
+      ],
+      [
+       "45/4 - 2ln(8)"
+      ]
+     ],
+     "reject": [
+      [
+       "45/4 + 6ln(2)"
+      ],
+      [
+       "11.25"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "net",
+     "prompt": "\\(\\displaystyle\\int_{-2}^{-1}\\frac{x^3+1}{x^2}\\,dx\\)",
+     "answerTex": "-1",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-1"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "-1"
+      ]
+     ],
+     "reject": [
+      [
+       "1"
+      ],
+      [
+       "-2"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "net",
+     "prompt": "\\(\\displaystyle\\int_0^{\\sqrt3}\\frac{2}{1+t^2}\\,dt\\)",
+     "answerTex": "\\tfrac{2\\pi}{3}\\approx 2.094",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2*pi/3"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "2pi/3"
+      ],
+      [
+       "2.094"
+      ]
+     ],
+     "reject": [
+      [
+       "pi/3"
+      ],
+      [
+       "4pi/3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 7,
+   "title": "Integrate and verify",
+   "topics": [
+    "sub",
+    "parts"
+   ],
+   "statement": "<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Evaluate the integral <span class=\"math inline\">\\displaystyle\\int\\frac{6x^2}{x^3+4}\\,dx</span>. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Determine by differentiating whether or not your answer to part (a) is correct. State your conclusion clearly for the grader. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Evaluate a second integral, <span class=\"math inline\">\\displaystyle\\int x\\,e^{x/2}\\,dx</span>. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>Determine by differentiating whether or not your answer to part (c) is correct. State your conclusion clearly for the grader. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The numerator is a multiple of the derivative of the denominator, so substitute <span class=\"math inline\">w=x^3+4</span>, <span class=\"math inline\">dw=3x^2dx</span>, i.e. <span class=\"math inline\">6x^2dx=2\\,dw</span>: <span class=\"math display\">\\int\\frac{6x^2}{x^3+4}\\,dx=\\int\\frac{2\\,dw}{w}=\\boxed{2\\ln|x^3+4|+C}</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\dfrac{d}{dx}\\big[2\\ln|x^3+4|\\big]=2\\cdot\\dfrac{3x^2}{x^3+4}=\\dfrac{6x^2}{x^3+4}</span>, which is the original integrand, so <strong>(a) is correct</strong>.</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Integration by parts with <span class=\"math inline\">u=x</span> (<span class=\"math inline\">du=dx</span>) and <span class=\"math inline\">dv=e^{x/2}dx</span> (<span class=\"math inline\">v=2e^{x/2}</span>): <span class=\"math display\">\\int xe^{x/2}dx=2xe^{x/2}-\\int2e^{x/2}dx=\\boxed{2xe^{x/2}-4e^{x/2}+C}</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p><span class=\"math inline\">\\dfrac{d}{dx}\\big[2xe^{x/2}-4e^{x/2}\\big]=2e^{x/2}+2x\\cdot\\tfrac12e^{x/2}-4\\cdot\\tfrac12e^{x/2}=xe^{x/2}</span>, which is the original integrand, so <strong>(c) is correct</strong>.</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> substitution set up; <span class=\"mpt\">1</span> answer with <span class=\"math inline\">+C</span>. (b) <span class=\"mpt\">1</span> chain rule and a stated conclusion. (c) <span class=\"mpt\">1</span> parts set up (<span class=\"math inline\">u=x</span>, <span class=\"math inline\">dv=e^{x/2}dx</span>) with <span class=\"math inline\">v=2e^{x/2}</span>, not <span class=\"math inline\">\\tfrac12e^{x/2}</span>; <span class=\"mpt\">1</span> correct <span class=\"math inline\">uv-\\int v\\,du</span>; <span class=\"mpt\">1</span> answer with <span class=\"math inline\">+C</span>. (d) <span class=\"mpt\">1</span> product rule and a stated conclusion.</p>",
+   "verify": null,
+   "insight": "<p>The most frequent error in (c) is <span class=\"math inline\">\\int e^{x/2}dx=\\tfrac12e^{x/2}</span>. Guess-and-check fixes it instantly: <span class=\"math inline\">\\frac{d}{dx}e^{x/2}=\\tfrac12e^{x/2}</span>, so we need <span class=\"math inline\">2e^{x/2}</span>. The differentiation check in (b) and (d) is exactly the tool that catches errors like this.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "sub",
+     "prompt": "\\(\\displaystyle\\int\\frac{6x^2}{x^3+4}\\,dx\\)",
+     "answerTex": "2\\ln|x^3+4|+C",
+     "fields": [
+      {
+       "kind": "antiderivative",
+       "value": "2*ln(abs(x^3+4))",
+       "var": "x",
+       "domain": [
+        -1.4,
+        3
+       ],
+       "requireC": true
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "2ln|x^3+4| + C"
+      ],
+      [
+       "2 ln(x^3+4) + C"
+      ],
+      [
+       "ln((x^3+4)^2) + C"
+      ]
+     ],
+     "reject": [
+      [
+       "2ln|x^3+4|"
+      ],
+      [
+       "6ln|x^3+4| + C"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "sub",
+     "prompt": "Differentiate your answer to (a) and state clearly whether it is correct",
+     "answerTex": "\\tfrac{d}{dx}\\big[2\\ln|x^3+4|\\big]=\\tfrac{6x^2}{x^3+4},\\text{ so (a) is correct}",
+     "fields": [],
+     "selfMark": true,
+     "accept": [],
+     "reject": []
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 3,
+     "topic": "parts",
+     "prompt": "\\(\\displaystyle\\int x\\,e^{x/2}\\,dx\\)",
+     "answerTex": "2xe^{x/2}-4e^{x/2}+C",
+     "fields": [
+      {
+       "kind": "antiderivative",
+       "value": "2*x*e^(x/2)-4*e^(x/2)",
+       "var": "x",
+       "domain": [
+        -3,
+        3
+       ],
+       "requireC": true
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "2x e^(x/2) - 4e^(x/2) + C"
+      ],
+      [
+       "(2x-4)e^(x/2) + C"
+      ]
+     ],
+     "reject": [
+      [
+       "2x e^(x/2) - 4e^(x/2)"
+      ],
+      [
+       "x e^(x/2)/2 - e^(x/2)/4 + C"
+      ]
+     ]
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1,
+     "topic": "parts",
+     "prompt": "Differentiate your answer to (c) and state clearly whether it is correct",
+     "answerTex": "\\tfrac{d}{dx}\\big[2xe^{x/2}-4e^{x/2}\\big]=2e^{x/2}+xe^{x/2}-2e^{x/2}=xe^{x/2},\\text{ so (c) is correct}",
+     "fields": [],
+     "selfMark": true,
+     "accept": [],
+     "reject": []
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 8,
+   "title": "RIGHT and TRAP vs exact",
+   "topics": [
+    "riemann",
+    "net"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>You are studying the function <span class=\"math inline\">g(x)=\\dfrac{6}{1+x}</span> over the interval <span class=\"math inline\">[0,2]</span>.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Sketch the graph on the axes at the right. Clearly indicate the scale you used on the <span class=\"math inline\">y</span>-axis. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Estimate the integral <span class=\"math inline\">\\displaystyle\\int_0^2\\frac{6}{1+x}\\,dx</span> using a RIGHT sum with <span class=\"math inline\">n=4</span> intervals. Report at least 3 digits after the decimal. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 3\" decoding=\"async\" height=\"325\" loading=\"lazy\" src=\"/assets/figures/m3-q3-f1-30e97dc800.svg\" width=\"385\"/></figure>\n</div></div>\n<ol class=\"parts\">\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p> Estimate the same integral using a TRAP sum with <span class=\"math inline\">n=4</span> intervals. Report at least 3 digits after the decimal. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>Use the Fundamental Theorem of Calculus to compute the exact value of the integral, then give a decimal approximation. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(e)\"><span class=\"li-label\">(e)</span><p>Using properties of <span class=\"math inline\">g</span>, explain why your answer to (b) <em>had</em> to be an underestimate and your answer to (c) <em>had</em> to be an overestimate. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<figure class=\"fig annotated\"><img src=\"/assets/figures/m3-q3-f1a-a4b6194d6b.svg\" width=\"388\" height=\"325\" alt=\"Annotated figure for question 3\" loading=\"lazy\" decoding=\"async\"><figcaption>Annotated figure</figcaption></figure>\n<p><span class=\"math inline\">\\Delta x=\\frac{2-0}{4}=0.5</span>. Function values: <span class=\"math inline\">g(0)=6</span>, <span class=\"math inline\">g(0.5)=4</span>, <span class=\"math inline\">g(1)=3</span>, <span class=\"math inline\">g(1.5)=2.4</span>, <span class=\"math inline\">g(2)=2</span>.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>A decreasing curve from <span class=\"math inline\">(0,6)</span> to <span class=\"math inline\">(2,2)</span>, bending upward (see figure, with <span class=\"math inline\">y</span>-ticks at <span class=\"math inline\">1,\\dots,6</span>).</p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\text{RIGHT}(4)=0.5\\,(4+3+2.4+2)=0.5(11.4)=\\boxed{5.700}</span>.</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p><span class=\"math inline\">\\text{LEFT}(4)=0.5(6+4+3+2.4)=7.700</span>, so <span class=\"math inline\">\\text{TRAP}(4)=\\dfrac{7.700+5.700}{2}=\\boxed{6.700}</span>.</p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p><span class=\"math inline\">\\displaystyle\\int_0^2\\frac{6}{1+x}dx=6\\Big[\\ln|1+x|\\Big]_0^2=6(\\ln3-\\ln1)=\\boxed{6\\ln 3\\approx 6.592}</span>.</p></li>\n<li data-label=\"(e)\"><span class=\"li-label\">(e)</span><p><span class=\"math inline\">g'(x)=-\\frac{6}{(1+x)^2}&lt;0</span>: <span class=\"math inline\">g</span> is <strong>decreasing</strong>, so right endpoints are the lowest points on each interval and RIGHT underestimates. <span class=\"math inline\">g''(x)=\\frac{12}{(1+x)^3}&gt;0</span>: <span class=\"math inline\">g</span> is <strong>concave up</strong>, so the chords (trapezoid tops) lie above the curve and TRAP overestimates. Indeed <span class=\"math inline\">5.700&lt;6.592&lt;6.700</span>.</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> correct shape with a labelled <span class=\"math inline\">y</span>-scale. (b) <span class=\"mpt\">1</span> <span class=\"math inline\">\\Delta x=0.5</span> with the correct right endpoints; <span class=\"mpt\">1</span> value. (c) <span class=\"mpt\">1</span> TRAP method; <span class=\"mpt\">1</span> value. (d) <span class=\"mpt\">1</span> <span class=\"math inline\">6\\ln|1+x|</span>; <span class=\"mpt\">1</span> exact and decimal value. (e) <span class=\"mpt\">1</span> both reasons (monotonicity for RIGHT, concavity for TRAP).</p>",
+   "verify": null,
+   "insight": "<p><strong>Decreasing/increasing</strong> decides LEFT vs RIGHT. <strong>Concavity</strong> decides TRAP vs MID. These are independent properties, so check both. Notice how much better TRAP is than RIGHT here: an error of <span class=\"math inline\">0.11</span> versus <span class=\"math inline\">0.89</span>.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1,
+     "topic": "riemann",
+     "prompt": "Sketch \\(g\\) on \\([0,2]\\) with a labelled \\(y\\)-scale",
+     "answerTex": "\\text{A decreasing curve from }(0,6)\\text{ to }(2,2)\\text{, bending upward (concave up)}",
+     "fields": [],
+     "selfMark": true,
+     "accept": [],
+     "reject": []
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "riemann",
+     "prompt": "RIGHT sum with \\(n=4\\)",
+     "answerTex": "\\text{RIGHT}(4)=0.5(4+3+2.4+2)=5.700",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "57/10"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "5.700"
+      ],
+      [
+       "5.7"
+      ],
+      [
+       "57/10"
+      ]
+     ],
+     "reject": [
+      [
+       "7.700"
+      ],
+      [
+       "11.4"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "riemann",
+     "prompt": "TRAP sum with \\(n=4\\)",
+     "answerTex": "\\text{TRAP}(4)=\\tfrac{7.700+5.700}{2}=6.700",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "67/10"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "6.700"
+      ],
+      [
+       "6.7"
+      ]
+     ],
+     "reject": [
+      [
+       "5.700"
+      ],
+      [
+       "13.4"
+      ]
+     ]
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 2,
+     "topic": "net",
+     "prompt": "Exact value by the FTC (or its decimal approximation)",
+     "answerTex": "6\\ln3\\approx 6.592",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "6*ln(3)"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "6ln(3)"
+      ],
+      [
+       "6.592"
+      ],
+      [
+       "6.59"
+      ],
+      [
+       "ln(729)"
+      ]
+     ],
+     "reject": [
+      [
+       "ln(3)"
+      ],
+      [
+       "6ln(2)"
+      ]
+     ]
+    },
+    {
+     "id": "e",
+     "label": "(e)",
+     "marks": 1,
+     "topic": "riemann",
+     "prompt": "The properties of \\(g\\) that force (b) to be an underestimate and (c) an overestimate (your explanation is marked against the scheme)",
+     "answerTex": "g\\text{ is decreasing (so RIGHT underestimates) and concave up (so TRAP overestimates)}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Increasing",
+        "Decreasing"
+       ],
+       "answer": 1,
+       "label": "On [0, 2], g is"
+      },
+      {
+       "kind": "choice",
+       "options": [
+        "Concave up",
+        "Concave down"
+       ],
+       "answer": 0,
+       "label": "On [0, 2], g is"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "Decreasing",
+       "Concave up"
+      ]
+     ],
+     "reject": [
+      [
+       "Increasing",
+       "Concave up"
+      ],
+      [
+       "Decreasing",
+       "Concave down"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 6,
+   "title": "Reservoir table",
+   "topics": [
+    "riemann",
+    "net"
+   ],
+   "statement": "<p>The rate at which water flows into a reservoir is recorded every 2 hours:</p>\n<div class=\"center\">\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: left;\">Time (h)</th>\n<th style=\"text-align: center;\">0</th>\n<th style=\"text-align: center;\">2</th>\n<th style=\"text-align: center;\">4</th>\n<th style=\"text-align: center;\">6</th>\n<th style=\"text-align: center;\">8</th>\n<th style=\"text-align: center;\">10</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: left;\">Inflow rate (m<span class=\"math inline\">^3</span>/h)</td>\n<td style=\"text-align: center;\">50.0</td>\n<td style=\"text-align: center;\">39.3</td>\n<td style=\"text-align: center;\">30.6</td>\n<td style=\"text-align: center;\">24.9</td>\n<td style=\"text-align: center;\">21.2</td>\n<td style=\"text-align: center;\">20.1</td>\n</tr>\n</tbody>\n</table>\n</div>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The inflow rate decreased throughout the 10 hours. Use LEFT(5) and RIGHT(5) to compute upper and lower estimates of the total volume of water that flowed in from <span class=\"math inline\">t=0</span> to <span class=\"math inline\">t=10</span>. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Using curve fitting, you find that <span class=\"math inline\">r(t)=0.3t^2-6t+50</span> closely approximates the recorded data. Use this function to compute another estimate of the total inflow from <span class=\"math inline\">t=0</span> to <span class=\"math inline\">t=10</span>. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Assuming the flow changes smoothly between the recorded values, estimate the rate at which the <em>inflow rate</em> was changing at <span class=\"math inline\">t=4</span> h. Include units. Several estimates are possible, and any reasonable method will be accepted. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">\\Delta t=2</span> h. Since <span class=\"math inline\">r</span> is decreasing, LEFT is the upper estimate and RIGHT is the lower one. <span class=\"math display\">\\text{LEFT}(5)=2(50.0+39.3+30.6+24.9+21.2)=2(166.0)=\\boxed{332.0\\text{ m}^3}\\ \\text{(upper)}</span> <span class=\"math display\">\\text{RIGHT}(5)=2(39.3+30.6+24.9+21.2+20.1)=2(136.1)=\\boxed{272.2\\text{ m}^3}\\ \\text{(lower)}</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\displaystyle\\int_0^{10}(0.3t^2-6t+50)\\,dt=\\Big[0.1t^3-3t^2+50t\\Big]_0^{10}=100-300+500=\\boxed{300\\text{ m}^3}</span>, which lies between the bounds.</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Central difference: <span class=\"math inline\">\\dfrac{r(6)-r(2)}{6-2}=\\dfrac{24.9-39.3}{4}=\\boxed{-3.6\\ \\tfrac{\\text{m}^3/\\text{h}}{\\text{h}}}</span> (i.e. m<span class=\"math inline\">^3</span>/h<span class=\"math inline\">^2</span>). The fitted model agrees: <span class=\"math inline\">r'(4)=0.6(4)-6=-3.6</span>.</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> LEFT value; <span class=\"mpt\">1</span> RIGHT value; <span class=\"mpt\">1</span> correctly identifies upper and lower with units. (b) <span class=\"mpt\">1</span> antiderivative; <span class=\"mpt\">1</span> value with units. (c) <span class=\"mpt\">1</span> reasonable estimate with correct units.</p>",
+   "verify": null,
+   "insight": "<p>Units of a derivative are (output units)/(input units), so the rate of change of a <em>rate</em> in m<span class=\"math inline\">^3</span>/h has units (m<span class=\"math inline\">^3</span>/h)/h. The integral of a rate has units (m<span class=\"math inline\">^3</span>/h)<span class=\"math inline\">\\times</span>h <span class=\"math inline\">=</span> m<span class=\"math inline\">^3</span>.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "riemann",
+     "prompt": "Upper and lower estimates of the total inflow (LEFT(5) and RIGHT(5))",
+     "answerTex": "\\text{upper: LEFT}(5)=332.0\\text{ m}^3,\\quad\\text{lower: RIGHT}(5)=272.2\\text{ m}^3",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "332",
+       "unit": "m³",
+       "label": "Upper estimate"
+      },
+      {
+       "kind": "number",
+       "value": "272.2",
+       "unit": "m³",
+       "label": "Lower estimate"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "332",
+       "272.2"
+      ],
+      [
+       "332.0",
+       "272.2"
+      ]
+     ],
+     "reject": [
+      [
+       "272.2",
+       "332"
+      ],
+      [
+       "166",
+       "136.1"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "net",
+     "prompt": "Total inflow from \\(t=0\\) to \\(t=10\\) using \\(r(t)=0.3t^2-6t+50\\)",
+     "answerTex": "\\Big[0.1t^3-3t^2+50t\\Big]_0^{10}=300\\text{ m}^3",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "300",
+       "unit": "m³"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "300"
+      ]
+     ],
+     "reject": [
+      [
+       "500"
+      ],
+      [
+       "0"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "net",
+     "prompt": "Estimated rate of change of the inflow rate at \\(t=4\\) h (any reasonable estimate)",
+     "answerTex": "\\tfrac{24.9-39.3}{6-2}=-3.6\\ (\\text{m}^3/\\text{h})/\\text{h}",
+     "fields": [
+      {
+       "kind": "range",
+       "min": -4.4,
+       "max": -2.8,
+       "unit": "(m³/h)/h"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "-3.6"
+      ],
+      [
+       "-2.85"
+      ],
+      [
+       "-4.35"
+      ]
+     ],
+     "reject": [
+      [
+       "3.6"
+      ],
+      [
+       "30.6"
+      ],
+      [
+       "-14.4"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 5,
+   "title": "Balloon angle",
+   "topics": [
+    "rates"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>A hot-air balloon rises vertically from the ground at a constant 3 m/s. An observer stands on level ground 120 m from the lift-off point and watches the balloon.</p>\n<p>How fast is the angle of elevation <span class=\"math inline\">\\theta</span> of the observer’s line of sight changing when the balloon is 160 m above the ground? Give your answer in rad/s.</p>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 5\" decoding=\"async\" height=\"272\" loading=\"lazy\" src=\"/assets/figures/m3-q5-f1-3075bcd78d.svg\" width=\"294\"/></figure>\n</div></div>\n<p class=\"marks-line\"><span class=\"marks\">[5 marks]</span></p>",
+   "solution": "<p><strong>Variables:</strong> <span class=\"math inline\">h</span> = balloon height (m), <span class=\"math inline\">\\theta</span> = angle of elevation. Known: <span class=\"math inline\">\\frac{dh}{dt}=3</span> m/s. Want: <span class=\"math inline\">\\frac{d\\theta}{dt}</span> when <span class=\"math inline\">h=160</span>.<br/>\n<strong>Always-true relation:</strong> <span class=\"math inline\">\\tan\\theta=\\dfrac{h}{120}</span>.<br/>\n<strong>Differentiate in <span class=\"math inline\">t</span>:</strong> <span class=\"math inline\">\\sec^2\\theta\\,\\dfrac{d\\theta}{dt}=\\dfrac{1}{120}\\dfrac{dh}{dt}\\Rightarrow\\dfrac{d\\theta}{dt}=\\dfrac{\\cos^2\\theta}{120}\\dfrac{dh}{dt}</span>.<br/>\n<strong>At the instant:</strong> <span class=\"math inline\">h=160</span>, so the line of sight is <span class=\"math inline\">\\sqrt{120^2+160^2}=200</span> m and <span class=\"math inline\">\\cos\\theta=\\frac{120}{200}=0.6</span>. <span class=\"math display\">\\frac{d\\theta}{dt}=\\frac{(0.6)^2}{120}(3)=\\boxed{0.00900\\text{ rad/s}}\\quad(\\approx0.516^\\circ/\\text{s})</span></p>",
+   "marking": "<p><span class=\"mpt\">1</span> variables, known and wanted rates <span class=\"mpt\">1</span> <span class=\"math inline\">\\tan\\theta=h/120</span> <span class=\"mpt\">1</span> correct differentiation (<span class=\"math inline\">\\sec^2\\theta</span>, chain rule) <span class=\"mpt\">1</span> <span class=\"math inline\">\\cos\\theta=0.6</span> from the triangle <span class=\"mpt\">1</span> value with units.</p>",
+   "verify": null,
+   "insight": "<p>You never need <span class=\"math inline\">\\theta</span> itself, only <span class=\"math inline\">\\cos\\theta</span> from the triangle. The calculator must be in radians if you compute <span class=\"math inline\">\\theta</span> directly, and the answer is in rad/s because the derivative of <span class=\"math inline\">\\tan\\theta</span> is <span class=\"math inline\">\\sec^2\\theta</span> only when <span class=\"math inline\">\\theta</span> is measured in radians.</p>",
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 5,
+     "topic": "rates",
+     "prompt": "\\(\\dfrac{d\\theta}{dt}\\) when the balloon is 160 m above the ground, in rad/s",
+     "answerTex": "\\dfrac{d\\theta}{dt}=\\dfrac{(0.6)^2}{120}(3)=0.00900\\text{ rad/s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.6^2*3/120",
+       "unit": "rad/s"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "0.009"
+      ],
+      [
+       "0.00900"
+      ],
+      [
+       "9/1000"
+      ]
+     ],
+     "reject": [
+      [
+       "0.516"
+      ],
+      [
+       "0.016"
+      ],
+      [
+       "0.025"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 5,
+   "title": "Closest point",
+   "topics": [
+    "optim"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>Find the point on the curve <span class=\"math inline\">y=\\sqrt{x}</span> that is closest to the point <span class=\"math inline\">(3,0)</span>, and compute that minimum distance. Record your final values where indicated at the bottom of the page, to 3 decimal places.</p>\n<p>You do <strong>not</strong> need to show your answer is a local minimum for the distance.</p>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 6\" decoding=\"async\" height=\"207\" loading=\"lazy\" src=\"/assets/figures/m3-q6-f1-359af3188d.svg\" width=\"337\"/></figure>\n</div></div>\n<p class=\"marks-line\"><span class=\"marks\">[5 marks]</span></p>",
+   "solution": "<figure class=\"fig annotated\"><img src=\"/assets/figures/m3-q6-f1a-3caf1c3e12.svg\" width=\"337\" height=\"207\" alt=\"Annotated figure for question 6\" loading=\"lazy\" decoding=\"async\"><figcaption>Annotated figure</figcaption></figure>\n<p><strong>Minimize</strong> the distance from <span class=\"math inline\">(x,\\sqrt x)</span> to <span class=\"math inline\">(3,0)</span>: <span class=\"math inline\">D(x)=\\sqrt{(x-3)^2+(\\sqrt x-0)^2}</span>, for <span class=\"math inline\">x\\ge0</span>.<br/>\nBecause <span class=\"math inline\">\\sqrt{\\ \\ }</span> is increasing, <span class=\"math inline\">D</span> is smallest exactly where <span class=\"math inline\">D^2</span> is smallest, so minimize the simpler <span class=\"math display\">S(x)=D^2=(x-3)^2+x=x^2-5x+9.</span> <span class=\"math inline\">S'(x)=2x-5=0\\Rightarrow x=\\tfrac52</span>. (<span class=\"math inline\">S''=2&gt;0</span>, and the endpoint gives <span class=\"math inline\">S(0)=9&gt;S(2.5)</span>, consistent with a minimum.) <span class=\"math display\">\\text{Point: }\\Big(\\tfrac52,\\ \\sqrt{\\tfrac52}\\Big)\\approx\\boxed{(2.500,\\ 1.581)}\\qquad D_{\\min}=\\sqrt{\\tfrac{25}{4}-\\tfrac{25}{2}+9}=\\sqrt{\\tfrac{11}{4}}=\\boxed{\\tfrac{\\sqrt{11}}{2}\\approx 1.658}</span></p>",
+   "marking": "<p><span class=\"mpt\">1</span> distance formula using a general point <span class=\"math inline\">(x,\\sqrt x)</span> on the curve <span class=\"mpt\">1</span> reduces to one variable (with or without squaring) <span class=\"mpt\">1</span> correct derivative <span class=\"mpt\">1</span> critical point <span class=\"math inline\">x=2.5</span> <span class=\"mpt\">1</span> point and distance.</p>",
+   "verify": null,
+   "insight": "<p>Minimizing <span class=\"math inline\">D^2</span> instead of <span class=\"math inline\">D</span> removes the square root and the chain rule, and gives the same location. (The minimum <em>value</em> is still <span class=\"math inline\">D</span>, so take the root at the end.) The closest point is <em>not</em> at <span class=\"math inline\">x=3</span>: the nearest point on a curve is where the connecting segment meets the curve at a right angle.</p>",
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 5,
+     "topic": "optim",
+     "prompt": "The closest point on \\(y=\\sqrt x\\) to \\((3,0)\\), and the minimum distance",
+     "answerTex": "\\big(\\tfrac52,\\sqrt{5/2}\\big)\\approx(2.500,\\ 1.581),\\quad D_{\\min}=\\tfrac{\\sqrt{11}}{2}\\approx 1.658",
+     "fields": [
+      {
+       "kind": "points",
+       "value": [
+        [
+         "5/2",
+         "sqrt(5/2)"
+        ]
+       ],
+       "label": "Closest point"
+      },
+      {
+       "kind": "number",
+       "value": "sqrt(11)/2",
+       "label": "Minimum distance"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "(2.5, 1.581)",
+       "1.658"
+      ],
+      [
+       "(5/2, sqrt(5/2))",
+       "sqrt(11)/2"
+      ]
+     ],
+     "reject": [
+      [
+       "(3, 1.732)",
+       "1.732"
+      ],
+      [
+       "(2.5, 1.581)",
+       "2.75"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 7,
+   "title": "Implicit and linear approximation",
+   "topics": [
+    "implicit"
+   ],
+   "statement": "<p>The following two parts are independent of each other.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The curve <span class=\"math inline\">x\\sin y+y=1</span> passes through the point <span class=\"math inline\">(0,1)</span>.</p>\n<ol class=\"subparts\">\n<li data-label=\"(i)\"><span class=\"li-label\">(i)</span><p>Find <span class=\"math inline\">\\dfrac{dy}{dx}</span> at the point <span class=\"math inline\">(0,1)</span>. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(ii)\"><span class=\"li-label\">(ii)</span><p>Use the tangent line at <span class=\"math inline\">(0,1)</span> to estimate the value of <span class=\"math inline\">y</span> on the curve when <span class=\"math inline\">x=0.1</span>. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The power <span class=\"math inline\">P(v)</span>, in kilowatts (kW), needed to drive a particular car at a steady speed <span class=\"math inline\">v</span>, in km/h, is a differentiable function. Measurements show <span class=\"math inline\">P(90)=22</span> and <span class=\"math inline\">P'(90)=0.65</span>.</p>\n<ol class=\"subparts\">\n<li data-label=\"(i)\"><span class=\"li-label\">(i)</span><p>What are the units of <span class=\"math inline\">P'(90)</span>? <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(ii)\"><span class=\"li-label\">(ii)</span><p>Estimate the power required at <span class=\"math inline\">v=95</span> km/h. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(iii)\"><span class=\"li-label\">(iii)</span><p>Engineers know that <span class=\"math inline\">P</span> is concave up for these speeds. Is your estimate from (ii) an overestimate or an underestimate? Explain briefly. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol></li>\n</ol>",
+   "solution": "<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>(i) Differentiate implicitly (product rule on <span class=\"math inline\">x\\sin y</span>, chain rule on <span class=\"math inline\">\\sin y</span>): <span class=\"math display\">\\sin y+x\\cos y\\,\\frac{dy}{dx}+\\frac{dy}{dx}=0\\Rightarrow\\frac{dy}{dx}=\\frac{-\\sin y}{1+x\\cos y}.</span> At <span class=\"math inline\">(0,1)</span>: <span class=\"math inline\">\\dfrac{dy}{dx}=\\dfrac{-\\sin1}{1+0}=\\boxed{-\\sin 1\\approx-0.8415}</span> (radians!).<br/>\n(ii) Tangent: <span class=\"math inline\">y=1-0.8415x</span>, so <span class=\"math inline\">y(0.1)\\approx1-0.08415=\\boxed{0.9159}</span> (true value <span class=\"math inline\">\\approx0.9204</span>).</p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>(i) <span class=\"math inline\">P'=\\frac{dP}{dv}</span> has units : each extra km/h at 90 km/h costs about 0.65 kW.<br/>\n(ii) <span class=\"math inline\">P(95)\\approx P(90)+P'(90)(95-90)=22+0.65(5)=\\boxed{25.25\\text{ kW}}</span>.<br/>\n(iii) For a concave-up function the tangent line lies <em>below</em> the graph, so the linear estimate is an <strong>underestimate</strong>.</p></li>\n</ol>",
+   "marking": "<p>(a)(i) <span class=\"mpt\">1</span> implicit differentiation with the product and chain rules; <span class=\"mpt\">1</span> value at <span class=\"math inline\">(0,1)</span>. (a)(ii) <span class=\"mpt\">1</span> tangent line; <span class=\"mpt\">1</span> estimate. (b) <span class=\"mpt\">1</span> each part.</p>",
+   "verify": null,
+   "insight": "<p>Units of a derivative are always (units of output)/(units of input). Linear approximation is the tangent line: <span class=\"math inline\">f(a+\\Delta)\\approx f(a)+f'(a)\\Delta</span>. Concavity tells you which side of the curve the tangent line is on.</p>",
+   "parts": [
+    {
+     "id": "a-i",
+     "label": "(a)(i)",
+     "marks": 2,
+     "topic": "implicit",
+     "prompt": "\\(\\dfrac{dy}{dx}\\) at \\((0,1)\\) on the curve \\(x\\sin y+y=1\\)",
+     "answerTex": "-\\sin 1\\approx -0.8415",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-sin(1)"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "-sin(1)"
+      ],
+      [
+       "-0.8415"
+      ],
+      [
+       "-0.841"
+      ]
+     ],
+     "reject": [
+      [
+       "-0.0175"
+      ],
+      [
+       "sin(1)"
+      ]
+     ]
+    },
+    {
+     "id": "a-ii",
+     "label": "(a)(ii)",
+     "marks": 2,
+     "topic": "implicit",
+     "prompt": "Tangent-line estimate of \\(y\\) when \\(x=0.1\\)",
+     "answerTex": "y(0.1)\\approx 1-0.1\\sin 1\\approx 0.9159",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1-0.1*sin(1)"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "0.9159"
+      ],
+      [
+       "0.916"
+      ],
+      [
+       "1 - 0.1sin(1)"
+      ]
+     ],
+     "reject": [
+      [
+       "1.084"
+      ],
+      [
+       "0.9204"
+      ]
+     ]
+    },
+    {
+     "id": "b-i",
+     "label": "(b)(i)",
+     "marks": 1,
+     "topic": "implicit",
+     "prompt": "Units of \\(P'(90)\\)",
+     "answerTex": "\\text{kW per (km/h)}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "kW",
+        "km/h",
+        "kW per (km/h)",
+        "(km/h) per kW"
+       ],
+       "answer": 2
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "kW per (km/h)"
+      ]
+     ],
+     "reject": [
+      [
+       "kW"
+      ]
+     ]
+    },
+    {
+     "id": "b-ii",
+     "label": "(b)(ii)",
+     "marks": 1,
+     "topic": "implicit",
+     "prompt": "Estimated power at \\(v=95\\) km/h",
+     "answerTex": "P(95)\\approx 22+0.65(5)=25.25\\text{ kW}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "22+0.65*5",
+       "unit": "kW"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "25.25"
+      ],
+      [
+       "22+0.65*5"
+      ]
+     ],
+     "reject": [
+      [
+       "22.65"
+      ],
+      [
+       "3.25"
+      ]
+     ]
+    },
+    {
+     "id": "b-iii",
+     "label": "(b)(iii)",
+     "marks": 1,
+     "topic": "implicit",
+     "prompt": "Is the estimate in (ii) an over- or underestimate? (Your explanation is marked against the scheme.)",
+     "answerTex": "\\text{Underestimate (concave up: the tangent line lies below the graph)}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Overestimate",
+        "Underestimate"
+       ],
+       "answer": 1
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "Underestimate"
+      ]
+     ],
+     "reject": [
+      [
+       "Overestimate"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 9,
+   "title": "Motion from a(t)",
+   "topics": [
+    "net"
+   ],
+   "statement": "<p>A particle moves along a straight line with acceleration <span class=\"math inline\">a(t)=6t-12</span> m/s<span class=\"math inline\">^2</span>, for <span class=\"math inline\">t\\ge0</span> in seconds. At <span class=\"math inline\">t=0</span> its velocity is <span class=\"math inline\">v(0)=9</span> m/s and its position is <span class=\"math inline\">s(0)=2</span> m.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the velocity function <span class=\"math inline\">v(t)</span>. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the position function <span class=\"math inline\">s(t)</span>. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>At what times is the particle at rest? During which time interval is it moving in the negative direction? <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>Find the particle’s displacement and the total distance it travels from <span class=\"math inline\">t=0</span> to <span class=\"math inline\">t=4</span>. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n</ol>",
+   "solution": "<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">v(t)=\\int(6t-12)\\,dt=3t^2-12t+C_1</span>, and <span class=\"math inline\">v(0)=9\\Rightarrow C_1=9</span>.  <span class=\"math inline\">\\boxed{v(t)=3t^2-12t+9}</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">s(t)=\\int v\\,dt=t^3-6t^2+9t+C_2</span>, and <span class=\"math inline\">s(0)=2\\Rightarrow C_2=2</span>.  <span class=\"math inline\">\\boxed{s(t)=t^3-6t^2+9t+2}</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p><span class=\"math inline\">v(t)=3(t^2-4t+3)=3(t-1)(t-3)=0\\Rightarrow</span> at rest at .  A sign chart gives <span class=\"math inline\">v&gt;0</span> on <span class=\"math inline\">[0,1)</span>, <span class=\"math inline\">v&lt;0</span> on <span class=\"math inline\">(1,3)</span> and <span class=\"math inline\">v&gt;0</span> for <span class=\"math inline\">t&gt;3</span>, so it moves in the negative direction for .</p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p><span class=\"math inline\">s(0)=2</span>,  <span class=\"math inline\">s(1)=6</span>,  <span class=\"math inline\">s(3)=2</span>,  <span class=\"math inline\">s(4)=6</span>.<br/>\nDisplacement <span class=\"math inline\">=s(4)-s(0)=\\boxed{4\\text{ m}}</span>.<br/>\nDistance <span class=\"math inline\">=|s(1)-s(0)|+|s(3)-s(1)|+|s(4)-s(3)|=4+4+4=\\boxed{12\\text{ m}}</span>.</p></li>\n</ol>\n<div class=\"center\">\n<figure class=\"fig\"><img alt=\"Annotated figure for question 8\" decoding=\"async\" height=\"230\" loading=\"lazy\" src=\"/assets/figures/m3-q8-f1-ef8fbaa52e.svg\" width=\"428\"/></figure>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> antiderivative; <span class=\"mpt\">1</span> uses <span class=\"math inline\">v(0)=9</span>. (b) <span class=\"mpt\">1</span> antiderivative; <span class=\"mpt\">1</span> uses <span class=\"math inline\">s(0)=2</span>. (c) <span class=\"mpt\">1</span> <span class=\"math inline\">t=1,3</span>; <span class=\"mpt\">1</span> interval <span class=\"math inline\">(1,3)</span> from a sign analysis. (d) <span class=\"mpt\">1</span> displacement; <span class=\"mpt\">1</span> splits at the turning points; <span class=\"mpt\">1</span> distance 12 m.</p>",
+   "verify": null,
+   "insight": "<p>Displacement <span class=\"math inline\">=\\int_0^4v\\,dt</span> (signed), and distance <span class=\"math inline\">=\\int_0^4|v|\\,dt</span>. Compute distance by splitting at the times where <span class=\"math inline\">v=0</span>. Forgetting the constants of integration here ruins both (a) and (b), which is exactly why the <span class=\"math inline\">+C</span> matters.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "net",
+     "prompt": "Velocity function \\(v(t)\\)",
+     "answerTex": "v(t)=3t^2-12t+9",
+     "fields": [
+      {
+       "kind": "expr",
+       "value": "3*t^2-12*t+9",
+       "vars": {
+        "t": [
+         0,
+         5
+        ]
+       },
+       "label": "v(t) ="
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "3t^2 - 12t + 9"
+      ],
+      [
+       "v(t) = 3(t-1)(t-3)"
+      ]
+     ],
+     "reject": [
+      [
+       "3t^2 - 12t"
+      ],
+      [
+       "6t - 12"
+      ],
+      [
+       "3t^2 - 12t + C"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "net",
+     "prompt": "Position function \\(s(t)\\)",
+     "answerTex": "s(t)=t^3-6t^2+9t+2",
+     "fields": [
+      {
+       "kind": "expr",
+       "value": "t^3-6*t^2+9*t+2",
+       "vars": {
+        "t": [
+         0,
+         5
+        ]
+       },
+       "label": "s(t) ="
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "t^3 - 6t^2 + 9t + 2"
+      ]
+     ],
+     "reject": [
+      [
+       "t^3 - 6t^2 + 9t"
+      ],
+      [
+       "3t^2 - 12t + 9"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "net",
+     "prompt": "Times when the particle is at rest, and when it moves in the negative direction",
+     "answerTex": "t=1\\text{ s and }t=3\\text{ s};\\ \\text{negative direction for }1<t<3",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1",
+       "unit": "s",
+       "label": "Earlier time at rest"
+      },
+      {
+       "kind": "number",
+       "value": "3",
+       "unit": "s",
+       "label": "Later time at rest"
+      },
+      {
+       "kind": "choice",
+       "options": [
+        "0 ≤ t < 1",
+        "1 < t < 3",
+        "t > 3"
+       ],
+       "answer": 1,
+       "label": "Moving in the negative direction"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "1",
+       "3",
+       "1 < t < 3"
+      ]
+     ],
+     "reject": [
+      [
+       "1",
+       "3",
+       "t > 3"
+      ],
+      [
+       "0",
+       "4",
+       "1 < t < 3"
+      ]
+     ]
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 3,
+     "topic": "net",
+     "prompt": "Displacement and total distance from \\(t=0\\) to \\(t=4\\)",
+     "answerTex": "\\text{displacement }=4\\text{ m},\\quad\\text{distance }=4+4+4=12\\text{ m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "4",
+       "unit": "m",
+       "label": "Displacement"
+      },
+      {
+       "kind": "number",
+       "value": "12",
+       "unit": "m",
+       "label": "Total distance"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "4",
+       "12"
+      ]
+     ],
+     "reject": [
+      [
+       "4",
+       "4"
+      ],
+      [
+       "6",
+       "12"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

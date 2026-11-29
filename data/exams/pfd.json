@@ -1,0 +1,782 @@
+{
+ "id": "pfd",
+ "title": "Practice Final D",
+ "level": "challenge",
+ "basis": "Challenge set: more principles per question",
+ "minutes": 180,
+ "totalMarks": 34,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 1,
+   "title": "Rolling velocities",
+   "topics": [
+    "rolling"
+   ],
+   "statement": "<p>A wheel rolls without slipping at speed v. The speed of the point on the rim that is level with the centre (front of the wheel) is:</p>",
+   "solution": "<p>Translation v (forward) + rotation ωR = v (downward at that point, for forward rolling): perpendicular, magnitude √2 v.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "rolling",
+     "prompt": "",
+     "answerTex": "\\sqrt{\\text{2}}\\text{ v}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "√2 v",
+        "v",
+        "2v",
+        "0",
+        "v/2"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 1,
+   "title": "Parallel-axis theorem",
+   "topics": [
+    "inertia"
+   ],
+   "statement": "<p>The moment of inertia of a uniform disk about an axis through a point on its rim, perpendicular to the disk, is:</p>",
+   "solution": "<p>Parallel axis: ½MR² + MR² = 3MR²/2.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "inertia",
+     "prompt": "",
+     "answerTex": "\\text{3MR}^2\\text{/2}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "3MR²/2",
+        "MR²/2",
+        "MR²",
+        "2MR²",
+        "5MR²/4"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 1,
+   "title": "Rolling friction",
+   "topics": [
+    "rolling"
+   ],
+   "statement": "<p>A solid sphere rolls without slipping down a rough incline. The work done by the friction force is:</p>",
+   "solution": "<p>Static friction acts at a point with zero velocity; it transfers energy between translation and rotation but does no net work.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "rolling",
+     "prompt": "",
+     "answerTex": "\\text{zero}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "zero",
+        "negative, equal to −fd",
+        "positive",
+        "negative, equal to −½Iω²",
+        "equal to the rotational kinetic energy gained"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 1,
+   "title": "Static equilibrium",
+   "topics": [
+    "equil"
+   ],
+   "statement": "<p>A uniform rod hangs from a frictionless pivot at one end and is held horizontal by a vertical string at the other end. The vertical force from the pivot is:</p>",
+   "solution": "<p>Torques about the pivot give T = W/2; ΣF<sub>y</sub> = 0 gives R<sub>y</sub> = W − T = W/2.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "equil",
+     "prompt": "",
+     "answerTex": "\\text{W/2 upward}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "W/2 upward",
+        "W upward",
+        "zero",
+        "W/2 downward",
+        "W downward"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 1,
+   "title": "Rolling energy",
+   "topics": [
+    "rotE"
+   ],
+   "statement": "<p>A ball rolls without slipping down a rough slope from height h, then up a frictionless slope. The maximum height reached on the frictionless side is:</p>",
+   "solution": "<p>On the frictionless side there is no torque, so ω stays fixed and only the translational KE (5/7 of the total for a sphere) converts back to height.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "rotE",
+     "prompt": "",
+     "answerTex": "\\text{5h/7}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "5h/7",
+        "h",
+        "2h/7",
+        "7h/5",
+        "h/2"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 1,
+   "title": "Pulleys with mass",
+   "topics": [
+    "torque"
+   ],
+   "statement": "<p>In an Atwood machine, replacing a light pulley with a heavier one (same radius) makes:</p>",
+   "solution": "<p>a = (m₂ − m₁)g/(m₁ + m₂ + ½M) falls with M; (T₂ − T₁) = ½Ma must supply Iα.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "torque",
+     "prompt": "",
+     "answerTex": "\\text{the acceleration smaller and the difference between the tensions large}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "the acceleration smaller and the difference between the tensions larger",
+        "the acceleration larger",
+        "the tensions equal",
+        "no change, since the pulley's weight acts at its axle",
+        "the acceleration smaller but the tensions unchanged"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 1,
+   "title": "Impulse in 2-D",
+   "topics": [
+    "impulse"
+   ],
+   "statement": "<p>A ball of mass m hits a wall at speed v at 45° to the normal and rebounds elastically. The magnitude of the impulse from the wall is:</p>",
+   "solution": "<p>Only the normal component (v cos45° = v/√2) reverses: |J| = 2m(v/√2) = √2 mv.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "impulse",
+     "prompt": "",
+     "answerTex": "\\sqrt{\\text{2}}\\text{ mv}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "√2 mv",
+        "2mv",
+        "mv",
+        "mv/√2",
+        "zero"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 1,
+   "title": "Rotational dynamics: rods",
+   "topics": [
+    "rotk"
+   ],
+   "statement": "<p>A uniform rod pivoted at one end is released from rest in the horizontal position. At that instant the linear acceleration of its centre of mass is:</p>",
+   "solution": "<p>α = (Mg L/2)/(ML²/3) = 3g/(2L); a<sub>cm</sub> = α(L/2) = 3g/4. (The tip accelerates at 3g/2 &gt; g.)</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "rotk",
+     "prompt": "",
+     "answerTex": "\\text{3g/4}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "3g/4",
+        "g",
+        "g/2",
+        "3g/2",
+        "g/4"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 1,
+   "title": "Rolling dynamics",
+   "topics": [
+    "rolling"
+   ],
+   "statement": "<p>A horizontal force F is applied at the top of a uniform solid disk (mass M) resting on a rough floor, and the disk rolls without slipping. The friction force on the disk is:</p>",
+   "solution": "<p>About the contact point: F(2R) = (3/2 MR²)α ⇒ a = 4F/(3M). Then F + f = Ma ⇒ f = +F/3, forward. (For a hoop it would be zero.)</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "rolling",
+     "prompt": "",
+     "answerTex": "\\text{F/3, in the direction of F}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "F/3, in the direction of F",
+        "F/3, opposite to F",
+        "zero",
+        "F/2, opposite to F",
+        "F, opposite to F"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 1,
+   "title": "Rotational kinematics",
+   "topics": [
+    "rotk"
+   ],
+   "statement": "<p>A wheel spinning at 20.0 rad/s slows uniformly to rest in 50.0 revolutions. Its angular acceleration has magnitude:</p>",
+   "solution": "<p>ω² = ω₀² + 2αΔθ with Δθ = 100π rad ⇒ α = 400/(2·314) = 0.637 rad/s².</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "rotk",
+     "prompt": "",
+     "answerTex": "\\text{0.637 rad/s}^2",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "0.637 rad/s²",
+        "4.00 rad/s²",
+        "0.400 rad/s²",
+        "2.00 rad/s²",
+        "0.100 rad/s²"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 4.0,
+   "title": "Forces: accelerating wedge",
+   "topics": [
+    "forces"
+   ],
+   "statement": "<p>A block sits on the 30.0° face of a wedge. The wedge is pushed horizontally so that it accelerates at a; the block does not move relative to the wedge.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>If the face is frictionless, find a and the normal force (in terms of m and g). <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>If μ<sub>s</sub> = 0.300, find the minimum and maximum a for which the block stays put. Use horizontal/vertical axes. <span class=\"marks\" title=\"2.5 marks\">[2.5]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> the block's acceleration is horizontal, so resolve N and f horizontally and vertically, not along the slope.</p>\n<div class=\"eq\">(a) y: N cosθ = mg;   x: N sinθ = ma  ⇒  a = g tanθ = <span class=\"ans\">5.66 m/s²</span>,  N = mg/cosθ = <span class=\"ans\">1.155 mg</span>                       [1.5]\n(b) minimum a: block tends to slide DOWN, friction up the slope (f = μN):\n    x: N sinθ − μN cosθ = ma;   y: N cosθ + μN sinθ = mg  ⇒  a_min = g(sinθ − μ cosθ)/(cosθ + μ sinθ) = <span class=\"ans\">2.32 m/s²</span>\n    maximum a: block tends to slide UP, friction down the slope:\n    a_max = g(sinθ + μ cosθ)/(cosθ − μ sinθ) = <span class=\"ans\">10.4 m/s²</span>                                                 [2.5]</div>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">2.5</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": "<p>Same algebra as the banked curve with friction (a plays the role of v²/r).</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.5,
+     "topic": "forces",
+     "prompt": "If the face is frictionless, find a and the normal force (in terms of m and g).",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "5.66",
+       "tol": 0.0566,
+       "unit": "m/s²",
+       "label": "a"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{a}=5.66\\ \\text{m/s}^2"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2.5,
+     "topic": "forces",
+     "prompt": "If μs = 0.300, find the minimum and maximum a for which the block stays put. Use horizontal/vertical axes.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2.32",
+       "tol": 0.0232,
+       "unit": "m/s²",
+       "label": "a (min)"
+      },
+      {
+       "kind": "number",
+       "value": "10.4",
+       "tol": 0.104,
+       "unit": "m/s²",
+       "label": "a (max)"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{a (min)}=2.32\\ \\text{m/s}^2,\\quad \\text{a (max)}=10.4\\ \\text{m/s}^2"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "marks": 4.0,
+   "title": "Momentum + vertical circle",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>A 10.0 g bullet is fired horizontally into a 0.990 kg block hanging at rest from a light 0.800 m string. The bullet embeds.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>What minimum bullet speed makes the block (with bullet) swing through a complete vertical circle with the string taut? <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the string tension at the bottom just after the impact, for that minimum speed. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>How much kinetic energy is lost in the impact? <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) complete circle on a string: v_top² ≥ gL; energy from bottom to top: u² = v_top² + 4gL ≥ 5gL ⇒ u_min = √(5gL) = 6.261 m/s\n    momentum: m v = (m + M)u  ⇒  v = (1.00/0.0100)(6.261) = <span class=\"ans\">626 m/s</span>                                 [1.5]\n(b) bottom: T − (m+M)g = (m+M)u²/L  ⇒  T = 1.00(9.8 + 49.00) = <span class=\"ans\">58.8 N</span> (= 6 × weight)                  [1.5]\n(c) K_lost = ½(0.0100)(626.1)² − ½(1.00)(39.20) = 1960 − 19.60 = <span class=\"ans\">1940 J</span> (99%)           [1.0]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.5,
+     "topic": "circ",
+     "prompt": "What minimum bullet speed makes the block (with bullet) swing through a complete vertical circle with the string taut?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "626",
+       "tol": 6.26,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "626\\ \\text{m/s}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.5,
+     "topic": "circ",
+     "prompt": "Find the string tension at the bottom just after the impact, for that minimum speed.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "58.8",
+       "tol": 0.588,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "58.8\\ \\text{N}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "circ",
+     "prompt": "How much kinetic energy is lost in the impact?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1940",
+       "tol": 19.4,
+       "unit": "J"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "1940\\ \\text{J}"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "marks": 4.0,
+   "title": "Rotation: pulley with incline and friction",
+   "topics": [
+    "torque"
+   ],
+   "statement": "<p>A 2.00 kg block on a 35.0° incline (μ<sub>k</sub> = 0.250) is connected over a pulley (uniform disk, 1.00 kg) to a 3.00 kg block hanging vertically. The system is released from rest and the hanging block descends.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Draw the three FBDs and write the three equations of motion with a consistent sign convention. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the acceleration. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find both tensions and check that their difference matches the pulley's requirement. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) hanging (down +):  m₂g − T₂ = m₂a\n    incline (up slope +): T₁ − m₁g sinθ − μ_k m₁g cosθ = m₁a\n    pulley (cw +):        (T₂ − T₁)R = (½MR²)(a/R)  ⇒  T₂ − T₁ = ½Ma                                        [2.0]\n(b) add all three: a = (m₂g − m₁g sinθ − μ_k m₁g cosθ)/(m₁ + m₂ + ½M) = (29.40 − 11.24 − 4.014)/5.50 = <span class=\"ans\">2.57 m/s²</span>   [1.0]\n(c) T₂ = m₂(g − a) = <span class=\"ans\">21.7 N</span>;  T₁ = m₁(a + g sinθ) + μ_k m₁g cosθ = <span class=\"ans\">20.4 N</span>;  T₂ − T₁ = 1.29 N = ½Ma = 1.29 N ✓   [1.0]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2.0,
+     "topic": "torque",
+     "prompt": "Draw the three FBDs and write the three equations of motion with a consistent sign convention.",
+     "fields": [],
+     "selfMark": true
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "torque",
+     "prompt": "Find the acceleration.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2.57",
+       "tol": 0.0257,
+       "unit": "m/s²"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "2.57\\ \\text{m/s}^2"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "torque",
+     "prompt": "Find both tensions and check that their difference matches the pulley's requirement.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "20.4",
+       "tol": 0.204,
+       "unit": "N",
+       "label": "T₁ (incline side)"
+      },
+      {
+       "kind": "number",
+       "value": "21.7",
+       "tol": 0.217,
+       "unit": "N",
+       "label": "T₂ (hanging side)"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{T}_1\\text{ (incline side)}=20.4\\ \\text{N},\\quad \\text{T}_2\\text{ (hanging side)}=21.7\\ \\text{N}"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "marks": 4.0,
+   "title": "Rolling dynamics: spool",
+   "topics": [
+    "rolling"
+   ],
+   "statement": "<p>A spool (M = 2.00 kg, outer radius 10.0 cm, inner radius 5.00 cm, I<sub>cm</sub> = 0.0120 kg·m²) rests on a rough table. A string wound on the inner spool comes off the <em>top</em> of the spool and is pulled horizontally with 3.00 N. The spool rolls without slipping.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Which way does it roll? Decide with a torque about the contact point. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the acceleration of the centre. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the friction force (magnitude and direction) and verify Στ<sub>cm</sub> = I<sub>cm</sub>α. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) about the contact point P the string acts at height R + r = 0.150 m, pulling toward the pull ⇒ torque toward the pull ⇒ <span class=\"ans\">rolls toward the pull</span>   [1.0]\n(b) Στ_P = I_P α with I_P = I_cm + MR² = 0.03200 kg·m²:  F(R + r) = I_P α  ⇒  α = 0.4500/0.03200 = 14.06 rad/s²\n    a = αR = <span class=\"ans\">1.41 m/s²</span>                                                                              [2.0]\n(c) ΣF_x: F + f = Ma  ⇒  f = 2.813 − 3.00 = <span class=\"ans\">-0.187 N, i.e. 0.187 N opposite to the pull</span>\n    about the CM (toward-pull rotation positive): F r + |f| R = 0.1500 + 0.01875 = 0.1687 = I_cm α = 0.1688 ✓          [1.0]</div>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">2</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": "<p>Both the string torque and the friction torque about the CM turn the spool the same way here; friction is small and backward.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.0,
+     "topic": "rolling",
+     "prompt": "Which way does it roll? Decide with a torque about the contact point.",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Toward the pull",
+        "Away from the pull"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{Toward the pull}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2.0,
+     "topic": "rolling",
+     "prompt": "Find the acceleration of the centre.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.41",
+       "tol": 0.0141,
+       "unit": "m/s²"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "1.41\\ \\text{m/s}^2"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "rolling",
+     "prompt": "Find the friction force (magnitude and direction) and verify Στcm = Icmα.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.1875",
+       "tol": 0.00187,
+       "unit": "N",
+       "label": "magnitude"
+      },
+      {
+       "kind": "choice",
+       "options": [
+        "Opposite to the pull",
+        "In the direction of the pull"
+       ],
+       "answer": 0,
+       "label": "direction"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{magnitude}=0.1875\\ \\text{N},\\quad \\text{Opposite to the pull}"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "marks": 4.0,
+   "title": "Rotation: energy with two radii",
+   "topics": [
+    "energy"
+   ],
+   "statement": "<p>A spool on a fixed frictionless axle has I = 0.0900 kg·m², inner radius 0.300 m and outer radius 0.900 m. A string on the inner radius holds a 2.00 kg block on a 53.1° incline with μ<sub>k</sub> = 0.500; a string on the outer radius pulls a 0.500 kg block along a smooth horizontal surface. The system is released from rest and the 2.00 kg block slides down.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Relate the speeds v₁ (incline block) and v₂ (horizontal block). <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Using energy, find v₁ after the incline block has moved a distance ℓ. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the acceleration of the incline block. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) same ω: v₁ = ωR₁, v₂ = ωR₂  ⇒  <span class=\"ans\">v₂ = (R₂/R₁)v₁ = 3v₁</span>                                                   [1.0]\n(b) W_nc = ΔK + ΔU:  −μ_k m₁g cosθ ℓ = ½m₁v₁² + ½m₂v₂² + ½Iω² − m₁g sinθ ℓ,  with v₂ = 3v₁, ω = v₁/R₁:\n    m₁gℓ(sinθ − μ_k cosθ) = ½v₁²(m₁ + 9m₂ + I/R₁²) = ½v₁²(7.500)\n    9.790 ℓ = 3.750 v₁²  ⇒  v₁ = <span class=\"ans\">√(2.61 ℓ) m/s</span> (ℓ in metres)                                   [2.0]\n(c) v₁² = 2a₁ℓ form ⇒ a₁ = 2.61/2 = <span class=\"ans\">1.31 m/s²</span>                                                   [1.0]</div>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">2</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": "<p>The light horizontal block counts nine times its mass because it moves three times as fast. Check with torques if you have time.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.0,
+     "topic": "energy",
+     "prompt": "Relate the speeds v₁ (incline block) and v₂ (horizontal block).",
+     "fields": [],
+     "selfMark": true
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2.0,
+     "topic": "energy",
+     "prompt": "Using energy, find v₁ after the incline block has moved a distance ℓ.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2.611",
+       "tol": 0.0261,
+       "label": "k, where v₁ = √(k·ℓ) m/s with ℓ in m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{k, where v}_1\\text{ = }\\sqrt{\\text{k}\\cdot \\ell }\\text{ m/s with }\\ell \\text{ in m}=2.611"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "energy",
+     "prompt": "Find the acceleration of the incline block.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.31",
+       "tol": 0.0131,
+       "unit": "m/s²"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "1.31\\ \\text{m/s}^2"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "marks": 4.0,
+   "title": "Static equilibrium: ladder with rough wall",
+   "topics": [
+    "equil"
+   ],
+   "statement": "<p>A uniform 5.00 m ladder of mass 20.0 kg leans against a rough wall (μ<sub>s</sub> = 0.300) with its foot on a rough floor (μ<sub>s</sub> = 0.400). No one is on it.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Draw the FBD showing all five forces. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Assuming both contacts are on the verge of slipping, find the four contact forces. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the minimum angle with the floor at which the ladder can stand. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) weight W = 196 N at the centre; floor: N_f up and f_f toward the wall; wall: N_w away from the wall and f_w UP (the top tends to slide down).   [1.0]\n(b) ΣF_x: N_w = μ_f N_f;   ΣF_y: N_f + μ_w N_w = W  ⇒  N_f(1 + μ_w μ_f) = W\n    N_f = 196/1.12 = <span class=\"ans\">175 N</span>,  f_f = N_w = <span class=\"ans\">70.0 N</span>,  f_w = μ_w N_w = <span class=\"ans\">21.0 N</span>                          [1.5]\n(c) torques about the foot: N_w L sinθ + f_w L cosθ = W(L/2)cosθ  ⇒  tanθ = (W/2 − f_w)/N_w = (98.0 − 21.0)/70.0\n    θ_min = <span class=\"ans\">47.7°</span>                                                                            [1.5]</div>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": "<p>With a frictionless wall (f_w = 0, N_f = W) the answer would be tanθ = 1/(2μ_f) ⇒ 51.3°. Wall friction helps.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.0,
+     "topic": "equil",
+     "prompt": "Draw the FBD showing all five forces.",
+     "fields": [],
+     "selfMark": true
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.5,
+     "topic": "equil",
+     "prompt": "Assuming both contacts are on the verge of slipping, find the four contact forces.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "175",
+       "tol": 1.75,
+       "unit": "N",
+       "label": "N (floor)"
+      },
+      {
+       "kind": "number",
+       "value": "70",
+       "tol": 0.7,
+       "unit": "N",
+       "label": "N (wall) = f (floor)"
+      },
+      {
+       "kind": "number",
+       "value": "21",
+       "tol": 0.21,
+       "unit": "N",
+       "label": "f (wall)"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{N (floor)}=175\\ \\text{N},\\quad \\text{N (wall) = f (floor)}=70\\ \\text{N},\\quad \\text{f (wall)}=21\\ \\text{N}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.5,
+     "topic": "equil",
+     "prompt": "Find the minimum angle with the floor at which the ladder can stand.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "47.7",
+       "tol": 0.477,
+       "unit": "°",
+       "label": "θ (min)"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\theta \\text{ (min)}=47.7^\\circ"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,590 @@
+{
+ "id": "pm2",
+ "title": "Practice Midterm 2",
+ "level": "standard",
+ "basis": "Real-exam level · F24 paper format",
+ "minutes": 120,
+ "totalMarks": 24,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 1,
+   "title": "Circular motion: banked curve",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>A frictionless curve of radius 150 m is banked at 12.0°. The speed at which a car can round it with no tendency to slide is closest to:</p>",
+   "solution": "<p>N sinθ = mv²/r and N cosθ = mg ⇒ v = √(gr tanθ) = 17.7 m/s.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "circ",
+     "prompt": "",
+     "answerTex": "\\text{17.7 m/s}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "17.7 m/s",
+        "38.3 m/s",
+        "17.5 m/s",
+        "25.0 m/s",
+        "8.84 m/s"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 1,
+   "title": "Work by a force",
+   "topics": [
+    "energy"
+   ],
+   "statement": "<p>A ball on a string is whirled in a vertical circle. Over one complete revolution, the work done by the tension is:</p>",
+   "solution": "<p>Tension points along the string, toward the centre; velocity is tangential. F·dℓ = 0 at every instant.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "energy",
+     "prompt": "",
+     "answerTex": "\\text{zero, because tension is always perpendicular to the velocity}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "positive, since tension is largest at the bottom",
+        "negative, since tension opposes gravity at the top",
+        "zero, because tension is always perpendicular to the velocity",
+        "equal to the change in kinetic energy",
+        "equal to 2mgR"
+       ],
+       "answer": 2
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 1,
+   "title": "Power with drag",
+   "topics": [
+    "power"
+   ],
+   "statement": "<p>A car's drag force is proportional to v². If the power needed to hold 25 m/s is P, the power needed to hold 50 m/s (drag only) is:</p>",
+   "solution": "<p>P = Fv = (cv²)v = cv³. Doubling v multiplies the power by 2³ = 8.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "power",
+     "prompt": "",
+     "answerTex": "\\text{8P}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "2P",
+        "4P",
+        "8P",
+        "P",
+        "16P"
+       ],
+       "answer": 2
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 1,
+   "title": "Inelastic collisions",
+   "topics": [
+    "coll"
+   ],
+   "statement": "<p>A block of mass m moving at speed v collides with and sticks to a block of mass 3m at rest. The fraction of the initial kinetic energy lost is:</p>",
+   "solution": "<p>u = v/4 by momentum. K<sub>after</sub>/K<sub>before</sub> = (4m)(v/4)²/(m v²) = 1/4, so 3/4 is lost.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "coll",
+     "prompt": "",
+     "answerTex": "\\text{3/4}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1/3",
+        "zero"
+       ],
+       "answer": 2
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 1,
+   "title": "Explosions",
+   "topics": [
+    "coll"
+   ],
+   "statement": "<p>A stationary object explodes into two pieces of masses m and 3m. The ratio (kinetic energy of the lighter piece) : (kinetic energy of the heavier piece) is:</p>",
+   "solution": "<p>Equal and opposite momenta p. K = p²/(2m), so the lighter piece has 3× the kinetic energy.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "coll",
+     "prompt": "",
+     "answerTex": "\\text{3 : 1}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "1 : 3",
+        "1 : 1",
+        "3 : 1",
+        "9 : 1",
+        "1 : 9"
+       ],
+       "answer": 2
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 1,
+   "title": "Centre of mass",
+   "topics": [
+    "cm"
+   ],
+   "statement": "<p>Two identical uniform rods of length L are joined at right angles into an L shape with the corner at the origin, one along +x and one along +y. The centre of mass is at:</p>",
+   "solution": "<p>Treat each rod as a point mass m at its midpoint: (L/2, 0) and (0, L/2). Average: (L/4, L/4).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "cm",
+     "prompt": "",
+     "answerTex": "\\text{(L/4, L/4)}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "(L/2, L/2)",
+        "(L/4, L/2)",
+        "(L/4, L/4)",
+        "(L/2, L/4)",
+        "(L/3, L/3)"
+       ],
+       "answer": 2
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 1,
+   "title": "Work–energy theorem",
+   "topics": [
+    "energy"
+   ],
+   "statement": "<p>A 2.00 kg object speeds up from 3.00 m/s to 7.00 m/s. The net work done on it is:</p>",
+   "solution": "<p>W<sub>net</sub> = ΔK = ½(2)(49 − 9) = 40.0 J, regardless of which forces did it.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "energy",
+     "prompt": "",
+     "answerTex": "\\text{40.0 J}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "40.0 J",
+        "16.0 J",
+        "49.0 J",
+        "8.00 J",
+        "20.0 J"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 1,
+   "title": "Energy conservation",
+   "topics": [
+    "energy"
+   ],
+   "statement": "<p>A 60 kg skier starts from rest at the top of a frictionless 20.0 m high slope. Speed at the bottom:</p>",
+   "solution": "<p>mgh = ½mv² ⇒ v = √(2gh) = 19.8 m/s. The angle and mass are irrelevant without friction.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "energy",
+     "prompt": "",
+     "answerTex": "\\text{19.8 m/s}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "19.8 m/s",
+        "14.0 m/s",
+        "392 m/s",
+        "14.0 m/s",
+        "Cannot be found without the slope angle"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 4.0,
+   "title": "Circular motion: vertical circle",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>A bucket containing 1.50 kg of water is swung in a vertical circle of radius 0.900 m (centre at the shoulder).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>What is the minimum speed at the top for the water to stay in the bucket? Draw the FBD of the water at the top. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>If the speed at the top is 4.00 m/s, find the speed at the bottom. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the force the bucket exerts on the water at the bottom. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> ΣF<sub>toward centre</sub> = mv²/r at the top and bottom; energy conservation between them.</p>\n<div class=\"eq\">(a) top: N + mg = mv²/r. Water stays while N ≥ 0  ⇒  v_min = √(gr) = √(9.8·0.900) = <span class=\"ans\">2.97 m/s</span>   [1.5]\n(b) ½mv_b² = ½mv_t² + mg(2r)  ⇒  v_b² = 16.00 + 4(9.8)(0.900) = 51.28  ⇒  v_b = <span class=\"ans\">7.16 m/s</span>  [1.0]\n(c) bottom: N − mg = mv_b²/r  ⇒  N = m(v_b²/r + g) = 1.50(56.98 + 9.8) = <span class=\"ans\">100 N</span>            [1.5]</div>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": "<p>Note the different signs top vs bottom: gravity helps the centre-seeking force at the top and opposes it at the bottom.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.5,
+     "topic": "circ",
+     "prompt": "What is the minimum speed at the top for the water to stay in the bucket? Draw the FBD of the water at the top.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2.97",
+       "tol": 0.0297,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "2.97\\ \\text{m/s}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "circ",
+     "prompt": "If the speed at the top is 4.00 m/s, find the speed at the bottom.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "7.16",
+       "tol": 0.0716,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "7.16\\ \\text{m/s}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.5,
+     "topic": "circ",
+     "prompt": "Find the force the bucket exerts on the water at the bottom.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "100",
+       "tol": 1.0,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "100\\ \\text{N}"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 4.0,
+   "title": "Energy with friction and springs",
+   "topics": [
+    "spring"
+   ],
+   "statement": "<p>A spring (k = 1200 N/m) at the bottom of a 30.0° incline is compressed 0.150 m and launches a 2.00 kg block up the slope. The block is not attached to the spring. μ<sub>k</sub> = 0.250, μ<sub>s</sub> = 0.500.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the block's speed as it leaves the spring (friction acts during the 0.150 m too). <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>How far beyond the spring's natural-length position does the block travel before stopping? <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Does it slide back down? Justify. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> W<sub>nc</sub> = ΔK + ΔU<sub>g</sub> + ΔU<sub>s</sub>; N = mg cosθ from the FBD.</p>\n<div class=\"eq\">N = 16.97 N,  f = μ_k N = 4.244 N,  mg sinθ = 9.800 N,  ½kx₀² = 13.50 J\n(a) −f x₀ = ½mv² + mg sinθ x₀ − ½kx₀²  ⇒  ½mv² = 13.50 − 1.470 − 0.6365 = 11.39 J  ⇒  v = <span class=\"ans\">3.38 m/s</span>   [1.5]\n(b) −f d = 0 − ½mv² + mg sinθ d  ⇒  d = 11.39/(9.800 + 4.244) = <span class=\"ans\">0.811 m</span>                         [1.5]\n(c) at rest: mg sinθ = 9.80 N vs f_s,max = μ_s N = 8.49 N  ⇒  gravity wins, <span class=\"ans\">it slides back</span>.     [1.0]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.5,
+     "topic": "spring",
+     "prompt": "Find the block's speed as it leaves the spring (friction acts during the 0.150 m too).",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3.38",
+       "tol": 0.0338,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "3.38\\ \\text{m/s}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.5,
+     "topic": "spring",
+     "prompt": "How far beyond the spring's natural-length position does the block travel before stopping?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.811",
+       "tol": 0.00811,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "0.811\\ \\text{m}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "spring",
+     "prompt": "Does it slide back down? Justify.",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Stays at rest at the top",
+        "Slides back down"
+       ],
+       "answer": 1
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{Slides back down}"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 4.0,
+   "title": "Elastic collisions",
+   "topics": [
+    "coll"
+   ],
+   "statement": "<p>A 0.400 kg cart moving at 3.00 m/s collides head-on and elastically with a 0.600 kg cart moving toward it at 1.00 m/s.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find both velocities after the collision. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the impulse delivered to the 0.600 kg cart. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>If the collision lasts 20.0 ms, find the average force on the 0.600 kg cart. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> momentum + the elastic relation u₁ − u₂ = v₂ − v₁ (take +x along the 0.400 kg cart's motion, so v₂ = −1.00 m/s).</p>\n<div class=\"eq\">(a) momentum: 0.400(3.00) + 0.600(−1.00) = 0.600 = 0.400u₁ + 0.600u₂\n    elastic:  u₁ − u₂ = v₂ − v₁ = −4.00  ⇒  u₁ = u₂ − 4.00\n    0.400(u₂ − 4.00) + 0.600u₂ = 0.600  ⇒  u₂ = <span class=\"ans\">2.20 m/s</span>,  u₁ = <span class=\"ans\">-1.80 m/s</span> (reversed)        [2.0]\n(b) J₂ = m₂(u₂ − v₂) = 0.600(2.20 − (−1.00)) = <span class=\"ans\">1.92 N·s</span> in the +x direction                         [1.0]\n(c) F_av = J/Δt = 1.92/0.0200 = <span class=\"ans\">96.0 N</span>                                                      [1.0]</div>\n</div>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": "<p>Check: K before = ½(0.4)(9) + ½(0.6)(1) = 2.10 J; after = ½(0.4)(-1.80)² + ½(0.6)(2.20)² = 2.10 J ✓</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2.0,
+     "topic": "coll",
+     "prompt": "Find both velocities after the collision.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-1.8",
+       "tol": 0.018,
+       "unit": "m/s",
+       "label": "u₁ (0.400 kg cart, +x along its original motion)"
+      },
+      {
+       "kind": "number",
+       "value": "2.2",
+       "tol": 0.022,
+       "unit": "m/s",
+       "label": "u₂ (0.600 kg cart)"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{u}_1\\text{ (0.400 kg cart, +x along its original motion)}=-1.8\\ \\text{m/s},\\quad \\text{u}_2\\text{ (0.600 kg cart)}=2.2\\ \\text{m/s}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "coll",
+     "prompt": "Find the impulse delivered to the 0.600 kg cart.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.92",
+       "tol": 0.0192,
+       "unit": "N·s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "1.92\\ \\text{N}\\cdot \\text{s}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "coll",
+     "prompt": "If the collision lasts 20.0 ms, find the average force on the 0.600 kg cart.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "96",
+       "tol": 0.96,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "96\\ \\text{N}"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "marks": 4.0,
+   "title": "Explosions and centre of mass",
+   "topics": [
+    "coll"
+   ],
+   "statement": "<p>Two blocks, 0.300 kg and 0.500 kg, rest at the centre of a frictionless table 1.00 m high with a compressed spring (storing 2.40 J) between them. The edges of the table are 0.800 m from the centre on each side. The spring is released and falls away.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the speed of each block. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find how far from the table edge each block lands. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Show that at the instant the lighter block lands, the centre of mass of the pair is still directly below the table's centre. <span class=\"marks\" title=\"0.5 marks\">[0.5]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><p><b>Principle:</b> momentum (zero before and after) and energy (spring energy → kinetic energy) for the separation; projectile motion after the edge.</p>\n<div class=\"eq\">(a) m₁v₁ = m₂v₂  and  ½m₁v₁² + ½m₂v₂² = 2.40 J.  With v₁ = (m₂/m₁)v₂:\n    ½m₂v₂²(m₂/m₁ + 1) = 2.40  ⇒  v₂² = 3.600  ⇒  v₂ = <span class=\"ans\">1.90 m/s</span> (0.500 kg),  v₁ = <span class=\"ans\">3.16 m/s</span> (0.300 kg)   [2.0]\n(b) fall time t = √(2H/g) = 0.4518 s.  Horizontal speed is unchanged on the frictionless table and in flight:\n    0.300 kg: 3.16(0.4518) = <span class=\"ans\">1.43 m</span>;   0.500 kg: 1.90(0.4518) = <span class=\"ans\">0.857 m</span>              [1.5]\n(c) Lighter block reaches the edge at 0.800/3.16 = 0.2530 s and lands at 0.7047 s. Both move horizontally at constant velocity\n    the whole time, so x₁ = 3.16(0.7047) = 2.229 m and x₂ = 1.90(0.7047) = 1.337 m:\n    m₁x₁ = 0.6686 = m₂x₂ = 0.6686 ⇒ x_cm = 0 ✓ (no horizontal external force until something lands)          [0.5]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">0.5</span> correct statement with justification.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2.0,
+     "topic": "coll",
+     "prompt": "Find the speed of each block.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3.16",
+       "tol": 0.0316,
+       "unit": "m/s",
+       "label": "v (0.300 kg block)"
+      },
+      {
+       "kind": "number",
+       "value": "1.9",
+       "tol": 0.019,
+       "unit": "m/s",
+       "label": "v (0.500 kg block)"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{v (0.300 kg block)}=3.16\\ \\text{m/s},\\quad \\text{v (0.500 kg block)}=1.9\\ \\text{m/s}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.5,
+     "topic": "coll",
+     "prompt": "Find how far from the table edge each block lands.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.43",
+       "tol": 0.0143,
+       "unit": "m",
+       "label": "0.300 kg block, from its edge"
+      },
+      {
+       "kind": "number",
+       "value": "0.857",
+       "tol": 0.00857,
+       "unit": "m",
+       "label": "0.500 kg block, from its edge"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{0.300 kg block, from its edge}=1.43\\ \\text{m},\\quad \\text{0.500 kg block, from its edge}=0.857\\ \\text{m}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 0.5,
+     "topic": "coll",
+     "prompt": "Show that at the instant the lighter block lands, the centre of mass of the pair is still directly below the table's centre.",
+     "fields": [],
+     "selfMark": true
+    }
+   ]
+  }
+ ]
+}

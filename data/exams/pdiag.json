@@ -1,0 +1,567 @@
+{
+ "id": "pdiag",
+ "title": "Diagnostic",
+ "level": "diagnostic",
+ "basis": "One short question per topic cluster",
+ "minutes": 40,
+ "totalMarks": 15,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 1,
+   "title": "kin",
+   "topics": [
+    "kin"
+   ],
+   "statement": "<p>A stone is dropped from rest from a 12.0 m bridge. Its speed just before it hits the water is closest to:</p>",
+   "solution": "<p>v² = 2gh ⇒ v = √(2·9.8·12) = 15.3 m/s.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "kin",
+     "prompt": "",
+     "answerTex": "\\text{15.3 m/s}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "15.3 m/s",
+        "7.67 m/s",
+        "235 m/s",
+        "10.8 m/s",
+        "12.0 m/s"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 1,
+   "title": "forces",
+   "topics": [
+    "forces"
+   ],
+   "statement": "<p>A 6.0 kg block is pushed across a floor (μ<sub>k</sub> = 0.25) by a horizontal 40 N force. Its acceleration is:</p>",
+   "solution": "<p>f = 0.25(58.8) = 14.7 N; a = (40 − 14.7)/6 = 4.2 m/s².</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "forces",
+     "prompt": "",
+     "answerTex": "\\text{4.2 m/s}^2",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "4.2 m/s²",
+        "6.7 m/s²",
+        "2.5 m/s²",
+        "1.9 m/s²",
+        "9.1 m/s²"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 1,
+   "title": "circ",
+   "topics": [
+    "circ"
+   ],
+   "statement": "<p>A 0.50 kg ball on a 1.2 m string moves in a horizontal circle at 3.0 m/s. The centre-seeking (net horizontal) force needed is:</p>",
+   "solution": "<p>F = mv²/r = 0.5(9)/1.2 = 3.75 N.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "circ",
+     "prompt": "",
+     "answerTex": "\\text{3.75 N}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "3.75 N",
+        "1.25 N",
+        "7.5 N",
+        "4.9 N",
+        "0.45 N"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 1,
+   "title": "energy",
+   "topics": [
+    "energy"
+   ],
+   "statement": "<p>A 2.0 kg block slides 4.0 m down a frictionless 30° incline from rest. Its kinetic energy at the bottom is:</p>",
+   "solution": "<p>ΔU = mg(4 sin30°) = 2(9.8)(2.0) = 39 J, all of it becomes kinetic energy.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "energy",
+     "prompt": "",
+     "answerTex": "\\text{39 J}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "39 J",
+        "78 J",
+        "20 J",
+        "68 J",
+        "9.8 J"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 1,
+   "title": "spring",
+   "topics": [
+    "spring"
+   ],
+   "statement": "<p>A spring (k = 400 N/m) is compressed 0.15 m. The energy stored is:</p>",
+   "solution": "<p>U = ½kx² = ½(400)(0.0225) = 4.5 J.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "spring",
+     "prompt": "",
+     "answerTex": "\\text{4.5 J}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "4.5 J",
+        "60 J",
+        "30 J",
+        "9.0 J",
+        "0.45 J"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 1,
+   "title": "power",
+   "topics": [
+    "power"
+   ],
+   "statement": "<p>A 1500 kg car climbs at a constant 20 m/s up a slope where it rises 1.0 m for every 20 m along the road, with negligible resistance. The engine power is closest to:</p>",
+   "solution": "<p>F = mg sinθ = 1500(9.8)(0.05) = 735 N; P = Fv = 14.7 kW.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "power",
+     "prompt": "",
+     "answerTex": "\\text{14.7 kW}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "14.7 kW",
+        "294 kW",
+        "1.47 kW",
+        "7.4 kW",
+        "29 kW"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 1,
+   "title": "impulse",
+   "topics": [
+    "impulse"
+   ],
+   "statement": "<p>A 0.060 kg tennis ball arrives at 25 m/s and is returned at 35 m/s straight back. The impulse delivered to it has magnitude:</p>",
+   "solution": "<p>Δp = 0.060(35 − (−25)) = 3.6 N·s.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "impulse",
+     "prompt": "",
+     "answerTex": "\\text{3.6 N}\\cdot \\text{s}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "3.6 N·s",
+        "0.60 N·s",
+        "2.1 N·s",
+        "1.5 N·s",
+        "36 N·s"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 1,
+   "title": "coll",
+   "topics": [
+    "coll"
+   ],
+   "statement": "<p>A 3.0 kg cart at 2.0 m/s collides with and sticks to a 1.0 kg cart at rest. The kinetic energy lost is:</p>",
+   "solution": "<p>u = 6/4 = 1.5 m/s; K before 6.0 J, after ½(4)(2.25) = 4.5 J; lost 1.5 J.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "coll",
+     "prompt": "",
+     "answerTex": "\\text{1.5 J}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "1.5 J",
+        "6.0 J",
+        "4.5 J",
+        "0 J",
+        "3.0 J"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 1,
+   "title": "cm",
+   "topics": [
+    "cm"
+   ],
+   "statement": "<p>Masses of 1.0 kg, 2.0 kg and 3.0 kg sit at x = 0, 1.0 m and 2.0 m. The centre of mass is at:</p>",
+   "solution": "<p>x = (0 + 2 + 6)/6 = 1.33 m.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "cm",
+     "prompt": "",
+     "answerTex": "\\text{1.33 m}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "1.33 m",
+        "1.00 m",
+        "1.50 m",
+        "1.67 m",
+        "0.83 m"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 1,
+   "title": "rotk",
+   "topics": [
+    "rotk"
+   ],
+   "statement": "<p>A wheel accelerates uniformly from rest to 12 rad/s in 4.0 s. The angle turned is:</p>",
+   "solution": "<p>θ = ½(ω₀ + ω)t = ½(12)(4) = 24 rad.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "rotk",
+     "prompt": "",
+     "answerTex": "\\text{24 rad}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "24 rad",
+        "48 rad",
+        "12 rad",
+        "3.0 rad",
+        "96 rad"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 1,
+   "title": "inertia",
+   "topics": [
+    "inertia"
+   ],
+   "statement": "<p>A thin rod of mass M and length L is pivoted at one end. Its moment of inertia is:</p>",
+   "solution": "<p>Parallel axis from the centre: ML²/12 + M(L/2)² = ML²/3.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "inertia",
+     "prompt": "",
+     "answerTex": "\\text{ML}^2\\text{/3}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "ML²/3",
+        "ML²/12",
+        "ML²/2",
+        "ML²",
+        "ML²/4"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "marks": 1,
+   "title": "torque",
+   "topics": [
+    "torque"
+   ],
+   "statement": "<p>A 2.0 N·m torque acts on a disk with I = 0.50 kg·m². Its angular acceleration is:</p>",
+   "solution": "<p>α = τ/I = 2.0/0.50 = 4.0 rad/s².</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "torque",
+     "prompt": "",
+     "answerTex": "\\text{4.0 rad/s}^2",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "4.0 rad/s²",
+        "1.0 rad/s²",
+        "0.25 rad/s²",
+        "2.5 rad/s²",
+        "8.0 rad/s²"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "marks": 1,
+   "title": "rolling",
+   "topics": [
+    "rolling"
+   ],
+   "statement": "<p>A solid cylinder rolls without slipping with centre speed v. The speed of the point at the top of the cylinder is:</p>",
+   "solution": "<p>Translation v plus rotation ωR = v, in the same direction at the top.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "rolling",
+     "prompt": "",
+     "answerTex": "\\text{2v}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "2v",
+        "v",
+        "zero",
+        "v/2",
+        "√2 v"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "marks": 1,
+   "title": "rotE",
+   "topics": [
+    "rotE"
+   ],
+   "statement": "<p>A solid sphere (I = ⅖MR²) rolls without slipping. The fraction of its kinetic energy that is translational is:</p>",
+   "solution": "<p>K_trans/K_total = 1/(1 + 2/5) = 5/7.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "rotE",
+     "prompt": "",
+     "answerTex": "\\text{5/7}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "5/7",
+        "2/7",
+        "1/2",
+        "2/5",
+        "3/5"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "marks": 1,
+   "title": "equil",
+   "topics": [
+    "equil"
+   ],
+   "statement": "<p>A uniform 4.0 m beam of weight 200 N is supported at its ends. A 300 N load sits 1.0 m from the left end. The right support pushes up with:</p>",
+   "solution": "<p>Torques about the left end: R(4) = 200(2) + 300(1) ⇒ R = 175 N.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "equil",
+     "prompt": "",
+     "answerTex": "\\text{175 N}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "175 N",
+        "325 N",
+        "250 N",
+        "100 N",
+        "275 N"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  }
+ ]
+}

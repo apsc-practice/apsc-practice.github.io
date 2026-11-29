@@ -1,0 +1,16 @@
+# Links shared before the First Year Engineering update (301 so search engines follow).
+/midterms            /calculus/midterm2/midterms            301
+/midterms/*          /calculus/midterm2/midterms/:splat     301
+/practice            /calculus/midterm2/practice            301
+/practice/*          /calculus/midterm2/practice/:splat     301
+/formulas            /calculus/midterm2/formulas            301
+/visualize           /calculus/midterm2/visualize           301
+/visualize/*         /calculus/midterm2/visualize/:splat    301
+/review              /calculus/review                    301
+/final               /calculus/final                     301
+/final/*             /calculus/final/:splat              301
+# Calculus "Test 2" was renamed "Midterm 2" on Nov 8, 2026.
+/calculus/test2      /calculus/midterm2         301
+/calculus/test2/*    /calculus/midterm2/:splat  301
+# Single-page app: any route that is not a real file loads the app shell.
+/*    /index.html    200

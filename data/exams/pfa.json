@@ -1,0 +1,839 @@
+{
+ "id": "pfa",
+ "title": "Practice Final A",
+ "level": "standard",
+ "basis": "Real-exam level · recent final format",
+ "minutes": 180,
+ "totalMarks": 34,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 1,
+   "title": "Rotational kinematics",
+   "topics": [
+    "rotk"
+   ],
+   "statement": "<p>A wheel starts from rest with constant angular acceleration 3.00 rad/s². After 4.00 s it has turned through:</p>",
+   "solution": "<p>θ = ½αt² = ½(3)(16) = 24.0 rad (3.82 revolutions).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "rotk",
+     "prompt": "",
+     "answerTex": "\\text{24.0 rad}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "24.0 rad",
+        "12.0 rad",
+        "48.0 rad",
+        "6.00 rad",
+        "96.0 rad"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 1,
+   "title": "Moment of inertia",
+   "topics": [
+    "inertia"
+   ],
+   "statement": "<p>Two 2.00 kg point masses sit at the ends of a light 1.00 m rod. The moment of inertia about an axis through the rod's centre, perpendicular to it, is:</p>",
+   "solution": "<p>I = Σmr² = 2(0.5²) + 2(0.5²) = 1.00 kg·m².</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "inertia",
+     "prompt": "",
+     "answerTex": "\\text{1.00 kg}\\cdot \\text{m}^2",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "1.00 kg·m²",
+        "2.00 kg·m²",
+        "0.500 kg·m²",
+        "4.00 kg·m²",
+        "0.333 kg·m²"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 1,
+   "title": "Parallel-axis theorem",
+   "topics": [
+    "inertia"
+   ],
+   "statement": "<p>A thin uniform rod of mass M and length L is pivoted about an axis perpendicular to it at a point L/4 from its centre. Its moment of inertia is:</p>",
+   "solution": "<p>Parallel axis: I = ML²/12 + M(L/4)² = ML²/12 + ML²/16 = 7ML²/48.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "inertia",
+     "prompt": "",
+     "answerTex": "\\text{7ML}^2\\text{/48}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "7ML²/48",
+        "ML²/12",
+        "ML²/3",
+        "ML²/16",
+        "5ML²/48"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 1,
+   "title": "Rolling kinetic energy",
+   "topics": [
+    "rotE"
+   ],
+   "statement": "<p>A solid disk and a hoop have the same mass and radius and roll without slipping at the same centre-of-mass speed. The ratio K<sub>hoop</sub>/K<sub>disk</sub> is:</p>",
+   "solution": "<p>K = ½Mv²(1 + I/MR²): hoop (1 + 1) = 2, disk (1 + ½) = 1.5. Ratio 4/3.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "rotE",
+     "prompt": "",
+     "answerTex": "\\text{4/3}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "4/3",
+        "2",
+        "3/2",
+        "1",
+        "2/3"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 1,
+   "title": "Torque",
+   "topics": [
+    "torque"
+   ],
+   "statement": "<p>A 40.0 N force is applied to the end of a 0.300 m wrench at 60.0° to the handle. The torque about the bolt is:</p>",
+   "solution": "<p>τ = rF sinφ = 0.300(40.0)sin60° = 10.4 N·m. Only the component perpendicular to the handle produces torque.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "torque",
+     "prompt": "",
+     "answerTex": "\\text{10.4 N}\\cdot \\text{m}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "10.4 N·m",
+        "12.0 N·m",
+        "6.00 N·m",
+        "6.93 N·m",
+        "20.8 N·m"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 1,
+   "title": "Static equilibrium",
+   "topics": [
+    "equil"
+   ],
+   "statement": "<p>A 3.00 m uniform plank is balanced on a pivot at its centre. A 30.0 kg child sits 1.20 m from the pivot. For balance, a 45.0 kg child must sit on the other side at:</p>",
+   "solution": "<p>Torque balance: 30(1.20) = 45 d ⇒ d = 0.800 m. The plank's own weight acts at the pivot and contributes nothing.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "equil",
+     "prompt": "",
+     "answerTex": "\\text{0.800 m}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "0.800 m",
+        "1.20 m",
+        "1.80 m",
+        "0.600 m",
+        "1.50 m"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 1,
+   "title": "Projectile motion",
+   "topics": [
+    "kin"
+   ],
+   "statement": "<p>A ball is thrown horizontally at 10.0 m/s from a height of 20.0 m. It lands a horizontal distance from the base of:</p>",
+   "solution": "<p>t = √(2h/g) = 2.02 s; x = v<sub>x</sub>t = 20.2 m.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "kin",
+     "prompt": "",
+     "answerTex": "\\text{20.2 m}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "20.2 m",
+        "40.8 m",
+        "10.2 m",
+        "14.3 m",
+        "28.6 m"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 1,
+   "title": "Newton's laws",
+   "topics": [
+    "forces"
+   ],
+   "statement": "<p>A 70.0 kg person stands on a scale in an elevator accelerating upward at 2.00 m/s². The scale reads:</p>",
+   "solution": "<p>N − mg = ma ⇒ N = 70(9.8 + 2.0) = 826 N.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "forces",
+     "prompt": "",
+     "answerTex": "\\text{826 N}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "826 N",
+        "686 N",
+        "546 N",
+        "140 N",
+        "700 N"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 1,
+   "title": "Work–energy",
+   "topics": [
+    "energy"
+   ],
+   "statement": "<p>A 2.00 kg block slides from rest down a rough slope from a height of 3.00 m and reaches the bottom at 5.00 m/s. The work done by friction is:</p>",
+   "solution": "<p>W<sub>f</sub> = ΔK + ΔU = ½(2)(25) − (2)(9.8)(3) = 25 − 58.8 = −33.8 J.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "energy",
+     "prompt": "",
+     "answerTex": "\\text{-33.8 J}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "−33.8 J",
+        "−58.8 J",
+        "−25.0 J",
+        "+33.8 J",
+        "zero"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 1,
+   "title": "Impulse",
+   "topics": [
+    "impulse"
+   ],
+   "statement": "<p>A 0.150 kg ball arrives at 20.0 m/s and is hit straight back at 30.0 m/s. If the contact lasts 2.00 ms, the average force is:</p>",
+   "solution": "<p>Δp = 0.150(30 − (−20)) = 7.50 N·s; F = 7.50/0.00200 = 3750 N.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "impulse",
+     "prompt": "",
+     "answerTex": "\\text{3750 N}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "3750 N",
+        "750 N",
+        "2250 N",
+        "1500 N",
+        "7500 N"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 4.0,
+   "title": "Projectile motion",
+   "topics": [
+    "kin"
+   ],
+   "statement": "<p>A ball is thrown from the roof of a 15.0 m building at 12.0 m/s, 35.0° above the horizontal.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>How long is it in the air? <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>How far from the base of the building does it land? <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find its speed and direction of motion just before impact. Check the speed with energy. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">origin at launch, +y up:  v_x = 9.830 m/s, v_y0 = 6.883 m/s\n(a) −15.0 = 6.883t − 4.9t²  ⇒  4.9t² − 6.883t − 15.0 = 0  ⇒  t = <span class=\"ans\">2.59 s</span> (positive root)        [1.5]\n(b) x = v_x t = 9.830(2.588) = <span class=\"ans\">25.4 m</span>                                                        [1.0]\n(c) v_y = 6.883 − 9.8(2.588) = -18.48 m/s;  v = √(9.830² + -18.48²) = <span class=\"ans\">20.9 m/s at 62.0° below horizontal</span>\n    energy check: ½v² = ½(12²) + 9.8(15) = 219.0  ⇒  v = 20.9 m/s ✓                        [1.5]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.5,
+     "topic": "kin",
+     "prompt": "How long is it in the air?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2.59",
+       "tol": 0.0259,
+       "unit": "s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "2.59\\ \\text{s}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "kin",
+     "prompt": "How far from the base of the building does it land?",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "25.4",
+       "tol": 0.254,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "25.4\\ \\text{m}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.5,
+     "topic": "kin",
+     "prompt": "Find its speed and direction of motion just before impact. Check the speed with energy.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "20.93",
+       "tol": 0.209,
+       "unit": "m/s",
+       "label": "speed"
+      },
+      {
+       "kind": "number",
+       "value": "62",
+       "tol": 0.62,
+       "unit": "° below horizontal",
+       "label": "direction"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{speed}=20.93\\ \\text{m/s},\\quad \\text{direction}=62^\\circ\\ \\text{below horizontal}"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "marks": 4.0,
+   "title": "Connected bodies with friction",
+   "topics": [
+    "forces"
+   ],
+   "statement": "<p>A 5.00 kg block on a 30.0° incline (μ<sub>k</sub> = 0.200) is connected by a string over a light frictionless pulley to a 4.00 kg block hanging freely. The system is released from rest and is observed to move.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Which way does it move? Justify by comparing the driving forces. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the acceleration (FBDs for both blocks required). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the tension. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) hanging weight m₂g = 39.2 N vs incline component m₁g sin30° = 24.5 N ⇒ <span class=\"ans\">the 4.00 kg block descends</span>, block 1 goes up the slope; friction acts down the slope.  [1.0]\n(b) block 1 (x up slope): T − m₁g sinθ − μ_k m₁g cosθ = m₁a      block 2 (down +): m₂g − T = m₂a\n    add: a = (m₂g − m₁g sinθ − μ_k m₁g cosθ)/(m₁ + m₂) = (39.2 − 24.5 − 8.49)/9.00 = <span class=\"ans\">0.690 m/s²</span>   [2.0]\n(c) T = m₂(g − a) = 4.00(9.8 − 0.6903) = <span class=\"ans\">36.4 N</span>                                                [1.0]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">2</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.0,
+     "topic": "forces",
+     "prompt": "Which way does it move? Justify by comparing the driving forces.",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "The 4.00 kg block descends and the 5.00 kg block slides up the incline",
+        "The 5.00 kg block slides down the incline and lifts the 4.00 kg block"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{The 4.00 kg block descends and the 5.00 kg block slides up the incline}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2.0,
+     "topic": "forces",
+     "prompt": "Find the acceleration (FBDs for both blocks required).",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.69",
+       "tol": 0.0069,
+       "unit": "m/s²"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "0.69\\ \\text{m/s}^2"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "forces",
+     "prompt": "Find the tension.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "36.4",
+       "tol": 0.364,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "36.4\\ \\text{N}"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "marks": 4.0,
+   "title": "Energy–momentum chains",
+   "topics": [
+    "impulse"
+   ],
+   "statement": "<p>A 1.50 kg block slides from rest down a frictionless ramp of height 2.00 m, collides with and sticks to a 2.50 kg block at rest on a frictionless floor, and the pair then compresses a spring (k = 800 N/m).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Speed of the 1.50 kg block just before the collision. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Common speed just after. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Maximum compression of the spring. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>Kinetic energy lost in the collision. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) m₁gh = ½m₁v²  ⇒  v = √(2·9.8·2.00) = <span class=\"ans\">6.26 m/s</span>                                           [1.0]\n(b) totally inelastic: m₁v = (m₁ + m₂)u  ⇒  u = 1.50(6.261)/4.00 = <span class=\"ans\">2.35 m/s</span>                        [1.0]\n(c) ½(m₁+m₂)u² = ½kx²  ⇒  x = √(4.00·5.512/800) = <span class=\"ans\">0.166 m</span>                                   [1.0]\n(d) K lost = ½(1.50)(6.261)² − ½(4.00)(2.348)² = 29.40 − 11.02 = <span class=\"ans\">18.4 J</span>                 [1.0]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (d) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.0,
+     "topic": "impulse",
+     "prompt": "Speed of the 1.50 kg block just before the collision.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "6.26",
+       "tol": 0.0626,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "6.26\\ \\text{m/s}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "impulse",
+     "prompt": "Common speed just after.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2.35",
+       "tol": 0.0235,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "2.35\\ \\text{m/s}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "impulse",
+     "prompt": "Maximum compression of the spring.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.166",
+       "tol": 0.00166,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "0.166\\ \\text{m}"
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1.0,
+     "topic": "impulse",
+     "prompt": "Kinetic energy lost in the collision.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "18.4",
+       "tol": 0.184,
+       "unit": "J"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "18.4\\ \\text{J}"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "marks": 4.0,
+   "title": "Rotation: pulleys with mass",
+   "topics": [
+    "torque"
+   ],
+   "statement": "<p>A 3.00 kg block on a frictionless table is tied to a 2.00 kg block hanging over the edge by a string that passes over a pulley, a uniform solid disk of mass 2.00 kg and radius 0.100 m on a frictionless axle. The string does not slip.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Draw FBDs for both blocks and the pulley and write the three equations of motion. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the acceleration. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find both tensions and explain why they differ. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) table block:  T₁ = m₁a        hanging block:  m₂g − T₂ = m₂a        pulley:  (T₂ − T₁)R = Iα = (½MR²)(a/R)   [1.5]\n(b) third equation ⇒ T₂ − T₁ = ½Ma. Add all three: a = m₂g/(m₁ + m₂ + ½M) = 19.6/6.00 = <span class=\"ans\">3.27 m/s²</span>             [1.5]\n(c) T₁ = m₁a = <span class=\"ans\">9.80 N</span>;  T₂ = m₂(g − a) = <span class=\"ans\">13.1 N</span>.  The difference (T₂ − T₁)R = 0.327 N·m is the torque\n    that gives the pulley its angular acceleration; with a massless pulley they would be equal.                    [1.0]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.5,
+     "topic": "torque",
+     "prompt": "Draw FBDs for both blocks and the pulley and write the three equations of motion.",
+     "fields": [],
+     "selfMark": true
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.5,
+     "topic": "torque",
+     "prompt": "Find the acceleration.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3.27",
+       "tol": 0.0327,
+       "unit": "m/s²"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "3.27\\ \\text{m/s}^2"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "torque",
+     "prompt": "Find both tensions and explain why they differ.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "9.8",
+       "tol": 0.098,
+       "unit": "N",
+       "label": "T₁ (table side)"
+      },
+      {
+       "kind": "number",
+       "value": "13.1",
+       "tol": 0.131,
+       "unit": "N",
+       "label": "T₂ (hanging side)"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{T}_1\\text{ (table side)}=9.8\\ \\text{N},\\quad \\text{T}_2\\text{ (hanging side)}=13.1\\ \\text{N}"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "marks": 4.0,
+   "title": "Rolling without slipping",
+   "topics": [
+    "rolling"
+   ],
+   "statement": "<p>A uniform solid cylinder (5.00 kg, radius 0.150 m) is released from rest and rolls without slipping down a 4.00 m long incline at 25.0°.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the acceleration of its centre (FBD plus ΣF = ma and Στ = Iα). <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find its speed at the bottom. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the friction force (magnitude and direction). <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>Find the minimum μ<sub>s</sub> for rolling without slipping. <span class=\"marks\" title=\"0.5 marks\">[0.5]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) along slope: Mg sinθ − f = Ma;  about centre: fR = Iα = (½MR²)(a/R) ⇒ f = ½Ma\n    ⇒ a = g sinθ/(1 + ½) = (2/3)(9.8)sin25° = <span class=\"ans\">2.76 m/s²</span>                                           [1.5]\n(b) v² = 2aL  ⇒  v = √(2·2.761·4.00) = <span class=\"ans\">4.70 m/s</span>   (energy: v = √(4gh/3) with h = 4 sin25° ✓)        [1.0]\n(c) f = ½Ma = Mg sinθ/3 = <span class=\"ans\">6.90 N, up the slope</span> (it provides the torque that spins the cylinder up)      [1.0]\n(d) μ_s ≥ f/N = f/(Mg cosθ) = (1/3)tan25° = <span class=\"ans\">0.155</span>                                                  [0.5]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">1</span> principle and set-up, then working and the final answer with units. (d) <span class=\"mpt\">0.5</span> correct statement with justification.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1.5,
+     "topic": "rolling",
+     "prompt": "Find the acceleration of its centre (FBD plus ΣF = ma and Στ = Iα).",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2.76",
+       "tol": 0.0276,
+       "unit": "m/s²"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "2.76\\ \\text{m/s}^2"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.0,
+     "topic": "rolling",
+     "prompt": "Find its speed at the bottom.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "4.7",
+       "tol": 0.047,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "4.7\\ \\text{m/s}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1.0,
+     "topic": "rolling",
+     "prompt": "Find the friction force (magnitude and direction).",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "6.9",
+       "tol": 0.069,
+       "unit": "N",
+       "label": "f (up the slope)"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{f (up the slope)}=6.9\\ \\text{N}"
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 0.5,
+     "topic": "rolling",
+     "prompt": "Find the minimum μs for rolling without slipping.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.155",
+       "tol": 0.00155,
+       "label": "μₛ"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\mu _s=0.155"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "marks": 4.0,
+   "title": "Static equilibrium: beams",
+   "topics": [
+    "equil"
+   ],
+   "statement": "<p>A uniform 4.00 m beam of mass 25.0 kg is pinned to a wall at one end and held horizontal by a cable from its far end to the wall; the cable makes 40.0° with the beam. A 60.0 kg sign hangs from the beam 3.00 m from the wall.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Draw the extended FBD and find the cable tension. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the horizontal and vertical components of the force the pin exerts on the beam. <span class=\"marks\" title=\"1.5 marks\">[1.5]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Give the magnitude and direction of the pin force. <span class=\"marks\" title=\"0.5 marks\">[0.5]</span></p></li>\n</ol>",
+   "solution": "<div class=\"physics-sol\"><div class=\"eq\">(a) torques about the pin (pin force drops out): T sin40°(4.00) = m_b g(2.00) + m_s g(3.00)\n    T = (490.0 + 1764)/(4.00 sin40°) = <span class=\"ans\">877 N</span>                                            [2.0]\n(b) ΣF_x: R_x − T cos40° = 0  ⇒  R_x = <span class=\"ans\">672 N</span> (toward the beam, i.e. away from the wall)\n    ΣF_y: R_y + T sin40° − m_b g − m_s g = 0  ⇒  R_y = 833.0 − 563.5 = <span class=\"ans\">270 N</span> (up)                 [1.5]\n(c) |R| = √(R_x² + R_y²) = <span class=\"ans\">724 N at 21.9° above the horizontal</span>                                  [0.5]</div></div>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> principle and set-up, then working and the final answer with units. (b) <span class=\"mpt\">1.5</span> principle and set-up, then working and the final answer with units. (c) <span class=\"mpt\">0.5</span> correct statement with justification.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2.0,
+     "topic": "equil",
+     "prompt": "Draw the extended FBD and find the cable tension.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "877",
+       "tol": 8.77,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "877\\ \\text{N}"
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1.5,
+     "topic": "equil",
+     "prompt": "Find the horizontal and vertical components of the force the pin exerts on the beam.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "672",
+       "tol": 6.72,
+       "unit": "N",
+       "label": "Rₓ"
+      },
+      {
+       "kind": "number",
+       "value": "270",
+       "tol": 2.7,
+       "unit": "N",
+       "label": "Rᵧ"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{R}_x=672\\ \\text{N},\\quad \\text{R}_y=270\\ \\text{N}"
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 0.5,
+     "topic": "equil",
+     "prompt": "Give the magnitude and direction of the pin force.",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "723.6",
+       "tol": 7.24,
+       "unit": "N",
+       "label": "magnitude"
+      },
+      {
+       "kind": "number",
+       "value": "21.9",
+       "tol": 0.219,
+       "unit": "° above horizontal",
+       "label": "direction"
+      }
+     ],
+     "selfMark": false,
+     "answerTex": "\\text{magnitude}=723.6\\ \\text{N},\\quad \\text{direction}=21.9^\\circ\\ \\text{above horizontal}"
+    }
+   ]
+  }
+ ]
+}

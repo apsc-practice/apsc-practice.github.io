@@ -1,0 +1,1030 @@
+{
+ "id": "m1",
+ "title": "Practice Midterm 1",
+ "level": "standard",
+ "basis": "2023 Midterm 2 layout",
+ "minutes": 120,
+ "totalMarks": 60,
+ "pdf": "/assets/pdf/APSC171_Test2_Practice_Midterm_1.pdf",
+ "keyPdf": "/assets/pdf/APSC171_Test2_Midterm_1_Solution_Key.pdf",
+ "questions": [
+  {
+   "n": 1,
+   "marks": 7,
+   "title": "Integrals from a graph",
+   "topics": [
+    "props"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>Determine the value of the following integrals, based on the graph of <span class=\"math inline\">f(x)</span> shown at the right. The graph consists of straight line segments and one quarter of a circle centred at the origin.</p>\n<p>Either show your calculations, or add appropriate annotations to the graph to support your answers.</p>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 1\" decoding=\"async\" height=\"262\" loading=\"lazy\" src=\"/assets/figures/m1-q1-f1-74673877bd.svg\" width=\"373\"/></figure>\n</div></div>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">\\displaystyle\\int_{-4}^{0} f(x)\\,dx</span> <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\displaystyle\\int_{-1}^{4} f(x)\\,dx</span> <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p><span class=\"math inline\">\\displaystyle\\int_{2}^{-4} f(x)\\,dx</span> <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>The total area between the graph of <span class=\"math inline\">f</span> and the <span class=\"math inline\">x</span>-axis for <span class=\"math inline\">-4\\le x\\le 4</span>. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(e)\"><span class=\"li-label\">(e)</span><p><span class=\"math inline\">\\displaystyle\\int_{0}^{4} \\big(2f(x)+1\\big)\\,dx</span> <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<figure class=\"fig annotated\"><img src=\"/assets/figures/m1-q1-f1a-0cca1c514d.svg\" width=\"373\" height=\"262\" alt=\"Annotated figure for question 1\" loading=\"lazy\" decoding=\"async\"><figcaption>Annotated figure</figcaption></figure>\n<p>Read each piece as a signed area (above the axis counts <span class=\"math inline\">+</span>, below counts <span class=\"math inline\">-</span>). The line from <span class=\"math inline\">(-2,-2)</span> to <span class=\"math inline\">(0,2)</span> has slope 2, so it crosses the <span class=\"math inline\">x</span>-axis at <span class=\"math inline\">x=-1</span>.</p>\n<div class=\"center\">\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: left;\">interval</th>\n<th style=\"text-align: left;\">shape</th>\n<th style=\"text-align: left;\">signed area</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">[-4,-2]</span></td>\n<td style=\"text-align: left;\">triangle below the axis</td>\n<td style=\"text-align: left;\"><span class=\"math inline\">-\\tfrac12(2)(2)=-2</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">[-2,-1]</span></td>\n<td style=\"text-align: left;\">triangle below the axis</td>\n<td style=\"text-align: left;\"><span class=\"math inline\">-\\tfrac12(1)(2)=-1</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">[-1,0]</span></td>\n<td style=\"text-align: left;\">triangle above the axis</td>\n<td style=\"text-align: left;\"><span class=\"math inline\">+\\tfrac12(1)(2)=+1</span></td>\n</tr>\n<tr class=\"even\">\n<td style=\"text-align: left;\"><span class=\"math inline\">[0,2]</span></td>\n<td style=\"text-align: left;\">quarter circle, radius 2</td>\n<td style=\"text-align: left;\"><span class=\"math inline\">+\\tfrac14\\pi(2)^2=+\\pi</span></td>\n</tr>\n<tr class=\"odd\">\n<td style=\"text-align: left;\"><span class=\"math inline\">[2,4]</span></td>\n<td style=\"text-align: left;\">triangle below the axis</td>\n<td style=\"text-align: left;\"><span class=\"math inline\">-\\tfrac12(2)(2)=-2</span></td>\n</tr>\n</tbody>\n</table>\n</div>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">\\int_{-4}^{0}f\\,dx=-2-1+1=\\boxed{-2}</span>.</p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\int_{-1}^{4}f\\,dx=1+\\pi-2=\\boxed{\\pi-1\\approx 2.142}</span>.</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Reversing the limits flips the sign: <span class=\"math inline\">\\int_{2}^{-4}f\\,dx=-\\int_{-4}^{2}f\\,dx=-(-2-1+1+\\pi)=\\boxed{2-\\pi\\approx -1.142}</span>.</p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>Total (geometric) area counts every piece as positive: <span class=\"math inline\">2+1+1+\\pi+2=\\boxed{6+\\pi\\approx 9.142}</span> square units.</p></li>\n<li data-label=\"(e)\"><span class=\"li-label\">(e)</span><p>Linearity: <span class=\"math inline\">2\\int_0^4 f\\,dx+\\int_0^4 1\\,dx=2(\\pi-2)+4=\\boxed{2\\pi\\approx 6.283}</span>.</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> correct signed areas on <span class=\"math inline\">[-4,0]</span> (including the zero crossing at <span class=\"math inline\">x=-1</span>), <span class=\"mpt\">1</span> answer. (b) <span class=\"mpt\">1</span> quarter-circle area <span class=\"math inline\">\\pi</span>, <span class=\"mpt\">1</span> answer. (c) <span class=\"mpt\">1</span> uses <span class=\"math inline\">\\int_b^a=-\\int_a^b</span>. (d) <span class=\"mpt\">1</span> all areas positive. (e) <span class=\"mpt\">1</span> linearity, including <span class=\"math inline\">\\int_0^4 1\\,dx=4</span>.</p>",
+   "verify": null,
+   "insight": "<p>The most common slip is treating the line on <span class=\"math inline\">[-2,0]</span> as one triangle. Find where it crosses the axis first. In (e), students often forget that the “<span class=\"math inline\">+1</span>” integrates to the <em>length of the interval</em> (4), not to 1.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "props",
+     "prompt": "\\(\\displaystyle\\int_{-4}^{0} f(x)\\,dx\\)",
+     "answerTex": "-2",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-2"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "-2"
+      ],
+      [
+       "-2.0"
+      ]
+     ],
+     "reject": [
+      [
+       "2"
+      ],
+      [
+       "-3"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "props",
+     "prompt": "\\(\\displaystyle\\int_{-1}^{4} f(x)\\,dx\\)",
+     "answerTex": "\\pi-1\\approx 2.142",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "pi-1"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "pi-1"
+      ],
+      [
+       "2.142"
+      ],
+      [
+       "2.14"
+      ]
+     ],
+     "reject": [
+      [
+       "pi+1"
+      ],
+      [
+       "2.1"
+      ],
+      [
+       "1.142"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "props",
+     "prompt": "\\(\\displaystyle\\int_{2}^{-4} f(x)\\,dx\\)",
+     "answerTex": "2-\\pi\\approx -1.142",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2-pi"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "2-pi"
+      ],
+      [
+       "-1.142"
+      ],
+      [
+       "-(pi-2)"
+      ]
+     ],
+     "reject": [
+      [
+       "pi-2"
+      ],
+      [
+       "1.142"
+      ]
+     ]
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1,
+     "topic": "props",
+     "prompt": "Total area between the graph of \\(f\\) and the \\(x\\)-axis for \\(-4\\le x\\le 4\\)",
+     "answerTex": "6+\\pi\\approx 9.142\\text{ square units}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "6+pi"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "6+pi"
+      ],
+      [
+       "9.142"
+      ],
+      [
+       "9.14"
+      ]
+     ],
+     "reject": [
+      [
+       "pi-4"
+      ],
+      [
+       "4+pi"
+      ]
+     ]
+    },
+    {
+     "id": "e",
+     "label": "(e)",
+     "marks": 1,
+     "topic": "props",
+     "prompt": "\\(\\displaystyle\\int_{0}^{4} \\big(2f(x)+1\\big)\\,dx\\)",
+     "answerTex": "2\\pi\\approx 6.283",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2*pi"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "2pi"
+      ],
+      [
+       "2*pi"
+      ],
+      [
+       "6.283"
+      ],
+      [
+       "6.28"
+      ]
+     ],
+     "reject": [
+      [
+       "2pi-3"
+      ],
+      [
+       "2pi-4"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 12,
+   "title": "Three integrals",
+   "topics": [
+    "sub"
+   ],
+   "statement": "<p>Evaluate the following integrals. As always, show your work.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p><span class=\"math inline\">\\displaystyle\\int \\frac{\\sin x}{\\cos^3 x}\\,dx</span> <span class=\"marks\" title=\"4 marks\">[4]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\displaystyle\\int \\frac{(2+\\sqrt{x})^2}{x}\\,dx</span> <span class=\"marks\" title=\"4 marks\">[4]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p><span class=\"math inline\">\\displaystyle\\int_0^{1/2} \\frac{3}{1+4x^2}\\,dx</span> <span class=\"marks\" title=\"4 marks\">[4]</span></p></li>\n</ol>",
+   "solution": "<div class=\"sol-part\"><span class=\"sol-label\">(a)</span><p>The derivative of <span class=\"math inline\">\\cos x</span> (namely <span class=\"math inline\">-\\sin x</span>) sits in the numerator, so substitute <span class=\"math inline\">w=\\cos x</span>: <span class=\"math inline\">dw=-\\sin x\\,dx</span>, i.e. <span class=\"math inline\">\\sin x\\,dx=-dw</span>. <span class=\"math display\">\\int\\frac{\\sin x}{\\cos^3x}\\,dx=\\int \\frac{-dw}{w^3}=-\\int w^{-3}\\,dw=-\\frac{w^{-2}}{-2}+C=\\boxed{\\frac{1}{2\\cos^2x}+C}\\;=\\tfrac12\\sec^2x+C.</span> <em>Equivalent form:</em> <span class=\"math inline\">\\tfrac12\\tan^2x+C</span> is also correct, because <span class=\"math inline\">\\tfrac12\\sec^2x=\\tfrac12\\tan^2x+\\tfrac12</span> differs only by a constant.</p></div>\n<div class=\"sol-part\"><span class=\"sol-label\">(b)</span><p>No substitution is needed. Expand, then split the fraction: <span class=\"math display\">\\frac{(2+\\sqrt x)^2}{x}=\\frac{4+4\\sqrt x+x}{x}=\\frac4x+4x^{-1/2}+1.</span> <span class=\"math display\">\\int\\Big(\\frac4x+4x^{-1/2}+1\\Big)dx=4\\ln|x|+4\\cdot\\frac{x^{1/2}}{1/2}+x+C=\\boxed{4\\ln x+8\\sqrt x+x+C}</span> (The absolute value can be dropped because <span class=\"math inline\">\\sqrt x</span> forces <span class=\"math inline\">x&gt;0</span>.)</p></div>\n<div class=\"sol-part\"><span class=\"sol-label\">(c)</span><p>The form <span class=\"math inline\">\\frac{1}{1+(\\text{something})^2}</span> points to arctan, since <span class=\"math inline\">\\frac{d}{dx}\\arctan x=\\frac{1}{1+x^2}</span>. Write <span class=\"math inline\">4x^2=(2x)^2</span> and let <span class=\"math inline\">w=2x</span>, <span class=\"math inline\">dw=2\\,dx</span>. Convert the bounds: <span class=\"math inline\">x=0\\Rightarrow w=0</span>, <span class=\"math inline\">x=\\tfrac12\\Rightarrow w=1</span>. <span class=\"math display\">\\int_0^{1/2}\\frac{3}{1+(2x)^2}\\,dx=\\frac32\\int_0^1\\frac{dw}{1+w^2}=\\frac32\\Big[\\arctan w\\Big]_0^1=\\frac32\\Big(\\frac\\pi4-0\\Big)=\\boxed{\\frac{3\\pi}{8}\\approx 1.178}</span></p></div>",
+   "marking": "<p>Each part <span class=\"mpt\">4</span>: <span class=\"mpt\">1</span> choose the method (substitution, expand, or arctan form) and set it up, including <span class=\"math inline\">dw</span>; <span class=\"mpt\">1</span> correct transformed integral; <span class=\"mpt\">1</span> correct antiderivative; <span class=\"mpt\">1</span> final answer (with <span class=\"math inline\">+C</span> for (a) and (b); correct bounds or back-substitution for (c)). Missing <span class=\"math inline\">+C</span>: <span class=\"math inline\">-\\tfrac12</span>.</p>",
+   "verify": "<p>(a) <span class=\"math inline\">\\frac{d}{dx}\\big[\\tfrac12(\\cos x)^{-2}\\big]=\\tfrac12(-2)(\\cos x)^{-3}(-\\sin x)=\\frac{\\sin x}{\\cos^3x}</span> ✓ (b) <span class=\"math inline\">\\frac{d}{dx}[4\\ln x+8x^{1/2}+x]=\\frac4x+\\frac{4}{\\sqrt x}+1=\\frac{4+4\\sqrt x+x}{x}</span> ✓ (c) Numerically, the integrand falls from 3 to 1.5 on an interval of width 0.5, so the value must lie between <span class=\"math inline\">0.75</span> and <span class=\"math inline\">1.5</span>. <span class=\"math inline\">1.178</span> fits.</p>",
+   "insight": "<p><strong>Recognition:</strong> (a) “a function and its derivative” <span class=\"math inline\">\\Rightarrow</span> substitution; (b) a binomial over a power <span class=\"math inline\">\\Rightarrow</span> expand first; (c) <span class=\"math inline\">\\frac{1}{1+(kx)^2}</span> <span class=\"math inline\">\\Rightarrow</span> <span class=\"math inline\">\\frac1k\\arctan(kx)</span>. For definite integrals with substitution, either convert the bounds (as above) or back-substitute before plugging in. Never mix the two.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 4,
+     "topic": "sub",
+     "prompt": "\\(\\displaystyle\\int \\frac{\\sin x}{\\cos^3 x}\\,dx\\)",
+     "answerTex": "\\dfrac{1}{2\\cos^2 x}+C=\\tfrac12\\sec^2x+C",
+     "fields": [
+      {
+       "kind": "antiderivative",
+       "value": "1/(2*cos(x)^2)",
+       "var": "x",
+       "domain": [
+        -1.2,
+        1.2
+       ],
+       "requireC": true
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "1/(2cos^2 x)+C"
+      ],
+      [
+       "sec(x)^2/2 + C"
+      ],
+      [
+       "tan^2(x)/2 + C"
+      ],
+      [
+       "1/(2cos(x)^2) + C"
+      ]
+     ],
+     "reject": [
+      [
+       "1/(2cos(x)^2)"
+      ],
+      [
+       "-1/(2cos(x)^2) + C"
+      ],
+      [
+       "1/(4cos(x)^4) + C"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 4,
+     "topic": "sub",
+     "prompt": "\\(\\displaystyle\\int \\frac{(2+\\sqrt{x})^2}{x}\\,dx\\)",
+     "answerTex": "4\\ln x+8\\sqrt{x}+x+C",
+     "fields": [
+      {
+       "kind": "antiderivative",
+       "value": "4*ln(x)+8*sqrt(x)+x",
+       "var": "x",
+       "domain": [
+        0.2,
+        6
+       ],
+       "requireC": true
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "4ln x + 8sqrt(x) + x + C"
+      ],
+      [
+       "4ln|x| + 8x^(1/2) + x + C"
+      ]
+     ],
+     "reject": [
+      [
+       "4ln(x) + 8sqrt(x) + x"
+      ],
+      [
+       "4ln(x) + 2sqrt(x) + x + C"
+      ],
+      [
+       "4ln(x) + 8sqrt(x) + C"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 4,
+     "topic": "sub",
+     "prompt": "\\(\\displaystyle\\int_0^{1/2} \\frac{3}{1+4x^2}\\,dx\\)",
+     "answerTex": "\\dfrac{3\\pi}{8}\\approx 1.178",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3*pi/8"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "3pi/8"
+      ],
+      [
+       "1.178"
+      ],
+      [
+       "1.18"
+      ]
+     ],
+     "reject": [
+      [
+       "3pi/4"
+      ],
+      [
+       "0.695"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 7,
+   "title": "x sec²x by parts",
+   "topics": [
+    "parts"
+   ],
+   "statement": "<p>Consider the integral <span class=\"math inline\">\\displaystyle\\int x\\sec^2(x)\\,dx</span>.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Evaluate the indefinite integral. <span class=\"marks\" title=\"5 marks\">[5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Determine by differentiating whether or not your answer to part (a) is correct. State your conclusion clearly for the grader. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Use your result to find the exact value of <span class=\"math inline\">\\displaystyle\\int_0^{\\pi/4}x\\sec^2(x)\\,dx</span>, then give a decimal approximation. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<div class=\"sol-part\"><span class=\"sol-label\">(a)</span><p>This is a product of an algebraic factor and a function we can integrate (<span class=\"math inline\">\\sec^2x</span>), and there is no substitution, so use <strong>integration by parts</strong>. Let <span class=\"math display\">u=x\\;\\Rightarrow\\;du=dx,\\qquad dv=\\sec^2x\\,dx\\;\\Rightarrow\\;v=\\tan x.</span> <span class=\"math display\">\\int x\\sec^2x\\,dx=x\\tan x-\\int\\tan x\\,dx.</span> For <span class=\"math inline\">\\int\\tan x\\,dx=\\int\\frac{\\sin x}{\\cos x}dx</span>, substitute <span class=\"math inline\">w=\\cos x</span>, <span class=\"math inline\">dw=-\\sin x\\,dx</span>: <span class=\"math inline\">\\int\\frac{-dw}{w}=-\\ln|w|=-\\ln|\\cos x|</span>. Therefore <span class=\"math display\">\\int x\\sec^2x\\,dx=x\\tan x-\\big(-\\ln|\\cos x|\\big)+C=\\boxed{x\\tan x+\\ln|\\cos x|+C}</span></p></div>\n<div class=\"sol-part\"><span class=\"sol-label\">(b)</span><p><span class=\"math inline\">\\dfrac{d}{dx}\\Big[x\\tan x+\\ln|\\cos x|+C\\Big]=\\underbrace{\\tan x+x\\sec^2x}_{\\text{product rule}}+\\dfrac{-\\sin x}{\\cos x}=\\tan x+x\\sec^2x-\\tan x=x\\sec^2x.</span><br/>\nThis is the original integrand, so <strong>part (a) is correct.</strong></p></div>\n<div class=\"sol-part\"><span class=\"sol-label\">(c)</span><p><span class=\"math inline\">\\Big[x\\tan x+\\ln|\\cos x|\\Big]_0^{\\pi/4}=\\Big(\\tfrac\\pi4\\cdot1+\\ln\\tfrac{\\sqrt2}{2}\\Big)-\\big(0+\\ln1\\big)=\\boxed{\\tfrac{\\pi}{4}-\\tfrac 12\\ln 2\\approx 0.4388}</span> (using <span class=\"math inline\">\\ln\\frac{\\sqrt2}{2}=\\ln 2^{-1/2}=-\\tfrac12\\ln2</span>).</p></div>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> identifies parts with a sensible <span class=\"math inline\">u</span> and <span class=\"math inline\">dv</span>; <span class=\"mpt\">1</span> correct <span class=\"math inline\">du</span> and <span class=\"math inline\">v</span>; <span class=\"mpt\">1</span> correct <span class=\"math inline\">uv-\\int v\\,du</span>; <span class=\"mpt\">1</span> <span class=\"math inline\">\\int\\tan x\\,dx=-\\ln|\\cos x|</span>; <span class=\"mpt\">1</span> final answer with <span class=\"math inline\">+C</span>. (b) <span class=\"mpt\">1</span> product rule done correctly <em>and</em> a clear stated conclusion (no conclusion, no mark). (c) <span class=\"mpt\">1</span> correct evaluation.</p>",
+   "verify": null,
+   "insight": "<p>Choosing <span class=\"math inline\">u=\\sec^2x</span>, <span class=\"math inline\">dv=x\\,dx</span> makes things worse (<span class=\"math inline\">\\int\\frac{x^2}{2}\\cdot 2\\sec^2x\\tan x\\,dx</span>). Pick <span class=\"math inline\">u</span> so that <span class=\"math inline\">du</span> is simpler. Here <span class=\"math inline\">x\\to 1</span>. Part (b) is free marks if you state the conclusion in words, so always write “this is the original integrand, so (a) is correct.”</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 5,
+     "topic": "parts",
+     "prompt": "\\(\\displaystyle\\int x\\sec^2(x)\\,dx\\)",
+     "answerTex": "x\\tan x+\\ln|\\cos x|+C",
+     "fields": [
+      {
+       "kind": "antiderivative",
+       "value": "x*tan(x)+ln(abs(cos(x)))",
+       "var": "x",
+       "domain": [
+        -1.2,
+        1.2
+       ],
+       "requireC": true
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "x tan x + ln|cos x| + C"
+      ],
+      [
+       "x tan(x) + ln(cos(x)) + C"
+      ],
+      [
+       "x tan(x) - ln|sec(x)| + C"
+      ]
+     ],
+     "reject": [
+      [
+       "x tan x - ln|cos x| + C"
+      ],
+      [
+       "x tan(x) + ln(abs(cos(x)))"
+      ],
+      [
+       "x tan(x) + C"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "parts",
+     "prompt": "Differentiate your answer to (a) and state clearly whether it is correct",
+     "answerTex": "\\tfrac{d}{dx}\\big[x\\tan x+\\ln|\\cos x|\\big]=\\tan x+x\\sec^2x-\\tan x=x\\sec^2x,\\text{ so (a) is correct}",
+     "fields": [],
+     "selfMark": true,
+     "accept": [],
+     "reject": []
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "parts",
+     "prompt": "\\(\\displaystyle\\int_0^{\\pi/4}x\\sec^2(x)\\,dx\\) (exact value or a decimal)",
+     "answerTex": "\\tfrac{\\pi}{4}-\\tfrac12\\ln 2\\approx 0.4388",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "pi/4-ln(2)/2"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "pi/4 - ln(2)/2"
+      ],
+      [
+       "0.4388"
+      ],
+      [
+       "0.439"
+      ],
+      [
+       "pi/4 + ln(sqrt(2)/2)"
+      ]
+     ],
+     "reject": [
+      [
+       "pi/4 + ln(2)/2"
+      ],
+      [
+       "0.785"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 8,
+   "title": "Flow-rate table",
+   "topics": [
+    "riemann"
+   ],
+   "statement": "<p>A pump fills a storage tank. The flow rate <span class=\"math inline\">r(t)</span> into the tank, in <strong>litres per minute</strong>, is recorded every 10 <strong>seconds</strong>:</p>\n<div class=\"center\">\n<table>\n<thead>\n<tr class=\"header\">\n<th style=\"text-align: left;\">Time <span class=\"math inline\">t</span> (s)</th>\n<th style=\"text-align: center;\">0</th>\n<th style=\"text-align: center;\">10</th>\n<th style=\"text-align: center;\">20</th>\n<th style=\"text-align: center;\">30</th>\n<th style=\"text-align: center;\">40</th>\n<th style=\"text-align: center;\">50</th>\n<th style=\"text-align: center;\">60</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td style=\"text-align: left;\">Flow rate <span class=\"math inline\">r(t)</span> (L/min)</td>\n<td style=\"text-align: center;\">12.0</td>\n<td style=\"text-align: center;\">15.6</td>\n<td style=\"text-align: center;\">18.0</td>\n<td style=\"text-align: center;\">19.2</td>\n<td style=\"text-align: center;\">19.8</td>\n<td style=\"text-align: center;\">20.1</td>\n<td style=\"text-align: center;\">20.2</td>\n</tr>\n</tbody>\n</table>\n</div>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The flow rate increased throughout the minute. Use LEFT(6) and RIGHT(6) to give lower and upper estimates of the total volume pumped during this minute. Include units. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Use a trapezoidal sum with 6 intervals, TRAP(6), to estimate the total volume pumped. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Is it possible to compute a midpoint estimate MID(3) from this table? If so, compute it; if not, explain why not. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>The data suggest that <span class=\"math inline\">r(t)</span> is concave down. Based on this, which of your estimates from (b) and (c) is an underestimate? Give a one-line reason. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<p><strong>Units first.</strong> <span class=\"math inline\">\\int r(t)\\,dt</span> has units (L/min)<span class=\"math inline\">\\times</span>(time). With <span class=\"math inline\">t</span> in seconds we must convert: <span class=\"math inline\">\\Delta t=10\\text{ s}=\\tfrac16</span> min.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Since <span class=\"math inline\">r</span> is increasing, LEFT uses the smallest value on each interval (an underestimate) and RIGHT uses the largest (an overestimate). <span class=\"math display\">\\text{LEFT}(6)=\\tfrac16(12.0+15.6+18.0+19.2+19.8+20.1)=\\tfrac16(104.7)=\\boxed{17.45\\text{ L}}\\ \\text{(lower)}</span> <span class=\"math display\">\\text{RIGHT}(6)=\\tfrac16(15.6+18.0+19.2+19.8+20.1+20.2)=\\tfrac16(112.9)=\\boxed{18.82\\text{ L}}\\ \\text{(upper)}</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p><span class=\"math inline\">\\text{TRAP}(6)=\\dfrac{\\text{LEFT}(6)+\\text{RIGHT}(6)}{2}=\\dfrac{17.45+18.817}{2}=\\boxed{18.13\\text{ L}}</span>.</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p><strong>Yes.</strong> With <span class=\"math inline\">n=3</span>, each interval is 20 s <span class=\"math inline\">=\\tfrac13</span> min long and the midpoints are <span class=\"math inline\">t=10,30,50</span> s. All three are in the table. <span class=\"math display\">\\text{MID}(3)=\\tfrac13\\big(r(10)+r(30)+r(50)\\big)=\\tfrac13(15.6+19.2+20.1)=\\tfrac13(54.9)=\\boxed{18.30\\text{ L}}</span></p></li>\n<li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>For a concave-down function, each trapezoid’s top edge (a chord) lies <em>below</em> the curve, so <strong>TRAP(6) underestimates</strong> and MID overestimates. The true volume is therefore roughly between 18.13 L and 18.30 L.</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> converts 10 s to <span class=\"math inline\">\\tfrac16</span> min (or converts the rates to L/s); <span class=\"mpt\">1</span> correct LEFT and RIGHT; <span class=\"mpt\">1</span> correctly labels lower and upper, with units. (b) <span class=\"mpt\">1</span> method; <span class=\"mpt\">1</span> value with units. (c) <span class=\"mpt\">1</span> “yes” with the correct midpoints; <span class=\"mpt\">1</span> value using <span class=\"math inline\">\\Delta t=\\tfrac13</span> min. (d) <span class=\"mpt\">1</span> TRAP with the chord/concavity reason. <em>Forgetting the unit conversion costs 1 mark once (answers would be 60<span class=\"math inline\">\\times</span> too large).</em></p>",
+   "verify": null,
+   "insight": "<p>This is the same trap as the 2023 RPM question: the rate’s time unit (per minute) doesn’t match the table’s time unit (seconds). Always write <span class=\"math inline\">\\Delta t</span> <em>with units</em> before summing. In (c), MID(<span class=\"math inline\">n</span>) is possible whenever the table contains the midpoints of the <span class=\"math inline\">n</span> intervals. Using every second data point is a standard trick.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "riemann",
+     "prompt": "Lower and upper estimates of the volume pumped (LEFT(6) and RIGHT(6))",
+     "answerTex": "\\text{LEFT}(6)=17.45\\text{ L (lower)},\\quad \\text{RIGHT}(6)\\approx 18.82\\text{ L (upper)}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "104.7/6",
+       "unit": "L",
+       "label": "Lower estimate, LEFT(6)"
+      },
+      {
+       "kind": "number",
+       "value": "112.9/6",
+       "unit": "L",
+       "label": "Upper estimate, RIGHT(6)"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "17.45",
+       "18.82"
+      ],
+      [
+       "104.7/6",
+       "112.9/6"
+      ],
+      [
+       "17.450",
+       "18.817"
+      ]
+     ],
+     "reject": [
+      [
+       "1047",
+       "1129"
+      ],
+      [
+       "18.82",
+       "17.45"
+      ],
+      [
+       "104.7",
+       "112.9"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "riemann",
+     "prompt": "TRAP(6) estimate of the volume pumped",
+     "answerTex": "\\text{TRAP}(6)\\approx 18.13\\text{ L}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "217.6/12",
+       "unit": "L"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "18.13"
+      ],
+      [
+       "18.1"
+      ],
+      [
+       "217.6/12"
+      ]
+     ],
+     "reject": [
+      [
+       "1088"
+      ],
+      [
+       "18.82"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "riemann",
+     "prompt": "Can MID(3) be computed from the table? If so, its value (your reason is marked against the scheme)",
+     "answerTex": "\\text{Yes: MID}(3)=\\tfrac13(15.6+19.2+20.1)=18.30\\text{ L}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "answer": 0,
+       "label": "Possible?"
+      },
+      {
+       "kind": "number",
+       "value": "54.9/3",
+       "unit": "L",
+       "label": "MID(3)"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "Yes",
+       "18.30"
+      ],
+      [
+       "Yes",
+       "18.3"
+      ]
+     ],
+     "reject": [
+      [
+       "No",
+       "18.30"
+      ],
+      [
+       "Yes",
+       "9.15"
+      ]
+     ]
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1,
+     "topic": "riemann",
+     "prompt": "Which estimate from (b) and (c) is an underestimate? (Your one-line reason is marked against the scheme.)",
+     "answerTex": "\\text{TRAP}(6)\\text{ (concave down: each chord lies below the curve)}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "TRAP(6)",
+        "MID(3)"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "TRAP(6)"
+      ]
+     ],
+     "reject": [
+      [
+       "MID(3)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 7,
+   "title": "Window design",
+   "topics": [
+    "optim"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>A window is made in the shape of a rectangle topped by an <strong>equilateral triangle</strong>. The top side of the rectangle is one side of the triangle (see the figure). The <strong>outer frame</strong> of the window (its perimeter, not counting the bar between the rectangle and the triangle) is made from exactly 6 m of material.</p>\n<p>Find the width <span class=\"math inline\">x</span> and the rectangle height <span class=\"math inline\">h</span> that let in the most light (that is, that maximize the total area of the window), and compute that area. Record your values to three decimal places. <strong>You must justify that your answer is a maximum.</strong></p>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 5\" decoding=\"async\" height=\"281\" loading=\"lazy\" src=\"/assets/figures/m1-q5-f1-30c2ecb9f4.svg\" width=\"211\"/></figure>\n</div></div>\n<p class=\"marks-line\"><span class=\"marks\">[7 marks]</span></p>",
+   "solution": "<p><strong>1. Quantity to maximize:</strong> total area <span class=\"math inline\">A</span>. <strong>2. Variables:</strong> width <span class=\"math inline\">x</span>, rectangle height <span class=\"math inline\">h</span> (m).<br/>\n<strong>3. Constraint (outer frame):</strong> bottom <span class=\"math inline\">x</span>, two sides <span class=\"math inline\">2h</span>, two slanted sides <span class=\"math inline\">2x</span>: <span class=\"math display\">3x+2h=6\\quad\\Longrightarrow\\quad h=\\frac{6-3x}{2}.</span> <strong>4. Objective:</strong> the rectangle has area <span class=\"math inline\">xh</span> and an equilateral triangle of side <span class=\"math inline\">x</span> has height <span class=\"math inline\">\\tfrac{\\sqrt3}{2}x</span>, so its area is <span class=\"math inline\">\\tfrac12 x\\cdot\\tfrac{\\sqrt3}{2}x=\\tfrac{\\sqrt3}{4}x^2</span>. <span class=\"math display\">A(x)=x\\cdot\\frac{6-3x}{2}+\\frac{\\sqrt3}{4}x^2=3x-\\frac32x^2+\\frac{\\sqrt3}{4}x^2.</span> <strong>5. Domain:</strong> we need <span class=\"math inline\">x\\ge0</span> and <span class=\"math inline\">h\\ge0</span>, i.e. <span class=\"math inline\">0\\le x\\le 2</span>.<br/>\n<strong>6. Critical points:</strong> <span class=\"math inline\">A'(x)=3-3x+\\frac{\\sqrt3}{2}x=0\\;\\Rightarrow\\;x\\big(3-\\tfrac{\\sqrt3}{2}\\big)=3\\;\\Rightarrow\\;x=\\dfrac{3}{3-\\sqrt3/2}=\\dfrac{6}{6-\\sqrt3}=\\dfrac{12+2\\sqrt3}{11}\\approx 1.40583.</span><br/>\n<strong>7. Justify the maximum:</strong> <span class=\"math inline\">A''(x)=-3+\\frac{\\sqrt3}{2}\\approx-2.13&lt;0</span> for all <span class=\"math inline\">x</span>, so <span class=\"math inline\">A</span> is concave down and the single critical point is the <em>global</em> maximum. (Endpoint check also works: <span class=\"math inline\">A(0)=0</span>, <span class=\"math inline\">A(2)=\\sqrt3\\approx1.732</span>, both smaller.)<br/>\n<strong>8. Values:</strong> <span class=\"math inline\">h=\\dfrac{6-3(1.40583)}{2}\\approx 0.89126</span>,  <span class=\"math inline\">A\\approx 3(1.40583)-\\big(1.5-0.43301\\big)(1.40583)^2\\approx 2.10874</span>. <span class=\"math display\">\\boxed{x\\approx 1.406\\text{ m},\\quad h\\approx 0.891\\text{ m},\\quad A_{\\max}\\approx 2.109\\text{ m}^2}</span></p>\n<div class=\"center\">\n<figure class=\"fig\"><img alt=\"Annotated figure for question 5\" decoding=\"async\" height=\"238\" loading=\"lazy\" src=\"/assets/figures/m1-q5-f2-79fa434235.svg\" width=\"465\"/></figure>\n</div>",
+   "marking": "<p><span class=\"mpt\">1</span> constraint <span class=\"math inline\">3x+2h=6</span> <span class=\"mpt\">1</span> area formula including <span class=\"math inline\">\\frac{\\sqrt3}{4}x^2</span> <span class=\"mpt\">1</span> <span class=\"math inline\">A</span> in one variable with domain <span class=\"math inline\">[0,2]</span> <span class=\"mpt\">1</span> correct <span class=\"math inline\">A'(x)</span> <span class=\"mpt\">1</span> critical point <span class=\"mpt\">1</span> justification of the maximum (second derivative or endpoints) <span class=\"mpt\">1</span> final <span class=\"math inline\">x</span>, <span class=\"math inline\">h</span>, <span class=\"math inline\">A</span> with units.</p>",
+   "verify": "<p>Plugging back in: <span class=\"math inline\">3(1.40583)+2(0.89126)=4.2175+1.7825=6.000</span> m of frame ✓. A nearby value <span class=\"math inline\">x=1.3</span> gives <span class=\"math inline\">A=2.097</span> and <span class=\"math inline\">x=1.5</span> gives <span class=\"math inline\">A=2.099</span>. Both are smaller, consistent with a maximum.</p>",
+   "insight": "<p>The usual mistake is the perimeter: the dashed bar is <em>not</em> part of the outer frame, and the triangle contributes <strong>two</strong> sides of length <span class=\"math inline\">x</span>. Always say what each term in the constraint represents.</p>",
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 7,
+     "topic": "optim",
+     "prompt": "Optimal width \\(x\\), rectangle height \\(h\\), and the maximum area (your justification of the maximum is marked against the scheme)",
+     "answerTex": "x=\\tfrac{12+2\\sqrt3}{11}\\approx 1.406\\text{ m},\\quad h=\\tfrac{15-3\\sqrt3}{11}\\approx 0.891\\text{ m},\\quad A_{\\max}=\\tfrac{18+3\\sqrt3}{11}\\approx 2.109\\text{ m}^2",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "(12+2*sqrt(3))/11",
+       "unit": "m",
+       "label": "Optimal width x"
+      },
+      {
+       "kind": "number",
+       "value": "(15-3*sqrt(3))/11",
+       "unit": "m",
+       "label": "Optimal height h"
+      },
+      {
+       "kind": "number",
+       "value": "(18+3*sqrt(3))/11",
+       "unit": "m²",
+       "label": "Maximum area"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "1.406",
+       "0.891",
+       "2.109"
+      ],
+      [
+       "(12+2sqrt(3))/11",
+       "(15-3sqrt(3))/11",
+       "(18+3sqrt(3))/11"
+      ],
+      [
+       "6/(6-sqrt(3))",
+       "3-1.5*6/(6-sqrt(3))",
+       "2.1087"
+      ]
+     ],
+     "reject": [
+      [
+       "0.957",
+       "1.086",
+       "1.436"
+      ],
+      [
+       "1.5",
+       "0.75",
+       "2.25"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 6,
+   "title": "Spotlight shadow",
+   "topics": [
+    "rates"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>A spotlight sits on the ground and shines toward a vertical wall 12 m away. A person 2 m tall walks from the spotlight directly toward the wall at a constant 1.6 m/s, casting a shadow on the wall.</p>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 6\" decoding=\"async\" height=\"244\" loading=\"lazy\" src=\"/assets/figures/m1-q6-f1-1e4c5e1d90.svg\" width=\"432\"/></figure>\n</div></div>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>How fast is the height of the shadow on the wall changing when the person is <strong>4 m from the wall</strong>? <span class=\"marks\" title=\"5 marks\">[5]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>As the person continues toward the wall, does the shadow shrink faster or more slowly? Justify briefly. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n</ol>",
+   "solution": "<p><strong>Variables:</strong> <span class=\"math inline\">x</span> = distance from the spotlight to the person, <span class=\"math inline\">y</span> = shadow height on the wall. Known: <span class=\"math inline\">\\frac{dx}{dt}=+1.6</span> m/s (moving away from the light). Want: <span class=\"math inline\">\\frac{dy}{dt}</span>.<br/>\n<strong>Always-true relation (similar triangles):</strong> the light ray through the top of the head gives <span class=\"math display\">\\frac{y}{12}=\\frac{2}{x}\\quad\\Longrightarrow\\quad y=\\frac{24}{x}.</span> <strong>Differentiate with respect to <span class=\"math inline\">t</span>:</strong> <span class=\"math inline\">\\dfrac{dy}{dt}=-\\dfrac{24}{x^2}\\dfrac{dx}{dt}</span>.<br/>\n<strong>Substitute at the instant:</strong> 4 m from the wall means <span class=\"math inline\">x=12-4=8</span> m: <span class=\"math display\">\\frac{dy}{dt}=-\\frac{24}{8^2}(1.6)=\\boxed{-0.600\\text{ m/s}}</span> The shadow is shrinking at <span class=\"math inline\">0.600</span> m/s.</p>\n<p>(b) <span class=\"math inline\">\\left|\\frac{dy}{dt}\\right|=\\frac{24(1.6)}{x^2}=\\frac{38.4}{x^2}</span> decreases as <span class=\"math inline\">x</span> increases, so the shadow shrinks <strong>more slowly</strong> as the person nears the wall (e.g. <span class=\"math inline\">0.384</span> m/s at <span class=\"math inline\">x=10</span>).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> diagram/variables with known and wanted rates; <span class=\"mpt\">1</span> similar-triangle relation; <span class=\"mpt\">1</span> correct implicit differentiation in <span class=\"math inline\">t</span>; <span class=\"mpt\">1</span> uses <span class=\"math inline\">x=8</span> (not 4); <span class=\"mpt\">1</span> answer with sign/units and interpretation. (b) <span class=\"mpt\">1</span> reasoning from the formula.</p>",
+   "verify": null,
+   "insight": "<p>“4 m from the wall” is not <span class=\"math inline\">x</span>. Translate every given distance into your variables before substituting. Also, never substitute <span class=\"math inline\">x=8</span> <em>before</em> differentiating, or the derivative becomes zero.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 5,
+     "topic": "rates",
+     "prompt": "Rate of change of the shadow height, \\(\\dfrac{dy}{dt}\\), when the person is 4 m from the wall",
+     "answerTex": "\\dfrac{dy}{dt}=-0.600\\text{ m/s (the shadow shrinks at 0.600 m/s)}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-0.6",
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "-0.6"
+      ],
+      [
+       "-0.600"
+      ],
+      [
+       "-3/5"
+      ]
+     ],
+     "reject": [
+      [
+       "0.6"
+      ],
+      [
+       "-2.4"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "rates",
+     "prompt": "As the person keeps walking toward the wall, the shadow shrinks… (your justification is marked against the scheme)",
+     "answerTex": "\\text{more slowly, since }\\left|\\tfrac{dy}{dt}\\right|=\\tfrac{38.4}{x^2}\\text{ decreases as }x\\text{ grows}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Faster",
+        "More slowly"
+       ],
+       "answer": 1
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "More slowly"
+      ]
+     ],
+     "reject": [
+      [
+       "Faster"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 7,
+   "title": "x²y + y³ = 10",
+   "topics": [
+    "implicit"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>The relation <span class=\"math inline\">x^2y+y^3=10</span> defines the curve drawn at the right.</p>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 7\" decoding=\"async\" height=\"207\" loading=\"lazy\" src=\"/assets/figures/m1-q7-f1-a71a42552a.svg\" width=\"340\"/></figure>\n</div></div>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find a formula for <span class=\"math inline\">\\dfrac{dy}{dx}</span> at points on this curve. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Verify that <span class=\"math inline\">(3,1)</span> lies on the curve. Find the equation of the tangent line at <span class=\"math inline\">(3,1)</span>, and use it to estimate the <span class=\"math inline\">y</span>-value on the curve at <span class=\"math inline\">x=3.1</span>. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Find the coordinates of every point on the curve where the tangent line is horizontal. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<figure class=\"fig annotated\"><img src=\"/assets/figures/m1-q7-f1a-ce5f98fe3d.svg\" width=\"340\" height=\"207\" alt=\"Annotated figure for question 7\" loading=\"lazy\" decoding=\"async\"><figcaption>Annotated figure</figcaption></figure>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Differentiate both sides with respect to <span class=\"math inline\">x</span>, treating <span class=\"math inline\">y</span> as a function of <span class=\"math inline\">x</span> (product rule on <span class=\"math inline\">x^2y</span>, chain rule on <span class=\"math inline\">y^3</span>): <span class=\"math display\">2xy+x^2\\frac{dy}{dx}+3y^2\\frac{dy}{dx}=0\\;\\Longrightarrow\\;\\frac{dy}{dx}(x^2+3y^2)=-2xy\\;\\Longrightarrow\\;\\boxed{\\frac{dy}{dx}=\\frac{-2xy}{x^2+3y^2}}</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Check: <span class=\"math inline\">3^2(1)+1^3=10</span> ✓. Slope: <span class=\"math inline\">\\frac{-2(3)(1)}{9+3}=-\\frac12</span>. Tangent: <span class=\"math inline\">\\boxed{y=-\\tfrac 12(x-3)+1}</span>.<br/>\nEstimate: <span class=\"math inline\">y(3.1)\\approx-\\tfrac12(0.1)+1=\\boxed{0.950}</span>. (The true value is <span class=\"math inline\">0.9511</span>.)</p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Horizontal tangent <span class=\"math inline\">\\Leftrightarrow \\frac{dy}{dx}=0 \\Leftrightarrow -2xy=0</span> (the denominator <span class=\"math inline\">x^2+3y^2</span> is never 0 on the curve), so <span class=\"math inline\">x=0</span> or <span class=\"math inline\">y=0</span>. <span class=\"math inline\">y=0</span> gives <span class=\"math inline\">0=10</span>, impossible. <span class=\"math inline\">x=0</span> gives <span class=\"math inline\">y^3=10</span>, so <span class=\"math inline\">y=\\sqrt[3]{10}</span>. <span class=\"math display\">\\boxed{(0,\\ \\sqrt[3]{10})\\approx(0,\\ 2.154)}</span> This is the single peak of the curve, as the graph confirms.</p></li>\n</ol>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> product rule on <span class=\"math inline\">x^2y</span>; <span class=\"mpt\">1</span> chain rule on <span class=\"math inline\">y^3</span>; <span class=\"mpt\">1</span> solved for <span class=\"math inline\">\\frac{dy}{dx}</span>. (b) <span class=\"mpt\">1</span> slope and tangent line; <span class=\"mpt\">1</span> estimate. (c) <span class=\"mpt\">1</span> sets the numerator to 0 and considers both cases; <span class=\"mpt\">1</span> correct point, rejecting <span class=\"math inline\">y=0</span>.</p>",
+   "verify": null,
+   "insight": "<p>Setting <span class=\"math inline\">\\frac{dy}{dx}=0</span> gives a <em>condition</em>, not a point. You must substitute back into the original relation to find which points actually lie on the curve (here the case <span class=\"math inline\">y=0</span> gives none). Missing or extra solutions cost marks on these questions.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "implicit",
+     "prompt": "\\(\\dfrac{dy}{dx}\\) in terms of \\(x\\) and \\(y\\)",
+     "answerTex": "\\dfrac{dy}{dx}=\\dfrac{-2xy}{x^2+3y^2}",
+     "fields": [
+      {
+       "kind": "expr",
+       "value": "-2*x*y/(x^2+3*y^2)",
+       "vars": {
+        "x": [
+         -3,
+         3
+        ],
+        "y": [
+         0.4,
+         2
+        ]
+       },
+       "label": "dy/dx ="
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "-2xy/(x^2+3y^2)"
+      ],
+      [
+       "dy/dx = -2x y/(x^2 + 3y^2)"
+      ],
+      [
+       "2xy/(-x^2-3y^2)"
+      ]
+     ],
+     "reject": [
+      [
+       "2xy/(x^2+3y^2)"
+      ],
+      [
+       "-(2xy+3y^2)/x^2"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "implicit",
+     "prompt": "Tangent line at \\((3,1)\\) and the estimate of \\(y\\) at \\(x=3.1\\) (the check that \\((3,1)\\) is on the curve is marked against the scheme)",
+     "answerTex": "y=-\\tfrac12(x-3)+1,\\quad y(3.1)\\approx 0.950",
+     "fields": [
+      {
+       "kind": "expr",
+       "value": "-(x-3)/2+1",
+       "vars": {
+        "x": [
+         -5,
+         5
+        ]
+       },
+       "label": "Tangent line: y ="
+      },
+      {
+       "kind": "number",
+       "value": "1-0.1/2",
+       "label": "Estimate of y at x = 3.1"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "y = -(1/2)(x-3)+1",
+       "0.95"
+      ],
+      [
+       "-0.5x + 2.5",
+       "0.950"
+      ]
+     ],
+     "reject": [
+      [
+       "y = -2(x-3)+1",
+       "0.8"
+      ],
+      [
+       "y = -(1/2)x + 1",
+       "0.95"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "implicit",
+     "prompt": "Every point where the tangent line is horizontal",
+     "answerTex": "\\big(0,\\sqrt[3]{10}\\big)\\approx(0,\\ 2.154)",
+     "fields": [
+      {
+       "kind": "points",
+       "value": [
+        [
+         "0",
+         "10^(1/3)"
+        ]
+       ]
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "(0, 10^(1/3))"
+      ],
+      [
+       "(0, 2.154)"
+      ],
+      [
+       "(0, cbrt(10))"
+      ]
+     ],
+     "reject": [
+      [
+       "(0, 2.154), (0, 0)"
+      ],
+      [
+       "(0, 3.162)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 6,
+   "title": "Horizontal slices",
+   "topics": [
+    "slice"
+   ],
+   "statement": "<div class=\"split\"><div class=\"split-main\">\n<p>The graph shows the curve <span class=\"math inline\">x=y^2-4</span>.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>On the same axes, add the graph of <span class=\"math inline\">y=x+2</span> and shade the finite region enclosed between the two graphs. <span class=\"marks\" title=\"1 mark\">[1]</span></p></li>\n<li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Explain why horizontal slices are a convenient choice here, and write a <strong>single</strong> definite integral that gives the area of the shaded region. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n<li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Evaluate your integral from (b). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>\n</div><div class=\"split-aside\">\n<figure class=\"fig\"><img alt=\"Figure for question 8\" decoding=\"async\" height=\"338\" loading=\"lazy\" src=\"/assets/figures/m1-q8-f1-f44e3045c7.svg\" width=\"361\"/></figure>\n</div></div>",
+   "solution": "<figure class=\"fig annotated\"><img src=\"/assets/figures/m1-q8-f1a-a8aa109760.svg\" width=\"361\" height=\"338\" alt=\"Annotated figure for question 8\" loading=\"lazy\" decoding=\"async\"><figcaption>Annotated figure</figcaption></figure>\n<p><strong>Intersections:</strong> on the line, <span class=\"math inline\">x=y-2</span>. Set <span class=\"math inline\">y^2-4=y-2</span>, so <span class=\"math inline\">y^2-y-2=0</span>, <span class=\"math inline\">(y-2)(y+1)=0</span>, giving <span class=\"math inline\">y=-1</span> and <span class=\"math inline\">y=2</span>. The points are <span class=\"math inline\">(-3,-1)</span> and <span class=\"math inline\">(0,2)</span>.</p>\n<p><strong>Why horizontal slices:</strong> both boundaries are easy to write as <span class=\"math inline\">x=(\\text{function of }y)</span>, and for every <span class=\"math inline\">y\\in[-1,2]</span> the <em>same</em> curve is on the right (the line) and the same curve is on the left (the parabola). With vertical slices, the lower boundary changes from the parabola’s lower branch to the line at <span class=\"math inline\">x=-3</span>, so you would need two integrals.</p>\n<p><strong>Slice at height <span class=\"math inline\">y</span>:</strong> length <span class=\"math inline\">=x_{\\text{right}}-x_{\\text{left}}=(y-2)-(y^2-4)=-y^2+y+2</span>, thickness <span class=\"math inline\">dy</span>. <span class=\"math display\">A=\\int_{-1}^{2}\\big[(y-2)-(y^2-4)\\big]\\,dy=\\int_{-1}^{2}(-y^2+y+2)\\,dy=\\Big[-\\frac{y^3}{3}+\\frac{y^2}{2}+2y\\Big]_{-1}^{2}</span> <span class=\"math display\">=\\Big(-\\frac83+2+4\\Big)-\\Big(\\frac13+\\frac12-2\\Big)=\\frac{10}{3}+\\frac76=\\boxed{\\frac 92=4.5\\text{ square units}}</span></p>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> correct line and region. (b) <span class=\"mpt\">1</span> intersections <span class=\"math inline\">y=-1,2</span>; <span class=\"mpt\">1</span> reason (one right/left boundary throughout); <span class=\"mpt\">1</span> correct integrand <em>right minus left</em> with correct limits. (c) <span class=\"mpt\">1</span> antiderivative; <span class=\"mpt\">1</span> value.</p>",
+   "verify": "<p>Vertical slices give the same answer: <span class=\"math inline\">\\int_{-4}^{-3}2\\sqrt{x+4}\\,dx+\\int_{-3}^{0}\\big(\\sqrt{x+4}-(x+2)\\big)dx=\\tfrac43+\\tfrac{19}{6}=\\tfrac92</span> ✓.</p>",
+   "insight": "<p>With horizontal slices it is always <em>right minus left</em> (larger <span class=\"math inline\">x</span> minus smaller <span class=\"math inline\">x</span>), integrated in <span class=\"math inline\">y</span> with <span class=\"math inline\">y</span>-limits. Test a value such as <span class=\"math inline\">y=0</span> to see which boundary is on the right.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1,
+     "topic": "slice",
+     "prompt": "Add the line \\(y=x+2\\) and shade the enclosed region",
+     "answerTex": "\\text{The line through }(-3,-1)\\text{ and }(0,2)\\text{; the region lies between the line (right) and the parabola (left).}",
+     "fields": [],
+     "selfMark": true,
+     "accept": [],
+     "reject": []
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "slice",
+     "prompt": "One definite integral with horizontal slices: its limits and integrand (your reason for using horizontal slices is marked against the scheme)",
+     "answerTex": "A=\\displaystyle\\int_{-1}^{2}\\big[(y-2)-(y^2-4)\\big]\\,dy",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-1",
+       "label": "Lower limit (y)"
+      },
+      {
+       "kind": "number",
+       "value": "2",
+       "label": "Upper limit (y)"
+      },
+      {
+       "kind": "expr",
+       "value": "(y-2)-(y^2-4)",
+       "vars": {
+        "y": [
+         -1,
+         2
+        ]
+       },
+       "label": "Integrand (right minus left)"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "-1",
+       "2",
+       "(y-2)-(y^2-4)"
+      ],
+      [
+       "-1",
+       "2",
+       "-y^2+y+2"
+      ]
+     ],
+     "reject": [
+      [
+       "-1",
+       "2",
+       "(y^2-4)-(y-2)"
+      ],
+      [
+       "-3",
+       "0",
+       "(y-2)-(y^2-4)"
+      ]
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "slice",
+     "prompt": "Value of your integral (the area)",
+     "answerTex": "\\tfrac92=4.5\\text{ square units}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "9/2"
+      }
+     ],
+     "selfMark": false,
+     "accept": [
+      [
+       "9/2"
+      ],
+      [
+       "4.5"
+      ]
+     ],
+     "reject": [
+      [
+       "-9/2"
+      ],
+      [
+       "10/3"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
