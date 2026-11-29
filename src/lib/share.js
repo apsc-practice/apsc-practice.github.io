@@ -2,7 +2,7 @@
 import { copyText, toast } from './dom.js';
 
 // The public address. Shared links always point here, even from a preview deploy.
-export const SITE_URL = 'https://engineering-course-practice.netlify.app';
+export const SITE_URL = 'https://aemarsden07-ux.github.io';
 
 const DEFAULT_TEXT = 'Free APSC 171 practice: Midterm 2 papers with answer checking, cumulative practice finals, study guides, formula sheets and calculus labs.';
 

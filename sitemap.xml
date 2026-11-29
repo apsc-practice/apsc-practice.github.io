@@ -1,470 +1,470 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://engineering-course-practice.netlify.app/</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/midterms</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/midterms/m1</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/midterms/m2</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/midterms/m3</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/midterms/m4</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/midterms/m5</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/midterms/m1/solutions</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/midterms/m2/solutions</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/midterms/m3/solutions</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/midterms/m4/solutions</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/midterms/m5/solutions</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/drill</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/props-01</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/props-02</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/props-03</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/props-04</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/net-01</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/net-02</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/net-03</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/net-04</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/sub-01</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/sub-02</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/sub-03</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/sub-04</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/parts-01</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/parts-02</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/parts-03</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/parts-04</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/riemann-01</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/riemann-02</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/riemann-03</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/riemann-04</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/optim-01</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/optim-02</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/optim-03</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/optim-04</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/rates-01</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/rates-02</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/rates-03</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/rates-04</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/implicit-01</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/implicit-02</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/implicit-03</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/implicit-04</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/slice-01</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/slice-02</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/slice-03</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/slice-04</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/formulas</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/visualize</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/visualize/riemann</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/visualize/net-change</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/visualize/optimization</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/visualize/related-rates</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/APSC171_Test2_Midterm_1_Solution_Key.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/APSC171_Test2_Midterm_2_Solution_Key.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/APSC171_Test2_Midterm_3_Solution_Key.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/APSC171_Test2_Midterm_4_Challenge_Solution_Key.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/APSC171_Test2_Midterm_5_Challenge_Solution_Key.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/APSC171_Test2_Practice_Midterm_1.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/APSC171_Test2_Practice_Midterm_2.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/APSC171_Test2_Practice_Midterm_3.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/APSC171_Test2_Practice_Midterm_4_Challenge.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/APSC171_Test2_Practice_Midterm_5_Challenge.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/APSC171_Test2_Study_Sheet.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/diagnostic</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/finals</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/finals/a</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/finals/b</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/finals/c</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/keys</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/keys/a</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/keys/b</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/keys/c</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/guide</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/formulas</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/top20</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/anatomy</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/labs</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/labs/motion</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/labs/volumes</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/labs/complex</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/labs/spring</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/labs/drill</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/labs/riemann</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/labs/net-change</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/labs/optimization</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/labs/related-rates</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/final/APSC171_Final_Diagnostic_Assessment.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/final/APSC171_Practice_Final_A_EXAM.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/final/APSC171_Practice_Final_A_SOLUTIONS.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/final/APSC171_Practice_Final_B_EXAM.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/final/APSC171_Practice_Final_B_SOLUTIONS.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/final/APSC171_Practice_Final_C_EXAM.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/final/APSC171_Practice_Final_C_SOLUTIONS.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/final/APSC171_Final_Study_Guide.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/final/APSC171_Final_Formula_Sheet.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/final/APSC171_Final_Top20_Concepts_and_Mistakes.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/assets/pdf/final/APSC171_Final_Coverage_Analysis.pdf</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/midterms</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/midterms/pm1</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/midterms/pm2</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/midterms/pm3</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/midterms/pm4</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/midterms/pm5</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/midterms/pm1/solutions</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/midterms/pm2/solutions</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/midterms/pm3/solutions</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/midterms/pm4/solutions</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/midterms/pm5/solutions</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/formulas</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/visualize</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/visualize/loop</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/visualize/energy</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/visualize/collision</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/visualize/cm</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/diagnostic</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/finals</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/finals/a</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/finals/b</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/finals/c</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/finals/d</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/finals/e</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/keys</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/keys/a</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/keys/b</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/keys/c</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/keys/d</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/keys/e</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/guide</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/formulas</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/top20</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/anatomy</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/labs</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/labs/rod</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/labs/race</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/labs/wheel</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/labs/beam</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/labs/loop</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/labs/energy</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/labs/collision</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/labs/cm</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/visualize/implicit</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/labs/implicit</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-deriv-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-deriv-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-deriv-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-deriv-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-vectors-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-vectors-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-vectors-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-vectors-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-param-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-param-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-param-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-param-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-motion-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-motion-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-motion-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-motion-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-proj-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-proj-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-proj-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-proj-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-linear-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-linear-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-linear-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-linear-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-implicit-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-implicit-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-implicit-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-implicit-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-optim-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-optim-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-optim-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-optim-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-riemann-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-riemann-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-riemann-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-riemann-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-technique-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-technique-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-technique-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-technique-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-volume-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-volume-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-volume-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-volume-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-work-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-work-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-work-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-work-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-complex-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-complex-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-complex-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-complex-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-de-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-de-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-de-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-de-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/props-05</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/props-06</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/net-05</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/net-06</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/sub-05</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/sub-06</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/parts-05</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/parts-06</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/riemann-05</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/riemann-06</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/optim-05</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/optim-06</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/rates-05</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/rates-06</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/implicit-05</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/implicit-06</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/slice-05</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/calculus/midterm2/practice/slice-06</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-deriv-05</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-deriv-06</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-deriv-07</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-deriv-08</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-vectors-05</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-vectors-06</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-vectors-07</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-vectors-08</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-param-05</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-param-06</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-param-07</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-param-08</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-motion-05</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-motion-06</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-motion-07</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-motion-08</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-proj-05</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-proj-06</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-proj-07</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-proj-08</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-linear-05</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-linear-06</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-linear-07</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-linear-08</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-implicit-05</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-implicit-06</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-implicit-07</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-implicit-08</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-optim-05</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-optim-06</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-optim-07</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-optim-08</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-riemann-05</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-riemann-06</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-riemann-07</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-riemann-08</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-technique-05</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-technique-06</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-technique-07</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-technique-08</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-volume-05</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-volume-06</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-volume-07</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-volume-08</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-work-05</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-work-06</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-work-07</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-work-08</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-complex-05</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-complex-06</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-complex-07</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-complex-08</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-de-05</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-de-06</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-de-07</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://engineering-course-practice.netlify.app/calculus/final/practice/final-de-08</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-kin-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-kin-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-kin-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-kin-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-rotk-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-rotk-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-rotk-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-rotk-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-forces-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-forces-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-forces-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-forces-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-circ-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-circ-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/p-p1</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/p-p2</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-circ-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-circ-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-work-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-work-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-work-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-work-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-spring-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-spring-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-spring-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-spring-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/p-p3</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/p-p5</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-power-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/p-p4</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-power-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-power-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-power-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-energy-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-energy-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-energy-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-energy-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-impulse-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/p-p9</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-impulse-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-impulse-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-impulse-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-pcons-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-pcons-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-pcons-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-pcons-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-coll-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-coll-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/p-p6</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/p-p7</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/p-fp7</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-coll-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-coll-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-cm-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/p-fp8</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-cm-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/p-p8</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-cm-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-cm-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-cmmotion-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-cmmotion-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-cmmotion-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm2/practice/phys-m2-cmmotion-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-kin-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-kin-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-kin-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-kin-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-rotk-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/p-fp10</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-rotk-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-rotk-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-rotk-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-forces-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-forces-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-forces-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-forces-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-circ-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-circ-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-circ-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-circ-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-work-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-work-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-work-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-work-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-spring-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-spring-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-spring-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-spring-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-power-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-power-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-power-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-power-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-energy-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-energy-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-energy-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-energy-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-impulse-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-impulse-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-impulse-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-impulse-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-pcons-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-pcons-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-pcons-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-pcons-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-coll-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-coll-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-coll-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-coll-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-cm-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-cm-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-cm-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-cm-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-cmmotion-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-cmmotion-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-cmmotion-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-cmmotion-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-rollk-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-rollk-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-rollk-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-rollk-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-inertia-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/p-fp9</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-inertia-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-inertia-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-inertia-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-rotenergy-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-rotenergy-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-rotenergy-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-rotenergy-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-torque-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-torque-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/p-fp1</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/p-fp4</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-torque-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-torque-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-rolldyn-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-rolldyn-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/p-fp2</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-rolldyn-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-rolldyn-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/p-fp3</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-equil-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-equil-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/p-fp5</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/p-fp6</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-equil-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-equil-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-tipping-01</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-tipping-02</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-tipping-03</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/final/practice/phys-final-tipping-04</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/midterm/plan</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/midterm/topics</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/midterm/memorize</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/midterm/flashcards</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/midterm/match</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/rocks</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/rocks/midterm/topics</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/rocks/midterm/memorize</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/rocks/midterm/drills</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/rocks/midterm/calculations</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/rocks/midterm/flashcards</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/midterm/midterms</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/midterm/midterms/1</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/midterm/midterms/2</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/midterm/midterms/3</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/midterm/midterms/4</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/midterm/midterms/1/key</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/midterm/midterms/2/key</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/midterm/midterms/3/key</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/midterm/midterms/4/key</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/midterm/mechanisms</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/midterm/drill</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/chem/final/drill</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/rocks/midterm/midterms</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/rocks/midterm/midterms/1</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/rocks/midterm/midterms/2</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/rocks/midterm/midterms/3</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/rocks/midterm/midterms/4</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/rocks/midterm/midterms/5</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://engineering-course-practice.netlify.app/physics/midterm1</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/midterms</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/midterms/m1</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/midterms/m2</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/midterms/m3</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/midterms/m4</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/midterms/m5</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/midterms/m1/solutions</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/midterms/m2/solutions</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/midterms/m3/solutions</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/midterms/m4/solutions</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/midterms/m5/solutions</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/drill</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/props-01</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/props-02</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/props-03</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/props-04</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/net-01</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/net-02</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/net-03</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/net-04</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/sub-01</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/sub-02</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/sub-03</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/sub-04</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/parts-01</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/parts-02</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/parts-03</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/parts-04</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/riemann-01</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/riemann-02</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/riemann-03</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/riemann-04</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/optim-01</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/optim-02</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/optim-03</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/optim-04</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/rates-01</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/rates-02</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/rates-03</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/rates-04</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/implicit-01</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/implicit-02</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/implicit-03</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/implicit-04</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/slice-01</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/slice-02</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/slice-03</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/slice-04</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/formulas</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/visualize</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/visualize/riemann</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/visualize/net-change</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/visualize/optimization</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/visualize/related-rates</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/APSC171_Test2_Midterm_1_Solution_Key.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/APSC171_Test2_Midterm_2_Solution_Key.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/APSC171_Test2_Midterm_3_Solution_Key.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/APSC171_Test2_Midterm_4_Challenge_Solution_Key.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/APSC171_Test2_Midterm_5_Challenge_Solution_Key.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/APSC171_Test2_Practice_Midterm_1.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/APSC171_Test2_Practice_Midterm_2.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/APSC171_Test2_Practice_Midterm_3.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/APSC171_Test2_Practice_Midterm_4_Challenge.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/APSC171_Test2_Practice_Midterm_5_Challenge.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/APSC171_Test2_Study_Sheet.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/diagnostic</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/finals</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/finals/a</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/finals/b</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/finals/c</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/keys</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/keys/a</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/keys/b</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/keys/c</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/guide</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/formulas</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/top20</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/anatomy</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/labs</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/labs/motion</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/labs/volumes</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/labs/complex</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/labs/spring</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/labs/drill</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/labs/riemann</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/labs/net-change</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/labs/optimization</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/labs/related-rates</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/final/APSC171_Final_Diagnostic_Assessment.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/final/APSC171_Practice_Final_A_EXAM.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/final/APSC171_Practice_Final_A_SOLUTIONS.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/final/APSC171_Practice_Final_B_EXAM.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/final/APSC171_Practice_Final_B_SOLUTIONS.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/final/APSC171_Practice_Final_C_EXAM.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/final/APSC171_Practice_Final_C_SOLUTIONS.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/final/APSC171_Final_Study_Guide.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/final/APSC171_Final_Formula_Sheet.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/final/APSC171_Final_Top20_Concepts_and_Mistakes.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/assets/pdf/final/APSC171_Final_Coverage_Analysis.pdf</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/midterms</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/midterms/pm1</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/midterms/pm2</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/midterms/pm3</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/midterms/pm4</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/midterms/pm5</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/midterms/pm1/solutions</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/midterms/pm2/solutions</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/midterms/pm3/solutions</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/midterms/pm4/solutions</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/midterms/pm5/solutions</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/formulas</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/visualize</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/visualize/loop</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/visualize/energy</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/visualize/collision</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/visualize/cm</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/diagnostic</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/finals</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/finals/a</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/finals/b</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/finals/c</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/finals/d</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/finals/e</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/keys</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/keys/a</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/keys/b</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/keys/c</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/keys/d</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/keys/e</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/guide</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/formulas</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/top20</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/anatomy</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/labs</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/labs/rod</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/labs/race</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/labs/wheel</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/labs/beam</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/labs/loop</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/labs/energy</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/labs/collision</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/labs/cm</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/visualize/implicit</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/labs/implicit</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-deriv-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-deriv-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-deriv-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-deriv-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-vectors-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-vectors-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-vectors-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-vectors-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-param-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-param-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-param-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-param-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-motion-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-motion-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-motion-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-motion-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-proj-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-proj-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-proj-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-proj-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-linear-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-linear-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-linear-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-linear-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-implicit-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-implicit-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-implicit-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-implicit-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-optim-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-optim-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-optim-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-optim-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-riemann-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-riemann-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-riemann-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-riemann-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-technique-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-technique-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-technique-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-technique-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-volume-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-volume-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-volume-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-volume-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-work-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-work-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-work-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-work-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-complex-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-complex-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-complex-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-complex-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-de-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-de-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-de-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-de-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/props-05</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/props-06</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/net-05</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/net-06</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/sub-05</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/sub-06</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/parts-05</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/parts-06</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/riemann-05</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/riemann-06</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/optim-05</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/optim-06</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/rates-05</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/rates-06</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/implicit-05</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/implicit-06</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/slice-05</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/calculus/midterm2/practice/slice-06</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-deriv-05</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-deriv-06</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-deriv-07</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-deriv-08</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-vectors-05</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-vectors-06</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-vectors-07</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-vectors-08</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-param-05</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-param-06</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-param-07</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-param-08</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-motion-05</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-motion-06</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-motion-07</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-motion-08</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-proj-05</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-proj-06</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-proj-07</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-proj-08</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-linear-05</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-linear-06</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-linear-07</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-linear-08</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-implicit-05</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-implicit-06</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-implicit-07</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-implicit-08</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-optim-05</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-optim-06</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-optim-07</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-optim-08</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-riemann-05</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-riemann-06</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-riemann-07</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-riemann-08</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-technique-05</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-technique-06</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-technique-07</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-technique-08</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-volume-05</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-volume-06</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-volume-07</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-volume-08</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-work-05</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-work-06</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-work-07</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-work-08</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-complex-05</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-complex-06</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-complex-07</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-complex-08</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-de-05</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-de-06</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-de-07</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://aemarsden07-ux.github.io/calculus/final/practice/final-de-08</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-kin-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-kin-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-kin-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-kin-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-rotk-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-rotk-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-rotk-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-rotk-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-forces-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-forces-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-forces-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-forces-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-circ-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-circ-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/p-p1</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/p-p2</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-circ-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-circ-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-work-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-work-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-work-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-work-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-spring-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-spring-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-spring-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-spring-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/p-p3</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/p-p5</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-power-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/p-p4</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-power-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-power-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-power-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-energy-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-energy-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-energy-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-energy-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-impulse-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/p-p9</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-impulse-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-impulse-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-impulse-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-pcons-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-pcons-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-pcons-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-pcons-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-coll-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-coll-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/p-p6</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/p-p7</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/p-fp7</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-coll-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-coll-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-cm-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/p-fp8</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-cm-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/p-p8</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-cm-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-cm-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-cmmotion-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-cmmotion-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-cmmotion-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm2/practice/phys-m2-cmmotion-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-kin-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-kin-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-kin-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-kin-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-rotk-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/p-fp10</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-rotk-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-rotk-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-rotk-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-forces-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-forces-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-forces-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-forces-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-circ-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-circ-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-circ-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-circ-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-work-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-work-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-work-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-work-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-spring-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-spring-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-spring-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-spring-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-power-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-power-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-power-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-power-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-energy-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-energy-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-energy-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-energy-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-impulse-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-impulse-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-impulse-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-impulse-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-pcons-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-pcons-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-pcons-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-pcons-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-coll-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-coll-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-coll-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-coll-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-cm-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-cm-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-cm-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-cm-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-cmmotion-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-cmmotion-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-cmmotion-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-cmmotion-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-rollk-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-rollk-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-rollk-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-rollk-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-inertia-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/p-fp9</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-inertia-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-inertia-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-inertia-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-rotenergy-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-rotenergy-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-rotenergy-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-rotenergy-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-torque-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-torque-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/p-fp1</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/p-fp4</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-torque-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-torque-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-rolldyn-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-rolldyn-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/p-fp2</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-rolldyn-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-rolldyn-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/p-fp3</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-equil-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-equil-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/p-fp5</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/p-fp6</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-equil-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-equil-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-tipping-01</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-tipping-02</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-tipping-03</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/final/practice/phys-final-tipping-04</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/midterm/plan</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/midterm/topics</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/midterm/memorize</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/midterm/flashcards</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/midterm/match</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/rocks</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/rocks/midterm/topics</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/rocks/midterm/memorize</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/rocks/midterm/drills</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/rocks/midterm/calculations</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/rocks/midterm/flashcards</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/midterm/midterms</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/midterm/midterms/1</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/midterm/midterms/2</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/midterm/midterms/3</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/midterm/midterms/4</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/midterm/midterms/1/key</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/midterm/midterms/2/key</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/midterm/midterms/3/key</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/midterm/midterms/4/key</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/midterm/mechanisms</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/midterm/drill</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/chem/final/drill</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/rocks/midterm/midterms</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/rocks/midterm/midterms/1</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/rocks/midterm/midterms/2</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/rocks/midterm/midterms/3</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/rocks/midterm/midterms/4</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/rocks/midterm/midterms/5</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://aemarsden07-ux.github.io/physics/midterm1</loc><lastmod>2026-11-13</lastmod></url>
 </urlset>

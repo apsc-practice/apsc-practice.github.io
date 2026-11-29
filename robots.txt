@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://engineering-course-practice.netlify.app/sitemap.xml
+Sitemap: https://aemarsden07-ux.github.io/sitemap.xml
