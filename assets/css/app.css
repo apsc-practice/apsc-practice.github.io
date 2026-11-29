@@ -1566,3 +1566,8 @@ html[data-course="rocks"] { --accent: #a8481f; --accent-2: #863815; --accent-tin
   .exam-row { padding-left: 16px; padding-right: 16px; margin-left: -16px; margin-right: -16px; border-radius: var(--radius); transition: background var(--dur-fast), box-shadow var(--dur) var(--ease-out), border-color var(--dur-fast); }
   .exam-row:hover { background: var(--sheet); box-shadow: var(--shadow-md); border-bottom-color: transparent; }
 }
+/* mid-width laptops: keep the course bar on one line */
+.coursebar-right a { white-space: nowrap; }
+.course-tabs { min-width: 0; flex-shrink: 1; }
+.coursebar-right { flex: none; padding-left: 12px; }
+@media (max-width: 1279px) { .ctab .code { display: none; } .ctab { padding: 0 12px 0 11px; } }
