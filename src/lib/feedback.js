@@ -5,6 +5,11 @@
 // here must match that file exactly, or Netlify silently drops the submission.
 import { html, raw, ICON } from './dom.js';
 
+// Feedback is switched off while the site has no form service (GitHub Pages can't receive
+// form posts). Set this to true, and give sendFeedback a working endpoint, to bring back
+// every "Send feedback" and "Report a mistake" link and the /feedback form.
+export const FEEDBACK_ON = false;
+
 export const FORM_NAME = 'feedback';
 export const FIELDS = ['topic', 'page', 'message', 'email', 'bot-field'];
 export const MAX_MESSAGE = 3000;
@@ -27,6 +32,7 @@ export function feedbackHref({ topic, about, from } = {}) {
 
 // A small "report a mistake" link for question and solution pages.
 export function reportLink(about, label = 'Report a mistake') {
+  if (!FEEDBACK_ON) return '';
   const href = feedbackHref({ topic: 'mistake', about, from: location.pathname });
   return html`<a class="report-link" href="${href}">${raw(ICON.flag)}<span>${label}</span></a>`;
 }

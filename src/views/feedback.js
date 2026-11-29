@@ -1,11 +1,21 @@
 // Feedback page: a short form that sends a message to the site owner through Netlify Forms.
 import { $, html, raw, render } from '../lib/dom.js';
-import { TOPICS, MAX_MESSAGE, sendFeedback } from '../lib/feedback.js';
+import { TOPICS, MAX_MESSAGE, sendFeedback, FEEDBACK_ON } from '../lib/feedback.js';
 
 const MIN_MESSAGE = 5;
 
 export default async function feedback({ el, query }) {
   el.className = 'view read';
+  if (!FEEDBACK_ON) {
+    render(el, html`
+      <header class="page-head">
+        <span class="eyebrow">Feedback</span>
+        <h1 class="page-title">Feedback is paused</h1>
+        <p class="page-lede">The feedback form is switched off for now. Everything else on the site works as usual.</p>
+      </header>
+      <div class="btn-row"><a class="btn" href="/calculus">Go to Calculus</a><a class="btn secondary" href="/physics">Go to Physics</a></div>`);
+    return { title: 'Feedback', description: 'The feedback form is paused.' };
+  }
   const topicKey = query.get('topic');
   const about = (query.get('about') || '').slice(0, 160);
   const from = query.get('from') || '';

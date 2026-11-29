@@ -2,6 +2,7 @@
 import { html, raw, render, fetchJSON, fmtMarks, pct, fmtDate, ICON } from '../lib/dom.js';
 import * as store from '../lib/store.js';
 import { cat, courseOf } from '../lib/course.js';
+import { FEEDBACK_ON } from '../lib/feedback.js';
 import { meters } from '../components/meters.js';
 import { modeLabel } from '../lib/exam.js';
 import { problemsUrl } from './practice.js';
@@ -126,11 +127,11 @@ export default async function dashboard({ el }) {
             <tr><td><a class="row-title" href="${C.final}">Final exam preparation</a><span class="sub">${C.finalRowSub}</span></td><td class="num"><span class="scope final mini" style="margin:0">Final</span></td></tr>
           </tbody></table>
         </section>
-        <section class="section">
+        ${FEEDBACK_ON ? html`<section class="section">
           <div class="section-head"><h2 class="section-title">Feedback</h2></div>
           <p class="small">Spotted a mistake in a question, hit a bug, or want something added? Tell me and I'll fix it.</p>
           <a class="btn small secondary" href="/feedback">Send feedback</a>
-        </section>
+        </section>` : ''}
       </div>
     </div>`);
   return { title: `${C.midLabel} dashboard`, fullTitle: `${C.code} ${C.midLabel} practice midterms · First Year Engineering Study Lab` };

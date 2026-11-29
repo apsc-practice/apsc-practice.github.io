@@ -1,6 +1,7 @@
 // Support (Interac e-Transfer tips), about, and progress backup/reset.
 import { $, html, raw, render, copyText, toast, ICON } from '../lib/dom.js';
 import * as store from '../lib/store.js';
+import { FEEDBACK_ON } from '../lib/feedback.js';
 import { parse, toTex } from '../math/expr.js';
 import { cleanNumberInput } from '../math/check.js';
 import { tex } from '../lib/katex.js';
@@ -83,7 +84,7 @@ export default async function support({ el }) {
           <div><h2 class="card-title" id="about-me-title">About me</h2><span class="muted small">Queen's Engineering · First year</span></div></div>
         <p>Hi, I'm Aidan, a first-year engineering student at Queen's. I started this site while studying for my own midterms, because I wanted practice tests that look like the real thing and check your answers as you go, not just a folder of PDFs.</p>
         <p>It began with Calculus, now covers Physics too, and I'm adding more first-year courses as the term goes on.</p>
-        <p>If it saved you some time, I'm glad. If you spot a mistake or have an idea, <a href="/feedback">send me feedback</a>.</p>
+        <p>If it saved you some time, I'm glad.${FEEDBACK_ON ? html` If you spot a mistake or have an idea, <a href="/feedback">send me feedback</a>.` : ''}</p>
       </aside>
     </section>
 

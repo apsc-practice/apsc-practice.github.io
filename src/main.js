@@ -5,6 +5,7 @@ import { TEST } from './data/catalog.js';
 import { TEST as PTEST } from './data/physics-catalog.js';
 import { COURSES, courseOf, examCourse } from './lib/course.js';
 import { SITE_URL, wireShareButtons } from './lib/share.js';
+import { FEEDBACK_ON } from './lib/feedback.js';
 
 const T2 = '/calculus/midterm2';
 const ROUTES = [
@@ -376,7 +377,7 @@ function sidebarHTML(c) {
         <span class="countdown" id="countdown"></span>
         <span class="test-date final-date" id="final-date">Final · <a href="${c.base}#date">set your date</a></span>
         <span class="countdown" id="final-countdown"></span>
-        <div class="sidebar-links"><a href="/feedback" data-nav="feedback">Send feedback</a><button type="button" class="link-btn" data-share>Share this site</button><a href="/support" data-nav="support">Support this site</a><a href="/support#about-me">About me</a></div>
+        <div class="sidebar-links">${FEEDBACK_ON ? '<a href="/feedback" data-nav="feedback">Send feedback</a>' : ''}<button type="button" class="link-btn" data-share>Share this site</button><a href="/support" data-nav="support">Support this site</a><a href="/support#about-me">About me</a></div>
       </div>`;
   }
   if (c.id === 'physics') {
@@ -413,7 +414,7 @@ function sidebarHTML(c) {
         <span class="countdown" id="countdown"></span>
         <span class="test-date final-date" id="final-date">Final · <a href="/physics/final#date">set your date</a></span>
         <span class="countdown" id="final-countdown"></span>
-        <div class="sidebar-links"><a href="/feedback" data-nav="feedback">Send feedback</a><button type="button" class="link-btn" data-share>Share this site</button><a href="/support" data-nav="support">Support this site</a><a href="/support#about-me">About me</a></div>
+        <div class="sidebar-links">${FEEDBACK_ON ? '<a href="/feedback" data-nav="feedback">Send feedback</a>' : ''}<button type="button" class="link-btn" data-share>Share this site</button><a href="/support" data-nav="support">Support this site</a><a href="/support#about-me">About me</a></div>
       </div>`;
   }
   return `
@@ -447,7 +448,7 @@ function sidebarHTML(c) {
         <span class="countdown" id="countdown"></span>
         <span class="test-date final-date" id="final-date">Final · <a href="/calculus/final#date">set your date</a></span>
         <span class="countdown" id="final-countdown"></span>
-        <div class="sidebar-links"><a href="/feedback" data-nav="feedback">Send feedback</a><button type="button" class="link-btn" data-share>Share this site</button><a href="/support" data-nav="support">Support this site</a><a href="/support#about-me">About me</a></div>
+        <div class="sidebar-links">${FEEDBACK_ON ? '<a href="/feedback" data-nav="feedback">Send feedback</a>' : ''}<button type="button" class="link-btn" data-share>Share this site</button><a href="/support" data-nav="support">Support this site</a><a href="/support#about-me">About me</a></div>
       </div>`;
 }
 function renderChrome(c) {
