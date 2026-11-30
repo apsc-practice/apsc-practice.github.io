@@ -44,7 +44,7 @@ export const COURSES = {
   rocks: {
     id: 'rocks', kit: true, code: 'APSC 151', name: 'Rocks', long: 'Earth Systems Engineering', base: '/rocks',
     mid: '/rocks/midterm', midLabel: 'Midterm', midScope: 'Weeks 1–7 · Labs 1–3', final: '/rocks', review: '/rocks',
-    shareText: 'Free APSC 151 study kit: 428 flashcards, memory diagrams with a self-test mode, ordering and matching drills and worked calculations for the midterm material.',
+    shareText: 'Free APSC 151 study kit: a whole-course final exam kit with 704 flashcards, memory diagrams with a self-test mode, ordering and matching drills and worked calculations, plus the midterm kit with five practice midterms.',
   },
 };
 

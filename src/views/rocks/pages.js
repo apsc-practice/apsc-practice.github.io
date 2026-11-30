@@ -3,7 +3,7 @@
 import { html, raw, render, esc, $, $$ } from '../../lib/dom.js';
 import * as store from '../../lib/store.js';
 import { kitTabs } from '../../components/kit.js';
-import { KIT, TABS, EYEBROW, probs } from './shared.js';
+import { KIT, loadKit } from './shared.js';
 
 function mohsHTML() {
   const M = ['Talc', 'Gypsum', 'Calcite', 'Fluorite', 'Apatite', 'Orthoclase', 'Quartz', 'Topaz', 'Corundum', 'Diamond'];
@@ -55,6 +55,7 @@ function wireCover(el) {
 
 export default async function page({ el, route }) {
   const which = route.page;
+  const { TABS, EYEBROW, probs, BASE, content: loadContent, label } = await loadKit(route.track);
   el.className = 'view wide kit kit-rocks';
   if (which === 'calculations') {
     render(el, html`
@@ -65,20 +66,20 @@ export default async function page({ el, route }) {
     const [tag, ...rest] = p[0].split(' · ');
     return html`<article class="prob"><span class="ptag">${tag}</span><h3>${rest.join(' · ') || tag}</h3><p>${p[1]}</p><details><summary>Show solution</summary><pre>${p[2]}</pre></details></article>`;
   })}</div>`);
-    return { title: 'Calculations · Rocks' };
+    return { title: `Calculations · ${label} · Rocks` };
   }
-  const content = await import('../../data/rocks-content.js');
+  const content = await loadContent();
   if (which === 'topics') {
     render(el, html`
       <header class="page-head"><span class="eyebrow">${EYEBROW}</span><h1 class="page-title">Topics to understand</h1>
         <p class="page-lede">The story that links the lectures, then each lecture and lab: what to know and why an engineer cares.</p></header>
       ${raw(kitTabs(TABS, which))}
       <div class="kit-body">${raw(content.OVERVIEW_HTML)}</div>`);
-    return { title: 'Topics · Rocks' };
+    return { title: `Topics · ${label} · Rocks` };
   }
   render(el, html`
     <header class="page-head"><span class="eyebrow">${EYEBROW}</span><h1 class="page-title">Memorization guide</h1>
-      <p class="page-lede">Work in this order: study a diagram, cover it and redraw it from memory, run the <a href="/rocks/midterm/drills">drills</a>, then use the reference notes to check what you missed.</p></header>
+      <p class="page-lede">Work in this order: study a diagram, cover it and redraw it from memory, run the <a href="${BASE}/drills">drills</a>, then use the reference notes to check what you missed.</p></header>
     ${raw(kitTabs(TABS, which))}
     <div class="coverbar">
       <button class="btn small secondary" type="button" id="coverBtn" aria-pressed="false">Self-test mode: cover answers</button>
@@ -93,6 +94,6 @@ export default async function page({ el, route }) {
     </div>`);
   $('#mohs', el).innerHTML = mohsHTML();
   wireCover(el);
-  return { title: 'Memorization guide · Rocks' };
+  return { title: `Memorization guide · ${label} · Rocks` };
 }
 export { esc };

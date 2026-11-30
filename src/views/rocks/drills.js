@@ -1,9 +1,10 @@
 // Rocks kit drills: put a sequence in order by tapping the next item, and match pairs.
 import { html, raw, render } from '../../lib/dom.js';
 import { kitTabs, orderTap, matchPairs } from '../../components/kit.js';
-import { TABS, EYEBROW, seqs, sets } from './shared.js';
+import { loadKit } from './shared.js';
 
-export default async function view({ el }) {
+export default async function view({ el, route }) {
+  const { TABS, EYEBROW, seqs, sets, label } = await loadKit(route.track);
   el.className = 'view wide kit kit-rocks';
   render(el, html`
     <header class="page-head"><span class="eyebrow">${EYEBROW}</span><h1 class="page-title">Drills</h1>
@@ -17,5 +18,5 @@ export default async function view({ el }) {
     </div>`);
   orderTap(el.querySelector('[data-seq]'), { seqs });
   matchPairs(el.querySelector('[data-match]'), { sets, picker: 'select', round: 8, all: false });
-  return { title: 'Drills · Rocks' };
+  return { title: `Drills · ${label} · Rocks` };
 }
