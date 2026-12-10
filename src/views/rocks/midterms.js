@@ -18,8 +18,8 @@ async function setup(track) {
       lede: 'Three original 30-question tests and a full-length 100-question paper, covering the whole course, L1–L34, with the calculation types the final keeps asking. Practice Final 4 matches the real exam: about 2 hours, knowledge questions first and calculations at the end. They are written for this site, not copied from past exams. Pick an answer and you see right away whether it was correct and why. Your progress saves in this browser.' };
   } else {
     TESTS = MID_TESTS;
-    K = { key: 'tests', base: BASE, seg: 'midterms', tabs: TABS, eyebrow: EYEBROW, noun: 'midterm', Noun: 'Midterm', memorize: `${BASE}/memorize`,
-      lede: 'Five 30-question multiple-choice tests modelled on the 2019–2024 exams. Pick an answer and you see right away whether it was correct, with an explanation of the right answer and why the others don\'t work. Your progress saves in this browser.' };
+    K = { key: 'mpractice', base: BASE, seg: 'midterms', tabs: TABS, eyebrow: EYEBROW, noun: 'midterm', Noun: 'Midterm', memorize: `${BASE}/memorize`,
+      lede: 'Five 30-question multiple-choice tests covering the midterm material, written for this site. Pick an answer and you see right away whether it was correct, with an explanation of the right answer and why the others don\'t work. Your progress saves in this browser.' };
   }
 }
 const saved = (i) => store.kit(KIT)[K.key]?.[i] || null;
