@@ -1,13 +1,28 @@
-// Rocks practice midterms: five 30-question multiple-choice tests with instant feedback,
-// an explanation for every answer, a question grid and a per-topic summary.
+// Rocks practice tests: five 30-question practice midterms (midterm kit) and three 30-question
+// practice finals (final kit), with instant feedback, an explanation for every answer, a question
+// grid and a per-topic summary. The final kit's tests load on first use.
 import { html, raw, render, esc, $, $$ } from '../../lib/dom.js';
 import * as store from '../../lib/store.js';
 import { kitTabs, shuffle } from '../../components/kit.js';
-import { KIT, BASE, TABS, EYEBROW } from './shared.js';
-import { TESTS } from '../../data/rocks-midterms.js';
+import { KIT, BASE, TABS, EYEBROW, FINAL_BASE, FINAL_TABS, FINAL_EYEBROW } from './shared.js';
+import { TESTS as MID_TESTS } from '../../data/rocks-midterms.js';
 
 const L = 'ABCDE';
-const saved = (i) => store.kit(KIT).tests?.[i] || null;
+// One config per kit. Final-kit progress is stored under ftests so it never collides with the midterms.
+let K = null, TESTS = MID_TESTS;
+async function setup(track) {
+  if (track === 'final') {
+    const { TESTS: T } = await import('../../data/rocks-final-practice.js');
+    TESTS = T;
+    K = { key: 'ftests', base: FINAL_BASE, seg: 'practice', tabs: FINAL_TABS, eyebrow: FINAL_EYEBROW, noun: 'final', Noun: 'Final', memorize: `${FINAL_BASE}/memorize`,
+      lede: 'Three original 30-question multiple-choice tests covering the whole course, L1–L34, with the calculation types the final keeps asking. They are written for this site, not copied from past exams. Pick an answer and you see right away whether it was correct and why. Your progress saves in this browser.' };
+  } else {
+    TESTS = MID_TESTS;
+    K = { key: 'tests', base: BASE, seg: 'midterms', tabs: TABS, eyebrow: EYEBROW, noun: 'midterm', Noun: 'Midterm', memorize: `${BASE}/memorize`,
+      lede: 'Five 30-question multiple-choice tests modelled on the 2019–2024 exams. Pick an answer and you see right away whether it was correct, with an explanation of the right answer and why the others don\'t work. Your progress saves in this browser.' };
+  }
+}
+const saved = (i) => store.kit(KIT)[K.key]?.[i] || null;
 const fresh = (i) => ({ ans: {}, order: TESTS[i].items.map((x, k) => k) });
 function progress(i) {
   const s = saved(i), t = TESTS[i];
@@ -19,39 +34,40 @@ const fmt = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, 
 
 function listView(el) {
   render(el, html`
-    <header class="page-head"><span class="eyebrow">${EYEBROW}</span><h1 class="page-title">Practice midterms</h1>
-      <p class="page-lede">Five 30-question multiple-choice tests modelled on the 2019–2024 exams. Pick an answer and you see right away whether it was correct, with an explanation of the right answer and why the others don't work. Your progress saves in this browser.</p></header>
-    ${raw(kitTabs(TABS, 'midterms'))}
+    <header class="page-head"><span class="eyebrow">${K.eyebrow}</span><h1 class="page-title">Practice ${K.noun}s</h1>
+      <p class="page-lede">${K.lede}</p></header>
+    ${raw(kitTabs(K.tabs, K.seg))}
     <div class="table-wrap"><table class="data-table">
       <thead><tr><th>Test</th><th>Progress</th><th class="num">Score so far</th><th></th></tr></thead>
       <tbody>${TESTS.map((t, i) => {
     const p = progress(i);
     const done = p.n === p.total;
-    return html`<tr><td><a class="row-title" href="${BASE}/midterms/${i + 1}">${t.title}</a><span class="sub">${p.total} questions · ${t.items.filter((it) => /calc/i.test(it[0])).length} calculations</span></td>
+    return html`<tr><td><a class="row-title" href="${K.base}/${K.seg}/${i + 1}">${t.title}</a><span class="sub">${p.total} questions · ${t.items.filter((it) => /calc/i.test(it[0])).length} calculations</span></td>
         <td><span class="pm-bar small" aria-hidden="true"><span class="g" style="width:${(100 * p.c) / p.total}%"></span><span class="r" style="width:${(100 * (p.n - p.c)) / p.total}%"></span></span><span class="sub">${p.n ? `${p.n} of ${p.total} answered` : 'not started'}</span></td>
         <td class="num">${p.n ? `${p.c} / ${p.n} · ${Math.round((100 * p.c) / p.n)}%` : '—'}</td>
-        <td class="actions"><a class="btn small ${p.n && !done ? '' : 'secondary'}" href="${BASE}/midterms/${i + 1}">${done ? 'Review' : p.n ? 'Continue' : 'Start'}</a></td></tr>`;
+        <td class="actions"><a class="btn small ${p.n && !done ? '' : 'secondary'}" href="${K.base}/${K.seg}/${i + 1}">${done ? 'Review' : p.n ? 'Continue' : 'Start'}</a></td></tr>`;
   })}</tbody></table></div>
     <p class="muted small" style="margin-top:18px">Each test mixes every lecture and lab. Questions tagged “calc” need your Casio 991. There is no penalty for guessing on the real exam, so answer everything.</p>`);
-  return { title: 'Practice midterms · Rocks' };
+  return { title: `Practice ${K.noun}s · Rocks` };
 }
 
-export default async function view({ el, params }) {
+export default async function view({ el, params, route }) {
   el.className = 'view wide kit kit-rocks';
+  await setup(route && route.track);
   if (!params.n) return listView(el);
   const ti = Number(params.n) - 1;
   const t = TESTS[ti];
   let st = saved(ti) ? JSON.parse(JSON.stringify(saved(ti))) : fresh(ti);
   let qi = st.order.findIndex((k) => st.ans[k] === undefined);
   if (qi < 0) qi = 0;
-  const save = () => store.update((s) => { s.kits[KIT].tests = { ...(s.kits[KIT].tests || {}), [ti]: st }; });
+  const save = () => store.update((s) => { s.kits[KIT][K.key] = { ...(s.kits[KIT][K.key] || {}), [ti]: st }; });
   const correct = () => Object.entries(st.ans).filter(([k, v]) => t.items[+k][3] === v).length;
 
   render(el, html`
-    <header class="page-head"><span class="eyebrow">${EYEBROW}</span><h1 class="page-title">${t.title}</h1>
+    <header class="page-head"><span class="eyebrow">${K.eyebrow}</span><h1 class="page-title">${t.title}</h1>
       <div class="pm-meta" data-meta></div></header>
-    ${raw(kitTabs(TABS, 'midterms'))}
-    <nav class="pm-tests" aria-label="Tests">${TESTS.map((x, i) => html`<a href="${BASE}/midterms/${i + 1}" ${i === ti ? raw('aria-current="page"') : ''}>Test ${i + 1}</a>`)}<a href="${BASE}/midterms">All tests</a></nav>
+    ${raw(kitTabs(K.tabs, K.seg))}
+    <nav class="pm-tests" aria-label="Tests">${TESTS.map((x, i) => html`<a href="${K.base}/${K.seg}/${i + 1}" ${i === ti ? raw('aria-current="page"') : ''}>Test ${i + 1}</a>`)}<a href="${K.base}/${K.seg}">All tests</a></nav>
     <div class="pm-bar" aria-hidden="true"><span class="g" data-g></span><span class="r" data-r></span></div>
     <div class="pm-card" data-card></div>
     <div class="pm-grid" data-grid aria-label="Jump to question"></div>
@@ -99,10 +115,10 @@ export default async function view({ el, params }) {
     const weak = rows.filter((r) => r[1][0] < r[1][1]).slice(0, 3).map((r) => r[0]);
     s.hidden = false;
     s.innerHTML = `<h2>Test complete</h2><div class="big">${pct}%</div>
-      <p>${c} of ${n} correct. ${pct >= 85 ? 'That is a strong result. Review the ones you missed, then try the next test.' : pct >= 70 ? 'Solid. Go back through the red questions in the grid and re-read each explanation.' : 'Work through the red questions one at a time and look up each topic in the <a href="/rocks/midterm/memorize">memorization guide</a> before the next test.'}</p>
+      <p>${c} of ${n} correct. ${pct >= 85 ? 'That is a strong result. Review the ones you missed, then try the next test.' : pct >= 70 ? 'Solid. Go back through the red questions in the grid and re-read each explanation.' : 'Work through the red questions one at a time and look up each topic in the <a href="${K.memorize}">memorization guide</a> before the next test.'}</p>
       <div class="pm-topics">${rows.map((r) => `<div><span>${esc(r[0])}</span><span class="${r[1][0] === r[1][1] ? 's' : r[1][0] / r[1][1] < 0.6 ? 'w' : ''}">${r[1][0]}/${r[1][1]}</span></div>`).join('')}</div>
       ${weak.length ? `<p>Review first: <b>${weak.map(esc).join(', ')}</b>.</p>` : ''}
-      ${ti < TESTS.length - 1 ? `<div class="btn-row"><a class="btn" href="${BASE}/midterms/${ti + 2}">Start Practice Midterm ${ti + 2} →</a></div>` : ''}`;
+      ${ti < TESTS.length - 1 ? `<div class="btn-row"><a class="btn" href="${K.base}/${K.seg}/${ti + 2}">Start Practice ${K.Noun} ${ti + 2} →</a></div>` : ''}`;
   }
   const all = () => { head(); question(); grid(); summary(); };
   function answer(k) {

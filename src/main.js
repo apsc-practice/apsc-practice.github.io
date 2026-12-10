@@ -100,6 +100,8 @@ const ROUTES = [
   { re: /^\/rocks\/midterm\/midterms\/([1-5])$/, nav: 'kit-midterms', keys: ['n'], load: () => import('./views/rocks/midterms.js') },
   { re: /^\/rocks$/, nav: 'course', track: 'final', load: () => import('./views/rocks/course.js') },
   { re: /^\/rocks\/final$/, nav: 'course', track: 'final', load: () => import('./views/rocks/course.js') },
+  { re: /^\/rocks\/final\/practice$/, nav: 'kitf-practice', track: 'final', load: () => import('./views/rocks/midterms.js') },
+  { re: /^\/rocks\/final\/practice\/([1-3])$/, nav: 'kitf-practice', track: 'final', keys: ['n'], load: () => import('./views/rocks/midterms.js') },
   { re: /^\/rocks\/final\/topics$/, nav: 'kitf-topics', track: 'final', page: 'topics', load: () => import('./views/rocks/pages.js') },
   { re: /^\/rocks\/final\/memorize$/, nav: 'kitf-memorize', track: 'final', page: 'memorize', load: () => import('./views/rocks/pages.js') },
   { re: /^\/rocks\/final\/calculations$/, nav: 'kitf-calculations', track: 'final', page: 'calculations', load: () => import('./views/rocks/pages.js') },
@@ -278,7 +280,8 @@ function kitDescription(path) {
   if (path === '/chem/midterm/mechanisms') return 'Five APSC 131 electron-pushing mechanism drills with a full key: saponification, amide formation, borohydride reduction, hydration and ether synthesis.';
   if (path === '/rocks/midterm/midterms') return 'Five APSC 151 practice midterms: 150 multiple-choice questions with instant feedback and an explanation of every answer.';
   if (/^\/rocks\/midterm\/midterms\/\d$/.test(path)) return 'An APSC 151 practice midterm: 30 multiple-choice questions with instant feedback, explanations and a per-topic summary.';
-  if (path === '/rocks' || path === '/rocks/final') return 'APSC 151 Earth Systems Engineering at Queen\u2019s: a free final exam kit for the whole course with 704 flashcards, memory diagrams, 41 ordering and 44 matching drills, 42 worked calculations and the topics both past finals repeated.';
+  if (path === '/rocks' || path === '/rocks/final') return 'APSC 151 Earth Systems Engineering at Queen\u2019s: a free final exam kit for the whole course with three practice finals (90 questions), 704 flashcards, memory diagrams, 41 ordering and 44 matching drills, 42 worked calculations and the topics both past finals repeated.';
+  if (path === '/rocks/final/practice') return 'Three original APSC 151 practice finals: 90 multiple-choice questions across the whole course, with instant feedback and an explanation of every answer.';
   if (path === '/rocks/final/topics') return 'APSC 151 final exam topics, lecture by lecture from minerals to intercultural competence: structural geology, tunnelling, petroleum, groundwater, energy, mining, tailings and risk, each with its engineering link.';
   if (path === '/rocks/final/memorize') return 'APSC 151 final exam memorization guide: diagrams with a self-test mode, reference notes for every lecture and a table of the topics both past finals asked about.';
   if (path === '/rocks/final/drills') return 'APSC 151 final exam drills: put 41 sequences in order and match 44 sets of pairs, from Bowen\u2019s series to risk analysis techniques.';
@@ -392,7 +395,7 @@ function sidebarHTML(c) {
       </ul>
       ${chem ? `<div class="nav-group"><span class="gl"><i class="sw final"></i>Final exam</span><span class="gs">Lectures 2–33 · cumulative</span></div>
       <ul class="nav final"><li><a href="/chem/final/finals" data-nav="kit-finals">Practice finals</a></li><li><a href="/chem/final/practice" data-nav="kit-practice">Practice questions</a></li><li><a href="/chem/final/drill" data-nav="kit-final-drill">Final drill</a></li></ul>` : `<div class="nav-group"><span class="gl"><i class="sw final"></i>Final exam kit</span><span class="gs">Whole course · L1–L34 · cumulative</span></div>
-      <ul class="nav final">${[['topics', 'Topics to understand'], ['memorize', 'Memorization guide'], ['drills', 'Drills'], ['calculations', 'Calculations'], ['flashcards', 'Flashcards']].map(([p, l]) => `<li><a href="/rocks/final/${p}" data-nav="kitf-${p}">${l}</a></li>`).join('')}</ul>`}
+      <ul class="nav final">${[['practice', 'Practice finals'], ['topics', 'Topics to understand'], ['memorize', 'Memorization guide'], ['drills', 'Drills'], ['calculations', 'Calculations'], ['flashcards', 'Flashcards']].map(([p, l]) => `<li><a href="/rocks/final/${p}" data-nav="kitf-${p}">${l}</a></li>`).join('')}</ul>`}
       <div class="sidebar-foot">
         <span class="test-date">Midterm · ${chem ? 'Thu Nov 5, 6:00 PM' : 'Tue Nov 3, 7:00 PM'}</span>
         <span class="countdown" id="countdown"></span>

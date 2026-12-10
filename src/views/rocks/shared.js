@@ -43,6 +43,7 @@ export const TABS = [
   { key: 'flashcards', label: 'Flashcards', href: `${BASE}/flashcards` },
 ];
 export const FINAL_TABS = [
+  { key: 'practice', label: 'Practice finals', href: `${FINAL_BASE}/practice` },
   { key: 'topics', label: 'Topics to understand', href: `${FINAL_BASE}/topics` },
   { key: 'memorize', label: 'Memorization guide', href: `${FINAL_BASE}/memorize` },
   { key: 'drills', label: 'Drills', href: `${FINAL_BASE}/drills` },
