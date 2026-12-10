@@ -8,14 +8,14 @@ import { KIT, BASE, TABS, EYEBROW, FINAL_BASE, FINAL_TABS, FINAL_EYEBROW } from 
 import { TESTS as MID_TESTS } from '../../data/rocks-midterms.js';
 
 const L = 'ABCDE';
-// One config per kit. Final-kit progress is stored under ftests so it never collides with the midterms.
+// One config per kit. Final-kit progress is stored under fpractice so it never collides with the midterms.
 let K = null, TESTS = MID_TESTS;
 async function setup(track) {
   if (track === 'final') {
     const { TESTS: T } = await import('../../data/rocks-final-practice.js');
     TESTS = T;
-    K = { key: 'ftests', base: FINAL_BASE, seg: 'practice', tabs: FINAL_TABS, eyebrow: FINAL_EYEBROW, noun: 'final', Noun: 'Final', memorize: `${FINAL_BASE}/memorize`,
-      lede: 'Three original 30-question multiple-choice tests covering the whole course, L1–L34, with the calculation types the final keeps asking. They are written for this site, not copied from past exams. Pick an answer and you see right away whether it was correct and why. Your progress saves in this browser.' };
+    K = { key: 'fpractice', base: FINAL_BASE, seg: 'practice', tabs: FINAL_TABS, eyebrow: FINAL_EYEBROW, noun: 'final', Noun: 'Final', memorize: `${FINAL_BASE}/memorize`,
+      lede: 'Three original 30-question tests and a full-length 100-question paper, covering the whole course, L1–L34, with the calculation types the final keeps asking. Practice Final 4 matches the real exam: about 2 hours, knowledge questions first and calculations at the end. They are written for this site, not copied from past exams. Pick an answer and you see right away whether it was correct and why. Your progress saves in this browser.' };
   } else {
     TESTS = MID_TESTS;
     K = { key: 'tests', base: BASE, seg: 'midterms', tabs: TABS, eyebrow: EYEBROW, noun: 'midterm', Noun: 'Midterm', memorize: `${BASE}/memorize`,
