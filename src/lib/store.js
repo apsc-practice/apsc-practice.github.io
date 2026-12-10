@@ -16,7 +16,7 @@ const fresh = () => ({
   final: { examDate: '', scores: {}, timers: {}, docs: {}, bigPages: false },
   pfinal: { examDate: '' },
   // Chem and Rocks study kits: flashcard marks ('k' known, 'r' review again) and prefs
-  kits: { chem: { marks: {}, examDate: '' }, rocks: { marks: {}, examDate: '', cover: false, tests: {} } },
+  kits: { chem: { marks: {}, examDate: '' }, rocks: { marks: {}, examDate: '', cover: false, tests: {}, ftests: {} } },
   createdAt: Date.now(),
 });
 
