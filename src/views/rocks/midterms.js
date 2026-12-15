@@ -11,30 +11,41 @@ const L = 'ABCDE';
 // One config per kit. Final-kit progress is stored under fpractice so it never collides with the midterms.
 let K = null, TESTS = MID_TESTS;
 async function setup(track) {
+  if (track === 'mock') {
+    const { TESTS: T } = await import('../../data/rocks-mock-finals.js');
+    TESTS = T;
+    K = { key: 'mock', base: FINAL_BASE, seg: 'mock', tabs: FINAL_TABS, eyebrow: FINAL_EYEBROW, noun: 'mock final', Noun: 'Mock Final', title: 'Mock finals', start: 'Mock Final', memorize: `${FINAL_BASE}/memorize`,
+      lede: 'Seven original 100-question papers in the Fall 2026 final\'s format: 93 conceptual questions worth 1 mark each, then 7 calculations worth 2 marks each, for 107 marks. The calculations use only formulas from the exam\'s formula sheet. Questions are written for this site, not copied from past exams. Pick an answer and you see right away whether it was correct and why. Your progress saves in this browser.' };
+    return;
+  }
   if (track === 'final') {
     const { TESTS: T } = await import('../../data/rocks-final-practice.js');
     TESTS = T;
-    K = { key: 'fpractice', base: FINAL_BASE, seg: 'practice', tabs: FINAL_TABS, eyebrow: FINAL_EYEBROW, noun: 'final', Noun: 'Final', memorize: `${FINAL_BASE}/memorize`,
-      lede: 'Three original 30-question tests and a full-length 100-question paper, covering the whole course, L1–L34, with the calculation types the final keeps asking. Practice Final 4 matches the real exam: about 2 hours, knowledge questions first and calculations at the end. They are written for this site, not copied from past exams. Pick an answer and you see right away whether it was correct and why. Your progress saves in this browser.' };
+    K = { key: 'fpractice', base: FINAL_BASE, seg: 'practice', tabs: FINAL_TABS, eyebrow: FINAL_EYEBROW, noun: 'final', Noun: 'Final', title: 'Practice finals', start: 'Practice Final', memorize: `${FINAL_BASE}/memorize`,
+      lede: 'Three original 30-question tests and a full-length 100-question paper, covering the whole course, L1–L34, with the calculation types the final keeps asking. For the real exam\'s exact format (93 conceptual + 7 calculations, out of 107), use the Mock finals tab. They are written for this site, not copied from past exams. Pick an answer and you see right away whether it was correct and why. Your progress saves in this browser.' };
   } else {
     TESTS = MID_TESTS;
-    K = { key: 'mpractice', base: BASE, seg: 'midterms', tabs: TABS, eyebrow: EYEBROW, noun: 'midterm', Noun: 'Midterm', memorize: `${BASE}/memorize`,
+    K = { key: 'mpractice', base: BASE, seg: 'midterms', tabs: TABS, eyebrow: EYEBROW, noun: 'midterm', Noun: 'Midterm', title: 'Practice midterms', start: 'Practice Midterm', memorize: `${BASE}/memorize`,
       lede: 'Five 30-question multiple-choice tests covering the midterm material, written for this site. Pick an answer and you see right away whether it was correct, with an explanation of the right answer and why the others don\'t work. Your progress saves in this browser.' };
   }
 }
+// Weighted tests follow the real exam's marking: calculations are worth 2 marks, everything else 1.
+const wt = (t, it) => (t.weighted && /calc/i.test(it[0]) ? 2 : 1);
+const marks = (t, ans) => Object.entries(ans).reduce((m, [k, v]) => m + (t.items[+k][3] === v ? wt(t, t.items[+k]) : 0), 0);
+const maxMarks = (t, keys) => (keys || t.items.map((x, i) => i)).reduce((m, k) => m + wt(t, t.items[+k]), 0);
 const saved = (i) => store.kit(KIT)[K.key]?.[i] || null;
 const fresh = (i) => ({ ans: {}, order: TESTS[i].items.map((x, k) => k) });
 function progress(i) {
   const s = saved(i), t = TESTS[i];
   const n = s ? Object.keys(s.ans).length : 0;
   const c = s ? Object.entries(s.ans).filter(([k, v]) => t.items[+k][3] === v).length : 0;
-  return { n, c, total: t.items.length };
+  return { n, c, total: t.items.length, m: s ? marks(t, s.ans) : 0, mn: s ? maxMarks(t, Object.keys(s.ans)) : 0, M: maxMarks(t) };
 }
 const fmt = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
 
 function listView(el) {
   render(el, html`
-    <header class="page-head"><span class="eyebrow">${K.eyebrow}</span><h1 class="page-title">Practice ${K.noun}s</h1>
+    <header class="page-head"><span class="eyebrow">${K.eyebrow}</span><h1 class="page-title">${K.title}</h1>
       <p class="page-lede">${K.lede}</p></header>
     ${raw(kitTabs(K.tabs, K.seg))}
     <div class="table-wrap"><table class="data-table">
@@ -42,9 +53,9 @@ function listView(el) {
       <tbody>${TESTS.map((t, i) => {
     const p = progress(i);
     const done = p.n === p.total;
-    return html`<tr><td><a class="row-title" href="${K.base}/${K.seg}/${i + 1}">${t.title}</a><span class="sub">${p.total} questions · ${t.items.filter((it) => /calc/i.test(it[0])).length} calculations</span></td>
+    return html`<tr><td><a class="row-title" href="${K.base}/${K.seg}/${i + 1}">${t.title}</a><span class="sub">${p.total} questions · ${t.items.filter((it) => /calc/i.test(it[0])).length} calculations${t.weighted ? ` · ${p.M} marks` : ''}</span></td>
         <td><span class="pm-bar small" aria-hidden="true"><span class="g" style="width:${(100 * p.c) / p.total}%"></span><span class="r" style="width:${(100 * (p.n - p.c)) / p.total}%"></span></span><span class="sub">${p.n ? `${p.n} of ${p.total} answered` : 'not started'}</span></td>
-        <td class="num">${p.n ? `${p.c} / ${p.n} · ${Math.round((100 * p.c) / p.n)}%` : '—'}</td>
+        <td class="num">${p.n ? (t.weighted ? `${p.m} / ${p.mn} marks · ${Math.round((100 * p.m) / p.mn)}%` : `${p.c} / ${p.n} · ${Math.round((100 * p.c) / p.n)}%`) : '—'}</td>
         <td class="actions"><a class="btn small ${p.n && !done ? '' : 'secondary'}" href="${K.base}/${K.seg}/${i + 1}">${done ? 'Review' : p.n ? 'Continue' : 'Start'}</a></td></tr>`;
   })}</tbody></table></div>
     <p class="muted small" style="margin-top:18px">Each test mixes every lecture and lab. Questions tagged “calc” need your Casio 991. There is no penalty for guessing on the real exam, so answer everything.</p>`);
@@ -77,7 +88,7 @@ export default async function view({ el, params, route }) {
 
   function head() {
     const n = Object.keys(st.ans).length, c = correct();
-    q('[data-meta]').innerHTML = `<span>${t.items.length} questions</span><span>${n} answered</span><span>${c} correct</span>${n ? `<span>${Math.round((100 * c) / n)}% so far</span>` : ''}`;
+    q('[data-meta]').innerHTML = `<span>${t.items.length} questions</span><span>${n} answered</span><span>${c} correct</span>${t.weighted ? `<span>${marks(t, st.ans)} of ${maxMarks(t)} marks</span>` : ''}${n ? `<span>${Math.round((100 * c) / n)}% so far</span>` : ''}`;
     q('[data-g]').style.width = `${(100 * c) / t.items.length}%`;
     q('[data-r]').style.width = `${(100 * (n - c)) / t.items.length}%`;
   }
@@ -108,17 +119,19 @@ export default async function view({ el, params, route }) {
   function summary() {
     const n = Object.keys(st.ans).length, s = q('[data-summary]');
     if (n < t.items.length) { s.hidden = true; return; }
-    const c = correct(), pct = Math.round((100 * c) / n);
+    const c = correct(), m = marks(t, st.ans), M = maxMarks(t), pct = Math.round((100 * (t.weighted ? m / M : c / n)));
+    const calcRight = t.items.filter((it, i) => /calc/i.test(it[0]) && st.ans[i] === it[3]).length, calcN = t.items.filter((it) => /calc/i.test(it[0])).length;
     const by = {};
     t.items.forEach((it, i) => { const tag = it[0].replace(/ ·.*/, ''); by[tag] = by[tag] || [0, 0]; by[tag][1]++; if (st.ans[i] === it[3]) by[tag][0]++; });
     const rows = Object.entries(by).sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1]);
     const weak = rows.filter((r) => r[1][0] < r[1][1]).slice(0, 3).map((r) => r[0]);
     s.hidden = false;
-    s.innerHTML = `<h2>Test complete</h2><div class="big">${pct}%</div>
+    s.innerHTML = `<h2>Test complete</h2><div class="big">${t.weighted ? `${m} / ${M}` : `${pct}%`}</div>
+      ${t.weighted ? `<p><b>${pct}%</b> on the exam's marking: ${c - calcRight} of ${n - calcN} conceptual (1 mark each) and ${calcRight} of ${calcN} calculations (2 marks each).</p>` : ''}
       <p>${c} of ${n} correct. ${pct >= 85 ? 'That is a strong result. Review the ones you missed, then try the next test.' : pct >= 70 ? 'Solid. Go back through the red questions in the grid and re-read each explanation.' : 'Work through the red questions one at a time and look up each topic in the <a href="${K.memorize}">memorization guide</a> before the next test.'}</p>
       <div class="pm-topics">${rows.map((r) => `<div><span>${esc(r[0])}</span><span class="${r[1][0] === r[1][1] ? 's' : r[1][0] / r[1][1] < 0.6 ? 'w' : ''}">${r[1][0]}/${r[1][1]}</span></div>`).join('')}</div>
       ${weak.length ? `<p>Review first: <b>${weak.map(esc).join(', ')}</b>.</p>` : ''}
-      ${ti < TESTS.length - 1 ? `<div class="btn-row"><a class="btn" href="${K.base}/${K.seg}/${ti + 2}">Start Practice ${K.Noun} ${ti + 2} →</a></div>` : ''}`;
+      ${ti < TESTS.length - 1 ? `<div class="btn-row"><a class="btn" href="${K.base}/${K.seg}/${ti + 2}">Start ${K.start} ${ti + 2} →</a></div>` : ''}`;
   }
   const all = () => { head(); question(); grid(); summary(); };
   function answer(k) {
