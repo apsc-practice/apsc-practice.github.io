@@ -34,10 +34,10 @@
        "kind": "choice",
        "options": [
         "13 kN",
-        "11 kN",
         "19 kN",
-        "5 kN",
-        "169 kN"
+        "169 kN",
+        "11 kN",
+        "5 kN"
        ],
        "answer": 0
       }
@@ -70,12 +70,12 @@
       {
        "kind": "choice",
        "options": [
-        "Axial force only",
+        "Bending moment only",
         "Shear force only",
         "Axial force and bending moment",
-        "Bending moment only"
+        "Axial force only"
        ],
-       "answer": 0
+       "answer": 3
       }
      ],
      "selfMark": false
@@ -106,12 +106,12 @@
       {
        "kind": "choice",
        "options": [
-        "Constant",
-        "Zero",
         "Increasing linearly",
-        "Parabolic"
+        "Parabolic",
+        "Constant",
+        "Zero"
        ],
-       "answer": 0
+       "answer": 2
       }
      ],
      "selfMark": false
@@ -142,12 +142,12 @@
       {
        "kind": "choice",
        "options": [
-        "None: it is dimensionless",
         "Pa",
         "N",
-        "m"
+        "m",
+        "None: it is dimensionless"
        ],
-       "answer": 0
+       "answer": 3
       }
      ],
      "selfMark": false
@@ -179,10 +179,10 @@
        "kind": "choice",
        "options": [
         "0.25",
-        "0.5",
-        "2",
         "4",
-        "1"
+        "2",
+        "1",
+        "0.5"
        ],
        "answer": 0
       }

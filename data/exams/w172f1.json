@@ -221,8 +221,8 @@
        "kind": "choice",
        "options": [
         "Local minimum",
-        "Local maximum",
-        "Saddle point"
+        "Saddle point",
+        "Local maximum"
        ],
        "answer": 0
       }
@@ -499,12 +499,12 @@
       {
        "kind": "choice",
        "options": [
-        "\\([-6,\\,2)\\)",
-        "\\((-6,\\,2)\\)",
         "\\((-6,\\,2]\\)",
+        "\\((-6,\\,2)\\)",
+        "\\([-6,\\,2)\\)",
         "\\([-6,\\,2]\\)"
        ],
-       "answer": 0
+       "answer": 2
       }
      ],
      "selfMark": false

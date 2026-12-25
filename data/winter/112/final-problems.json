@@ -538,12 +538,12 @@
     {
      "kind": "choice",
      "options": [
-      "Counterclockwise",
       "Clockwise",
       "There is no induced current",
+      "Counterclockwise",
       "It alternates direction"
      ],
-     "answer": 0
+     "answer": 2
     }
    ],
    "answerTex": "\\text{counterclockwise}",

@@ -33,13 +33,13 @@
       {
        "kind": "choice",
        "options": [
-        "2",
         "4",
-        "0.5",
         "1.41",
-        "1"
+        "1",
+        "0.5",
+        "2"
        ],
-       "answer": 0
+       "answer": 4
       }
      ],
      "selfMark": false
@@ -71,9 +71,9 @@
        "kind": "choice",
        "options": [
         "0.600 m",
+        "0.900 m",
         "0.300 m",
         "1.80 m",
-        "0.900 m",
         "2.70 m"
        ],
        "answer": 0
@@ -108,10 +108,10 @@
        "kind": "choice",
        "options": [
         "3.00 Ω",
-        "16.0 Ω",
         "8.00 Ω",
-        "0.333 Ω",
-        "48.0 Ω"
+        "48.0 Ω",
+        "16.0 Ω",
+        "0.333 Ω"
        ],
        "answer": 0
       }
@@ -145,10 +145,10 @@
        "kind": "choice",
        "options": [
         "0.25",
-        "0.5",
-        "2",
         "4",
-        "1"
+        "2",
+        "1",
+        "0.5"
        ],
        "answer": 0
       }
@@ -181,13 +181,13 @@
       {
        "kind": "choice",
        "options": [
-        "3.00 × 10⁻⁴ J",
-        "7.50 × 10⁻⁵ J",
-        "1.33 × 10⁻⁸ J",
+        "3.00 × 10⁻⁶ J",
         "300 J",
-        "3.00 × 10⁻⁶ J"
+        "1.33 × 10⁻⁸ J",
+        "7.50 × 10⁻⁵ J",
+        "3.00 × 10⁻⁴ J"
        ],
-       "answer": 0
+       "answer": 4
       }
      ],
      "selfMark": false
@@ -219,10 +219,10 @@
        "kind": "choice",
        "options": [
         "+z",
-        "−z",
-        "+y",
         "−x",
-        "There is no force"
+        "−z",
+        "There is no force",
+        "+y"
        ],
        "answer": 0
       }
@@ -255,13 +255,13 @@
       {
        "kind": "choice",
        "options": [
+        "0.222",
         "0.667",
-        "1.5",
         "6",
         "0.167",
-        "0.222"
+        "1.5"
        ],
-       "answer": 0
+       "answer": 1
       }
      ],
      "selfMark": false
@@ -292,12 +292,12 @@
       {
        "kind": "choice",
        "options": [
+        "Zero",
         "Counterclockwise",
         "Clockwise",
-        "Zero",
         "Clockwise, then zero"
        ],
-       "answer": 0
+       "answer": 1
       }
      ],
      "selfMark": false

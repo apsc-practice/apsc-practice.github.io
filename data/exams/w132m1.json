@@ -33,12 +33,12 @@
       {
        "kind": "choice",
        "options": [
-        "H₂O(g)",
         "H₂O(l)",
+        "C(diamond)",
         "H₂O(s)",
-        "C(diamond)"
+        "H₂O(g)"
        ],
-       "answer": 0
+       "answer": 3
       }
      ],
      "selfMark": false
@@ -69,12 +69,12 @@
       {
        "kind": "choice",
        "options": [
-        "Only at high temperatures",
-        "Only at low temperatures",
+        "At no temperature",
         "At all temperatures",
-        "At no temperature"
+        "Only at low temperatures",
+        "Only at high temperatures"
        ],
-       "answer": 0
+       "answer": 3
       }
      ],
      "selfMark": false
@@ -141,13 +141,13 @@
       {
        "kind": "choice",
        "options": [
-        "11.0",
-        "3.0",
-        "10.0",
         "13.0",
-        "7.0"
+        "7.0",
+        "10.0",
+        "3.0",
+        "11.0"
        ],
-       "answer": 0
+       "answer": 4
       }
      ],
      "selfMark": false
@@ -178,12 +178,12 @@
       {
        "kind": "choice",
        "options": [
-        "Zero",
         "Positive",
-        "Negative",
-        "Equal to ΔH of vaporisation"
+        "Zero",
+        "Equal to ΔH of vaporisation",
+        "Negative"
        ],
-       "answer": 0
+       "answer": 1
       }
      ],
      "selfMark": false

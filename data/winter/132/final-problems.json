@@ -231,12 +231,12 @@
     {
      "kind": "choice",
      "options": [
-      "rate = k[NO₂]²",
+      "rate = k[NO₂]",
       "rate = k[NO₂][CO]",
-      "rate = k[NO₃][CO]",
-      "rate = k[NO₂]"
+      "rate = k[NO₂]²",
+      "rate = k[NO₃][CO]"
      ],
-     "answer": 0
+     "answer": 2
     }
    ],
    "answerTex": "\\text{rate}=k[\\text{NO}_2]^2",
@@ -490,10 +490,10 @@
      "kind": "choice",
      "options": [
       "Zinc",
+      "Lead",
       "Copper",
-      "Silver",
       "Tin",
-      "Lead"
+      "Silver"
      ],
      "answer": 0
     }

@@ -430,12 +430,12 @@
      "kind": "choice",
      "label": "The point (−1, 0) is a",
      "options": [
-      "Local minimum",
-      "Local maximum",
       "Saddle point",
+      "Local maximum",
+      "Local minimum",
       "The test is inconclusive"
      ],
-     "answer": 2
+     "answer": 0
     }
    ],
    "answerTex": "f(1,0)=-2\\ \\text{(local min)};\\quad(-1,0)\\ \\text{is a saddle point}",

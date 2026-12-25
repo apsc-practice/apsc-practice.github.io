@@ -374,12 +374,12 @@
       {
        "kind": "choice",
        "options": [
-        "The array has no room for the terminating null character",
+        "There is no problem",
         "A string must be declared with char *",
         "printf cannot print char arrays",
-        "There is no problem"
+        "The array has no room for the terminating null character"
        ],
-       "answer": 0
+       "answer": 3
       }
      ],
      "selfMark": false

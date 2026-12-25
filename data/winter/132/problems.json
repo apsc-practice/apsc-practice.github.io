@@ -205,12 +205,12 @@
     {
      "kind": "choice",
      "options": [
-      "At all temperatures",
-      "Only at low temperatures",
       "Only at high temperatures",
-      "At no temperature"
+      "At all temperatures",
+      "At no temperature",
+      "Only at low temperatures"
      ],
-     "answer": 0
+     "answer": 1
     }
    ],
    "answerTex": "\\text{at all temperatures}",
@@ -350,8 +350,8 @@
      "label": "The reaction shifts",
      "options": [
       "Toward reactants",
-      "Toward products",
-      "No shift"
+      "No shift",
+      "Toward products"
      ],
      "answer": 0
     }
@@ -424,12 +424,12 @@
     {
      "kind": "choice",
      "options": [
-      "K decreases and the mixture shifts toward reactants",
+      "Nothing changes",
       "K increases and the mixture shifts toward products",
       "K is unchanged but the mixture shifts toward reactants",
-      "Nothing changes"
+      "K decreases and the mixture shifts toward reactants"
      ],
-     "answer": 0
+     "answer": 3
     }
    ],
    "answerTex": "K\\text{ decreases; shift toward reactants}",

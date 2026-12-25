@@ -33,12 +33,12 @@
       {
        "kind": "choice",
        "options": [
-        "ΔS of the water is negative and ΔS of the surroundings is positive",
         "ΔS of the water is positive and ΔS of the surroundings is negative",
+        "Both entropy changes are negative",
         "Both entropy changes are positive",
-        "Both entropy changes are negative"
+        "ΔS of the water is negative and ΔS of the surroundings is positive"
        ],
-       "answer": 0
+       "answer": 3
       }
      ],
      "selfMark": false
@@ -71,9 +71,9 @@
        "options": [
         "0.25",
         "4.0",
-        "−4.0",
         "16",
-        "2.0"
+        "2.0",
+        "−4.0"
        ],
        "answer": 0
       }
@@ -106,12 +106,12 @@
       {
        "kind": "choice",
        "options": [
+        "M⁻² s⁻¹",
         "M⁻¹ s⁻¹",
-        "s⁻¹",
         "M s⁻¹",
-        "M⁻² s⁻¹"
+        "s⁻¹"
        ],
-       "answer": 0
+       "answer": 1
       }
      ],
      "selfMark": false
@@ -142,13 +142,13 @@
       {
        "kind": "choice",
        "options": [
-        "0.125",
         "0.333",
         "0.167",
+        "0.500",
         "0.250",
-        "0.500"
+        "0.125"
        ],
-       "answer": 0
+       "answer": 4
       }
      ],
      "selfMark": false
@@ -179,12 +179,12 @@
       {
        "kind": "choice",
        "options": [
-        "The anode, which is the negative electrode",
-        "The anode, which is the positive electrode",
         "The cathode, which is the negative electrode",
+        "The anode, which is the positive electrode",
+        "The anode, which is the negative electrode",
         "The cathode, which is the positive electrode"
        ],
-       "answer": 0
+       "answer": 2
       }
      ],
      "selfMark": false
@@ -215,13 +215,13 @@
       {
        "kind": "choice",
        "options": [
-        "0.5",
         "2",
-        "0.25",
         "4",
+        "0.25",
+        "0.5",
         "1"
        ],
-       "answer": 0
+       "answer": 3
       }
      ],
      "selfMark": false

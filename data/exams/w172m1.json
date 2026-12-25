@@ -78,13 +78,13 @@
       {
        "kind": "choice",
        "options": [
-        "\\(\\mathbf a\\cdot\\mathbf v=0\\)",
-        "\\(\\mathbf a=\\mathbf 0\\)",
-        "\\(\\mathbf a\\) is parallel to \\(\\mathbf v\\)",
         "\\(|\\mathbf a|\\) is constant",
-        "\\(\\mathbf r\\cdot\\mathbf v=0\\)"
+        "\\(\\mathbf a=\\mathbf 0\\)",
+        "\\(\\mathbf r\\cdot\\mathbf v=0\\)",
+        "\\(\\mathbf a\\) is parallel to \\(\\mathbf v\\)",
+        "\\(\\mathbf a\\cdot\\mathbf v=0\\)"
        ],
-       "answer": 0
+       "answer": 4
       }
      ],
      "selfMark": false
@@ -365,12 +365,12 @@
       {
        "kind": "choice",
        "options": [
+        "Saddle point",
         "Local minimum",
         "Local maximum",
-        "Saddle point",
         "None of these"
        ],
-       "answer": 2
+       "answer": 0
       }
      ],
      "selfMark": false

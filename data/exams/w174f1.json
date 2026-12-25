@@ -99,10 +99,10 @@
       {
        "kind": "choice",
        "options": [
-        "Linearly independent",
-        "Linearly dependent"
+        "Linearly dependent",
+        "Linearly independent"
        ],
-       "answer": 1
+       "answer": 0
       }
      ],
      "selfMark": false
@@ -295,13 +295,13 @@
       {
        "kind": "choice",
        "options": [
-        "\\(T\\) is one-to-one",
+        "The range of \\(T\\) has dimension 3",
         "\\(T\\) is onto",
         "The kernel of \\(T\\) has dimension 2",
-        "The range of \\(T\\) has dimension 3",
-        "The kernel of \\(T\\) has dimension 4"
+        "The kernel of \\(T\\) has dimension 4",
+        "\\(T\\) is one-to-one"
        ],
-       "answer": 0
+       "answer": 4
       }
      ],
      "selfMark": false
@@ -682,11 +682,11 @@
       {
        "kind": "choice",
        "options": [
-        "Yes, because 0 is not an eigenvalue",
         "No, because one eigenvalue is negative",
-        "No, because it is not symmetric"
+        "No, because it is not symmetric",
+        "Yes, because 0 is not an eigenvalue"
        ],
-       "answer": 0
+       "answer": 2
       }
      ],
      "selfMark": false

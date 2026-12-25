@@ -145,12 +145,12 @@
     {
      "kind": "choice",
      "options": [
-      "All \\((x,y)\\) with \\(x+y=0\\)",
+      "All \\((x,y)\\) with \\(xy=0\\)",
       "All \\((x,y)\\) with \\(y=x+1\\)",
-      "All \\((x,y)\\) with \\(x\\ge0\\)",
-      "All \\((x,y)\\) with \\(xy=0\\)"
+      "All \\((x,y)\\) with \\(x+y=0\\)",
+      "All \\((x,y)\\) with \\(x\\ge0\\)"
      ],
-     "answer": 0
+     "answer": 2
     }
    ],
    "answerTex": "x+y=0",
@@ -184,12 +184,12 @@
     {
      "kind": "choice",
      "options": [
-      "All \\(p\\) with \\(p(0)=0\\)",
-      "All \\(p\\) with \\(p(1)=0\\)",
+      "All constant polynomials",
       "All \\(p\\) with \\(p(0)=1\\)",
-      "All constant polynomials"
+      "All \\(p\\) with \\(p(1)=0\\)",
+      "All \\(p\\) with \\(p(0)=0\\)"
      ],
-     "answer": 2
+     "answer": 1
     }
    ],
    "answerTex": "p(0)=1",
@@ -306,10 +306,10 @@
     {
      "kind": "choice",
      "options": [
-      "Linearly independent",
-      "Linearly dependent"
+      "Linearly dependent",
+      "Linearly independent"
      ],
-     "answer": 1
+     "answer": 0
     }
    ],
    "answerTex": "\\text{dependent: }(2,4)=2(1,2)",
@@ -475,11 +475,11 @@
      "kind": "choice",
      "options": [
       "\\((1,1,2)\\)",
+      "\\((0,0,1)\\)",
       "\\((1,-1,0)\\)",
-      "\\((2,3,5)\\)",
-      "\\((0,0,1)\\)"
+      "\\((2,3,5)\\)"
      ],
-     "answer": 3
+     "answer": 1
     }
    ],
    "answerTex": "(0,0,1)",

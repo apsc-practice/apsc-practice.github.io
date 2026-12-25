@@ -33,13 +33,13 @@
       {
        "kind": "choice",
        "options": [
+        "100 N",
+        "−200 N",
         "−173 N",
         "173 N",
-        "−100 N",
-        "100 N",
-        "−200 N"
+        "−100 N"
        ],
-       "answer": 0
+       "answer": 2
       }
      ],
      "selfMark": false
@@ -70,12 +70,12 @@
       {
        "kind": "choice",
        "options": [
+        "Its moment depends on where the couple is applied to the body",
         "Its moment is the same about every point",
         "Its moment is zero about the midpoint between the forces",
-        "It has a non-zero resultant force",
-        "Its moment depends on where the couple is applied to the body"
+        "It has a non-zero resultant force"
        ],
-       "answer": 0
+       "answer": 1
       }
      ],
      "selfMark": false
@@ -144,9 +144,9 @@
        "options": [
         "3",
         "2",
+        "4",
         "1",
-        "6",
-        "4"
+        "6"
        ],
        "answer": 0
       }

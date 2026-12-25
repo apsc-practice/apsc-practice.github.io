@@ -130,13 +130,13 @@
       {
        "kind": "choice",
        "options": [
-        "All \\((x,y,z)\\) with \\(x=2y\\)",
-        "All \\((x,y,z)\\) with \\(x+y+z=1\\)",
-        "All \\((x,y,z)\\) with \\(x\\ge0\\)",
         "All \\((x,y,z)\\) with \\(xyz=0\\)",
-        "All \\((x,y,z)\\) with \\(x^2=y^2\\)"
+        "All \\((x,y,z)\\) with \\(x=2y\\)",
+        "All \\((x,y,z)\\) with \\(x^2=y^2\\)",
+        "All \\((x,y,z)\\) with \\(x\\ge0\\)",
+        "All \\((x,y,z)\\) with \\(x+y+z=1\\)"
        ],
-       "answer": 0
+       "answer": 1
       }
      ],
      "selfMark": false
@@ -248,13 +248,13 @@
       {
        "kind": "choice",
        "options": [
-        "They are linearly dependent",
         "They are linearly independent",
         "They span \\(\\mathbb R^2\\)",
         "They form a basis of \\(\\mathbb R^2\\)",
-        "One of them is the zero vector"
+        "One of them is the zero vector",
+        "They are linearly dependent"
        ],
-       "answer": 0
+       "answer": 4
       }
      ],
      "selfMark": false

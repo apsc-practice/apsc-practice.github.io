@@ -62,12 +62,12 @@
      "kind": "choice",
      "label": "In compression",
      "options": [
+      "Neither",
       "AC",
-      "AB",
       "Both",
-      "Neither"
+      "AB"
      ],
-     "answer": 0
+     "answer": 1
     }
    ],
    "answerTex": "F_{AC}=10.0\\ \\text{kN (C)},\\quad F_{AB}=8.00\\ \\text{kN (T)}",
@@ -150,12 +150,12 @@
     {
      "kind": "choice",
      "options": [
-      "Both carry zero force",
-      "They carry equal tensions",
       "One is in tension and the other in compression",
+      "They carry equal tensions",
+      "Both carry zero force",
       "Nothing without the rest of the truss"
      ],
-     "answer": 0
+     "answer": 2
     }
    ],
    "answerTex": "\\text{both are zero-force members}",
@@ -413,12 +413,12 @@
     {
      "kind": "choice",
      "options": [
-      "A local maximum or minimum",
-      "Zero",
       "Changing fastest",
-      "Equal to the reaction"
+      "Zero",
+      "Equal to the reaction",
+      "A local maximum or minimum"
      ],
-     "answer": 0
+     "answer": 3
     }
    ],
    "answerTex": "\\text{a local maximum or minimum}",
