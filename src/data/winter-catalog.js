@@ -122,5 +122,115 @@ export const WINTER = [
    "guide": 12,
    "formulas": 8
   }
+ },
+ {
+  "num": "174",
+  "name": "Linear Algebra",
+  "tab": "Linear Algebra",
+  "long": "Introduction to Linear Algebra",
+  "midScope": "Linear systems, subspaces, span, independence, bases",
+  "describe": "Systems of linear equations, then the language built on top of them: vector spaces, spans, independence and bases in the first half; linear transformations, matrices, inverses, determinants and eigenvalues in the second.",
+  "source": {
+   "label": "Queen’s academic calendar, APSC 174",
+   "url": "https://www.queensu.ca/academic-calendar/search/?P=APSC+174"
+  },
+  "note": "",
+  "widget": "matrix",
+  "topics": [
+   {
+    "key": "w174-systems",
+    "name": "Linear systems and Gaussian elimination",
+    "half": "mid",
+    "blurb": "Row reduction, pivots and free variables, and how many solutions a system has."
+   },
+   {
+    "key": "w174-spaces",
+    "name": "Vector spaces and subspaces",
+    "half": "mid",
+    "blurb": "The subspace test: zero vector, closed under addition and scalar multiples."
+   },
+   {
+    "key": "w174-span",
+    "name": "Linear combinations and span",
+    "half": "mid",
+    "blurb": "Writing one vector in terms of others; what a set of vectors spans."
+   },
+   {
+    "key": "w174-indep",
+    "name": "Linear independence",
+    "half": "mid",
+    "blurb": "When a set of vectors carries no redundancy."
+   },
+   {
+    "key": "w174-basis",
+    "name": "Bases and dimension",
+    "half": "mid",
+    "blurb": "Coordinates in a basis; the dimension of column spaces and null spaces."
+   },
+   {
+    "key": "w174-transf",
+    "name": "Linear transformations, kernel and range",
+    "half": "final",
+    "blurb": "What makes a map linear, its kernel and range, and the Rank-Nullity theorem."
+   },
+   {
+    "key": "w174-matrix",
+    "name": "Matrix representation and multiplication",
+    "half": "final",
+    "blurb": "The matrix of a transformation; composition as a matrix product."
+   },
+   {
+    "key": "w174-inverse",
+    "name": "Invertible matrices",
+    "half": "final",
+    "blurb": "Finding inverses and using them to solve systems."
+   },
+   {
+    "key": "w174-det",
+    "name": "Determinants",
+    "half": "final",
+    "blurb": "Cofactor expansion, row operations, properties and area."
+   },
+   {
+    "key": "w174-eigen",
+    "name": "Eigenvalues and eigenvectors",
+    "half": "final",
+    "blurb": "The characteristic polynomial, eigenvectors and what they say about powers of a matrix."
+   }
+  ],
+  "exams": [
+   {
+    "id": "w174m1",
+    "slug": "m1",
+    "track": "mid",
+    "title": "Practice Midterm",
+    "level": "standard",
+    "basis": "First-half topics",
+    "lede": "Nine questions on linear systems, subspaces, span, independence, bases and dimension.",
+    "marks": 40,
+    "questions": 9,
+    "minutes": 90,
+    "parts": 14
+   },
+   {
+    "id": "w174f1",
+    "slug": "f1",
+    "track": "final",
+    "title": "Practice Final",
+    "level": "standard",
+    "basis": "Whole course, cumulative",
+    "lede": "Fourteen questions: five on the first half, nine on transformations, matrices, determinants and eigenvalues.",
+    "marks": 60,
+    "questions": 14,
+    "minutes": 150,
+    "parts": 28
+   }
+  ],
+  "counts": {
+   "mid": 23,
+   "final": 26,
+   "guide": 10,
+   "formulas": 7
+  }
  }
 ];

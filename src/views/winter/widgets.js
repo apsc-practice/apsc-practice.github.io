@@ -41,7 +41,17 @@ export function frame({ x, y, pad = [14, 16, 28, 44], w = W, h = H }) {
   const line = (x1, y1, x2, y2, cls) => `<line class="${cls}" x1="${X(x1)}" y1="${Y(y1)}" x2="${X(x2)}" y2="${Y(y2)}"/>`;
   const dot = (xv, yv, cls) => `<circle class="${cls}" cx="${X(xv)}" cy="${Y(yv)}" r="4.5"/>`;
   const text = (xv, yv, s, anchor = 'start', dx = 6, dy = -6) => `<text class="t lab" x="${X(xv) + dx}" y="${Y(yv) + dy}" text-anchor="${anchor}">${esc(s)}</text>`;
-  return { X, Y, grid, curve, line, dot, text, w, h };
+  const poly = (pts, cls) => `<polygon class="${cls}" points="${pts.map(([a, b]) => `${X(a).toFixed(1)},${Y(b).toFixed(1)}`).join(' ')}"/>`;
+  // An arrow from (x1, y1) to (x2, y2) with a small open head.
+  const arrow = (x1, y1, x2, y2, cls) => {
+    const ax = X(x1), ay = Y(y1), bx = X(x2), by = Y(y2);
+    const len = Math.hypot(bx - ax, by - ay);
+    if (len < 2) return '';
+    const ux = (bx - ax) / len, uy = (by - ay) / len;
+    const hx = bx - 10 * ux, hy = by - 10 * uy;
+    return `<path class="${cls}" d="M${ax} ${ay}L${bx} ${by}M${(hx - 4.5 * uy).toFixed(1)} ${(hy + 4.5 * ux).toFixed(1)}L${bx} ${by}L${(hx + 4.5 * uy).toFixed(1)} ${(hy - 4.5 * ux).toFixed(1)}"/>`;
+  };
+  return { X, Y, grid, curve, line, dot, text, poly, arrow, w, h };
 }
 
 const fact = (n) => { let f = 1; for (let i = 2; i <= n; i++) f *= i; return f; };
@@ -75,6 +85,36 @@ export const WIDGETS = {
         readouts: [['f(x)', fmt(fx, 5)], [`T${p.n}(x)`, fmt(tx, 5)], ['error |f − T|', Number.isFinite(fx) ? fmt(Math.abs(fx - tx), 5) : '—', Math.abs(fx - tx) < 0.01 ? 'ok' : '']] };
     },
   },
+  // APSC 174: what a 2 x 2 matrix does to the plane, and which directions it leaves alone.
+  matrix: {
+    title: 'What a 2 × 2 matrix does to the plane',
+    intro: 'The columns of A are where (1, 0) and (0, 1) land. The shaded shape is the image of the unit square, and its area is |det A|. Dashed lines mark the eigenvector directions: vectors on them are stretched but not turned.',
+    h: 420,
+    controls: [{ k: 'a', label: 'a₁₁', min: -2, max: 2, step: 0.25, v: 1.5 }, { k: 'b', label: 'a₁₂', min: -2, max: 2, step: 0.25, v: 0.5 }, { k: 'c', label: 'a₂₁', min: -2, max: 2, step: 0.25, v: 0.5 }, { k: 'd', label: 'a₂₂', min: -2, max: 2, step: 0.25, v: 1.5 }],
+    draw(p) {
+      const F = frame({ x: [-4.2, 4.2], y: [-2.74, 2.74], h: 420 });
+      const det = p.a * p.d - p.b * p.c;
+      const tr = p.a + p.d;
+      const disc = tr * tr - 4 * det;
+      let svg = F.grid({ xl: 'x', yl: 'y' }) + F.poly([[0, 0], [1, 0], [1, 1], [0, 1]], 'dash') + F.poly([[0, 0], [p.a, p.c], [p.a + p.b, p.c + p.d], [p.b, p.d]], 'area');
+      let eig = 'not real (the matrix rotates)';
+      if (disc >= 0) {
+        const l1 = (tr + Math.sqrt(disc)) / 2, l2 = (tr - Math.sqrt(disc)) / 2;
+        eig = Math.abs(l1 - l2) < 1e-9 ? fmt(l1) : `${fmt(l2)} and ${fmt(l1)}`;
+        for (const l of Math.abs(l1 - l2) < 1e-9 ? [l1] : [l1, l2]) {
+          // (A - l I) v = 0: use whichever row is not zero
+          let vx = p.b, vy = l - p.a;
+          if (Math.hypot(vx, vy) < 1e-9) { vx = l - p.d; vy = p.c; }
+          if (Math.hypot(vx, vy) < 1e-9) continue; // a multiple of the identity: every direction
+          const s = 6 / Math.hypot(vx, vy);
+          svg += F.line(-vx * s, -vy * s, vx * s, vy * s, 'dash');
+        }
+      }
+      svg += F.arrow(0, 0, p.a, p.c, 'c2') + F.arrow(0, 0, p.b, p.d, 'c3') + F.text(p.a, p.c, 'A(1, 0)') + F.text(p.b, p.d, 'A(0, 1)');
+      return { svg, legend: [['c2', 'image of (1, 0): first column'], ['c3', 'image of (0, 1): second column']],
+        readouts: [['A', `[ ${fmt(p.a)}  ${fmt(p.b)} ;  ${fmt(p.c)}  ${fmt(p.d)} ]`], ['det A (area factor)', fmt(det), Math.abs(det) < 1e-9 ? 'neg' : ''], ['eigenvalues', eig]] };
+    },
+  },
 };
 
 // Build one widget inside host. Returns a cleanup function.
@@ -88,7 +128,7 @@ export function mountWidget(host, id) {
   host.innerHTML = `<div class="nb-head"><span class="nb-tag">Adjustable graph</span><h3>${esc(wd.title)}</h3><p>${esc(wd.intro)}</p></div>
     <div class="lab-controls">${(wd.selects || []).map((c) => `<label>${esc(c.label)} <select class="select" data-k="${c.k}">${c.options.map(([v, l]) => `<option value="${v}"${v === c.v ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></label>`).join('')}
       ${(wd.controls || []).map((c) => `<label class="range">${esc(c.label)} <input type="range" data-k="${c.k}" min="${c.min}" max="${c.max}" step="${c.step}" value="${c.v}"> <output class="mono" data-o="${c.k}"></output></label>`).join('')}</div>
-    <svg class="nb-plot" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(wd.title)}"></svg>
+    <svg class="nb-plot" viewBox="0 0 ${W} ${wd.h || H}" role="img" aria-label="${esc(wd.title)}"></svg>
     <div class="nb-legend"></div><div class="readouts"></div>`;
   const svg = host.querySelector('svg');
   const redraw = () => {

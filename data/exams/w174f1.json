@@ -1,0 +1,733 @@
+{
+ "id": "w174f1",
+ "title": "Practice Final",
+ "level": "standard",
+ "levelLabel": "Original practice paper",
+ "basis": "Whole course, cumulative",
+ "minutes": 150,
+ "totalMarks": 60,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 5,
+   "title": "A system with a parameter",
+   "topics": [
+    "w174-systems"
+   ],
+   "statement": "<p>Consider the system \\(x+2y=1,\\ \\ 3x+ky=7\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The value of \\(k\\) for which there is no solution. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The solution when \\(k=5\\). <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n</ol>",
+   "solution": "<p>\\(R_2-3R_1\\): \\((k-6)y=4\\). (a) \\(k=6\\) gives \\(0=4\\): no solution.</p><p>(b) \\(k=5\\): \\(-y=4\\Rightarrow y=-4\\), \\(x=1-2y=9\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w174-systems",
+     "prompt": "The value of \\(k\\) for which there is no solution.",
+     "answerTex": "k=6",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "6"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "w174-systems",
+     "prompt": "The solution when \\(k=5\\).",
+     "answerTex": "(9,-4)",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "x",
+       "value": "9"
+      },
+      {
+       "kind": "number",
+       "label": "y",
+       "value": "-4"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 3,
+   "title": "Span and dependence",
+   "topics": [
+    "w174-indep"
+   ],
+   "statement": "<p>Let \\(\\mathbf v_1=(1,1,2)\\), \\(\\mathbf v_2=(1,2,3)\\), \\(\\mathbf v_3=(2,3,5)\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The dimension of their span. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The three vectors are <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>\\(\\mathbf v_3=\\mathbf v_1+\\mathbf v_2\\), so the set is dependent and the span is the plane spanned by \\(\\mathbf v_1\\) and \\(\\mathbf v_2\\): dimension 2.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w174-indep",
+     "prompt": "The dimension of their span.",
+     "answerTex": "2",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "w174-indep",
+     "prompt": "The three vectors are",
+     "answerTex": "\\text{dependent}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Linearly independent",
+        "Linearly dependent"
+       ],
+       "answer": 1
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 4,
+   "title": "Null space",
+   "topics": [
+    "w174-basis"
+   ],
+   "statement": "<p>Let \\(A=\\begin{bmatrix}1&-1&2\\\\2&-2&4\\end{bmatrix}\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The rank of \\(A\\). <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The dimension of its null space. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The value of \\(y\\) for which \\((1,y,1)\\) is in the null space. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>Row 2 is twice row 1: rank 1, nullity \\(3-1=2\\). The null space is the plane \\(x-y+2z=0\\); \\((1,y,1)\\) lies in it when \\(1-y+2=0\\), so \\(y=3\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> method shown and the correct final answer. (b) <span class=\"mpt\">1</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1,
+     "topic": "w174-basis",
+     "prompt": "The rank of \\(A\\).",
+     "answerTex": "1",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "w174-basis",
+     "prompt": "The dimension of its null space.",
+     "answerTex": "2",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w174-basis",
+     "prompt": "The value of \\(y\\) for which \\((1,y,1)\\) is in the null space.",
+     "answerTex": "y=3",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 3,
+   "title": "Coordinates in a basis",
+   "topics": [
+    "w174-basis"
+   ],
+   "statement": "<p>Find the coordinates of \\((1,5)\\) relative to the basis \\(\\{(1,1),(-1,2)\\}\\).</p>",
+   "solution": "<p>\\(a-b=1\\) and \\(a+2b=5\\). Subtracting: \\(3b=4\\), so \\(b=\\tfrac43\\) and \\(a=\\tfrac73\\).</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w174-basis",
+     "prompt": "",
+     "answerTex": "\\left(\\tfrac73,\\tfrac43\\right)",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "first coordinate",
+       "value": "7/3"
+      },
+      {
+       "kind": "number",
+       "label": "second coordinate",
+       "value": "4/3"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 5,
+   "title": "Kernel and range",
+   "topics": [
+    "w174-transf"
+   ],
+   "statement": "<p>Let \\(T:\\mathbb R^3\\to\\mathbb R^3\\) be \\(T(x,y,z)=(x+y,\\ y+z,\\ x+2y+z)\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The dimension of the range of \\(T\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The dimension of the kernel of \\(T\\). <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The vector \\((1,a,b)\\) that spans the kernel. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>The matrix is \\(\\begin{bmatrix}1&1&0\\\\0&1&1\\\\1&2&1\\end{bmatrix}\\), and row 3 = row 1 + row 2: rank 2. So the range has dimension 2 and the kernel has dimension \\(3-2=1\\).</p><p>Kernel: \\(x+y=0\\), \\(y+z=0\\) give \\((1,-1,1)\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">1</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w174-transf",
+     "prompt": "The dimension of the range of \\(T\\).",
+     "answerTex": "2",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "w174-transf",
+     "prompt": "The dimension of the kernel of \\(T\\).",
+     "answerTex": "1",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w174-transf",
+     "prompt": "The vector \\((1,a,b)\\) that spans the kernel.",
+     "answerTex": "(1,-1,1)",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "a",
+       "value": "-1"
+      },
+      {
+       "kind": "number",
+       "label": "b",
+       "value": "1"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 2,
+   "title": "Rank-Nullity",
+   "topics": [
+    "w174-transf"
+   ],
+   "statement": "<p>\\(T:\\mathbb R^5\\to\\mathbb R^3\\) is a linear transformation. Which of the following is impossible?</p>",
+   "solution": "<p>The range sits inside \\(\\mathbb R^3\\), so its dimension is at most 3, and the kernel has dimension at least \\(5-3=2\\). One-to-one would need a kernel of dimension 0, which cannot happen. The others are all possible (kernel 2 with range 3; kernel 4 with range 1).</p>",
+   "marking": "<p><span class=\"mpt\">2</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 2,
+     "topic": "w174-transf",
+     "prompt": "",
+     "answerTex": "T\\text{ is one-to-one}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "\\(T\\) is one-to-one",
+        "\\(T\\) is onto",
+        "The kernel of \\(T\\) has dimension 2",
+        "The range of \\(T\\) has dimension 3",
+        "The kernel of \\(T\\) has dimension 4"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 4,
+   "title": "Composition",
+   "topics": [
+    "w174-matrix"
+   ],
+   "statement": "<p>Let \\(S(x,y)=(x+y,\\ 2y)\\) and \\(T(x,y)=(3x,\\ x-y)\\). Find the standard matrix of \\(S\\circ T\\) (first \\(T\\), then \\(S\\)).</p>",
+   "solution": "<p>\\([S]=\\begin{bmatrix}1&1\\\\0&2\\end{bmatrix}\\), \\([T]=\\begin{bmatrix}3&0\\\\1&-1\\end{bmatrix}\\). The composition \\(S\\circ T\\) has matrix \\([S][T]=\\begin{bmatrix}4&-1\\\\2&-2\\end{bmatrix}\\).</p>",
+   "marking": "<p><span class=\"mpt\">4</span> method shown and the correct final answer.</p>",
+   "verify": "<p>Directly: \\(S(T(x,y))=S(3x,\\ x-y)=(4x-y,\\ 2x-2y)\\). ✓</p>",
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 4,
+     "topic": "w174-matrix",
+     "prompt": "",
+     "answerTex": "\\begin{bmatrix}4&-1\\\\2&-2\\end{bmatrix}",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "row 1, column 1",
+       "value": "4"
+      },
+      {
+       "kind": "number",
+       "label": "row 1, column 2",
+       "value": "-1"
+      },
+      {
+       "kind": "number",
+       "label": "row 2, column 1",
+       "value": "2"
+      },
+      {
+       "kind": "number",
+       "label": "row 2, column 2",
+       "value": "-2"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 5,
+   "title": "Matrix products",
+   "topics": [
+    "w174-matrix"
+   ],
+   "statement": "<p>Let \\(A=\\begin{bmatrix}1&0&2\\\\-1&3&1\\end{bmatrix}\\) and \\(B=\\begin{bmatrix}2&1\\\\0&-1\\\\1&4\\end{bmatrix}\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The entry in row 1, column 2 of \\(AB\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The entry in row 2, column 1 of \\(AB\\). <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The entry in row 3, column 3 of \\(BA\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>\\(AB=\\begin{bmatrix}4&9\\\\-1&0\\end{bmatrix}\\): entry (1,2) is \\(1(1)+0(-1)+2(4)=9\\); entry (2,1) is \\(-2+0+1=-1\\).</p><p>\\(BA\\) is \\(3\\times3\\); its (3,3) entry is row 3 of \\(B\\) times column 3 of \\(A\\): \\((1)(2)+(4)(1)=6\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">1</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w174-matrix",
+     "prompt": "The entry in row 1, column 2 of \\(AB\\).",
+     "answerTex": "9",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "9"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "w174-matrix",
+     "prompt": "The entry in row 2, column 1 of \\(AB\\).",
+     "answerTex": "-1",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-1"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w174-matrix",
+     "prompt": "The entry in row 3, column 3 of \\(BA\\).",
+     "answerTex": "6",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "6"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 5,
+   "title": "Inverse",
+   "topics": [
+    "w174-inverse"
+   ],
+   "statement": "<p>Let \\(A=\\begin{bmatrix}3&2\\\\7&5\\end{bmatrix}\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find \\(A^{-1}\\). <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Solve \\(A\\mathbf x=(1,3)\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>\\(\\det A=15-14=1\\), so \\(A^{-1}=\\begin{bmatrix}5&-2\\\\-7&3\\end{bmatrix}\\).</p><p>\\(\\mathbf x=A^{-1}\\begin{bmatrix}1\\\\3\\end{bmatrix}=\\begin{bmatrix}5-6\\\\-7+9\\end{bmatrix}=\\begin{bmatrix}-1\\\\2\\end{bmatrix}\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w174-inverse",
+     "prompt": "Find \\(A^{-1}\\).",
+     "answerTex": "\\begin{bmatrix}5&-2\\\\-7&3\\end{bmatrix}",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "row 1, column 1",
+       "value": "5"
+      },
+      {
+       "kind": "number",
+       "label": "row 1, column 2",
+       "value": "-2"
+      },
+      {
+       "kind": "number",
+       "label": "row 2, column 1",
+       "value": "-7"
+      },
+      {
+       "kind": "number",
+       "label": "row 2, column 2",
+       "value": "3"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w174-inverse",
+     "prompt": "Solve \\(A\\mathbf x=(1,3)\\).",
+     "answerTex": "(-1,2)",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "x₁",
+       "value": "-1"
+      },
+      {
+       "kind": "number",
+       "label": "x₂",
+       "value": "2"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 6,
+   "title": "Determinant",
+   "topics": [
+    "w174-det"
+   ],
+   "statement": "<p>Let \\(A=\\begin{bmatrix}1&2&0\\\\3&1&-1\\\\2&0&4\\end{bmatrix}\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>\\(\\det A\\) <span class=\"marks\" title=\"4 marks\">[4]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>\\(\\det(A^{-1})\\) <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>\\(\\det(2A)\\) <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>(a) Along the first row: \\(1(4-0)-2(12+2)+0=4-28=-24\\).</p><p>(b) \\(\\dfrac1{-24}\\). (c) \\(2^3(-24)=-192\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">4</span> method shown and the correct final answer. (b) <span class=\"mpt\">1</span> method shown and the correct final answer. (c) <span class=\"mpt\">1</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 4,
+     "topic": "w174-det",
+     "prompt": "\\(\\det A\\)",
+     "answerTex": "-24",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-24"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "w174-det",
+     "prompt": "\\(\\det(A^{-1})\\)",
+     "answerTex": "-\\tfrac1{24}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-1/24"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "w174-det",
+     "prompt": "\\(\\det(2A)\\)",
+     "answerTex": "-192",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-192"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 3,
+   "title": "A singular matrix",
+   "topics": [
+    "w174-inverse"
+   ],
+   "statement": "<p>Find the positive value of \\(k\\) for which \\(\\begin{bmatrix}1&k&0\\\\k&4&0\\\\0&0&3\\end{bmatrix}\\) is not invertible.</p>",
+   "solution": "<p>Expanding along the third row: \\(\\det=3(4-k^2)\\). This is zero when \\(k=\\pm2\\); the positive value is 2.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w174-inverse",
+     "prompt": "",
+     "answerTex": "k=2",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "marks": 7,
+   "title": "Eigenvalues and eigenvectors",
+   "topics": [
+    "w174-eigen"
+   ],
+   "statement": "<p>Let \\(A=\\begin{bmatrix}5&-2\\\\4&-1\\end{bmatrix}\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The eigenvalues of \\(A\\). <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>An eigenvector \\((1,y)\\) for each eigenvalue. <span class=\"marks\" title=\"4 marks\">[4]</span></p></li>\n</ol>",
+   "solution": "<p>Trace 4, determinant \\(-5+8=3\\): \\(\\lambda^2-4\\lambda+3=(\\lambda-1)(\\lambda-3)\\).</p><p>\\(\\lambda=1\\): \\(A-I=\\begin{bmatrix}4&-2\\\\4&-2\\end{bmatrix}\\), \\(y=2x\\): \\((1,2)\\).</p><p>\\(\\lambda=3\\): \\(A-3I=\\begin{bmatrix}2&-2\\\\4&-4\\end{bmatrix}\\), \\(y=x\\): \\((1,1)\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">4</span> method shown and the correct final answer.</p>",
+   "verify": "<p>\\(A(1,2)=(5-4,\\ 4-2)=(1,2)\\) and \\(A(1,1)=(3,3)\\). ✓</p>",
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w174-eigen",
+     "prompt": "The eigenvalues of \\(A\\).",
+     "answerTex": "\\lambda=1,\\ 3",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "smaller",
+       "value": "1"
+      },
+      {
+       "kind": "number",
+       "label": "larger",
+       "value": "3"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 4,
+     "topic": "w174-eigen",
+     "prompt": "An eigenvector \\((1,y)\\) for each eigenvalue.",
+     "answerTex": "(1,2)\\text{ and }(1,1)",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "y for the smaller eigenvalue",
+       "value": "2"
+      },
+      {
+       "kind": "number",
+       "label": "y for the larger eigenvalue",
+       "value": "1"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "marks": 5,
+   "title": "A triangular matrix",
+   "topics": [
+    "w174-eigen"
+   ],
+   "statement": "<p>Let \\(A=\\begin{bmatrix}3&0&0\\\\1&2&0\\\\4&5&-1\\end{bmatrix}\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Its largest eigenvalue. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>\\(\\det A\\) <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Is \\(A\\) invertible? <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>The matrix is lower triangular, so its eigenvalues are the diagonal entries 3, 2, −1. The determinant is their product, −6. Since no eigenvalue is 0 (equivalently \\(\\det A\\ne0\\)), \\(A\\) is invertible.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w174-eigen",
+     "prompt": "Its largest eigenvalue.",
+     "answerTex": "3",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w174-eigen",
+     "prompt": "\\(\\det A\\)",
+     "answerTex": "-6",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-6"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "w174-eigen",
+     "prompt": "Is \\(A\\) invertible?",
+     "answerTex": "\\text{yes}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Yes, because 0 is not an eigenvalue",
+        "No, because one eigenvalue is negative",
+        "No, because it is not symmetric"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "marks": 3,
+   "title": "Powers from eigenvectors",
+   "topics": [
+    "w174-eigen"
+   ],
+   "statement": "<p>Let \\(A=\\begin{bmatrix}2&1\\\\1&2\\end{bmatrix}\\). The vectors \\((1,1)\\) and \\((1,-1)\\) are eigenvectors of \\(A\\). Find the first component of \\(A^4\\begin{bmatrix}1\\\\1\\end{bmatrix}\\) and of \\(A^4\\begin{bmatrix}1\\\\-1\\end{bmatrix}\\).</p>",
+   "solution": "<p>\\(A(1,1)=(3,3)\\): eigenvalue 3, so \\(A^4(1,1)=3^4(1,1)=(81,81)\\).</p><p>\\(A(1,-1)=(1,-1)\\): eigenvalue 1, so \\(A^4(1,-1)=(1,-1)\\).</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w174-eigen",
+     "prompt": "",
+     "answerTex": "81\\text{ and }1",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "first component of A⁴(1, 1)",
+       "value": "81"
+      },
+      {
+       "kind": "number",
+       "label": "first component of A⁴(1, −1)",
+       "value": "1"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  }
+ ]
+}

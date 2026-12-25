@@ -1,0 +1,634 @@
+{
+ "version": 1,
+ "course": "APSC 174",
+ "scope": "final",
+ "topics": [
+  {
+   "key": "w174-transf",
+   "name": "Linear transformations, kernel and range"
+  },
+  {
+   "key": "w174-matrix",
+   "name": "Matrix representation and multiplication"
+  },
+  {
+   "key": "w174-inverse",
+   "name": "Invertible matrices"
+  },
+  {
+   "key": "w174-det",
+   "name": "Determinants"
+  },
+  {
+   "key": "w174-eigen",
+   "name": "Eigenvalues and eigenvectors"
+  }
+ ],
+ "problems": [
+  {
+   "id": "w174-transf-01",
+   "topic": "w174-transf",
+   "difficulty": 1,
+   "title": "Evaluating a transformation",
+   "prompt": "<p>Let \\(T(x,y)=(2x+y,\\ x-3y)\\). Find \\(T(1,2)\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "first component",
+     "value": "4"
+    },
+    {
+     "kind": "number",
+     "label": "second component",
+     "value": "-5"
+    }
+   ],
+   "answerTex": "T(1,2)=(4,-5)",
+   "hint": "<p>Substitute \\(x=1\\), \\(y=2\\).</p>",
+   "solution": "<p>\\(T(1,2)=(2+2,\\ 1-6)=(4,-5)\\).</p>"
+  },
+  {
+   "id": "w174-transf-02",
+   "topic": "w174-transf",
+   "difficulty": 2,
+   "title": "Linearity does the work",
+   "prompt": "<p>A linear transformation \\(T:\\mathbb R^2\\to\\mathbb R^2\\) has \\(T(1,0)=(2,1)\\) and \\(T(0,1)=(-1,3)\\). Find \\(T(3,-2)\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "first component",
+     "value": "8"
+    },
+    {
+     "kind": "number",
+     "label": "second component",
+     "value": "-3"
+    }
+   ],
+   "answerTex": "T(3,-2)=(8,-3)",
+   "hint": "<p>\\((3,-2)=3(1,0)-2(0,1)\\), and a linear map respects that combination.</p>",
+   "solution": "<p>\\(T(3,-2)=3T(1,0)-2T(0,1)=3(2,1)-2(-1,3)=(8,-3)\\).</p>"
+  },
+  {
+   "id": "w174-transf-03",
+   "topic": "w174-transf",
+   "difficulty": 2,
+   "title": "A kernel",
+   "prompt": "<p>Let \\(T:\\mathbb R^3\\to\\mathbb R^2\\) be \\(T(x,y,z)=(x+y,\\ y+z)\\). The kernel of \\(T\\) is a line. Find the vector \\((1,a,b)\\) that spans it.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "a",
+     "value": "-1"
+    },
+    {
+     "kind": "number",
+     "label": "b",
+     "value": "1"
+    }
+   ],
+   "answerTex": "\\ker T=\\text{span}\\{(1,-1,1)\\}",
+   "hint": "<p>The kernel is everything sent to \\(\\mathbf 0\\): solve \\(x+y=0\\) and \\(y+z=0\\).</p>",
+   "solution": "<p>\\(y=-x\\) and \\(z=-y=x\\). With \\(x=1\\): \\((1,-1,1)\\). The kernel has dimension 1, and by rank-nullity the range has dimension \\(3-1=2\\), all of \\(\\mathbb R^2\\).</p>"
+  },
+  {
+   "id": "w174-transf-04",
+   "topic": "w174-transf",
+   "difficulty": 2,
+   "title": "Rank-Nullity by counting",
+   "prompt": "<p>(a) \\(T:\\mathbb R^7\\to\\mathbb R^4\\) is linear and onto. Find the dimension of its kernel.</p><p>(b) \\(S:\\mathbb R^5\\to\\mathbb R^8\\) is linear with a 2-dimensional kernel. Find the dimension of its range.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "(a)",
+     "value": "3"
+    },
+    {
+     "kind": "number",
+     "label": "(b)",
+     "value": "3"
+    }
+   ],
+   "answerTex": "\\text{(a) }3\\qquad\\text{(b) }3",
+   "hint": "<p>\\(\\dim(\\text{kernel})+\\dim(\\text{range})=\\dim(\\text{domain})\\).</p>",
+   "solution": "<p>(a) Onto means the range is all of \\(\\mathbb R^4\\): \\(7-4=3\\).</p><p>(b) \\(5-2=3\\). The size of the codomain, 8, does not enter.</p>"
+  },
+  {
+   "id": "w174-transf-05",
+   "topic": "w174-transf",
+   "difficulty": 3,
+   "title": "Which map is linear?",
+   "prompt": "<p>Which of these maps \\(\\mathbb R^2\\to\\mathbb R^2\\) is a linear transformation?</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "options": [
+      "\\(T(x,y)=(x+1,\\ y)\\)",
+      "\\(T(x,y)=(xy,\\ 0)\\)",
+      "\\(T(x,y)=(2x-y,\\ 0)\\)",
+      "\\(T(x,y)=(|x|,\\ y)\\)"
+     ],
+     "answer": 2
+    }
+   ],
+   "answerTex": "T(x,y)=(2x-y,0)",
+   "hint": "<p>A linear map sends \\(\\mathbf 0\\) to \\(\\mathbf 0\\) and satisfies \\(T(c\\mathbf v)=cT(\\mathbf v)\\) and \\(T(\\mathbf u+\\mathbf v)=T(\\mathbf u)+T(\\mathbf v)\\). Each component must be a combination \\(ax+by\\) with no constant, product or absolute value.</p>",
+   "solution": "<p>\\((x+1,y)\\) sends the origin to \\((1,0)\\). \\((xy,0)\\): \\(T(2,2)=(4,0)\\) but \\(2T(1,1)=(2,0)\\). \\((|x|,y)\\): \\(T(-1,0)=(1,0)\\ne-T(1,0)\\).</p><p>\\((2x-y,0)\\) is multiplication by the matrix \\(\\begin{bmatrix}2&-1\\\\0&0\\end{bmatrix}\\), so it is linear.</p>"
+  },
+  {
+   "id": "w174-transf-06",
+   "topic": "w174-transf",
+   "difficulty": 3,
+   "title": "Kernel and range of a matrix map",
+   "prompt": "<p>Let \\(T(\\mathbf x)=A\\mathbf x\\) with \\(A=\\begin{bmatrix}1&2&1&0\\\\0&1&1&1\\\\1&3&2&1\\end{bmatrix}\\). Find the dimension of the range of \\(T\\) and the dimension of its kernel.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "dim of range",
+     "value": "2"
+    },
+    {
+     "kind": "number",
+     "label": "dim of kernel",
+     "value": "2"
+    }
+   ],
+   "answerTex": "2\\text{ and }2",
+   "hint": "<p>The range is the column space, so its dimension is the rank. Then use rank-nullity with the domain \\(\\mathbb R^4\\).</p>",
+   "solution": "<p>Row 3 = Row 1 + Row 2, and rows 1 and 2 are not multiples of each other: rank 2. So the range has dimension 2 and the kernel has dimension \\(4-2=2\\).</p>"
+  },
+  {
+   "id": "w174-matrix-01",
+   "topic": "w174-matrix",
+   "difficulty": 1,
+   "title": "A matrix product",
+   "prompt": "<p>Compute \\(\\begin{bmatrix}1&2\\\\3&4\\end{bmatrix}\\begin{bmatrix}0&1\\\\2&-1\\end{bmatrix}\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "row 1, column 1",
+     "value": "4"
+    },
+    {
+     "kind": "number",
+     "label": "row 1, column 2",
+     "value": "-1"
+    },
+    {
+     "kind": "number",
+     "label": "row 2, column 1",
+     "value": "8"
+    },
+    {
+     "kind": "number",
+     "label": "row 2, column 2",
+     "value": "-1"
+    }
+   ],
+   "answerTex": "\\begin{bmatrix}4&-1\\\\8&-1\\end{bmatrix}",
+   "hint": "<p>Entry \\((i,j)\\) is row \\(i\\) of the first matrix dotted with column \\(j\\) of the second.</p>",
+   "solution": "<p>Row 1: \\((1)(0)+(2)(2)=4\\) and \\((1)(1)+(2)(-1)=-1\\). Row 2: \\((3)(0)+(4)(2)=8\\) and \\((3)(1)+(4)(-1)=-1\\).</p>"
+  },
+  {
+   "id": "w174-matrix-02",
+   "topic": "w174-matrix",
+   "difficulty": 2,
+   "title": "Rotate, then reflect",
+   "prompt": "<p>Find the standard matrix of the transformation of \\(\\mathbb R^2\\) that first rotates by 90° counterclockwise and then reflects in the \\(x\\)-axis.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "row 1, column 1",
+     "value": "0"
+    },
+    {
+     "kind": "number",
+     "label": "row 1, column 2",
+     "value": "-1"
+    },
+    {
+     "kind": "number",
+     "label": "row 2, column 1",
+     "value": "-1"
+    },
+    {
+     "kind": "number",
+     "label": "row 2, column 2",
+     "value": "0"
+    }
+   ],
+   "answerTex": "\\begin{bmatrix}0&-1\\\\-1&0\\end{bmatrix}",
+   "hint": "<p>The matrix of \"first \\(R\\), then \\(F\\)\" is the product \\(FR\\): the first map goes on the right. The columns of each matrix are the images of \\((1,0)\\) and \\((0,1)\\).</p>",
+   "solution": "<p>Rotation: \\(R=\\begin{bmatrix}0&-1\\\\1&0\\end{bmatrix}\\). Reflection in the \\(x\\)-axis: \\(F=\\begin{bmatrix}1&0\\\\0&-1\\end{bmatrix}\\).</p><p>\\(FR=\\begin{bmatrix}0&-1\\\\-1&0\\end{bmatrix}\\). This is the reflection in the line \\(y=-x\\).</p>"
+  },
+  {
+   "id": "w174-matrix-03",
+   "topic": "w174-matrix",
+   "difficulty": 2,
+   "title": "Reading off a standard matrix",
+   "prompt": "<p>Let \\(T(x,y,z)=(x+2z,\\ 3y-z)\\) and let \\(A\\) be its \\(2\\times3\\) standard matrix. Find the entries \\(a_{13}\\), \\(a_{22}\\) and \\(a_{23}\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "a₁₃",
+     "value": "2"
+    },
+    {
+     "kind": "number",
+     "label": "a₂₂",
+     "value": "3"
+    },
+    {
+     "kind": "number",
+     "label": "a₂₃",
+     "value": "-1"
+    }
+   ],
+   "answerTex": "A=\\begin{bmatrix}1&0&2\\\\0&3&-1\\end{bmatrix}",
+   "hint": "<p>Each row of \\(A\\) holds the coefficients of \\(x,y,z\\) in one component of \\(T\\).</p>",
+   "solution": "<p>\\(A=\\begin{bmatrix}1&0&2\\\\0&3&-1\\end{bmatrix}\\). So \\(a_{13}=2\\), \\(a_{22}=3\\), \\(a_{23}=-1\\). Equivalently, the columns are \\(T(\\mathbf e_1)\\), \\(T(\\mathbf e_2)\\), \\(T(\\mathbf e_3)\\).</p>"
+  },
+  {
+   "id": "w174-matrix-04",
+   "topic": "w174-matrix",
+   "difficulty": 2,
+   "title": "Order matters",
+   "prompt": "<p>Let \\(A=\\begin{bmatrix}1&1\\\\0&1\\end{bmatrix}\\) and \\(B=\\begin{bmatrix}1&0\\\\1&1\\end{bmatrix}\\). Find the top-left entry of \\(AB-BA\\) and the trace (sum of the diagonal entries) of \\(AB\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "top-left entry of AB − BA",
+     "value": "1"
+    },
+    {
+     "kind": "number",
+     "label": "trace of AB",
+     "value": "3"
+    }
+   ],
+   "answerTex": "1\\text{ and }3",
+   "hint": "<p>Compute both products. They are not equal.</p>",
+   "solution": "<p>\\(AB=\\begin{bmatrix}2&1\\\\1&1\\end{bmatrix}\\), \\(BA=\\begin{bmatrix}1&1\\\\1&2\\end{bmatrix}\\).</p><p>\\(AB-BA=\\begin{bmatrix}1&0\\\\0&-1\\end{bmatrix}\\), top-left entry 1. Trace of \\(AB\\): \\(2+1=3\\).</p>"
+  },
+  {
+   "id": "w174-matrix-05",
+   "topic": "w174-matrix",
+   "difficulty": 3,
+   "title": "The matrix of differentiation",
+   "prompt": "<p>Let \\(D:P_2\\to P_2\\) be differentiation, \\(D(p)=p'\\). Write its matrix relative to the basis \\(\\{1,x,x^2\\}\\). Find the entry in row 2, column 3, and the rank of the matrix.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "entry (2, 3)",
+     "value": "2"
+    },
+    {
+     "kind": "number",
+     "label": "rank",
+     "value": "2"
+    }
+   ],
+   "answerTex": "\\begin{bmatrix}0&1&0\\\\0&0&2\\\\0&0&0\\end{bmatrix},\\quad\\text{rank }2",
+   "hint": "<p>Column \\(j\\) holds the coordinates of \\(D\\) applied to the \\(j\\)th basis vector.</p>",
+   "solution": "<p>\\(D(1)=0\\), \\(D(x)=1\\), \\(D(x^2)=2x\\). As coordinate columns: \\((0,0,0)\\), \\((1,0,0)\\), \\((0,2,0)\\).</p><p>The matrix is \\(\\begin{bmatrix}0&1&0\\\\0&0&2\\\\0&0&0\\end{bmatrix}\\): entry (2,3) is 2 and the rank is 2. The kernel is the constants, dimension 1, and \\(1+2=3\\). ✓</p>"
+  },
+  {
+   "id": "w174-inverse-01",
+   "topic": "w174-inverse",
+   "difficulty": 1,
+   "title": "Inverse of a 2 by 2 matrix",
+   "prompt": "<p>Find the inverse of \\(A=\\begin{bmatrix}2&1\\\\5&3\\end{bmatrix}\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "row 1, column 1",
+     "value": "3"
+    },
+    {
+     "kind": "number",
+     "label": "row 1, column 2",
+     "value": "-1"
+    },
+    {
+     "kind": "number",
+     "label": "row 2, column 1",
+     "value": "-5"
+    },
+    {
+     "kind": "number",
+     "label": "row 2, column 2",
+     "value": "2"
+    }
+   ],
+   "answerTex": "\\begin{bmatrix}3&-1\\\\-5&2\\end{bmatrix}",
+   "hint": "<p>\\(\\begin{bmatrix}a&b\\\\c&d\\end{bmatrix}^{-1}=\\dfrac1{ad-bc}\\begin{bmatrix}d&-b\\\\-c&a\\end{bmatrix}\\).</p>",
+   "solution": "<p>\\(\\det A=6-5=1\\), so \\(A^{-1}=\\begin{bmatrix}3&-1\\\\-5&2\\end{bmatrix}\\). Check the first row of \\(AA^{-1}\\): \\((6-5,\\ -2+2)=(1,0)\\). ✓</p>"
+  },
+  {
+   "id": "w174-inverse-02",
+   "topic": "w174-inverse",
+   "difficulty": 2,
+   "title": "Solving with the inverse",
+   "prompt": "<p>Let \\(A=\\begin{bmatrix}1&2\\\\3&5\\end{bmatrix}\\). Use \\(A^{-1}\\) to solve \\(A\\mathbf x=\\begin{bmatrix}1\\\\2\\end{bmatrix}\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "x₁",
+     "value": "-1"
+    },
+    {
+     "kind": "number",
+     "label": "x₂",
+     "value": "1"
+    }
+   ],
+   "answerTex": "\\mathbf x=(-1,1)",
+   "hint": "<p>\\(\\mathbf x=A^{-1}\\mathbf b\\). Here \\(\\det A=-1\\).</p>",
+   "solution": "<p>\\(A^{-1}=\\dfrac1{-1}\\begin{bmatrix}5&-2\\\\-3&1\\end{bmatrix}=\\begin{bmatrix}-5&2\\\\3&-1\\end{bmatrix}\\).</p><p>\\(\\mathbf x=\\begin{bmatrix}-5+4\\\\3-2\\end{bmatrix}=\\begin{bmatrix}-1\\\\1\\end{bmatrix}\\). Check: \\(-1+2=1\\), \\(-3+5=2\\). ✓</p>"
+  },
+  {
+   "id": "w174-inverse-03",
+   "topic": "w174-inverse",
+   "difficulty": 3,
+   "title": "Entries of a 3 by 3 inverse",
+   "prompt": "<p>Let \\(A=\\begin{bmatrix}1&0&1\\\\0&1&1\\\\1&1&0\\end{bmatrix}\\). Find the entries in positions (1,1) and (3,3) of \\(A^{-1}\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "entry (1, 1)",
+     "value": "1/2"
+    },
+    {
+     "kind": "number",
+     "label": "entry (3, 3)",
+     "value": "-1/2"
+    }
+   ],
+   "answerTex": "\\tfrac12\\text{ and }-\\tfrac12",
+   "hint": "<p>Row reduce \\([A\\mid I]\\), or use \\(A^{-1}=\\dfrac1{\\det A}\\,\\text{adj}(A)\\): entry \\((i,i)\\) is the cofactor \\(C_{ii}\\) divided by \\(\\det A\\).</p>",
+   "solution": "<p>\\(\\det A=1(0-1)-0+1(0-1)=-2\\).</p><p>\\(C_{11}=\\det\\begin{bmatrix}1&1\\\\1&0\\end{bmatrix}=-1\\), so entry (1,1) is \\(\\dfrac{-1}{-2}=\\dfrac12\\).</p><p>\\(C_{33}=\\det\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}=1\\), so entry (3,3) is \\(\\dfrac1{-2}=-\\dfrac12\\).</p><p>Full inverse: \\(\\dfrac12\\begin{bmatrix}1&-1&1\\\\-1&1&1\\\\1&1&-1\\end{bmatrix}\\).</p>"
+  },
+  {
+   "id": "w174-inverse-04",
+   "topic": "w174-inverse",
+   "difficulty": 3,
+   "title": "When is it singular?",
+   "prompt": "<p>Find the positive value of \\(k\\) for which \\(\\begin{bmatrix}k&1&0\\\\1&k&1\\\\0&1&k\\end{bmatrix}\\) is not invertible.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "k",
+     "value": "sqrt(2)"
+    }
+   ],
+   "answerTex": "k=\\sqrt2",
+   "hint": "<p>A matrix fails to be invertible exactly when its determinant is zero. Expand along the first row.</p>",
+   "solution": "<p>\\(\\det=k(k^2-1)-1(k-0)=k^3-2k=k(k^2-2)\\).</p><p>Zero when \\(k=0\\) or \\(k=\\pm\\sqrt2\\). The positive value is \\(\\sqrt2\\).</p>"
+  },
+  {
+   "id": "w174-det-01",
+   "topic": "w174-det",
+   "difficulty": 1,
+   "title": "A 2 by 2 determinant",
+   "prompt": "<p>Find \\(\\det\\begin{bmatrix}3&1\\\\4&2\\end{bmatrix}\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2"
+    }
+   ],
+   "answerTex": "2",
+   "hint": "<p>\\(ad-bc\\).</p>",
+   "solution": "<p>\\(3(2)-1(4)=2\\).</p>"
+  },
+  {
+   "id": "w174-det-02",
+   "topic": "w174-det",
+   "difficulty": 2,
+   "title": "Cofactor expansion",
+   "prompt": "<p>Find \\(\\det\\begin{bmatrix}2&0&1\\\\1&3&-1\\\\0&5&4\\end{bmatrix}\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "39"
+    }
+   ],
+   "answerTex": "39",
+   "hint": "<p>Expand along the first row; the zero removes one term.</p>",
+   "solution": "<p>\\(2\\det\\begin{bmatrix}3&-1\\\\5&4\\end{bmatrix}-0+1\\det\\begin{bmatrix}1&3\\\\0&5\\end{bmatrix}=2(12+5)+(5-0)=34+5=39\\).</p>"
+  },
+  {
+   "id": "w174-det-03",
+   "topic": "w174-det",
+   "difficulty": 2,
+   "title": "Properties of determinants",
+   "prompt": "<p>\\(A\\) is a \\(3\\times3\\) matrix with \\(\\det A=3\\). Find \\(\\det(2A)\\), \\(\\det(A^{-1})\\) and \\(\\det(A^TA)\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "det(2A)",
+     "value": "24"
+    },
+    {
+     "kind": "number",
+     "label": "det(A⁻¹)",
+     "value": "1/3"
+    },
+    {
+     "kind": "number",
+     "label": "det(AᵀA)",
+     "value": "9"
+    }
+   ],
+   "answerTex": "24,\\quad\\tfrac13,\\quad9",
+   "hint": "<p>Multiplying an \\(n\\times n\\) matrix by \\(c\\) multiplies every one of its \\(n\\) rows by \\(c\\). Also \\(\\det(AB)=\\det A\\det B\\) and \\(\\det A^T=\\det A\\).</p>",
+   "solution": "<p>\\(\\det(2A)=2^3\\det A=24\\). \\(\\det(A^{-1})=\\dfrac1{\\det A}=\\dfrac13\\). \\(\\det(A^TA)=(\\det A)^2=9\\).</p>"
+  },
+  {
+   "id": "w174-det-04",
+   "topic": "w174-det",
+   "difficulty": 2,
+   "title": "Triangular matrices and row swaps",
+   "prompt": "<p>Let \\(U=\\begin{bmatrix}1&2&3\\\\0&4&5\\\\0&0&6\\end{bmatrix}\\). Find \\(\\det U\\), and the determinant of the matrix obtained from \\(U\\) by swapping its first two rows.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "det U",
+     "value": "24"
+    },
+    {
+     "kind": "number",
+     "label": "after the swap",
+     "value": "-24"
+    }
+   ],
+   "answerTex": "24\\text{ and }-24",
+   "hint": "<p>The determinant of a triangular matrix is the product of its diagonal entries. A row swap changes the sign.</p>",
+   "solution": "<p>\\(\\det U=1\\cdot4\\cdot6=24\\). After one row swap: \\(-24\\).</p>"
+  },
+  {
+   "id": "w174-det-05",
+   "topic": "w174-det",
+   "difficulty": 3,
+   "title": "Determinants and area",
+   "prompt": "<p>(a) Find the area of the parallelogram with sides \\((3,1)\\) and \\((1,2)\\).</p><p>(b) A region of area 4 is transformed by \\(T(\\mathbf x)=\\begin{bmatrix}2&-1\\\\3&1\\end{bmatrix}\\mathbf x\\). Find the area of its image.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "(a)",
+     "value": "5"
+    },
+    {
+     "kind": "number",
+     "label": "(b)",
+     "value": "20"
+    }
+   ],
+   "answerTex": "\\text{(a) }5\\qquad\\text{(b) }20",
+   "hint": "<p>The area of the parallelogram is \\(|\\det|\\) of the matrix with those sides as columns. A linear map multiplies every area by \\(|\\det|\\) of its matrix.</p>",
+   "solution": "<p>(a) \\(\\left|\\det\\begin{bmatrix}3&1\\\\1&2\\end{bmatrix}\\right|=|6-1|=5\\).</p><p>(b) \\(\\det\\begin{bmatrix}2&-1\\\\3&1\\end{bmatrix}=2+3=5\\), so the image has area \\(5\\times4=20\\).</p>"
+  },
+  {
+   "id": "w174-eigen-01",
+   "topic": "w174-eigen",
+   "difficulty": 1,
+   "title": "Eigenvalues of a 2 by 2 matrix",
+   "prompt": "<p>Find the eigenvalues of \\(A=\\begin{bmatrix}4&1\\\\2&3\\end{bmatrix}\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "smaller eigenvalue",
+     "value": "2"
+    },
+    {
+     "kind": "number",
+     "label": "larger eigenvalue",
+     "value": "5"
+    }
+   ],
+   "answerTex": "\\lambda=2,\\ 5",
+   "hint": "<p>Solve \\(\\det(A-\\lambda I)=0\\). For a \\(2\\times2\\) matrix this is \\(\\lambda^2-(\\text{trace})\\lambda+\\det=0\\).</p>",
+   "solution": "<p>Trace 7, determinant \\(12-2=10\\): \\(\\lambda^2-7\\lambda+10=(\\lambda-2)(\\lambda-5)=0\\). So \\(\\lambda=2\\) and \\(\\lambda=5\\).</p>"
+  },
+  {
+   "id": "w174-eigen-02",
+   "topic": "w174-eigen",
+   "difficulty": 2,
+   "title": "Eigenvectors to match",
+   "prompt": "<p>The matrix \\(A=\\begin{bmatrix}4&1\\\\2&3\\end{bmatrix}\\) has eigenvalues 2 and 5. Find an eigenvector of the form \\((1,y)\\) for each.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "y for λ = 2",
+     "value": "-2"
+    },
+    {
+     "kind": "number",
+     "label": "y for λ = 5",
+     "value": "1"
+    }
+   ],
+   "answerTex": "\\lambda=2:(1,-2)\\qquad\\lambda=5:(1,1)",
+   "hint": "<p>Solve \\((A-\\lambda I)\\mathbf v=\\mathbf 0\\). The two rows of \\(A-\\lambda I\\) are multiples of each other, so one equation is enough.</p>",
+   "solution": "<p>\\(\\lambda=2\\): \\(A-2I=\\begin{bmatrix}2&1\\\\2&1\\end{bmatrix}\\), so \\(2x+y=0\\): \\((1,-2)\\).</p><p>\\(\\lambda=5\\): \\(A-5I=\\begin{bmatrix}-1&1\\\\2&-2\\end{bmatrix}\\), so \\(y=x\\): \\((1,1)\\).</p><p>Check: \\(A(1,1)=(5,5)\\). ✓</p>"
+  },
+  {
+   "id": "w174-eigen-03",
+   "topic": "w174-eigen",
+   "difficulty": 2,
+   "title": "A triangular shortcut",
+   "prompt": "<p>Let \\(A=\\begin{bmatrix}2&1&4\\\\0&-1&3\\\\0&0&5\\end{bmatrix}\\). Find the sum and the product of its eigenvalues.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "sum",
+     "value": "6"
+    },
+    {
+     "kind": "number",
+     "label": "product",
+     "value": "-10"
+    }
+   ],
+   "answerTex": "\\text{sum}=6,\\quad\\text{product}=-10",
+   "hint": "<p>For a triangular matrix, \\(\\det(A-\\lambda I)\\) is the product of the diagonal entries of \\(A-\\lambda I\\).</p>",
+   "solution": "<p>The eigenvalues are the diagonal entries: 2, −1, 5. Sum \\(=6\\) (the trace), product \\(=-10\\) (the determinant).</p>"
+  },
+  {
+   "id": "w174-eigen-04",
+   "topic": "w174-eigen",
+   "difficulty": 2,
+   "title": "Eigenvalues of powers and inverses",
+   "prompt": "<p>Suppose \\(A\\mathbf v=3\\mathbf v\\) for a non-zero vector \\(\\mathbf v\\), and \\(A\\) is invertible. Then \\(\\mathbf v\\) is also an eigenvector of \\(A^2\\) and of \\(A^{-1}\\). Find the two eigenvalues.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "for A²",
+     "value": "9"
+    },
+    {
+     "kind": "number",
+     "label": "for A⁻¹",
+     "value": "1/3"
+    }
+   ],
+   "answerTex": "9\\text{ and }\\tfrac13",
+   "hint": "<p>Apply \\(A\\) twice. For the inverse, multiply \\(A\\mathbf v=3\\mathbf v\\) by \\(A^{-1}\\).</p>",
+   "solution": "<p>\\(A^2\\mathbf v=A(3\\mathbf v)=3A\\mathbf v=9\\mathbf v\\).</p><p>\\(\\mathbf v=A^{-1}(3\\mathbf v)=3A^{-1}\\mathbf v\\), so \\(A^{-1}\\mathbf v=\\tfrac13\\mathbf v\\).</p>"
+  },
+  {
+   "id": "w174-eigen-05",
+   "topic": "w174-eigen",
+   "difficulty": 3,
+   "title": "A high power without multiplying",
+   "prompt": "<p>Let \\(A=\\begin{bmatrix}1&2\\\\2&1\\end{bmatrix}\\). Find its eigenvalues, and use them to find the first component of \\(A^5\\begin{bmatrix}1\\\\1\\end{bmatrix}\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "smaller eigenvalue",
+     "value": "-1"
+    },
+    {
+     "kind": "number",
+     "label": "larger eigenvalue",
+     "value": "3"
+    },
+    {
+     "kind": "number",
+     "label": "first component",
+     "value": "243"
+    }
+   ],
+   "answerTex": "\\lambda=-1,\\ 3;\\qquad A^5(1,1)=(243,243)",
+   "hint": "<p>Check whether \\((1,1)\\) is an eigenvector. If \\(A\\mathbf v=\\lambda\\mathbf v\\) then \\(A^5\\mathbf v=\\lambda^5\\mathbf v\\).</p>",
+   "solution": "<p>\\(\\lambda^2-2\\lambda-3=(\\lambda-3)(\\lambda+1)=0\\): \\(\\lambda=3,-1\\).</p><p>\\(A(1,1)=(3,3)\\), so \\((1,1)\\) is an eigenvector for \\(\\lambda=3\\). Then \\(A^5(1,1)=3^5(1,1)=(243,243)\\).</p>"
+  },
+  {
+   "id": "w174-eigen-06",
+   "topic": "w174-eigen",
+   "difficulty": 3,
+   "title": "A 3 by 3 with a block",
+   "prompt": "<p>Let \\(A=\\begin{bmatrix}2&1&0\\\\1&2&0\\\\0&0&4\\end{bmatrix}\\). Find its smallest eigenvalue and the eigenvector \\((1,y,z)\\) that goes with it.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "smallest eigenvalue",
+     "value": "1"
+    },
+    {
+     "kind": "number",
+     "label": "y",
+     "value": "-1"
+    },
+    {
+     "kind": "number",
+     "label": "z",
+     "value": "0"
+    }
+   ],
+   "answerTex": "\\lambda=1,\\quad(1,-1,0)",
+   "hint": "<p>Expand \\(\\det(A-\\lambda I)\\) along the third row: it factors as \\((4-\\lambda)\\) times a \\(2\\times2\\) determinant.</p>",
+   "solution": "<p>\\(\\det(A-\\lambda I)=(4-\\lambda)\\left[(2-\\lambda)^2-1\\right]=(4-\\lambda)(\\lambda-1)(\\lambda-3)\\). Eigenvalues 1, 3, 4.</p><p>For \\(\\lambda=1\\): \\(A-I=\\begin{bmatrix}1&1&0\\\\1&1&0\\\\0&0&3\\end{bmatrix}\\) gives \\(x+y=0\\), \\(z=0\\): \\((1,-1,0)\\).</p>"
+  }
+ ]
+}

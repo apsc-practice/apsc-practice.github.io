@@ -1,0 +1,490 @@
+{
+ "version": 1,
+ "course": "APSC 174",
+ "scope": "mid",
+ "topics": [
+  {
+   "key": "w174-systems",
+   "name": "Linear systems and Gaussian elimination"
+  },
+  {
+   "key": "w174-spaces",
+   "name": "Vector spaces and subspaces"
+  },
+  {
+   "key": "w174-span",
+   "name": "Linear combinations and span"
+  },
+  {
+   "key": "w174-indep",
+   "name": "Linear independence"
+  },
+  {
+   "key": "w174-basis",
+   "name": "Bases and dimension"
+  }
+ ],
+ "problems": [
+  {
+   "id": "w174-systems-01",
+   "topic": "w174-systems",
+   "difficulty": 1,
+   "title": "Three equations, one solution",
+   "prompt": "<p>Solve the system \\[\\begin{aligned}x+y+z&=6\\\\2x-y+z&=3\\\\x+2y-z&=2\\end{aligned}\\]</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "x",
+     "value": "1"
+    },
+    {
+     "kind": "number",
+     "label": "y",
+     "value": "2"
+    },
+    {
+     "kind": "number",
+     "label": "z",
+     "value": "3"
+    }
+   ],
+   "answerTex": "(x,y,z)=(1,2,3)",
+   "hint": "<p>Eliminate \\(z\\) first: add the first and third equations, and add the second and third.</p>",
+   "solution": "<p>Eq1 + Eq3: \\(2x+3y=8\\). Eq2 + Eq3: \\(3x+y=5\\), so \\(y=5-3x\\).</p><p>Then \\(2x+15-9x=8\\Rightarrow x=1\\), \\(y=2\\), and from the first equation \\(z=3\\).</p><p>Check in Eq2: \\(2-2+3=3\\). ✓</p>"
+  },
+  {
+   "id": "w174-systems-02",
+   "topic": "w174-systems",
+   "difficulty": 2,
+   "title": "A value that breaks the system",
+   "prompt": "<p>For which value of \\(k\\) does the system \\(x+2y=3,\\ \\ 2x+ky=5\\) have no solution?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "k",
+     "value": "4"
+    }
+   ],
+   "answerTex": "k=4",
+   "hint": "<p>Subtract twice the first equation from the second and look at what is left.</p>",
+   "solution": "<p>\\(R_2-2R_1\\): \\((k-4)y=-1\\). If \\(k\\ne4\\) this gives one value of \\(y\\). If \\(k=4\\) it reads \\(0=-1\\), which is impossible, so there is no solution.</p>"
+  },
+  {
+   "id": "w174-systems-03",
+   "topic": "w174-systems",
+   "difficulty": 2,
+   "title": "One free variable",
+   "prompt": "<p>The system \\[\\begin{aligned}x+2y-z&=4\\\\2x+4y+z&=5\\end{aligned}\\] has infinitely many solutions. Find the value of \\(z\\) in every solution, and the value of \\(x\\) in the solution with \\(y=5\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "z",
+     "value": "-1"
+    },
+    {
+     "kind": "number",
+     "label": "x when y = 5",
+     "value": "-7"
+    }
+   ],
+   "answerTex": "z=-1,\\quad x=3-2y=-7",
+   "hint": "<p>\\(R_2-2R_1\\) removes both \\(x\\) and \\(y\\). The variable without a pivot, \\(y\\), is free.</p>",
+   "solution": "<p>\\(R_2-2R_1\\): \\(3z=-3\\Rightarrow z=-1\\). Back in the first equation: \\(x+2y+1=4\\Rightarrow x=3-2y\\).</p><p>General solution \\((3-2t,\\ t,\\ -1)\\). With \\(y=5\\): \\(x=-7\\).</p>"
+  },
+  {
+   "id": "w174-systems-04",
+   "topic": "w174-systems",
+   "difficulty": 2,
+   "title": "Pivots and free variables",
+   "prompt": "<p>Let \\(A=\\begin{bmatrix}1&2&0&1\\\\2&4&1&3\\\\3&6&1&4\\end{bmatrix}\\). Find the rank of \\(A\\) and the number of free variables in the system \\(A\\mathbf x=\\mathbf 0\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "rank",
+     "value": "2"
+    },
+    {
+     "kind": "number",
+     "label": "free variables",
+     "value": "2"
+    }
+   ],
+   "answerTex": "\\text{rank}=2,\\quad2\\text{ free variables}",
+   "hint": "<p>Row reduce and count the pivots. Free variables = number of columns − number of pivots.</p>",
+   "solution": "<p>\\(R_2-2R_1=(0,0,1,1)\\) and \\(R_3-3R_1=(0,0,1,1)\\), so \\(R_3\\) becomes a zero row. Two pivots (columns 1 and 3): rank 2.</p><p>Four columns − two pivots = 2 free variables (\\(x_2\\) and \\(x_4\\)).</p>"
+  },
+  {
+   "id": "w174-systems-05",
+   "topic": "w174-systems",
+   "difficulty": 3,
+   "title": "Infinitely many solutions",
+   "prompt": "<p>Find \\(a\\) and \\(b\\) so that the system \\[\\begin{aligned}x+y+z&=1\\\\x+2y+3z&=2\\\\x+3y+az&=b\\end{aligned}\\] has infinitely many solutions.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "a",
+     "value": "5"
+    },
+    {
+     "kind": "number",
+     "label": "b",
+     "value": "3"
+    }
+   ],
+   "answerTex": "a=5,\\ b=3",
+   "hint": "<p>Row reduce with \\(a\\) and \\(b\\) left as letters. Infinitely many solutions needs a row of zeros on both sides.</p>",
+   "solution": "<p>\\(R_2-R_1\\): \\(y+2z=1\\). \\(R_3-R_1\\): \\(2y+(a-1)z=b-1\\). Then \\(R_3-2R_2\\): \\((a-5)z=b-3\\).</p><p>If \\(a=5\\) and \\(b=3\\) the last row is \\(0=0\\) and \\(z\\) is free. (If \\(a=5\\), \\(b\\ne3\\): no solution. If \\(a\\ne5\\): exactly one.)</p>"
+  },
+  {
+   "id": "w174-spaces-01",
+   "topic": "w174-spaces",
+   "difficulty": 1,
+   "title": "Spot the subspace",
+   "prompt": "<p>Which of these subsets of \\(\\mathbb R^2\\) is a subspace?</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "options": [
+      "All \\((x,y)\\) with \\(x+y=0\\)",
+      "All \\((x,y)\\) with \\(y=x+1\\)",
+      "All \\((x,y)\\) with \\(x\\ge0\\)",
+      "All \\((x,y)\\) with \\(xy=0\\)"
+     ],
+     "answer": 0
+    }
+   ],
+   "answerTex": "x+y=0",
+   "hint": "<p>Test each one: does it contain \\((0,0)\\)? Is it closed under addition? Under multiplying by any scalar, including negatives?</p>",
+   "solution": "<p>\\(x+y=0\\) is a line through the origin: sums and multiples of points on it stay on it. Subspace.</p><p>\\(y=x+1\\) misses the origin. \\(x\\ge0\\) fails for negative scalars: \\(-1\\cdot(1,0)\\). \\(xy=0\\) (the two axes) is not closed under addition: \\((1,0)+(0,1)=(1,1)\\).</p>"
+  },
+  {
+   "id": "w174-spaces-02",
+   "topic": "w174-spaces",
+   "difficulty": 2,
+   "title": "A vector in a plane through the origin",
+   "prompt": "<p>The set \\(W=\\{(x,y,z):x-2y+z=0\\}\\) is a subspace of \\(\\mathbb R^3\\). For which value of \\(c\\) is \\((1,c,3)\\) in \\(W\\)?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "c",
+     "value": "2"
+    }
+   ],
+   "answerTex": "c=2",
+   "hint": "<p>A vector is in \\(W\\) exactly when its coordinates satisfy the equation.</p>",
+   "solution": "<p>\\(1-2c+3=0\\Rightarrow c=2\\).</p>"
+  },
+  {
+   "id": "w174-spaces-03",
+   "topic": "w174-spaces",
+   "difficulty": 2,
+   "title": "Subspaces of polynomials",
+   "prompt": "<p>Let \\(P_2\\) be the space of polynomials of degree at most 2. Which of these is <em>not</em> a subspace of \\(P_2\\)?</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "options": [
+      "All \\(p\\) with \\(p(0)=0\\)",
+      "All \\(p\\) with \\(p(1)=0\\)",
+      "All \\(p\\) with \\(p(0)=1\\)",
+      "All constant polynomials"
+     ],
+     "answer": 2
+    }
+   ],
+   "answerTex": "p(0)=1",
+   "hint": "<p>The zero polynomial has to be in every subspace.</p>",
+   "solution": "<p>The zero polynomial has \\(p(0)=0\\), not 1, so the set with \\(p(0)=1\\) does not contain it. It also fails closure: two such polynomials add to one with \\(p(0)=2\\).</p><p>The other three are closed under addition and scalar multiples.</p>"
+  },
+  {
+   "id": "w174-spaces-04",
+   "topic": "w174-spaces",
+   "difficulty": 3,
+   "title": "When is a plane a subspace?",
+   "prompt": "<p>For which <em>positive</em> value of \\(k\\) is \\(W=\\{(x,y,z):2x-y+3z=k^2-9\\}\\) a subspace of \\(\\mathbb R^3\\)?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "k",
+     "value": "3"
+    }
+   ],
+   "answerTex": "k=3",
+   "hint": "<p>A plane is a subspace only if it passes through the origin.</p>",
+   "solution": "<p>\\((0,0,0)\\) must satisfy the equation: \\(0=k^2-9\\), so \\(k=\\pm3\\); the positive value is 3. With the right side zero, \\(W\\) is the solution set of a homogeneous equation, which is always a subspace.</p>"
+  },
+  {
+   "id": "w174-span-01",
+   "topic": "w174-span",
+   "difficulty": 1,
+   "title": "A linear combination in the plane",
+   "prompt": "<p>Write \\((7,1)\\) as \\(a(1,1)+b(2,-1)\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "a",
+     "value": "3"
+    },
+    {
+     "kind": "number",
+     "label": "b",
+     "value": "2"
+    }
+   ],
+   "answerTex": "a=3,\\ b=2",
+   "hint": "<p>Match components: \\(a+2b=7\\) and \\(a-b=1\\).</p>",
+   "solution": "<p>Subtracting the equations: \\(3b=6\\Rightarrow b=2\\), then \\(a=3\\). Check: \\(3(1,1)+2(2,-1)=(7,1)\\). ✓</p>"
+  },
+  {
+   "id": "w174-span-02",
+   "topic": "w174-span",
+   "difficulty": 2,
+   "title": "Membership with a parameter",
+   "prompt": "<p>For which value of \\(h\\) is \\((1,h,5)\\) in the span of \\((1,2,3)\\) and \\((0,1,2)\\)?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "h",
+     "value": "3"
+    }
+   ],
+   "answerTex": "h=3",
+   "hint": "<p>Set \\((1,h,5)=a(1,2,3)+b(0,1,2)\\). The first component fixes \\(a\\) and the third fixes \\(b\\).</p>",
+   "solution": "<p>First component: \\(a=1\\). Third: \\(3+2b=5\\Rightarrow b=1\\). Second: \\(h=2a+b=3\\).</p>"
+  },
+  {
+   "id": "w174-span-03",
+   "topic": "w174-span",
+   "difficulty": 2,
+   "title": "Coefficients in three dimensions",
+   "prompt": "<p>The vector \\(\\mathbf b=(3,-2,2)\\) lies in the span of \\(\\mathbf v_1=(1,0,2)\\) and \\(\\mathbf v_2=(-1,1,0)\\). Find \\(a\\) and \\(b\\) with \\(\\mathbf b=a\\mathbf v_1+b\\mathbf v_2\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "a",
+     "value": "1"
+    },
+    {
+     "kind": "number",
+     "label": "b",
+     "value": "-2"
+    }
+   ],
+   "answerTex": "a=1,\\ b=-2",
+   "hint": "<p>The second component involves only \\(b\\); the third involves only \\(a\\).</p>",
+   "solution": "<p>Second component: \\(b=-2\\). Third: \\(2a=2\\Rightarrow a=1\\). The first confirms it: \\(1-(-2)=3\\). ✓ (Three equations for two unknowns, so that check is needed.)</p>"
+  },
+  {
+   "id": "w174-span-04",
+   "topic": "w174-span",
+   "difficulty": 3,
+   "title": "What four vectors span",
+   "prompt": "<p>Let \\(S\\) be the span of \\((1,2,1)\\), \\((2,4,2)\\), \\((1,0,-1)\\) and \\((3,4,1)\\) in \\(\\mathbb R^3\\). Find the dimension of \\(S\\), and the value of \\(c\\) for which \\((1,4,c)\\) is in \\(S\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "dimension",
+     "value": "2"
+    },
+    {
+     "kind": "number",
+     "label": "c",
+     "value": "3"
+    }
+   ],
+   "answerTex": "\\dim S=2,\\quad c=3",
+   "hint": "<p>Look for vectors that are combinations of the others. Two independent vectors span a plane through the origin; find its equation with a cross product.</p>",
+   "solution": "<p>\\((2,4,2)=2(1,2,1)\\) and \\((3,4,1)=2(1,2,1)+(1,0,-1)\\), so \\(S\\) is spanned by \\((1,2,1)\\) and \\((1,0,-1)\\): dimension 2.</p><p>Normal: \\((1,2,1)\\times(1,0,-1)=(-2,2,-2)\\), so the plane is \\(x-y+z=0\\). For \\((1,4,c)\\): \\(1-4+c=0\\Rightarrow c=3\\).</p>"
+  },
+  {
+   "id": "w174-indep-01",
+   "topic": "w174-indep",
+   "difficulty": 1,
+   "title": "Two vectors",
+   "prompt": "<p>Are the vectors \\((1,2)\\) and \\((2,4)\\) linearly independent?</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "options": [
+      "Linearly independent",
+      "Linearly dependent"
+     ],
+     "answer": 1
+    }
+   ],
+   "answerTex": "\\text{dependent: }(2,4)=2(1,2)",
+   "hint": "<p>Two vectors are dependent exactly when one is a scalar multiple of the other.</p>",
+   "solution": "<p>\\((2,4)=2(1,2)\\), so \\(2(1,2)-(2,4)=\\mathbf 0\\) is a non-trivial combination giving zero. Dependent.</p>"
+  },
+  {
+   "id": "w174-indep-02",
+   "topic": "w174-indep",
+   "difficulty": 2,
+   "title": "The value that creates dependence",
+   "prompt": "<p>For which value of \\(k\\) are \\((1,2,3)\\), \\((0,1,2)\\) and \\((2,5,k)\\) linearly dependent?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "k",
+     "value": "8"
+    }
+   ],
+   "answerTex": "k=8",
+   "hint": "<p>Three vectors in \\(\\mathbb R^3\\) are dependent exactly when the determinant of the matrix they form is zero. Or look for a combination of the first two that matches the third in its first two entries.</p>",
+   "solution": "<p>\\(2(1,2,3)+(0,1,2)=(2,5,8)\\). So with \\(k=8\\) the third vector is a combination of the first two. For any other \\(k\\) the determinant \\(k-8\\) is not zero and the set is independent.</p>"
+  },
+  {
+   "id": "w174-indep-03",
+   "topic": "w174-indep",
+   "difficulty": 2,
+   "title": "Finding the dependence relation",
+   "prompt": "<p>The vectors \\(\\mathbf v_1=(1,-1,2)\\), \\(\\mathbf v_2=(2,1,0)\\) and \\(\\mathbf v_3=(4,-1,4)\\) are linearly dependent. Find \\(a\\) and \\(b\\) with \\(\\mathbf v_3=a\\mathbf v_1+b\\mathbf v_2\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "a",
+     "value": "2"
+    },
+    {
+     "kind": "number",
+     "label": "b",
+     "value": "1"
+    }
+   ],
+   "answerTex": "\\mathbf v_3=2\\mathbf v_1+\\mathbf v_2",
+   "hint": "<p>The third component involves only \\(a\\).</p>",
+   "solution": "<p>Third component: \\(2a=4\\Rightarrow a=2\\). First: \\(2+2b=4\\Rightarrow b=1\\). Second: \\(-2+1=-1\\). ✓</p>"
+  },
+  {
+   "id": "w174-indep-04",
+   "topic": "w174-indep",
+   "difficulty": 2,
+   "title": "How many independent vectors fit in a plane?",
+   "prompt": "<p>What is the largest possible number of linearly independent vectors in the plane \\(x+y+z=0\\) in \\(\\mathbb R^3\\)?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2"
+    }
+   ],
+   "answerTex": "2",
+   "hint": "<p>That number is the dimension of the plane as a subspace.</p>",
+   "solution": "<p>The plane is the null space of the \\(1\\times3\\) matrix \\([1\\ 1\\ 1]\\), which has rank 1, so its dimension is \\(3-1=2\\). For example \\((1,-1,0)\\) and \\((1,0,-1)\\) are independent and lie in it; any third vector in the plane is a combination of them.</p>"
+  },
+  {
+   "id": "w174-indep-05",
+   "topic": "w174-indep",
+   "difficulty": 3,
+   "title": "Dependent polynomials",
+   "prompt": "<p>For which value of \\(c\\) are the polynomials \\(p_1=1+x\\), \\(p_2=x+x^2\\) and \\(p_3=1+cx+x^2\\) linearly dependent?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "c",
+     "value": "2"
+    }
+   ],
+   "answerTex": "c=2",
+   "hint": "<p>Write each polynomial as a coefficient vector \\((\\text{constant},x,x^2)\\) and treat them as vectors in \\(\\mathbb R^3\\).</p>",
+   "solution": "<p>\\(p_1=(1,1,0)\\), \\(p_2=(0,1,1)\\), \\(p_3=(1,c,1)\\). To match the constant and the \\(x^2\\) coefficients of \\(p_3\\) we need \\(p_1+p_2=(1,2,1)\\). So \\(p_3=p_1+p_2\\) exactly when \\(c=2\\).</p>"
+  },
+  {
+   "id": "w174-basis-01",
+   "topic": "w174-basis",
+   "difficulty": 1,
+   "title": "The dimension of a polynomial space",
+   "prompt": "<p>What is the dimension of \\(P_3\\), the space of polynomials of degree at most 3?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4"
+    }
+   ],
+   "answerTex": "4",
+   "hint": "<p>Count the vectors in a basis.</p>",
+   "solution": "<p>\\(\\{1,x,x^2,x^3\\}\\) is a basis: every such polynomial is a unique combination of these four. Dimension 4, one more than the degree.</p>"
+  },
+  {
+   "id": "w174-basis-02",
+   "topic": "w174-basis",
+   "difficulty": 2,
+   "title": "Coordinates in a new basis",
+   "prompt": "<p>Find the coordinates of \\(\\mathbf v=(5,1)\\) relative to the basis \\(B=\\{(1,1),(1,-1)\\}\\) of \\(\\mathbb R^2\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "first coordinate",
+     "value": "3"
+    },
+    {
+     "kind": "number",
+     "label": "second coordinate",
+     "value": "2"
+    }
+   ],
+   "answerTex": "[\\mathbf v]_B=(3,2)",
+   "hint": "<p>Solve \\(a(1,1)+b(1,-1)=(5,1)\\).</p>",
+   "solution": "<p>\\(a+b=5\\) and \\(a-b=1\\) give \\(a=3\\), \\(b=2\\). So \\(\\mathbf v=3(1,1)+2(1,-1)\\).</p>"
+  },
+  {
+   "id": "w174-basis-03",
+   "topic": "w174-basis",
+   "difficulty": 2,
+   "title": "Column space and null space",
+   "prompt": "<p>Let \\(A=\\begin{bmatrix}1&2&3\\\\2&4&6\\end{bmatrix}\\). Find the dimension of the column space of \\(A\\) and the dimension of its null space.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "dim of column space",
+     "value": "1"
+    },
+    {
+     "kind": "number",
+     "label": "dim of null space",
+     "value": "2"
+    }
+   ],
+   "answerTex": "1\\text{ and }2",
+   "hint": "<p>The dimension of the column space is the rank. The two dimensions add up to the number of columns.</p>",
+   "solution": "<p>The second row is twice the first, so there is one pivot: rank 1. Null space dimension \\(=3-1=2\\).</p>"
+  },
+  {
+   "id": "w174-basis-04",
+   "topic": "w174-basis",
+   "difficulty": 2,
+   "title": "Dimension from constraints",
+   "prompt": "<p>Let \\(W=\\{(a,b,c,d)\\in\\mathbb R^4:a+b=0\\text{ and }c=2d\\}\\). Find \\(\\dim W\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2"
+    }
+   ],
+   "answerTex": "\\dim W=2",
+   "hint": "<p>\\(W\\) is the null space of a matrix with one row per condition.</p>",
+   "solution": "<p>The two conditions are independent equations, so \\(\\dim W=4-2=2\\). A basis: \\((1,-1,0,0)\\) and \\((0,0,2,1)\\).</p>"
+  },
+  {
+   "id": "w174-basis-05",
+   "topic": "w174-basis",
+   "difficulty": 3,
+   "title": "Completing a basis",
+   "prompt": "<p>Which vector can be added to \\(\\{(1,0,1),(0,1,1)\\}\\) to make a basis of \\(\\mathbb R^3\\)?</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "options": [
+      "\\((1,1,2)\\)",
+      "\\((1,-1,0)\\)",
+      "\\((2,3,5)\\)",
+      "\\((0,0,1)\\)"
+     ],
+     "answer": 3
+    }
+   ],
+   "answerTex": "(0,0,1)",
+   "hint": "<p>The new vector must not be a combination of the two you have. Any combination \\(a(1,0,1)+b(0,1,1)=(a,b,a+b)\\) has third entry equal to the sum of the first two.</p>",
+   "solution": "<p>\\((1,1,2)\\), \\((1,-1,0)\\) and \\((2,3,5)\\) all have third entry = first + second, so they are already in the span. \\((0,0,1)\\) is not (\\(0+0\\ne1\\)), so the three vectors are independent, and three independent vectors in \\(\\mathbb R^3\\) form a basis.</p>"
+  }
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "id": "w174m1",
+ "title": "Practice Midterm",
+ "level": "standard",
+ "levelLabel": "Original practice paper",
+ "basis": "First-half topics",
+ "minutes": 90,
+ "totalMarks": 40,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 5,
+   "title": "How many solutions?",
+   "topics": [
+    "w174-systems"
+   ],
+   "statement": "<p>Consider the system \\[\\begin{aligned}x-y+2z&=5\\\\2x+y+z&=4\\\\x+2y-z&=-1\\end{aligned}\\]</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The system has <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Find the solution with \\(z=1\\). <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n</ol>",
+   "solution": "<p>\\(R_2-2R_1\\): \\(3y-3z=-6\\). \\(R_3-R_1\\): \\(3y-3z=-6\\). The two reduced rows are the same, so one disappears: \\(z\\) is free and there are infinitely many solutions.</p><p>\\(y=z-2\\) and \\(x=5+y-2z=3-z\\). With \\(z=1\\): \\((2,-1,1)\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> for the correct option. (b) <span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w174-systems",
+     "prompt": "The system has",
+     "answerTex": "\\text{infinitely many solutions}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "No solution",
+        "Exactly one solution",
+        "Infinitely many solutions"
+       ],
+       "answer": 2
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "w174-systems",
+     "prompt": "Find the solution with \\(z=1\\).",
+     "answerTex": "(2,-1,1)",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "x",
+       "value": "2"
+      },
+      {
+       "kind": "number",
+       "label": "y",
+       "value": "-1"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 6,
+   "title": "A system with one solution",
+   "topics": [
+    "w174-systems"
+   ],
+   "statement": "<p>Solve \\[\\begin{aligned}x+2y-z&=3\\\\2x+5y+z&=10\\\\3x-y+2z&=7\\end{aligned}\\]</p>",
+   "solution": "<p>\\(R_2-2R_1\\): \\(y+3z=4\\). \\(R_3-3R_1\\): \\(-7y+5z=-2\\). Then \\(R_3+7R_2\\): \\(26z=26\\), so \\(z=1\\).</p><p>Back-substitute: \\(y=4-3=1\\), \\(x=3-2+1=2\\).</p>",
+   "marking": "<p><span class=\"mpt\">6</span> method shown and the correct final answer.</p>",
+   "verify": "<p>Third equation: \\(6-1+2=7\\). ✓</p>",
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 6,
+     "topic": "w174-systems",
+     "prompt": "",
+     "answerTex": "(2,1,1)",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "x",
+       "value": "2"
+      },
+      {
+       "kind": "number",
+       "label": "y",
+       "value": "1"
+      },
+      {
+       "kind": "number",
+       "label": "z",
+       "value": "1"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 2,
+   "title": "Subspace test",
+   "topics": [
+    "w174-spaces"
+   ],
+   "statement": "<p>Which of these subsets of \\(\\mathbb R^3\\) is a subspace?</p>",
+   "solution": "<p>\\(x=2y\\), that is \\(x-2y=0\\), is a homogeneous linear equation: a plane through the origin, closed under addition and scalar multiples.</p><p>\\(x+y+z=1\\) misses the origin. \\(x\\ge0\\) fails for negative multiples. \\(xyz=0\\) and \\(x^2=y^2\\) fail addition: \\((1,0,0)+(0,1,1)=(1,1,1)\\) and \\((1,1,0)+(1,-1,0)=(2,0,0)\\).</p>",
+   "marking": "<p><span class=\"mpt\">2</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 2,
+     "topic": "w174-spaces",
+     "prompt": "",
+     "answerTex": "x=2y",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "All \\((x,y,z)\\) with \\(x=2y\\)",
+        "All \\((x,y,z)\\) with \\(x+y+z=1\\)",
+        "All \\((x,y,z)\\) with \\(x\\ge0\\)",
+        "All \\((x,y,z)\\) with \\(xyz=0\\)",
+        "All \\((x,y,z)\\) with \\(x^2=y^2\\)"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 6,
+   "title": "Span",
+   "topics": [
+    "w174-span"
+   ],
+   "statement": "<p>Let \\(\\mathbf v_1=(1,2,0)\\) and \\(\\mathbf v_2=(2,3,1)\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Write \\((4,7,1)=a\\mathbf v_1+b\\mathbf v_2\\). <span class=\"marks\" title=\"4 marks\">[4]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>For which \\(t\\) is \\((1,1,t)\\) in the span of \\(\\mathbf v_1\\) and \\(\\mathbf v_2\\)? <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) Third component: \\(b=1\\). First: \\(a+2=4\\Rightarrow a=2\\). Second: \\(4+3=7\\). ✓</p><p>(b) \\(a+2b=1\\) and \\(2a+3b=1\\) give \\(b=1\\), \\(a=-1\\). The third component is then \\(t=b=1\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">4</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 4,
+     "topic": "w174-span",
+     "prompt": "Write \\((4,7,1)=a\\mathbf v_1+b\\mathbf v_2\\).",
+     "answerTex": "a=2,\\ b=1",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "a",
+       "value": "2"
+      },
+      {
+       "kind": "number",
+       "label": "b",
+       "value": "1"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w174-span",
+     "prompt": "For which \\(t\\) is \\((1,1,t)\\) in the span of \\(\\mathbf v_1\\) and \\(\\mathbf v_2\\)?",
+     "answerTex": "t=1",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 4,
+   "title": "Dependence with a parameter",
+   "topics": [
+    "w174-indep"
+   ],
+   "statement": "<p>For which value of \\(k\\) are \\((1,0,2)\\), \\((2,1,3)\\) and \\((0,1,k)\\) linearly dependent?</p>",
+   "solution": "<p>\\((2,1,3)-2(1,0,2)=(0,1,-1)\\). So \\((0,1,k)\\) is a combination of the first two exactly when \\(k=-1\\).</p><p>Or: the determinant of the matrix with these rows is \\(k+1\\), which is zero at \\(k=-1\\).</p>",
+   "marking": "<p><span class=\"mpt\">4</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 4,
+     "topic": "w174-indep",
+     "prompt": "",
+     "answerTex": "k=-1",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-1"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 2,
+   "title": "Too many vectors",
+   "topics": [
+    "w174-indep"
+   ],
+   "statement": "<p>Let \\(\\mathbf v_1,\\mathbf v_2,\\mathbf v_3\\) be any three vectors in \\(\\mathbb R^2\\). Which statement is always true?</p>",
+   "solution": "<p>\\(\\mathbb R^2\\) has dimension 2, so no set of more than two vectors in it can be independent. They need not span (all three could lie on one line), and a basis of \\(\\mathbb R^2\\) has exactly two vectors.</p>",
+   "marking": "<p><span class=\"mpt\">2</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 2,
+     "topic": "w174-indep",
+     "prompt": "",
+     "answerTex": "\\text{dependent}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "They are linearly dependent",
+        "They are linearly independent",
+        "They span \\(\\mathbb R^2\\)",
+        "They form a basis of \\(\\mathbb R^2\\)",
+        "One of them is the zero vector"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 7,
+   "title": "Rank and null space",
+   "topics": [
+    "w174-basis"
+   ],
+   "statement": "<p>Let \\(A=\\begin{bmatrix}1&2&1&3\\\\2&4&3&7\\\\1&2&2&4\\end{bmatrix}\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The rank of \\(A\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The dimension of the null space of \\(A\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>In the solution of \\(A\\mathbf x=\\mathbf 0\\) with \\(x_2=1\\) and \\(x_4=1\\), find \\(x_1\\) and \\(x_3\\). <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n</ol>",
+   "solution": "<p>\\(R_2-2R_1=(0,0,1,1)\\) and \\(R_3-R_1=(0,0,1,1)\\). Pivots in columns 1 and 3: rank 2, and \\(4-2=2\\) free variables (\\(x_2\\), \\(x_4\\)).</p><p>Row 2: \\(x_3=-x_4\\). Row 1: \\(x_1=-2x_2-x_3-3x_4=-2x_2-2x_4\\). With \\(x_2=x_4=1\\): \\(x_3=-1\\), \\(x_1=-4\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w174-basis",
+     "prompt": "The rank of \\(A\\).",
+     "answerTex": "2",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w174-basis",
+     "prompt": "The dimension of the null space of \\(A\\).",
+     "answerTex": "2",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 3,
+     "topic": "w174-basis",
+     "prompt": "In the solution of \\(A\\mathbf x=\\mathbf 0\\) with \\(x_2=1\\) and \\(x_4=1\\), find \\(x_1\\) and \\(x_3\\).",
+     "answerTex": "x_1=-4,\\ x_3=-1",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "x₁",
+       "value": "-4"
+      },
+      {
+       "kind": "number",
+       "label": "x₃",
+       "value": "-1"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 4,
+   "title": "Coordinates",
+   "topics": [
+    "w174-basis"
+   ],
+   "statement": "<p>Find the coordinates of \\(\\mathbf v=(7,11)\\) relative to the basis \\(\\{(2,1),(1,3)\\}\\).</p>",
+   "solution": "<p>\\(2a+b=7\\) and \\(a+3b=11\\). From the first, \\(b=7-2a\\); then \\(a+21-6a=11\\Rightarrow a=2\\), \\(b=3\\).</p>",
+   "marking": "<p><span class=\"mpt\">4</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 4,
+     "topic": "w174-basis",
+     "prompt": "",
+     "answerTex": "(2,3)",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "first coordinate",
+       "value": "2"
+      },
+      {
+       "kind": "number",
+       "label": "second coordinate",
+       "value": "3"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 4,
+   "title": "Dimension",
+   "topics": [
+    "w174-basis"
+   ],
+   "statement": "<p>Find the dimension of each space.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>All polynomials \\(p\\) of degree at most 3 with \\(p(1)=0\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>All symmetric \\(2\\times2\\) matrices. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(P_3\\) has dimension 4 and \\(p(1)=0\\) is one linear condition: \\(4-1=3\\). A basis: \\(x-1\\), \\(x^2-1\\), \\(x^3-1\\).</p><p>(b) A symmetric matrix \\(\\begin{bmatrix}a&b\\\\b&c\\end{bmatrix}\\) has three free entries: dimension 3.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w174-basis",
+     "prompt": "All polynomials \\(p\\) of degree at most 3 with \\(p(1)=0\\).",
+     "answerTex": "3",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w174-basis",
+     "prompt": "All symmetric \\(2\\times2\\) matrices.",
+     "answerTex": "3",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  }
+ ]
+}

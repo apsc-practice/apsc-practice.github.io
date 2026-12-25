@@ -1,0 +1,51 @@
+{
+ "title": "Formula and concept sheet",
+ "heading": "Definitions, methods and traps",
+ "searchHint": "Search: rank, kernel, determinant, eigenvalue…",
+ "lede": "The definitions and procedures for the whole course on one page, grouped by topic. Sections 1 to 3 are first-half material and 4 to 7 come after. Whether a sheet like this is allowed on your tests is up to your instructor.",
+ "pdf": null,
+ "sections": [
+  {
+   "id": "systems",
+   "num": 1,
+   "title": "Linear systems",
+   "html": "<ul><li>Row operations: swap two rows; scale a row by \\(c\\ne0\\); add a multiple of one row to another.</li>\n<li>Rank = number of pivots. Free variables = (number of variables) − rank.</li>\n<li>\\([0\\ \\cdots\\ 0\\mid c]\\), \\(c\\ne0\\): no solution. Pivot in every variable column: one solution. Otherwise infinitely many.</li>\n<li>A homogeneous system \\(A\\mathbf x=\\mathbf 0\\) always has \\(\\mathbf x=\\mathbf 0\\); it has other solutions exactly when there is a free variable.</li>\n<li>General solution of \\(A\\mathbf x=\\mathbf b\\) = one particular solution + the general solution of \\(A\\mathbf x=\\mathbf 0\\).</li></ul>"
+  },
+  {
+   "id": "subspaces",
+   "num": 2,
+   "title": "Subspaces, span and independence",
+   "html": "<ul><li>Subspace test: contains \\(\\mathbf 0\\); closed under addition; closed under scalar multiples.</li>\n<li>\\(\\text{span}\\{\\mathbf v_1,\\dots,\\mathbf v_k\\}\\) = all \\(c_1\\mathbf v_1+\\dots+c_k\\mathbf v_k\\). Always a subspace.</li>\n<li>\\(\\mathbf b\\in\\text{span}\\) exactly when \\([\\mathbf v_1\\ \\cdots\\ \\mathbf v_k\\mid\\mathbf b]\\) is consistent.</li>\n<li>Independent: \\(c_1\\mathbf v_1+\\dots+c_k\\mathbf v_k=\\mathbf 0\\) only for all \\(c_i=0\\); equivalently a pivot in every column.</li>\n<li>More than \\(n\\) vectors in \\(\\mathbb R^n\\) are dependent. \\(n\\) vectors in \\(\\mathbb R^n\\) are independent exactly when their determinant is not 0.</li></ul>"
+  },
+  {
+   "id": "bases",
+   "num": 3,
+   "title": "Bases and dimension",
+   "html": "<ul><li>Basis: independent and spanning. Dimension: the number of vectors in any basis.</li>\n<li>\\(\\dim\\mathbb R^n=n\\); \\(\\dim P_n=n+1\\); \\(\\dim\\) of \\(m\\times n\\) matrices \\(=mn\\).</li>\n<li>In a space of dimension \\(n\\): \\(n\\) independent vectors are a basis; \\(n\\) spanning vectors are a basis.</li>\n<li>Column space: basis = pivot columns of the original matrix; dimension = rank.</li>\n<li>Null space: one basis vector per free variable; dimension = columns − rank.</li>\n<li>Coordinates of \\(\\mathbf v\\) in basis \\(B\\): solve \\(c_1\\mathbf b_1+\\dots+c_n\\mathbf b_n=\\mathbf v\\).</li></ul>"
+  },
+  {
+   "id": "transformations",
+   "num": 4,
+   "title": "Linear transformations",
+   "html": "<ul><li>Linear: \\(T(\\mathbf u+\\mathbf v)=T(\\mathbf u)+T(\\mathbf v)\\) and \\(T(c\\mathbf v)=cT(\\mathbf v)\\). Consequence: \\(T(\\mathbf 0)=\\mathbf 0\\).</li>\n<li>Kernel = \\(\\{\\mathbf v:T(\\mathbf v)=\\mathbf 0\\}\\). Range = \\(\\{T(\\mathbf v)\\}\\).</li>\n<li>Rank-Nullity: \\(\\dim\\ker T+\\dim\\text{range }T=\\dim(\\text{domain})\\).</li>\n<li>One-to-one ⇔ kernel is \\(\\{\\mathbf 0\\}\\). Onto ⇔ range is the codomain.</li>\n<li>Standard matrix: \\(A=[\\,T(\\mathbf e_1)\\ \\cdots\\ T(\\mathbf e_n)\\,]\\). Composition \\(S\\circ T\\) has matrix \\([S][T]\\).</li></ul>"
+  },
+  {
+   "id": "matrices",
+   "num": 5,
+   "title": "Matrix algebra and inverses",
+   "html": "<ul><li>\\((AB)_{ij}\\) = (row \\(i\\) of \\(A\\)) · (column \\(j\\) of \\(B\\)). Sizes: \\((m\\times n)(n\\times p)=m\\times p\\).</li>\n<li>\\(A(BC)=(AB)C\\), \\(A(B+C)=AB+AC\\), but in general \\(AB\\ne BA\\).</li>\n<li>\\((AB)^T=B^TA^T\\), \\((AB)^{-1}=B^{-1}A^{-1}\\).</li>\n<li>\\(\\begin{bmatrix}a&b\\\\c&d\\end{bmatrix}^{-1}=\\dfrac1{ad-bc}\\begin{bmatrix}d&-b\\\\-c&a\\end{bmatrix}\\). In general: \\([A\\mid I]\\to[I\\mid A^{-1}]\\).</li>\n<li>Invertible ⇔ \\(\\det A\\ne0\\) ⇔ rank \\(n\\) ⇔ only \\(\\mathbf x=\\mathbf 0\\) solves \\(A\\mathbf x=\\mathbf 0\\) ⇔ columns form a basis ⇔ 0 is not an eigenvalue.</li></ul>"
+  },
+  {
+   "id": "determinants",
+   "num": 6,
+   "title": "Determinants",
+   "html": "<ul><li>\\(\\det\\begin{bmatrix}a&b\\\\c&d\\end{bmatrix}=ad-bc\\). Cofactor expansion along any row or column, signs \\((-1)^{i+j}\\).</li>\n<li>Triangular matrix: product of the diagonal.</li>\n<li>Row swap: sign change. Scale a row by \\(c\\): determinant × \\(c\\). Add a multiple of a row to another: unchanged.</li>\n<li>\\(\\det(AB)=\\det A\\det B\\); \\(\\det A^T=\\det A\\); \\(\\det A^{-1}=1/\\det A\\); \\(\\det(cA)=c^n\\det A\\).</li>\n<li>\\(|\\det A|\\) = area (or volume) scaling factor of \\(\\mathbf x\\mapsto A\\mathbf x\\).</li></ul>"
+  },
+  {
+   "id": "eigen",
+   "num": 7,
+   "title": "Eigenvalues and eigenvectors",
+   "html": "<ul><li>\\(A\\mathbf v=\\lambda\\mathbf v\\), \\(\\mathbf v\\ne\\mathbf 0\\).</li>\n<li>Characteristic equation: \\(\\det(A-\\lambda I)=0\\). For 2 × 2: \\(\\lambda^2-(\\text{tr}A)\\lambda+\\det A=0\\).</li>\n<li>Eigenvectors for \\(\\lambda\\): the non-zero solutions of \\((A-\\lambda I)\\mathbf v=\\mathbf 0\\).</li>\n<li>Sum of eigenvalues = trace. Product of eigenvalues = determinant.</li>\n<li>Triangular matrix: eigenvalues are the diagonal entries.</li>\n<li>\\(A^k\\mathbf v=\\lambda^k\\mathbf v\\); \\(A^{-1}\\mathbf v=\\lambda^{-1}\\mathbf v\\).</li>\n<li>If \\(A\\) has \\(n\\) independent eigenvectors as the columns of \\(P\\), then \\(A=PDP^{-1}\\) with the eigenvalues on the diagonal of \\(D\\), and \\(A^k=PD^kP^{-1}\\).</li></ul>"
+  }
+ ]
+}
