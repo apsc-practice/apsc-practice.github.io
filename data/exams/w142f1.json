@@ -1,0 +1,453 @@
+{
+ "id": "w142f1",
+ "title": "Practice Final",
+ "level": "standard",
+ "levelLabel": "Original practice paper",
+ "basis": "Whole course, cumulative",
+ "minutes": 120,
+ "totalMarks": 42,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 3,
+   "title": "A sequence that halves or triples",
+   "topics": [
+    "w142-review"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int x = 10;\n    while (x &gt; 1) {\n        if (x % 2 == 0) x /= 2;\n        else x = 3 * x + 1;\n        printf(\"%d \", x);\n    }\n    printf(\"\\n\");\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>10 is even: 5. 5 is odd: 16. Then 8, 4, 2, 1, and the loop stops because <code>x</code> is no longer greater than 1.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w142-review",
+     "prompt": "",
+     "answerTex": "\\texttt{5 16 8 4 2 1}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "5 16 8 4 2 1"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 2,
+   "title": "A power function",
+   "topics": [
+    "w142-functions"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint power(int b, int e) {\n    int r = 1;\n    for (int i = 0; i &lt; e; i++) {\n        r *= b;\n    }\n    return r;\n}\n\nint main(void) {\n    printf(\"%d\\n\", power(2, 5) - power(3, 3));\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>\\(2^5-3^3=32-27=5\\).</p>",
+   "marking": "<p><span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 2,
+     "topic": "w142-functions",
+     "prompt": "",
+     "answerTex": "\\texttt{5}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "5"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 3,
+   "title": "Largest and second largest",
+   "topics": [
+    "w142-arrays"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int a[7] = {5, 3, 8, 6, 2, 9, 4};\n    int best = a[0] &gt; a[1] ? a[0] : a[1];\n    int second = a[0] &gt; a[1] ? a[1] : a[0];\n    for (int i = 2; i &lt; 7; i++) {\n        if (a[i] &gt; best) {\n            second = best;\n            best = a[i];\n        } else if (a[i] &gt; second) {\n            second = a[i];\n        }\n    }\n    printf(\"%d %d\\n\", best, second);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>Start: best 5, second 3. At 8: second 5, best 8. At 6: second 6. At 9: second 8, best 9. The others change nothing.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w142-arrays",
+     "prompt": "",
+     "answerTex": "\\texttt{9 8}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "9 8"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 2,
+   "title": "Shifting every character",
+   "topics": [
+    "w142-strings"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    char s[] = \"data\";\n    for (int i = 0; s[i] != '\\0'; i++) {\n        s[i] = s[i] + 1;\n    }\n    printf(\"%s\\n\", s);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>Adding 1 to a character code gives the next letter: d→e, a→b, t→u, a→b.</p>",
+   "marking": "<p><span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 2,
+     "topic": "w142-strings",
+     "prompt": "",
+     "answerTex": "\\texttt{ebub}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "ebub"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 3,
+   "title": "One pointer, two targets",
+   "topics": [
+    "w142-pointers"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int a = 2, b = 7;\n    int *p = &amp;a;\n    *p += b;\n    p = &amp;b;\n    *p *= 2;\n    printf(\"%d %d\\n\", a, b);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>While <code>p</code> points at <code>a</code>, <code>*p += b</code> makes <code>a</code> 9. After <code>p = &amp;b</code>, <code>*p *= 2</code> makes <code>b</code> 14.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w142-pointers",
+     "prompt": "",
+     "answerTex": "\\texttt{9 14}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "9 14"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 3,
+   "title": "Two outputs through pointers",
+   "topics": [
+    "w142-pointers"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nvoid split(double x, int *whole, double *frac) {\n    *whole = (int)x;\n    *frac = x - *whole;\n}\n\nint main(void) {\n    int w;\n    double fr;\n    split(7.25, &amp;w, &amp;fr);\n    printf(\"%d %.2f\\n\", w, fr);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>The cast <code>(int)x</code> drops the fraction: 7, stored in <code>w</code>. The fraction 7.25 − 7 = 0.25 is stored in <code>fr</code>.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w142-pointers",
+     "prompt": "",
+     "answerTex": "\\texttt{7 0.25}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "7 0.25"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 3,
+   "title": "Stepping a pointer through an array",
+   "topics": [
+    "w142-pointers"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int v[4] = {2, 4, 6, 8};\n    int *p = v;\n    int s = 0;\n    for (int i = 0; i &lt; 4; i++) {\n        s += *p;\n        p++;\n    }\n    printf(\"%d %d\\n\", s, *(p - 1));\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>The loop adds 2 + 4 + 6 + 8 = 20 and leaves <code>p</code> one place past the end of the array. <code>*(p - 1)</code> is the last element, 8.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": "<p>A pointer one past the end may be computed but must not be dereferenced. The program is careful to step back first.</p>",
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w142-pointers",
+     "prompt": "",
+     "answerTex": "\\texttt{20 8}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "20 8"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 4,
+   "title": "An array of readings",
+   "topics": [
+    "w142-structs"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nstruct reading {\n    int id;\n    double temp;\n};\n\nint main(void) {\n    struct reading r[4] = {{1, 21.5}, {2, 19.0}, {3, 24.5}, {4, 23.0}};\n    int hot = 0;\n    double sum = 0;\n    for (int i = 0; i &lt; 4; i++) {\n        sum += r[i].temp;\n        if (r[i].temp &gt; r[hot].temp) hot = i;\n    }\n    printf(\"%d %.1f\\n\", r[hot].id, sum / 4);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>The hottest reading is 24.5, at index 2, whose <code>id</code> is 3. The sum is 88.0, so the mean is 22.0.</p>",
+   "marking": "<p><span class=\"mpt\">4</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 4,
+     "topic": "w142-structs",
+     "prompt": "",
+     "answerTex": "\\texttt{3 22.0}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "3 22.0"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 3,
+   "title": "Structures by address and by value",
+   "topics": [
+    "w142-structs"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nstruct account {\n    int id;\n    double balance;\n};\n\nvoid deposit(struct account *a, double amt) {\n    a-&gt;balance += amt;\n}\n\nvoid fee(struct account a) {\n    a.balance -= 5;\n}\n\nint main(void) {\n    struct account acc = {7, 100};\n    deposit(&amp;acc, 40);\n    fee(acc);\n    deposit(&amp;acc, 10);\n    printf(\"%.0f\\n\", acc.balance);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>The two deposits act on the real account: 100 + 40 + 10 = 150. <code>fee</code> receives a copy, so its subtraction is lost.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w142-structs",
+     "prompt": "",
+     "answerTex": "\\texttt{150}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "150"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 4,
+   "title": "Binary search for a missing key",
+   "topics": [
+    "w142-algos"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int a[7] = {2, 5, 9, 14, 20, 27, 35};\n    int lo = 0, hi = 6, steps = 0, key = 6;\n    while (lo &lt;= hi) {\n        int mid = (lo + hi) / 2;\n        steps++;\n        if (a[mid] == key) break;\n        if (a[mid] &lt; key) lo = mid + 1;\n        else hi = mid - 1;\n    }\n    printf(\"%d %d %d\\n\", steps, lo, hi);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>Step 1: <code>mid</code> = 3, 14 is too big, <code>hi</code> = 2. Step 2: <code>mid</code> = 1, 5 is too small, <code>lo</code> = 2. Step 3: <code>mid</code> = 2, 9 is too big, <code>hi</code> = 1. Now <code>lo</code> &gt; <code>hi</code> and the loop ends without finding 6.</p>",
+   "marking": "<p><span class=\"mpt\">4</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 4,
+     "topic": "w142-algos",
+     "prompt": "",
+     "answerTex": "\\texttt{3 2 1}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "3 2 1"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 4,
+   "title": "Two passes of bubble sort",
+   "topics": [
+    "w142-algos"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int a[5] = {7, 3, 8, 1, 4};\n    for (int pass = 0; pass &lt; 2; pass++) {\n        for (int j = 0; j &lt; 4 - pass; j++) {\n            if (a[j] &gt; a[j + 1]) {\n                int t = a[j];\n                a[j] = a[j + 1];\n                a[j + 1] = t;\n            }\n        }\n    }\n    for (int i = 0; i &lt; 5; i++) printf(\"%d \", a[i]);\n    printf(\"\\n\");\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>Pass 0: 3 7 8 1 4 → 3 7 1 8 4 → 3 7 1 4 8. The largest value is in place.</p><p>Pass 1 (one fewer comparison): 3 1 7 4 8 → 3 1 4 7 8. The two largest are in place.</p>",
+   "marking": "<p><span class=\"mpt\">4</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 4,
+     "topic": "w142-algos",
+     "prompt": "",
+     "answerTex": "\\texttt{3 1 4 7 8}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "3 1 4 7 8"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "marks": 3,
+   "title": "Counting passes",
+   "topics": [
+    "w142-efficiency"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int n = 64, count = 0;\n    while (n &gt; 1) {\n        n /= 2;\n        count++;\n    }\n    for (int i = 0; i &lt; 3; i++) {\n        for (int j = i; j &lt; 3; j++) {\n            count++;\n        }\n    }\n    printf(\"%d\\n\", count);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>Halving 64 down to 1 takes 6 passes. The nested loops add 3 + 2 + 1 = 6. Total 12.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w142-efficiency",
+     "prompt": "",
+     "answerTex": "\\texttt{12}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "12"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "marks": 4,
+   "title": "Stepping through time",
+   "topics": [
+    "w142-efficiency"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    double x = 0, v = 0, a = 4.0, dt = 0.5;\n    for (int step = 0; step &lt; 4; step++) {\n        x += v * dt;\n        v += a * dt;\n    }\n    printf(\"%.1f %.1f\\n\", x, v);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>Each step moves the position using the current velocity, then updates the velocity by 2.0.</p><p>Positions: 0, 1, 3, 6. Velocities: 2, 4, 6, 8. Output: 6.0 8.0.</p>",
+   "marking": "<p><span class=\"mpt\">4</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": "<p>The exact position after 2 s is \\(\\tfrac12at^2=8.0\\). The simple stepping method lags because it uses the velocity from the start of each step. A smaller <code>dt</code> narrows the gap at the cost of more steps.</p>",
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 4,
+     "topic": "w142-efficiency",
+     "prompt": "",
+     "answerTex": "\\texttt{6.0 8.0}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "6.0 8.0"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "marks": 1,
+   "title": "How far binary search has to go",
+   "topics": [
+    "w142-efficiency"
+   ],
+   "statement": "<p>A sorted array holds 1 000 000 values. About how many comparisons does a binary search need, at most, to find a value or show it is missing?</p>",
+   "solution": "<p>Each comparison halves the range, and \\(2^{20}\\approx1\\,000\\,000\\), so about 20 comparisons are enough. A linear search could need all 1 000 000.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w142-efficiency",
+     "prompt": "",
+     "answerTex": "20",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "20",
+        "1000",
+        "500 000",
+        "1 000 000",
+        "10"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  }
+ ]
+}

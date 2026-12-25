@@ -1,0 +1,365 @@
+{
+ "version": 1,
+ "course": "APSC 142",
+ "scope": "final",
+ "topics": [
+  {
+   "key": "w142-pointers",
+   "name": "Pointers"
+  },
+  {
+   "key": "w142-structs",
+   "name": "Structures"
+  },
+  {
+   "key": "w142-algos",
+   "name": "Searching and sorting"
+  },
+  {
+   "key": "w142-efficiency",
+   "name": "Efficiency and numerical methods"
+  }
+ ],
+ "problems": [
+  {
+   "id": "w142-pointers-01",
+   "topic": "w142-pointers",
+   "difficulty": 1,
+   "title": "Changing a variable through a pointer",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int a = 10;\n    int *p = &amp;a;\n    *p = *p + 5;\n    printf(\"%d\\n\", a);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "15"
+    }
+   ],
+   "answerTex": "\\texttt{15}",
+   "hint": "<p><code>p</code> holds the address of <code>a</code>; <code>*p</code> is <code>a</code> itself.</p>",
+   "solution": "<p><code>*p = *p + 5</code> reads <code>a</code> (10), adds 5 and stores the result back in <code>a</code>.</p>"
+  },
+  {
+   "id": "w142-pointers-02",
+   "topic": "w142-pointers",
+   "difficulty": 2,
+   "title": "Swap",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nvoid swap(int *x, int *y) {\n    int t = *x;\n    *x = *y;\n    *y = t;\n}\n\nint main(void) {\n    int a = 3, b = 8;\n    swap(&amp;a, &amp;b);\n    printf(\"%d %d\\n\", a, b);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "8 3"
+    }
+   ],
+   "answerTex": "\\texttt{8 3}",
+   "hint": "<p>The function is given the addresses of <code>a</code> and <code>b</code>, so it can change them.</p>",
+   "solution": "<p><code>t</code> saves 3. <code>*x = *y</code> puts 8 in <code>a</code>. <code>*y = t</code> puts 3 in <code>b</code>. With plain <code>int</code> parameters the swap would only affect copies.</p>"
+  },
+  {
+   "id": "w142-pointers-03",
+   "topic": "w142-pointers",
+   "difficulty": 2,
+   "title": "Pointer arithmetic on an array",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int v[5] = {10, 20, 30, 40, 50};\n    int *p = v + 1;\n    printf(\"%d %d %d\\n\", *p, *(p + 2), p[3] - p[-1]);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "20 40 40"
+    }
+   ],
+   "answerTex": "\\texttt{20 40 40}",
+   "hint": "<p><code>p</code> points at <code>v[1]</code>. <code>p[k]</code> means <code>*(p + k)</code>, counted from where <code>p</code> points.</p>",
+   "solution": "<p><code>*p</code> is <code>v[1]</code> = 20. <code>*(p + 2)</code> is <code>v[3]</code> = 40. <code>p[3]</code> is <code>v[4]</code> = 50 and <code>p[-1]</code> is <code>v[0]</code> = 10, so the last value is 40.</p>"
+  },
+  {
+   "id": "w142-pointers-04",
+   "topic": "w142-pointers",
+   "difficulty": 2,
+   "title": "Two pointers, then one target",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int x = 4, y = 9;\n    int *p = &amp;x, *q = &amp;y;\n    *p = *q;\n    q = p;\n    *q = *q + 1;\n    printf(\"%d %d\\n\", x, y);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "10 9"
+    }
+   ],
+   "answerTex": "\\texttt{10 9}",
+   "hint": "<p>Distinguish <code>*p = *q</code> (copy a value) from <code>q = p</code> (make <code>q</code> point somewhere else).</p>",
+   "solution": "<p><code>*p = *q</code> copies 9 into <code>x</code>. <code>q = p</code> makes both pointers point at <code>x</code>. <code>*q = *q + 1</code> then makes <code>x</code> 10. <code>y</code> is still 9.</p>"
+  },
+  {
+   "id": "w142-pointers-05",
+   "topic": "w142-pointers",
+   "difficulty": 3,
+   "title": "Returning two results",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nvoid minmax(const double a[], int n, double *lo, double *hi) {\n    *lo = *hi = a[0];\n    for (int i = 1; i &lt; n; i++) {\n        if (a[i] &lt; *lo) *lo = a[i];\n        if (a[i] &gt; *hi) *hi = a[i];\n    }\n}\n\nint main(void) {\n    double r[5] = {3.2, -1.5, 8.0, 4.4, 0.7}, lo, hi;\n    minmax(r, 5, &amp;lo, &amp;hi);\n    printf(\"%.1f %.1f %.1f\\n\", lo, hi, hi - lo);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "-1.5 8.0 9.5"
+    }
+   ],
+   "answerTex": "\\texttt{-1.5 8.0 9.5}",
+   "hint": "<p>A function returns one value, but it can write to as many variables as it has addresses for.</p>",
+   "solution": "<p>Both outputs start at 3.2. The loop lowers <code>*lo</code> to −1.5 and raises <code>*hi</code> to 8.0. The range is 8.0 − (−1.5) = 9.5.</p>"
+  },
+  {
+   "id": "w142-pointers-06",
+   "topic": "w142-pointers",
+   "difficulty": 3,
+   "title": "Walking a string with a pointer",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    char s[] = \"torque\";\n    char *p = s;\n    int n = 0;\n    while (*p != '\\0') {\n        if (*p &gt; 'q') n++;\n        p++;\n    }\n    printf(\"%d\\n\", n);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "3"
+    }
+   ],
+   "answerTex": "\\texttt{3}",
+   "hint": "<p>Characters compare by their codes, which are in alphabetical order for lower-case letters. <code>p++</code> moves to the next character.</p>",
+   "solution": "<p>The letters after q in the alphabet are counted: t, r and u. The letter q itself is not greater than <code>'q'</code>. The count is 3.</p>"
+  },
+  {
+   "id": "w142-structs-01",
+   "topic": "w142-structs",
+   "difficulty": 1,
+   "title": "A point and its distance",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n#include &lt;math.h&gt;\n\nstruct point {\n    double x, y;\n};\n\nint main(void) {\n    struct point p = {3.0, 4.0};\n    printf(\"%.1f\\n\", sqrt(p.x * p.x + p.y * p.y));\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "5.0"
+    }
+   ],
+   "answerTex": "\\texttt{5.0}",
+   "hint": "<p>The dot operator reaches a member of a structure variable.</p>",
+   "solution": "<p>\\(\\sqrt{3.0^2+4.0^2}=5.0\\).</p>"
+  },
+  {
+   "id": "w142-structs-02",
+   "topic": "w142-structs",
+   "difficulty": 2,
+   "title": "By value or by address",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nstruct tank {\n    double level;\n};\n\nvoid drain(struct tank t) {\n    t.level -= 2.0;\n}\n\nvoid fill(struct tank *t) {\n    t-&gt;level += 5.0;\n}\n\nint main(void) {\n    struct tank a = {10.0};\n    drain(a);\n    fill(&amp;a);\n    printf(\"%.1f\\n\", a.level);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "15.0"
+    }
+   ],
+   "answerTex": "\\texttt{15.0}",
+   "hint": "<p>A structure passed directly is copied, like an <code>int</code>. <code>t-&gt;level</code> means <code>(*t).level</code>.</p>",
+   "solution": "<p><code>drain</code> lowers the level of a copy, which is then thrown away. <code>fill</code> has the address of <code>a</code> and adds 5.0 to the real thing: 15.0.</p>"
+  },
+  {
+   "id": "w142-structs-03",
+   "topic": "w142-structs",
+   "difficulty": 2,
+   "title": "An array of structures",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nstruct part {\n    char name[8];\n    int qty;\n    double mass;\n};\n\nint main(void) {\n    struct part p[3] = {{\"bolt\", 40, 0.02}, {\"plate\", 2, 1.5}, {\"beam\", 1, 12.0}};\n    double total = 0;\n    int most = 0;\n    for (int i = 0; i &lt; 3; i++) {\n        double m = p[i].qty * p[i].mass;\n        total += m;\n        if (m &gt; p[most].qty * p[most].mass) most = i;\n    }\n    printf(\"%.1f %s\\n\", total, p[most].name);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "15.8 beam"
+    }
+   ],
+   "answerTex": "\\texttt{15.8 beam}",
+   "hint": "<p>Work out quantity × mass for each part.</p>",
+   "solution": "<p>Bolts: 40 × 0.02 = 0.8. Plates: 2 × 1.5 = 3.0. Beam: 1 × 12.0 = 12.0. Total 15.8, and the beam contributes the most.</p>"
+  },
+  {
+   "id": "w142-structs-04",
+   "topic": "w142-structs",
+   "difficulty": 3,
+   "title": "A function that returns a structure",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nstruct vec {\n    int x, y;\n};\n\nstruct vec add(struct vec a, struct vec b) {\n    struct vec c = {a.x + b.x, a.y + b.y};\n    return c;\n}\n\nint main(void) {\n    struct vec u = {2, -1}, v = {5, 4};\n    struct vec w = add(u, add(u, v));\n    printf(\"%d %d\\n\", w.x, w.y);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "9 2"
+    }
+   ],
+   "answerTex": "\\texttt{9 2}",
+   "hint": "<p>Evaluate the inner call first.</p>",
+   "solution": "<p><code>add(u, v)</code> is (7, 3). Adding <code>u</code> again gives (9, 2).</p>"
+  },
+  {
+   "id": "w142-algos-01",
+   "topic": "w142-algos",
+   "difficulty": 1,
+   "title": "Linear search",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint find(const int a[], int n, int key) {\n    for (int i = 0; i &lt; n; i++) {\n        if (a[i] == key) return i;\n    }\n    return -1;\n}\n\nint main(void) {\n    int d[6] = {12, 7, 31, 7, 18, 5};\n    printf(\"%d %d\\n\", find(d, 6, 7), find(d, 6, 9));\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "1 -1"
+    }
+   ],
+   "answerTex": "\\texttt{1 -1}",
+   "hint": "<p>The function returns as soon as it finds a match.</p>",
+   "solution": "<p>7 first appears at index 1, and the function returns there without seeing the second 7. 9 is not in the array, so the loop finishes and −1 is returned.</p>"
+  },
+  {
+   "id": "w142-algos-02",
+   "topic": "w142-algos",
+   "difficulty": 2,
+   "title": "Binary search, step by step",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int a[8] = {3, 8, 12, 17, 21, 30, 44, 52};\n    int lo = 0, hi = 7, steps = 0, key = 44, pos = -1;\n    while (lo &lt;= hi) {\n        int mid = (lo + hi) / 2;\n        steps++;\n        if (a[mid] == key) {\n            pos = mid;\n            break;\n        }\n        if (a[mid] &lt; key) lo = mid + 1;\n        else hi = mid - 1;\n    }\n    printf(\"%d %d\\n\", pos, steps);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "6 3"
+    }
+   ],
+   "answerTex": "\\texttt{6 3}",
+   "hint": "<p>Keep a table of <code>lo</code>, <code>hi</code> and <code>mid</code>. Each step discards half of what is left.</p>",
+   "solution": "<p>Step 1: <code>mid</code> = 3, 17 is too small, <code>lo</code> = 4. Step 2: <code>mid</code> = 5, 30 is too small, <code>lo</code> = 6. Step 3: <code>mid</code> = 6, found. Three steps for eight elements; a linear search would have needed seven.</p>"
+  },
+  {
+   "id": "w142-algos-03",
+   "topic": "w142-algos",
+   "difficulty": 2,
+   "title": "One pass of bubble sort",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int a[5] = {5, 2, 9, 1, 6};\n    for (int j = 0; j &lt; 4; j++) {\n        if (a[j] &gt; a[j + 1]) {\n            int t = a[j];\n            a[j] = a[j + 1];\n            a[j + 1] = t;\n        }\n    }\n    for (int i = 0; i &lt; 5; i++) printf(\"%d \", a[i]);\n    printf(\"\\n\");\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "2 5 1 6 9"
+    }
+   ],
+   "answerTex": "\\texttt{2 5 1 6 9}",
+   "hint": "<p>Neighbours are compared left to right and swapped when out of order. Follow the largest value.</p>",
+   "solution": "<p>5 and 2 swap: 2 5 9 1 6. 5 and 9 stay. 9 and 1 swap: 2 5 1 9 6. 9 and 6 swap: 2 5 1 6 9. After one pass the largest value has reached the end; the rest is not sorted yet.</p>"
+  },
+  {
+   "id": "w142-algos-04",
+   "topic": "w142-algos",
+   "difficulty": 3,
+   "title": "Selection sort and its swaps",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int a[5] = {4, 1, 5, 2, 3}, swaps = 0;\n    for (int i = 0; i &lt; 4; i++) {\n        int m = i;\n        for (int j = i + 1; j &lt; 5; j++) {\n            if (a[j] &lt; a[m]) m = j;\n        }\n        if (m != i) {\n            int t = a[i];\n            a[i] = a[m];\n            a[m] = t;\n            swaps++;\n        }\n    }\n    printf(\"%d %d %d\\n\", a[0], a[4], swaps);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "1 5 3"
+    }
+   ],
+   "answerTex": "\\texttt{1 5 3}",
+   "hint": "<p>Each pass finds the smallest remaining element and moves it to position <code>i</code>, with at most one swap per pass.</p>",
+   "solution": "<p>Pass 0: smallest is 1, swap: 1 4 5 2 3. Pass 1: smallest of the rest is 2, swap: 1 2 5 4 3. Pass 2: smallest is 3, swap: 1 2 3 4 5. Pass 3: 4 is already in place, no swap. Three swaps.</p>"
+  },
+  {
+   "id": "w142-algos-05",
+   "topic": "w142-algos",
+   "difficulty": 2,
+   "title": "Counting comparisons",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int n = 6, comparisons = 0;\n    for (int i = 0; i &lt; n - 1; i++) {\n        for (int j = 0; j &lt; n - 1 - i; j++) {\n            comparisons++;\n        }\n    }\n    printf(\"%d\\n\", comparisons);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "15"
+    }
+   ],
+   "answerTex": "\\texttt{15}",
+   "hint": "<p>These are the loops of a bubble sort with the comparison replaced by a counter.</p>",
+   "solution": "<p>The inner loop runs 5, 4, 3, 2, 1 times: 15 in all, which is \\(n(n-1)/2\\). For 1000 elements that is about half a million comparisons.</p>"
+  },
+  {
+   "id": "w142-efficiency-01",
+   "topic": "w142-efficiency",
+   "difficulty": 2,
+   "title": "A loop that doubles",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int n = 1000, steps = 0;\n    for (int i = 1; i &lt; n; i *= 2) {\n        steps++;\n    }\n    printf(\"%d\\n\", steps);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "10"
+    }
+   ],
+   "answerTex": "\\texttt{10}",
+   "hint": "<p>List the values of <code>i</code>: 1, 2, 4, …</p>",
+   "solution": "<p><code>i</code> takes the values 1, 2, 4, …, 512. The next value, 1024, fails the test. That is 10 passes: about \\(\\log_2n\\), far fewer than <code>n</code>.</p>"
+  },
+  {
+   "id": "w142-efficiency-02",
+   "topic": "w142-efficiency",
+   "difficulty": 2,
+   "title": "Trapezoid rule",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\ndouble f(double x) {\n    return x * x;\n}\n\nint main(void) {\n    double a = 0, b = 2;\n    int n = 4;\n    double h = (b - a) / n;\n    double sum = (f(a) + f(b)) / 2;\n    for (int i = 1; i &lt; n; i++) {\n        sum += f(a + i * h);\n    }\n    printf(\"%.2f\\n\", sum * h);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "2.75"
+    }
+   ],
+   "answerTex": "\\texttt{2.75}",
+   "hint": "<p>The end points count half; the interior points count fully.</p>",
+   "solution": "<p><code>h</code> = 0.5. <code>sum</code> starts at (0 + 4)/2 = 2, then adds f(0.5) + f(1) + f(1.5) = 0.25 + 1 + 2.25. Total 5.5, times 0.5: 2.75. The exact integral of \\(x^2\\) from 0 to 2 is 2.667; more strips would close the gap.</p>"
+  },
+  {
+   "id": "w142-efficiency-03",
+   "topic": "w142-efficiency",
+   "difficulty": 3,
+   "title": "Bisection",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    double lo = 1, hi = 2;\n    int it = 0;\n    while (hi - lo &gt; 0.1) {\n        double mid = (lo + hi) / 2;\n        if (mid * mid &lt; 2) lo = mid;\n        else hi = mid;\n        it++;\n    }\n    printf(\"%d %.3f\\n\", it, (lo + hi) / 2);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "4 1.406"
+    }
+   ],
+   "answerTex": "\\texttt{4 1.406}",
+   "hint": "<p>Each pass halves the interval that contains \\(\\sqrt2\\). Count the halvings until the width is no more than 0.1.</p>",
+   "solution": "<p>Widths: 1 → 0.5 → 0.25 → 0.125 → 0.0625, so four passes.</p><p>The interval goes [1, 1.5], [1.25, 1.5], [1.375, 1.5], [1.375, 1.4375]. Its midpoint is 1.40625, printed as 1.406. (\\(\\sqrt2=1.41421\\).)</p>"
+  },
+  {
+   "id": "w142-efficiency-04",
+   "topic": "w142-efficiency",
+   "difficulty": 2,
+   "title": "Counting the work in nested loops",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int n = 20, ops = 0;\n    for (int i = 0; i &lt; n; i++) {\n        for (int j = 0; j &lt; n; j += 5) {\n            ops++;\n        }\n    }\n    printf(\"%d\\n\", ops);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "80"
+    }
+   ],
+   "answerTex": "\\texttt{80}",
+   "hint": "<p>How many values does <code>j</code> take on each pass of the outer loop?</p>",
+   "solution": "<p><code>j</code> takes the values 0, 5, 10 and 15: four per outer pass. With 20 outer passes, 80 in all.</p>"
+  },
+  {
+   "id": "w142-efficiency-05",
+   "topic": "w142-efficiency",
+   "difficulty": 2,
+   "title": "Evaluating a polynomial",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    double c[4] = {2, -3, 0, 1};\n    double x = 2, y = 0;\n    for (int i = 3; i &gt;= 0; i--) {\n        y = y * x + c[i];\n    }\n    printf(\"%.1f\\n\", y);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "4.0"
+    }
+   ],
+   "answerTex": "\\texttt{4.0}",
+   "hint": "<p>This is Horner\\u2019s method for \\(c_0+c_1x+c_2x^2+c_3x^3\\): start from the highest coefficient and work down.</p>",
+   "solution": "<p><code>y</code> goes 1, then 1·2 + 0 = 2, then 2·2 − 3 = 1, then 1·2 + 2 = 4. Check: \\(2-3(2)+2^3=4\\). It uses three multiplications, where computing each power separately would use more.</p>"
+  }
+ ]
+}

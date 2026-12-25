@@ -550,5 +550,103 @@ export const WINTER = [
    "guide": 8,
    "formulas": 6
   }
+ },
+ {
+  "num": "142",
+  "name": "Programming",
+  "tab": "Programming",
+  "long": "Introduction to Computer Programming for Engineers 2",
+  "midScope": "Loops and conditions, functions, arrays, strings",
+  "describe": "Programming in C, picking up where APSC 141 stops. The first half consolidates loops and conditions and adds functions, arrays and strings; the second covers pointers, structures, searching and sorting, and how to judge whether a program is efficient.",
+  "source": {
+   "label": "Queen’s academic calendar, APSC 142",
+   "url": "https://www.queensu.ca/academic-calendar/search/?P=APSC+142"
+  },
+  "note": "The calendar description names no language and lists no topics beyond “building on APSC 141”. This section assumes C, the language APSC 141 is taught in, and the usual second-course topics. Check both against your course outline.",
+  "widget": "sort",
+  "topics": [
+   {
+    "key": "w142-review",
+    "name": "Loops and conditions",
+    "half": "mid",
+    "blurb": "Integer arithmetic, nested loops, break and continue: the APSC 141 material everything else relies on."
+   },
+   {
+    "key": "w142-functions",
+    "name": "Functions",
+    "half": "mid",
+    "blurb": "Parameters, return values, pass by value, scope and recursion."
+   },
+   {
+    "key": "w142-arrays",
+    "name": "Arrays",
+    "half": "mid",
+    "blurb": "One- and two-dimensional arrays, traversals, and arrays as function arguments."
+   },
+   {
+    "key": "w142-strings",
+    "name": "Characters and strings",
+    "half": "mid",
+    "blurb": "char arrays, the terminating '\\0', character arithmetic and string.h."
+   },
+   {
+    "key": "w142-pointers",
+    "name": "Pointers",
+    "half": "final",
+    "blurb": "Addresses, dereferencing, pass by reference and pointer arithmetic."
+   },
+   {
+    "key": "w142-structs",
+    "name": "Structures",
+    "half": "final",
+    "blurb": "Grouping data, arrays of structures, and passing structures to functions."
+   },
+   {
+    "key": "w142-algos",
+    "name": "Searching and sorting",
+    "half": "final",
+    "blurb": "Linear and binary search, bubble and selection sort."
+   },
+   {
+    "key": "w142-efficiency",
+    "name": "Efficiency and numerical methods",
+    "half": "final",
+    "blurb": "Counting operations, and loops that integrate, find roots and step through time."
+   }
+  ],
+  "exams": [
+   {
+    "id": "w142m1",
+    "slug": "m1",
+    "track": "mid",
+    "title": "Practice Midterm",
+    "level": "standard",
+    "basis": "First-half topics",
+    "lede": "Twelve short questions on loops and conditions, functions, arrays and strings. Each asks what a program prints.",
+    "marks": 32,
+    "questions": 12,
+    "minutes": 75,
+    "parts": 12
+   },
+   {
+    "id": "w142f1",
+    "slug": "f1",
+    "track": "final",
+    "title": "Practice Final",
+    "level": "standard",
+    "basis": "Whole course, cumulative",
+    "lede": "Fourteen questions: four on the first half and ten on pointers, structures, searching, sorting and efficiency.",
+    "marks": 42,
+    "questions": 14,
+    "minutes": 120,
+    "parts": 14
+   }
+  ],
+  "counts": {
+   "mid": 22,
+   "final": 20,
+   "guide": 8,
+   "formulas": 8
+  }
  }
 ];

@@ -172,6 +172,36 @@ export const WIDGETS = {
         readouts: [['reaction at A', `${fmt(A)} kN`], ['reaction at B', `${fmt(B)} kN`], ['maximum moment, under the load', `${fmt(M)} kN·m`]] };
     },
   },
+  // APSC 142: bubble sort one comparison at a time.
+  sort: {
+    title: 'Bubble sort, one comparison at a time',
+    intro: 'Drag the slider to step through the sort. The two highlighted bars have just been compared, and swapped if they were out of order. After each pass the largest remaining value has settled at the right-hand end.',
+    controls: [{ k: 'k', label: 'Comparisons done', min: 0, max: 21, step: 1, v: 0 }],
+    draw(p) {
+      const a = [7, 3, 8, 1, 4, 6, 2];
+      const n = a.length;
+      let done = 0, swaps = 0, pair = -1, pass = 0, settled = 0;
+      outer: for (let i = 0; i < n - 1; i++) {
+        for (let j = 0; j < n - 1 - i; j++) {
+          if (done === p.k) break outer;
+          pass = i + 1;
+          pair = j;
+          if (a[j] > a[j + 1]) { [a[j], a[j + 1]] = [a[j + 1], a[j]]; swaps++; }
+          done++;
+          if (j === n - 2 - i) settled = i + 1;
+        }
+      }
+      if (done === 21) settled = n;
+      const F = frame({ x: [0, n], y: [0, 9], pad: [14, 16, 28, 16] });
+      let svg = '';
+      a.forEach((v, i) => {
+        const cls = i >= n - settled ? 'area2' : pair >= 0 && (i === pair || i === pair + 1) ? 'area' : 'body';
+        svg += F.poly([[i + 0.12, 0], [i + 0.12, v], [i + 0.88, v], [i + 0.88, 0]], cls) + F.text(i + 0.5, v, String(v), 'middle', 0, -6) + `<text class="t" x="${F.X(i + 0.5)}" y="${F.Y(0) + 17}" text-anchor="middle">a[${i}]</text>`;
+      });
+      return { svg, legend: [],
+        readouts: [['pass', p.k === 0 ? 'not started' : String(pass)], ['swaps so far', String(swaps)], ['array', a.join(' ')], ['settled at the end', `${settled} of ${n}`]] };
+    },
+  },
 };
 
 // Build one widget inside host. Returns a cleanup function.

@@ -1,0 +1,390 @@
+{
+ "id": "w142m1",
+ "title": "Practice Midterm",
+ "level": "standard",
+ "levelLabel": "Original practice paper",
+ "basis": "First-half topics",
+ "minutes": 75,
+ "totalMarks": 32,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 2,
+   "title": "Division and remainder",
+   "topics": [
+    "w142-review"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int a = 23, b = 4;\n    printf(\"%d %d\\n\", a / b, a % b);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>23 = 5 × 4 + 3, so the quotient is 5 and the remainder is 3.</p>",
+   "marking": "<p><span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 2,
+     "topic": "w142-review",
+     "prompt": "",
+     "answerTex": "\\texttt{5 3}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "5 3"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 2,
+   "title": "A loop with a step of three",
+   "topics": [
+    "w142-review"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int s = 0;\n    for (int i = 2; i &lt;= 10; i += 3) {\n        s += i;\n    }\n    printf(\"%d\\n\", s);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p><code>i</code> takes the values 2, 5 and 8. The next value, 11, fails the test. 2 + 5 + 8 = 15.</p>",
+   "marking": "<p><span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 2,
+     "topic": "w142-review",
+     "prompt": "",
+     "answerTex": "\\texttt{15}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "15"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 3,
+   "title": "Nested loops with a condition",
+   "topics": [
+    "w142-review"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int stars = 0;\n    for (int r = 1; r &lt;= 5; r++) {\n        for (int c = 1; c &lt;= r; c++) {\n            if ((r + c) % 2 == 0) stars++;\n        }\n    }\n    printf(\"%d\\n\", stars);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>Count the pairs with <code>c</code> ≤ <code>r</code> and <code>r + c</code> even, row by row: row 1 has 1, row 2 has 1, row 3 has 2, row 4 has 2, row 5 has 3. Total 9.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w142-review",
+     "prompt": "",
+     "answerTex": "\\texttt{9}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "9"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 3,
+   "title": "Nested function calls",
+   "topics": [
+    "w142-functions"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint f(int a, int b) {\n    if (a &gt; b) return a - b;\n    return b - a;\n}\n\nint main(void) {\n    printf(\"%d\\n\", f(3, 10) + f(f(8, 2), 1));\n    return 0;\n}\n</code></pre>",
+   "solution": "<p><code>f</code> returns the absolute difference. <code>f(3, 10)</code> = 7. <code>f(8, 2)</code> = 6, then <code>f(6, 1)</code> = 5. 7 + 5 = 12.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w142-functions",
+     "prompt": "",
+     "answerTex": "\\texttt{12}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "12"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 2,
+   "title": "What the caller sees",
+   "topics": [
+    "w142-functions"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nvoid reset(int n) {\n    n = 0;\n}\n\nint main(void) {\n    int k = 9;\n    reset(k);\n    printf(\"%d\\n\", k);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p><code>reset</code> sets its own copy to 0. The variable <code>k</code> in <code>main</code> is unchanged.</p>",
+   "marking": "<p><span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": "<p>C passes arguments by value. A function can change a caller\\u2019s variable only if it is given the address.</p>",
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 2,
+     "topic": "w142-functions",
+     "prompt": "",
+     "answerTex": "\\texttt{9}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "9"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 3,
+   "title": "A recursive sum",
+   "topics": [
+    "w142-functions"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint sumdigits(int n) {\n    if (n &lt; 10) return n;\n    return n % 10 + sumdigits(n / 10);\n}\n\nint main(void) {\n    printf(\"%d\\n\", sumdigits(9045));\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>5 + <code>sumdigits(904)</code> = 5 + 4 + <code>sumdigits(90)</code> = 5 + 4 + 0 + <code>sumdigits(9)</code> = 5 + 4 + 0 + 9 = 18.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w142-functions",
+     "prompt": "",
+     "answerTex": "\\texttt{18}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "18"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 3,
+   "title": "Counting and remembering",
+   "topics": [
+    "w142-arrays"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int a[6] = {3, 9, 4, 9, 1, 7};\n    int count = 0, last = -1;\n    for (int i = 0; i &lt; 6; i++) {\n        if (a[i] == 9) {\n            count++;\n            last = i;\n        }\n    }\n    printf(\"%d %d\\n\", count, last);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>9 appears at indices 1 and 3. <code>count</code> ends at 2 and <code>last</code> holds the most recent index, 3.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w142-arrays",
+     "prompt": "",
+     "answerTex": "\\texttt{2 3}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "2 3"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 3,
+   "title": "Two rows of a matrix",
+   "topics": [
+    "w142-arrays"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int m[2][3] = {{1, 2, 3}, {4, 5, 6}};\n    int s = 0;\n    for (int j = 0; j &lt; 3; j++) {\n        s += m[0][j] * m[1][2 - j];\n    }\n    printf(\"%d\\n\", s);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>Row 0 is read left to right and row 1 right to left: 1·6 + 2·5 + 3·4 = 28.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w142-arrays",
+     "prompt": "",
+     "answerTex": "\\texttt{28}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "28"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 3,
+   "title": "Rotating an array",
+   "topics": [
+    "w142-arrays"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int a[5] = {1, 2, 3, 4, 5};\n    int first = a[0];\n    for (int i = 0; i &lt; 4; i++) {\n        a[i] = a[i + 1];\n    }\n    a[4] = first;\n    for (int i = 0; i &lt; 5; i++) printf(\"%d \", a[i]);\n    printf(\"\\n\");\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>Every element moves one place to the left, and the saved first element goes to the end.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": "<p>Without saving <code>a[0]</code> first, its value would be overwritten on the first pass and lost.</p>",
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w142-arrays",
+     "prompt": "",
+     "answerTex": "\\texttt{2 3 4 5 1}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "2 3 4 5 1"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 3,
+   "title": "Finding the length by hand",
+   "topics": [
+    "w142-strings"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    char s[] = \"Midterm\";\n    int n = 0;\n    while (s[n] != '\\0') n++;\n    printf(\"%d %c\\n\", n, s[n / 2]);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>The loop counts the 7 characters before the null character. <code>n / 2</code> is 3, and <code>s[3]</code> is <code>t</code>.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w142-strings",
+     "prompt": "",
+     "answerTex": "\\texttt{7 t}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "7 t"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 3,
+   "title": "Letters and digits",
+   "topics": [
+    "w142-strings"
+   ],
+   "statement": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    char code[] = \"A1b2C3\";\n    int letters = 0, total = 0;\n    for (int i = 0; code[i] != '\\0'; i++) {\n        if (code[i] &gt;= '0' &amp;&amp; code[i] &lt;= '9') total += code[i] - '0';\n        else letters++;\n    }\n    printf(\"%d %d\\n\", letters, total);\n    return 0;\n}\n</code></pre>",
+   "solution": "<p>The digits 1, 2 and 3 are converted with <code>- '0'</code> and summed: 6. The other three characters are letters.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w142-strings",
+     "prompt": "",
+     "answerTex": "\\texttt{3 6}",
+     "fields": [
+      {
+       "kind": "text",
+       "label": "Output",
+       "value": "3 6"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "marks": 2,
+   "title": "Room for the terminator",
+   "topics": [
+    "w142-strings"
+   ],
+   "statement": "<p>A program declares <code>char s[5] = \"hello\";</code> and later calls <code>printf(\"%s\", s);</code>. What is the problem?</p>",
+   "solution": "<p>The string <code>\"hello\"</code> needs six characters: five letters and <code>'\\0'</code>. With only five, the array holds the letters but no terminator, so <code>printf</code> keeps reading past the end of the array. Declare it as <code>char s[6]</code> or <code>char s[]</code>.</p>",
+   "marking": "<p><span class=\"mpt\">2</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 2,
+     "topic": "w142-strings",
+     "prompt": "",
+     "answerTex": "\\text{no room for the terminating null character}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "The array has no room for the terminating null character",
+        "A string must be declared with char *",
+        "printf cannot print char arrays",
+        "There is no problem"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  }
+ ]
+}

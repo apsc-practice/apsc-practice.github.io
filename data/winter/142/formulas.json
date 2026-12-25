@@ -1,0 +1,57 @@
+{
+ "title": "Formula and concept sheet",
+ "heading": "C syntax, patterns and traps",
+ "searchHint": "Search: pointer, strlen, struct, binary search…",
+ "lede": "The C you need for the whole course on one page, grouped by topic. Sections 1 to 4 are first-half material and 5 to 8 come after. Whether a reference sheet is allowed on your tests is up to your instructor.",
+ "pdf": null,
+ "sections": [
+  {
+   "id": "basics",
+   "num": 1,
+   "title": "Types, operators and output",
+   "html": "<table><thead><tr><th>Type</th><th>Holds</th><th>printf / scanf</th></tr></thead><tbody>\n<tr><td><code>int</code></td><td>whole numbers</td><td><code>%d</code></td></tr><tr><td><code>double</code></td><td>real numbers</td><td><code>%f</code> or <code>%.2f</code> / <code>%lf</code></td></tr>\n<tr><td><code>char</code></td><td>one character</td><td><code>%c</code></td></tr><tr><td><code>char[]</code></td><td>a string</td><td><code>%s</code></td></tr></tbody></table>\n<ul><li>Integer division drops the fraction: <code>7 / 2</code> is 3. Remainder: <code>7 % 2</code> is 1.</li>\n<li>Cast to keep the fraction: <code>(double)a / b</code>.</li><li><code>x += 2</code>, <code>x *= 3</code>, <code>i++</code> are shorthand for updating a variable.</li>\n<li>Comparisons: <code>== != &lt; &lt;= &gt; &gt;=</code>. Logic: <code>&amp;&amp;</code>, <code>||</code>, <code>!</code>.</li></ul>"
+  },
+  {
+   "id": "control",
+   "num": 2,
+   "title": "Conditions and loops",
+   "html": "<ul><li><code>if (test) { … } else if (test) { … } else { … }</code>: the first true branch runs, and only that one.</li>\n<li><code>for (int i = 0; i &lt; n; i++) { … }</code> runs <code>n</code> times, with <code>i</code> from 0 to <code>n − 1</code>.</li>\n<li><code>while (test) { … }</code> tests before each pass. <code>do { … } while (test);</code> tests after, so it runs at least once.</li>\n<li><code>break</code> leaves the nearest loop. <code>continue</code> jumps to its next pass.</li>\n<li><b>Trap:</b> <code>if (x = 5)</code> assigns 5 and is always true. Use <code>==</code>.</li></ul>"
+  },
+  {
+   "id": "functions",
+   "num": 3,
+   "title": "Functions",
+   "html": "<ul><li>Definition: <code>double area(double r) { return 3.14159 * r * r; }</code></li><li>Prototype (before use): <code>double area(double r);</code></li>\n<li>Arguments are copied (pass by value). To change a caller's variable, pass its address.</li>\n<li>Variables declared in a function are local to it.</li><li>Recursion needs a base case and a step toward it.</li></ul>"
+  },
+  {
+   "id": "arrays",
+   "num": 4,
+   "title": "Arrays and strings",
+   "html": "<ul><li><code>int a[5] = {1, 2, 3};</code> gives 1, 2, 3, 0, 0. Valid indices are 0 to 4.</li><li>2D: <code>int m[2][3];</code> then <code>m[row][col]</code>.</li>\n<li>As a parameter: <code>void f(int a[], int n)</code>. The function can change the caller's array.</li>\n<li>A string is a <code>char</code> array ending in <code>'\\0'</code>; <code>\"abc\"</code> needs 4 elements.</li>\n<li><code>strlen(s)</code>, <code>strcpy(dst, src)</code>, <code>strcmp(a, b)</code> (0 if equal), <code>strcat(dst, src)</code> from <code>string.h</code>.</li>\n<li>Digit to value: <code>c - '0'</code>. Lower to upper: <code>c - 'a' + 'A'</code>.</li></ul>"
+  },
+  {
+   "id": "pointers",
+   "num": 5,
+   "title": "Pointers",
+   "html": "<table><thead><tr><th>Write</th><th>Meaning</th></tr></thead><tbody>\n<tr><td><code>int *p;</code></td><td>p can hold the address of an int</td></tr><tr><td><code>p = &amp;a;</code></td><td>p now points at a</td></tr>\n<tr><td><code>*p</code></td><td>the variable p points at</td></tr><tr><td><code>p + 1</code></td><td>the address of the next element</td></tr>\n<tr><td><code>p[k]</code></td><td>the same as <code>*(p + k)</code></td></tr></tbody></table>\n<ul><li>Pass by reference: <code>void f(int *x) { *x = 0; }</code> called as <code>f(&amp;a);</code></li>\n<li><code>scanf(\"%d\", &amp;n);</code> needs the address for the same reason.</li><li><b>Trap:</b> never dereference a pointer that has not been set.</li></ul>"
+  },
+  {
+   "id": "structs",
+   "num": 6,
+   "title": "Structures",
+   "html": "<ul><li>Define: <code>struct point { double x, y; };</code> Declare: <code>struct point p = {1.0, 2.0};</code></li>\n<li>Member of a variable: <code>p.x</code>. Member through a pointer: <code>q-&gt;x</code>.</li>\n<li>Assignment copies all members. A structure argument is copied; pass <code>&amp;p</code> to let the function change it.</li>\n<li>Array of structures: <code>struct point pts[10];</code> then <code>pts[i].x</code>.</li></ul>"
+  },
+  {
+   "id": "algorithms",
+   "num": 7,
+   "title": "Searching and sorting",
+   "html": "<ul><li>Linear search: up to \\(n\\) comparisons; works on any array.</li><li>Binary search: about \\(\\log_2n\\) comparisons; the array must be sorted.</li>\n<li>Bubble sort and selection sort: \\(n(n-1)/2\\) comparisons.</li><li>Swap: <code>int t = a[i]; a[i] = a[j]; a[j] = t;</code></li>\n<li>After pass \\(k\\) of bubble sort the \\(k\\) largest values are in their final places.</li></ul>"
+  },
+  {
+   "id": "efficiency",
+   "num": 8,
+   "title": "Efficiency and numerical loops",
+   "html": "<ul><li>One loop over \\(n\\) items: about \\(n\\) steps. Nested loops over \\(n\\): about \\(n^2\\). Halving or doubling: about \\(\\log_2n\\).</li>\n<li>\\(2^{10}=1024\\), \\(2^{20}\\approx10^6\\).</li>\n<li>Trapezoid rule: \\(h\\left[\\tfrac12f(a)+f(a+h)+\\dots+f(b-h)+\\tfrac12f(b)\\right]\\).</li>\n<li>Bisection: after \\(k\\) passes the interval is \\((b-a)/2^k\\) wide.</li>\n<li>Time stepping: <code>x += v * dt; v += a * dt;</code> repeated.</li><li>Compare doubles with a tolerance, not <code>==</code>.</li></ul>"
+  }
+ ]
+}

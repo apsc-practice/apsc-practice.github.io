@@ -1,0 +1,399 @@
+{
+ "version": 1,
+ "course": "APSC 142",
+ "scope": "mid",
+ "topics": [
+  {
+   "key": "w142-review",
+   "name": "Loops and conditions"
+  },
+  {
+   "key": "w142-functions",
+   "name": "Functions"
+  },
+  {
+   "key": "w142-arrays",
+   "name": "Arrays"
+  },
+  {
+   "key": "w142-strings",
+   "name": "Characters and strings"
+  }
+ ],
+ "problems": [
+  {
+   "id": "w142-review-01",
+   "topic": "w142-review",
+   "difficulty": 1,
+   "title": "Integer division and remainder",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int a = 17, b = 5;\n    printf(\"%d %d %.1f\\n\", a / b, a % b, (double)a / b);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "3 2 3.4"
+    }
+   ],
+   "answerTex": "\\texttt{3 2 3.4}",
+   "hint": "<p>Dividing two <code>int</code> values throws away the fraction. A cast to <code>double</code> before the division keeps it.</p>",
+   "solution": "<p><code>17 / 5</code> is integer division: 3. <code>17 % 5</code> is the remainder: 2. <code>(double)a / b</code> converts <code>a</code> first, so the division is done in floating point: 3.4.</p>"
+  },
+  {
+   "id": "w142-review-02",
+   "topic": "w142-review",
+   "difficulty": 2,
+   "title": "A triangular nested loop",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int count = 0;\n    for (int i = 1; i &lt;= 4; i++) {\n        for (int j = i; j &lt;= 4; j++) {\n            count++;\n        }\n    }\n    printf(\"%d\\n\", count);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "10"
+    }
+   ],
+   "answerTex": "\\texttt{10}",
+   "hint": "<p>The inner loop starts at <code>i</code>, not at 1, so it runs fewer times on each pass of the outer loop.</p>",
+   "solution": "<p>For <code>i</code> = 1, 2, 3, 4 the inner loop runs 4, 3, 2, 1 times. Total: 10.</p>"
+  },
+  {
+   "id": "w142-review-03",
+   "topic": "w142-review",
+   "difficulty": 2,
+   "title": "Peeling off digits",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int n = 4725, sum = 0;\n    while (n &gt; 0) {\n        sum += n % 10;\n        n /= 10;\n    }\n    printf(\"%d\\n\", sum);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "18"
+    }
+   ],
+   "answerTex": "\\texttt{18}",
+   "hint": "<p><code>n % 10</code> is the last digit; <code>n /= 10</code> removes it.</p>",
+   "solution": "<p>The loop adds 5, then 2, then 7, then 4, as <code>n</code> goes 4725 → 472 → 47 → 4 → 0. The sum is 18.</p>"
+  },
+  {
+   "id": "w142-review-04",
+   "topic": "w142-review",
+   "difficulty": 2,
+   "title": "Conditions with && and ||",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int x = 7, y = 12;\n    if (x &gt; 5 &amp;&amp; y &lt; 10) printf(\"A\");\n    else if (x % 2 == 1 || y % 5 == 0) printf(\"B\");\n    else printf(\"C\");\n    if (!(x == 7)) printf(\"D\");\n    else printf(\"E\");\n    printf(\"\\n\");\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "BE"
+    }
+   ],
+   "answerTex": "\\texttt{BE}",
+   "hint": "<p>Only one branch of an if / else if / else chain runs. The second <code>if</code> is a separate statement.</p>",
+   "solution": "<p><code>x &gt; 5 &amp;&amp; y &lt; 10</code> is false because <code>y</code> is 12. <code>x % 2 == 1</code> is true, so <code>B</code> is printed and the <code>else</code> is skipped.</p><p><code>x == 7</code> is true, so <code>!(x == 7)</code> is false and the second statement prints <code>E</code>.</p>"
+  },
+  {
+   "id": "w142-review-05",
+   "topic": "w142-review",
+   "difficulty": 3,
+   "title": "continue and break",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int total = 0;\n    for (int i = 1; i &lt;= 10; i++) {\n        if (i % 3 == 0) continue;\n        if (i &gt; 8) break;\n        total += i;\n    }\n    printf(\"%d\\n\", total);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "27"
+    }
+   ],
+   "answerTex": "\\texttt{27}",
+   "hint": "<p><code>continue</code> skips to the next value of <code>i</code>; <code>break</code> leaves the loop altogether. The order of the two tests matters.</p>",
+   "solution": "<p>3 and 6 are skipped. 9 is also a multiple of 3, so it is skipped before the <code>break</code> test sees it. At <code>i</code> = 10 the loop breaks.</p><p>Added: 1 + 2 + 4 + 5 + 7 + 8 = 27.</p>"
+  },
+  {
+   "id": "w142-functions-01",
+   "topic": "w142-functions",
+   "difficulty": 1,
+   "title": "Calling a function twice",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint square(int n) {\n    return n * n;\n}\n\nint main(void) {\n    printf(\"%d\\n\", square(3) + square(4));\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "25"
+    }
+   ],
+   "answerTex": "\\texttt{25}",
+   "hint": "<p>Each call is replaced by the value it returns.</p>",
+   "solution": "<p><code>square(3)</code> returns 9 and <code>square(4)</code> returns 16. Their sum is 25.</p>"
+  },
+  {
+   "id": "w142-functions-02",
+   "topic": "w142-functions",
+   "difficulty": 2,
+   "title": "Pass by value",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nvoid bump(int n) {\n    n = n + 10;\n}\n\nint main(void) {\n    int a = 5;\n    bump(a);\n    printf(\"%d\\n\", a);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "5"
+    }
+   ],
+   "answerTex": "\\texttt{5}",
+   "hint": "<p>A function receives a copy of each argument.</p>",
+   "solution": "<p><code>bump</code> changes its own copy, <code>n</code>, to 15 and then returns. The variable <code>a</code> in <code>main</code> was never touched, so 5 is printed. To change <code>a</code> the function would need its address (a pointer) or would have to return the new value.</p>"
+  },
+  {
+   "id": "w142-functions-03",
+   "topic": "w142-functions",
+   "difficulty": 2,
+   "title": "A parameter that hides a global",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint x = 2;\n\nint f(int x) {\n    x = x * 3;\n    return x + 1;\n}\n\nint main(void) {\n    int y = f(x) + x;\n    printf(\"%d\\n\", y);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "9"
+    }
+   ],
+   "answerTex": "\\texttt{9}",
+   "hint": "<p>Inside <code>f</code>, the name <code>x</code> means the parameter, not the global.</p>",
+   "solution": "<p><code>f(x)</code> is called with the value 2. Its parameter becomes 6 and it returns 7. The global <code>x</code> is still 2, so <code>y</code> = 7 + 2 = 9.</p>"
+  },
+  {
+   "id": "w142-functions-04",
+   "topic": "w142-functions",
+   "difficulty": 3,
+   "title": "Recursion that steps by two",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint mystery(int n) {\n    if (n &lt;= 1) return 1;\n    return n * mystery(n - 2);\n}\n\nint main(void) {\n    printf(\"%d\\n\", mystery(7));\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "105"
+    }
+   ],
+   "answerTex": "\\texttt{105}",
+   "hint": "<p>Write out the chain of calls until the base case is reached, then multiply on the way back.</p>",
+   "solution": "<p><code>mystery(7)</code> = 7 × <code>mystery(5)</code> = 7 × 5 × <code>mystery(3)</code> = 7 × 5 × 3 × <code>mystery(1)</code> = 7 × 5 × 3 × 1 = 105.</p>"
+  },
+  {
+   "id": "w142-functions-05",
+   "topic": "w142-functions",
+   "difficulty": 2,
+   "title": "Greatest common divisor",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint gcd(int a, int b) {\n    while (b != 0) {\n        int r = a % b;\n        a = b;\n        b = r;\n    }\n    return a;\n}\n\nint main(void) {\n    printf(\"%d\\n\", gcd(84, 36));\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "12"
+    }
+   ],
+   "answerTex": "\\texttt{12}",
+   "hint": "<p>Trace <code>a</code> and <code>b</code> in a small table, one row per pass.</p>",
+   "solution": "<p>Pass 1: <code>r</code> = 84 % 36 = 12, so <code>a</code> = 36, <code>b</code> = 12. Pass 2: <code>r</code> = 36 % 12 = 0, so <code>a</code> = 12, <code>b</code> = 0. The loop stops and 12 is returned.</p>"
+  },
+  {
+   "id": "w142-functions-06",
+   "topic": "w142-functions",
+   "difficulty": 2,
+   "title": "The return type matters",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint average(int a, int b) {\n    return (a + b) / 2;\n}\n\ndouble average2(int a, int b) {\n    return (a + b) / 2.0;\n}\n\nint main(void) {\n    printf(\"%d %.1f\\n\", average(3, 4), average2(3, 4));\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "3 3.5"
+    }
+   ],
+   "answerTex": "\\texttt{3 3.5}",
+   "hint": "<p>Compare <code>/ 2</code> with <code>/ 2.0</code>.</p>",
+   "solution": "<p><code>(3 + 4) / 2</code> divides two integers: 3. <code>(3 + 4) / 2.0</code> has a <code>double</code> on one side, so the division is done in floating point: 3.5.</p>"
+  },
+  {
+   "id": "w142-arrays-01",
+   "topic": "w142-arrays",
+   "difficulty": 1,
+   "title": "Summing an array",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int v[5] = {4, 8, 15, 16, 23};\n    int s = 0;\n    for (int i = 0; i &lt; 5; i++) {\n        s += v[i];\n    }\n    printf(\"%d\\n\", s);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "66"
+    }
+   ],
+   "answerTex": "\\texttt{66}",
+   "hint": "<p>Indices run from 0 to 4.</p>",
+   "solution": "<p>4 + 8 + 15 + 16 + 23 = 66.</p>"
+  },
+  {
+   "id": "w142-arrays-02",
+   "topic": "w142-arrays",
+   "difficulty": 2,
+   "title": "Index of the largest element",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    double t[6] = {2.5, 7.1, 3.3, 9.4, 9.1, 0.8};\n    int best = 0;\n    for (int i = 1; i &lt; 6; i++) {\n        if (t[i] &gt; t[best]) best = i;\n    }\n    printf(\"%d %.1f\\n\", best, t[best]);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "3 9.4"
+    }
+   ],
+   "answerTex": "\\texttt{3 9.4}",
+   "hint": "<p><code>best</code> holds an index, not a value.</p>",
+   "solution": "<p><code>best</code> moves to 1 (7.1), then to 3 (9.4). 9.1 and 0.8 are not larger, so it stays at 3. The program prints the index and the value there.</p>"
+  },
+  {
+   "id": "w142-arrays-03",
+   "topic": "w142-arrays",
+   "difficulty": 2,
+   "title": "Reversing in place",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int a[5] = {1, 2, 3, 4, 5};\n    for (int i = 0; i &lt; 5 / 2; i++) {\n        int tmp = a[i];\n        a[i] = a[4 - i];\n        a[4 - i] = tmp;\n    }\n    for (int i = 0; i &lt; 5; i++) printf(\"%d \", a[i]);\n    printf(\"\\n\");\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "5 4 3 2 1"
+    }
+   ],
+   "answerTex": "\\texttt{5 4 3 2 1}",
+   "hint": "<p><code>5 / 2</code> is 2, so there are two swaps. The middle element stays where it is.</p>",
+   "solution": "<p>Swap <code>a[0]</code> with <code>a[4]</code>, then <code>a[1]</code> with <code>a[3]</code>. Looping all the way to 5 would swap everything back.</p>"
+  },
+  {
+   "id": "w142-arrays-04",
+   "topic": "w142-arrays",
+   "difficulty": 2,
+   "title": "Two diagonals of a matrix",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int m[3][3] = {{2, 0, 1}, {4, 5, 6}, {7, 8, 3}};\n    int trace = 0, anti = 0;\n    for (int i = 0; i &lt; 3; i++) {\n        trace += m[i][i];\n        anti += m[i][2 - i];\n    }\n    printf(\"%d %d\\n\", trace, anti);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "10 13"
+    }
+   ],
+   "answerTex": "\\texttt{10 13}",
+   "hint": "<p><code>m[i][j]</code> is row <code>i</code>, column <code>j</code>.</p>",
+   "solution": "<p>Main diagonal: <code>m[0][0] + m[1][1] + m[2][2]</code> = 2 + 5 + 3 = 10. Other diagonal: <code>m[0][2] + m[1][1] + m[2][0]</code> = 1 + 5 + 7 = 13.</p>"
+  },
+  {
+   "id": "w142-arrays-05",
+   "topic": "w142-arrays",
+   "difficulty": 3,
+   "title": "An array changed by a function",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nvoid scale(int a[], int n, int k) {\n    for (int i = 0; i &lt; n; i++) {\n        a[i] *= k;\n    }\n}\n\nint main(void) {\n    int d[4] = {1, 3, 5, 7};\n    scale(d, 3, 2);\n    printf(\"%d %d %d %d\\n\", d[0], d[1], d[2], d[3]);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "2 6 10 7"
+    }
+   ],
+   "answerTex": "\\texttt{2 6 10 7}",
+   "hint": "<p>An array argument is not copied: the function works on the caller\\u2019s array. Check how many elements it is told to process.</p>",
+   "solution": "<p><code>scale</code> receives the address of <code>d</code>, so its changes are seen in <code>main</code>. It is called with <code>n</code> = 3, so only the first three elements are doubled; <code>d[3]</code> stays 7.</p>"
+  },
+  {
+   "id": "w142-arrays-06",
+   "topic": "w142-arrays",
+   "difficulty": 3,
+   "title": "How many are above the mean?",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    int g[6] = {72, 85, 90, 64, 78, 91};\n    int sum = 0, above = 0;\n    for (int i = 0; i &lt; 6; i++) sum += g[i];\n    double mean = sum / 6.0;\n    for (int i = 0; i &lt; 6; i++) {\n        if (g[i] &gt; mean) above++;\n    }\n    printf(\"%.1f %d\\n\", mean, above);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "80.0 3"
+    }
+   ],
+   "answerTex": "\\texttt{80.0 3}",
+   "hint": "<p>Two passes: one for the sum, one to compare each element with the mean.</p>",
+   "solution": "<p>The sum is 480, so the mean is 80.0. Three grades are above it: 85, 90 and 91.</p>"
+  },
+  {
+   "id": "w142-strings-01",
+   "topic": "w142-strings",
+   "difficulty": 1,
+   "title": "Length and end characters",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n#include &lt;string.h&gt;\n\nint main(void) {\n    char s[] = \"Queens\";\n    printf(\"%d %c %c\\n\", (int)strlen(s), s[0], s[strlen(s) - 1]);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "6 Q s"
+    }
+   ],
+   "answerTex": "\\texttt{6 Q s}",
+   "hint": "<p><code>strlen</code> counts the characters before the terminating <code>'\\0'</code>.</p>",
+   "solution": "<p>The string has 6 characters. <code>s[0]</code> is <code>Q</code> and the last character is at index 5: <code>s</code>.</p>"
+  },
+  {
+   "id": "w142-strings-02",
+   "topic": "w142-strings",
+   "difficulty": 2,
+   "title": "Counting a letter",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    char w[] = \"engineer\";\n    int n = 0;\n    for (int i = 0; w[i] != '\\0'; i++) {\n        if (w[i] == 'e') n++;\n    }\n    printf(\"%d\\n\", n);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "3"
+    }
+   ],
+   "answerTex": "\\texttt{3}",
+   "hint": "<p>The loop stops at the null character that ends every C string.</p>",
+   "solution": "<p>The letter e appears at indices 0, 5 and 6, so the count is 3.</p>"
+  },
+  {
+   "id": "w142-strings-03",
+   "topic": "w142-strings",
+   "difficulty": 2,
+   "title": "Upper case by arithmetic",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    char s[] = \"apsc 142\";\n    for (int i = 0; s[i] != '\\0'; i++) {\n        if (s[i] &gt;= 'a' &amp;&amp; s[i] &lt;= 'z') {\n            s[i] = s[i] - 'a' + 'A';\n        }\n    }\n    printf(\"%s\\n\", s);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "APSC 142"
+    }
+   ],
+   "answerTex": "\\texttt{APSC 142}",
+   "hint": "<p>Characters are small integers. <code>s[i] - 'a'</code> is the letter\\u2019s position in the alphabet.</p>",
+   "solution": "<p>Each lower-case letter is shifted to the matching upper-case letter. The space and the digits fail the test and are left alone.</p>"
+  },
+  {
+   "id": "w142-strings-04",
+   "topic": "w142-strings",
+   "difficulty": 2,
+   "title": "Digits to a number",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n\nint main(void) {\n    char d[] = \"2027\";\n    int value = 0;\n    for (int i = 0; d[i] != '\\0'; i++) {\n        value = value * 10 + (d[i] - '0');\n    }\n    printf(\"%d\\n\", value + 1);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "2028"
+    }
+   ],
+   "answerTex": "\\texttt{2028}",
+   "hint": "<p><code>d[i] - '0'</code> turns a digit character into the number it shows.</p>",
+   "solution": "<p><code>value</code> goes 2, 20, 202, 2027. The program prints one more than that, 2028. Adding 1 to the string itself would not have worked.</p>"
+  },
+  {
+   "id": "w142-strings-05",
+   "topic": "w142-strings",
+   "difficulty": 3,
+   "title": "Building a reversed copy",
+   "prompt": "<p>What does this program print? Type the output exactly as it appears, with single spaces between values.</p><pre><code>#include &lt;stdio.h&gt;\n#include &lt;string.h&gt;\n\nint main(void) {\n    char src[] = \"stress\", dst[10];\n    int n = strlen(src);\n    for (int i = 0; i &lt; n; i++) {\n        dst[i] = src[n - 1 - i];\n    }\n    dst[n] = '\\0';\n    printf(\"%s %d\\n\", dst, strcmp(src, dst) == 0);\n    return 0;\n}\n</code></pre>",
+   "fields": [
+    {
+     "kind": "text",
+     "label": "Output",
+     "value": "sserts 0"
+    }
+   ],
+   "answerTex": "\\texttt{sserts 0}",
+   "hint": "<p><code>strcmp</code> returns 0 when two strings are equal, so the comparison <code>== 0</code> is 1 for equal strings and 0 otherwise.</p>",
+   "solution": "<p>The loop copies the characters in reverse order and the next line ends the copy with <code>'\\0'</code>: <code>sserts</code>. That is not the same as <code>stress</code>, so <code>strcmp</code> is not 0 and the comparison prints 0.</p>"
+  }
+ ]
+}
