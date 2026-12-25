@@ -1,0 +1,596 @@
+{
+ "version": 1,
+ "course": "APSC 132",
+ "scope": "final",
+ "topics": [
+  {
+   "key": "w132-rates",
+   "name": "Reaction rates and rate laws"
+  },
+  {
+   "key": "w132-mech",
+   "name": "Temperature and mechanisms"
+  },
+  {
+   "key": "w132-transfer",
+   "name": "Heat and mass transfer"
+  },
+  {
+   "key": "w132-galvanic",
+   "name": "Galvanic cells"
+  },
+  {
+   "key": "w132-electrolysis",
+   "name": "Electrolysis and corrosion"
+  }
+ ],
+ "problems": [
+  {
+   "id": "w132-rates-01",
+   "topic": "w132-rates",
+   "difficulty": 1,
+   "title": "Orders from initial rates",
+   "prompt": "<p>For \\(\\text{A}+\\text{B}\\to\\) products, initial rates were measured:</p><table><thead><tr><th>Run</th><th>[A] (M)</th><th>[B] (M)</th><th>Rate (M/s)</th></tr></thead><tbody><tr><td>1</td><td>0.10</td><td>0.10</td><td>2.0 × 10⁻³</td></tr><tr><td>2</td><td>0.20</td><td>0.10</td><td>8.0 × 10⁻³</td></tr><tr><td>3</td><td>0.10</td><td>0.20</td><td>4.0 × 10⁻³</td></tr></tbody></table><p>Find the order in A, the order in B and the rate constant.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "order in A",
+     "value": "2"
+    },
+    {
+     "kind": "number",
+     "label": "order in B",
+     "value": "1"
+    },
+    {
+     "kind": "number",
+     "label": "k",
+     "value": "2",
+     "tol": 0.02,
+     "unit": "M⁻² s⁻¹"
+    }
+   ],
+   "answerTex": "\\text{rate}=k[\\text{A}]^2[\\text{B}],\\quad k=2.00\\ \\text{M}^{-2}\\text{s}^{-1}",
+   "hint": "<p>Compare two runs where only one concentration changes.</p>",
+   "solution": "<p>Runs 1 and 2: [A] doubles, rate × 4, so second order in A. Runs 1 and 3: [B] doubles, rate × 2, so first order in B.</p><p>\\(k=\\dfrac{2.0\\times10^{-3}}{(0.10)^2(0.10)}=2.00\\ \\text{M}^{-2}\\text{s}^{-1}\\).</p>"
+  },
+  {
+   "id": "w132-rates-02",
+   "topic": "w132-rates",
+   "difficulty": 2,
+   "title": "A first-order half-life",
+   "prompt": "<p>A first-order reaction has \\(k=0.0462\\ \\text{min}^{-1}\\). Find its half-life and the fraction of reactant left after 45.0 min.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "half-life",
+     "value": "15.0032",
+     "tol": 0.15,
+     "unit": "min"
+    },
+    {
+     "kind": "number",
+     "label": "fraction remaining",
+     "value": "0.125055",
+     "tol": 0.00125
+    }
+   ],
+   "answerTex": "t_{1/2}=15.0\\ \\text{min},\\quad0.125",
+   "hint": "<p>\\(t_{1/2}=\\ln2/k\\), and the fraction left is \\(e^{-kt}\\).</p>",
+   "solution": "<p>\\(t_{1/2}=\\dfrac{0.693}{0.0462}=15.0\\) min. 45.0 min is three half-lives: \\(\\left(\\tfrac12\\right)^3=0.125\\).</p>"
+  },
+  {
+   "id": "w132-rates-03",
+   "topic": "w132-rates",
+   "difficulty": 2,
+   "title": "First-order decay of a concentration",
+   "prompt": "<p>A first-order reaction starts at 0.800 M with \\(k=1.50\\times10^{-3}\\ \\text{s}^{-1}\\). Find the concentration after 600 s.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.325256",
+     "tol": 0.00325,
+     "unit": "M"
+    }
+   ],
+   "answerTex": "[\\text{A}]=0.325\\ \\text{M}",
+   "hint": "<p>\\([\\text{A}]=[\\text{A}]_0e^{-kt}\\).</p>",
+   "solution": "<p>\\([\\text{A}]=0.800\\,e^{-0.900}=0.800(0.4066)=0.325\\) M.</p>"
+  },
+  {
+   "id": "w132-rates-04",
+   "topic": "w132-rates",
+   "difficulty": 2,
+   "title": "A second-order reaction",
+   "prompt": "<p>A second-order reaction starts at 0.500 M with \\(k=0.250\\ \\text{M}^{-1}\\text{s}^{-1}\\). Find the concentration after 20.0 s and the first half-life.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "concentration",
+     "value": "0.142857",
+     "tol": 0.00143,
+     "unit": "M"
+    },
+    {
+     "kind": "number",
+     "label": "first half-life",
+     "value": "8",
+     "tol": 0.08,
+     "unit": "s"
+    }
+   ],
+   "answerTex": "[\\text{A}]=0.143\\ \\text{M},\\quad t_{1/2}=8.00\\ \\text{s}",
+   "hint": "<p>\\(\\dfrac1{[\\text{A}]}=\\dfrac1{[\\text{A}]_0}+kt\\) and \\(t_{1/2}=\\dfrac1{k[\\text{A}]_0}\\).</p>",
+   "solution": "<p>\\(\\dfrac1{[\\text{A}]}=2.00+0.250(20.0)=7.00\\ \\text{M}^{-1}\\), so \\([\\text{A}]=0.143\\) M.</p><p>\\(t_{1/2}=\\dfrac1{0.250(0.500)}=8.00\\) s. Each later half-life is longer, unlike first order.</p>"
+  },
+  {
+   "id": "w132-rates-05",
+   "topic": "w132-rates",
+   "difficulty": 3,
+   "title": "Time to ninety percent",
+   "prompt": "<p>A first-order process has a half-life of 12.0 h. How long does it take for 90.0% of the reactant to be consumed?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "39.8631",
+     "tol": 0.399,
+     "unit": "h"
+    }
+   ],
+   "answerTex": "t=39.9\\ \\text{h}",
+   "hint": "<p>10% remains: \\(0.100=e^{-kt}\\), with \\(k=\\ln2/t_{1/2}\\).</p>",
+   "solution": "<p>\\(k=\\dfrac{0.693}{12.0}=0.0578\\ \\text{h}^{-1}\\). \\(t=\\dfrac{\\ln10}{k}=\\dfrac{2.303}{0.0578}=39.9\\) h, a little over three half-lives.</p>"
+  },
+  {
+   "id": "w132-rates-06",
+   "topic": "w132-rates",
+   "difficulty": 2,
+   "title": "A zero-order reaction",
+   "prompt": "<p>A zero-order reaction starts at 0.600 M with \\(k=0.0150\\) M/s. Find the half-life and the time for the reactant to run out.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "half-life",
+     "value": "20",
+     "tol": 0.2,
+     "unit": "s"
+    },
+    {
+     "kind": "number",
+     "label": "time to run out",
+     "value": "40",
+     "tol": 0.4,
+     "unit": "s"
+    }
+   ],
+   "answerTex": "t_{1/2}=20.0\\ \\text{s},\\quad40.0\\ \\text{s}",
+   "hint": "<p>Zero order: \\([\\text{A}]=[\\text{A}]_0-kt\\), a straight line.</p>",
+   "solution": "<p>Half is gone when \\(kt=0.300\\): \\(t=20.0\\) s. All is gone when \\(kt=0.600\\): \\(t=40.0\\) s.</p>"
+  },
+  {
+   "id": "w132-mech-01",
+   "topic": "w132-mech",
+   "difficulty": 2,
+   "title": "Activation energy from two temperatures",
+   "prompt": "<p>A rate constant is \\(2.50\\times10^{-3}\\ \\text{s}^{-1}\\) at 300 K and \\(2.00\\times10^{-2}\\ \\text{s}^{-1}\\) at 330 K. Find the activation energy.</p><p class=\"small muted\">Use \\(R=8.314\\) J/(mol·K).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "57.052",
+     "tol": 0.571,
+     "unit": "kJ/mol"
+    }
+   ],
+   "answerTex": "E_a=57.1\\ \\text{kJ/mol}",
+   "hint": "<p>\\(\\ln\\dfrac{k_2}{k_1}=\\dfrac{E_a}R\\left(\\dfrac1{T_1}-\\dfrac1{T_2}\\right)\\).</p>",
+   "solution": "<p>\\(E_a=\\dfrac{8.314\\ln8.00}{\\dfrac1{300}-\\dfrac1{330}}=\\dfrac{17.29}{3.03\\times10^{-4}}=5.71\\times10^4\\) J/mol.</p>"
+  },
+  {
+   "id": "w132-mech-02",
+   "topic": "w132-mech",
+   "difficulty": 2,
+   "title": "A rate constant at a new temperature",
+   "prompt": "<p>A reaction has \\(E_a=75.0\\) kJ/mol and \\(k=1.20\\times10^{-4}\\ \\text{s}^{-1}\\) at 298 K. By what factor does \\(k\\) increase at 318 K?</p><p class=\"small muted\">Use \\(R=8.314\\) J/(mol·K).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "k₂ / k₁",
+     "value": "6.71184",
+     "tol": 0.0671
+    }
+   ],
+   "answerTex": "k_2/k_1=6.71",
+   "hint": "<p>\\(\\dfrac{k_2}{k_1}=\\exp\\left[\\dfrac{E_a}R\\left(\\dfrac1{T_1}-\\dfrac1{T_2}\\right)\\right]\\).</p>",
+   "solution": "<p>\\(\\dfrac{75\\,000}{8.314}\\left(\\dfrac1{298}-\\dfrac1{318}\\right)=9021(2.111\\times10^{-4})=1.904\\). \\(e^{1.904}=6.71\\).</p><p>A 20 K rise makes this reaction nearly seven times faster.</p>"
+  },
+  {
+   "id": "w132-mech-03",
+   "topic": "w132-mech",
+   "difficulty": 2,
+   "title": "What a catalyst buys",
+   "prompt": "<p>A catalyst lowers the activation energy of a reaction from 80.0 to 60.0 kJ/mol at 298 K, with the same pre-exponential factor. By what factor does the rate constant increase? Give \\(\\log_{10}\\) of the factor.</p><p class=\"small muted\">Use \\(R=8.314\\) J/(mol·K).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "log₁₀ of the factor",
+     "value": "3.50581",
+     "tol": 0.0351
+    }
+   ],
+   "answerTex": "\\log_{10}(k_{\\text{cat}}/k)=3.51\\quad(\\text{about }3200\\text{ times})",
+   "hint": "<p>\\(\\dfrac{k_{\\text{cat}}}k=e^{\\Delta E_a/RT}\\).</p>",
+   "solution": "<p>\\(\\dfrac{20\\,000}{(8.314)(298)}=8.07\\), so the factor is \\(e^{8.07}\\approx3200\\) and \\(\\log_{10}\\) of it is \\(8.07/2.303=3.51\\).</p>"
+  },
+  {
+   "id": "w132-mech-04",
+   "topic": "w132-mech",
+   "difficulty": 2,
+   "title": "A rate law from a slow first step",
+   "prompt": "<p>A proposed mechanism is:</p><p>Step 1 (slow): \\(\\text{NO}_2+\\text{NO}_2\\to\\text{NO}_3+\\text{NO}\\)<br>Step 2 (fast): \\(\\text{NO}_3+\\text{CO}\\to\\text{NO}_2+\\text{CO}_2\\)</p><p>Which rate law does it predict?</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "options": [
+      "rate = k[NO₂]²",
+      "rate = k[NO₂][CO]",
+      "rate = k[NO₃][CO]",
+      "rate = k[NO₂]"
+     ],
+     "answer": 0
+    }
+   ],
+   "answerTex": "\\text{rate}=k[\\text{NO}_2]^2",
+   "hint": "<p>The slow step sets the rate, and for an elementary step the orders are the coefficients.</p>",
+   "solution": "<p>The slow step involves two NO₂ molecules, so rate \\(=k[\\text{NO}_2]^2\\). CO appears only after the slow step, so it does not affect the rate. NO₃ is an intermediate: made in step 1, used in step 2.</p>"
+  },
+  {
+   "id": "w132-mech-05",
+   "topic": "w132-mech",
+   "difficulty": 3,
+   "title": "A fast equilibrium before the slow step",
+   "prompt": "<p>A mechanism has a fast equilibrium \\(\\text{A}+\\text{B}\\rightleftharpoons\\text{C}\\) followed by a slow step \\(\\text{C}+\\text{A}\\to\\text{D}\\). In the overall rate law, find the order in A and the order in B.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "order in A",
+     "value": "2"
+    },
+    {
+     "kind": "number",
+     "label": "order in B",
+     "value": "1"
+    }
+   ],
+   "answerTex": "\\text{rate}=k_2K[\\text{A}]^2[\\text{B}]",
+   "hint": "<p>Write the rate of the slow step, then replace the intermediate C using the equilibrium expression.</p>",
+   "solution": "<p>Slow step: rate \\(=k_2[\\text{C}][\\text{A}]\\). Fast equilibrium: \\([\\text{C}]=K[\\text{A}][\\text{B}]\\).</p><p>Rate \\(=k_2K[\\text{A}]^2[\\text{B}]\\): second order in A, first order in B.</p>"
+  },
+  {
+   "id": "w132-transfer-01",
+   "topic": "w132-transfer",
+   "difficulty": 1,
+   "title": "Conduction through a wall",
+   "prompt": "<p>A brick wall (\\(k=0.80\\) W/(m·K)) is 0.200 m thick and has an area of 12.0 m². The two faces differ by 25.0 K. Find the rate of heat flow.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1200",
+     "tol": 12.0,
+     "unit": "W"
+    }
+   ],
+   "answerTex": "q=1.20\\times10^3\\ \\text{W}",
+   "hint": "<p>Fourier\\u2019s law for a flat wall: \\(q=\\dfrac{kA\\,\\Delta T}{L}\\).</p>",
+   "solution": "<p>\\(q=\\dfrac{0.80(12.0)(25.0)}{0.200}=1200\\) W.</p>"
+  },
+  {
+   "id": "w132-transfer-02",
+   "topic": "w132-transfer",
+   "difficulty": 2,
+   "title": "Adding insulation",
+   "prompt": "<p>The wall above is lined with 0.100 m of insulation, \\(k=0.040\\) W/(m·K). With the same 25.0 K across the whole wall, find the new rate of heat flow.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "109.091",
+     "tol": 1.09,
+     "unit": "W"
+    }
+   ],
+   "answerTex": "q=109\\ \\text{W}",
+   "hint": "<p>Layers in series add like resistors: \\(R=\\sum L_i/k_i\\) per unit area, and \\(q=A\\,\\Delta T/R\\).</p>",
+   "solution": "<p>\\(R=\\dfrac{0.200}{0.80}+\\dfrac{0.100}{0.040}=0.25+2.50=2.75\\ \\text{m}^2\\text{K/W}\\).</p><p>\\(q=\\dfrac{12.0(25.0)}{2.75}=109\\) W, down from 1200 W. The thin insulation layer carries ten times the resistance of the brick.</p>"
+  },
+  {
+   "id": "w132-transfer-03",
+   "topic": "w132-transfer",
+   "difficulty": 2,
+   "title": "Convection from a surface",
+   "prompt": "<p>Air at 20 °C flows over a 1.50 m² plate at 55 °C. The convection coefficient is 25.0 W/(m²·K). Find the rate of heat loss.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1312.5",
+     "tol": 13.1,
+     "unit": "W"
+    }
+   ],
+   "answerTex": "q=1.31\\times10^3\\ \\text{W}",
+   "hint": "<p>Newton\\u2019s law of cooling: \\(q=hA(T_s-T_\\infty)\\).</p>",
+   "solution": "<p>\\(q=25.0(1.50)(35)=1.31\\times10^3\\) W.</p>"
+  },
+  {
+   "id": "w132-transfer-04",
+   "topic": "w132-transfer",
+   "difficulty": 2,
+   "title": "Diffusion through a membrane",
+   "prompt": "<p>A solute with \\(D=2.0\\times10^{-9}\\ \\text{m}^2/\\text{s}\\) diffuses through a 1.0 mm membrane with a concentration difference of 50.0 mol/m³ across it. Find the flux, and the amount that crosses 0.0100 m² in one hour.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "flux",
+     "value": "0.0001",
+     "tol": 1e-06,
+     "unit": "mol/(m²·s)"
+    },
+    {
+     "kind": "number",
+     "label": "amount in one hour",
+     "value": "0.0036",
+     "tol": 3.6e-05,
+     "unit": "mol"
+    }
+   ],
+   "answerTex": "J=1.00\\times10^{-4}\\ \\text{mol/(m}^2\\text{s)},\\quad3.60\\times10^{-3}\\ \\text{mol}",
+   "hint": "<p>Fick\\u2019s first law: \\(J=D\\,\\dfrac{\\Delta C}{\\Delta x}\\). Then amount = flux × area × time.</p>",
+   "solution": "<p>\\(J=\\dfrac{(2.0\\times10^{-9})(50.0)}{1.0\\times10^{-3}}=1.00\\times10^{-4}\\ \\text{mol/(m}^2\\text{s)}\\).</p><p>Amount \\(=(1.00\\times10^{-4})(0.0100)(3600)=3.60\\times10^{-3}\\) mol.</p>"
+  },
+  {
+   "id": "w132-transfer-05",
+   "topic": "w132-transfer",
+   "difficulty": 3,
+   "title": "How long diffusion takes",
+   "prompt": "<p>The time for a molecule to diffuse a distance \\(x\\) is roughly \\(t=x^2/2D\\). For \\(D=1.0\\times10^{-9}\\ \\text{m}^2/\\text{s}\\), estimate the time to diffuse 1.0 mm, in seconds, and 1.0 cm, in hours.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "1.0 mm",
+     "value": "500",
+     "tol": 5.0,
+     "unit": "s"
+    },
+    {
+     "kind": "number",
+     "label": "1.0 cm",
+     "value": "13.8889",
+     "tol": 0.139,
+     "unit": "h"
+    }
+   ],
+   "answerTex": "500\\ \\text{s},\\quad13.9\\ \\text{h}",
+   "hint": "<p>The time goes as the square of the distance.</p>",
+   "solution": "<p>1.0 mm: \\(t=\\dfrac{(1.0\\times10^{-3})^2}{2(1.0\\times10^{-9})}=500\\) s.</p><p>1.0 cm is ten times further, so 100 times longer: \\(5.0\\times10^4\\) s \\(=13.9\\) h. This is why liquids are stirred.</p>"
+  },
+  {
+   "id": "w132-transfer-06",
+   "topic": "w132-transfer",
+   "difficulty": 3,
+   "title": "A cooling object",
+   "prompt": "<p>An object in a 20 °C room cools from 90 °C to 60 °C in 5.00 min. Assuming Newton\\u2019s law of cooling, find its temperature after 10.0 min in total.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "42.8571",
+     "tol": 0.429,
+     "unit": "°C"
+    }
+   ],
+   "answerTex": "T=42.9\\ \\text{°C}",
+   "hint": "<p>The temperature difference from the room decays exponentially, so it falls by the same factor in each equal time interval.</p>",
+   "solution": "<p>In the first 5.00 min the difference goes from 70 K to 40 K, a factor of \\(\\tfrac47\\). In the next 5.00 min it falls by the same factor: \\(40\\times\\tfrac47=22.9\\) K.</p><p>\\(T=20+22.9=42.9\\) °C.</p>"
+  },
+  {
+   "id": "w132-galvanic-01",
+   "topic": "w132-galvanic",
+   "difficulty": 1,
+   "title": "A standard cell potential",
+   "prompt": "<p>The standard reduction potentials are \\(-0.76\\) V for Zn²⁺/Zn and \\(+0.34\\) V for Cu²⁺/Cu. Find \\(E^\\circ_{\\text{cell}}\\) for a zinc-copper cell.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1.1",
+     "tol": 0.011,
+     "unit": "V"
+    }
+   ],
+   "answerTex": "E^\\circ_{\\text{cell}}=1.10\\ \\text{V}",
+   "hint": "<p>\\(E^\\circ_{\\text{cell}}=E^\\circ_{\\text{cathode}}-E^\\circ_{\\text{anode}}\\). The half-cell with the higher reduction potential is the cathode.</p>",
+   "solution": "<p>Copper is reduced (cathode), zinc is oxidised (anode): \\(0.34-(-0.76)=1.10\\) V.</p>"
+  },
+  {
+   "id": "w132-galvanic-02",
+   "topic": "w132-galvanic",
+   "difficulty": 2,
+   "title": "Gibbs energy of a cell reaction",
+   "prompt": "<p>Find \\(\\Delta G^\\circ\\) for \\(\\text{Zn}+\\text{Cu}^{2+}\\to\\text{Zn}^{2+}+\\text{Cu}\\), for which \\(E^\\circ=1.10\\) V.</p><p class=\"small muted\">Use \\(F=96\\,485\\) C/mol.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "-212.267",
+     "tol": 2.12,
+     "unit": "kJ"
+    }
+   ],
+   "answerTex": "\\Delta G^\\circ=-212\\ \\text{kJ}",
+   "hint": "<p>\\(\\Delta G^\\circ=-nFE^\\circ\\), with \\(n\\) the moles of electrons transferred.</p>",
+   "solution": "<p>\\(n=2\\). \\(\\Delta G^\\circ=-2(96\\,485)(1.10)=-2.12\\times10^5\\) J.</p>"
+  },
+  {
+   "id": "w132-galvanic-03",
+   "topic": "w132-galvanic",
+   "difficulty": 2,
+   "title": "Equilibrium constant of a cell reaction",
+   "prompt": "<p>For the zinc-copper cell (\\(E^\\circ=1.10\\) V, \\(n=2\\)) at 298 K, find \\(\\log_{10}K\\).</p><p class=\"small muted\">Use \\(R=8.314\\) J/(mol·K) and \\(F=96\\,485\\) C/mol.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "log₁₀ K",
+     "value": "37.2084",
+     "tol": 0.372
+    }
+   ],
+   "answerTex": "\\log_{10}K=37.2",
+   "hint": "<p>\\(\\ln K=\\dfrac{nFE^\\circ}{RT}\\).</p>",
+   "solution": "<p>\\(\\ln K=\\dfrac{2(96\\,485)(1.10)}{(8.314)(298)}=85.7\\), so \\(\\log_{10}K=37.2\\). The reaction goes essentially to completion.</p>"
+  },
+  {
+   "id": "w132-galvanic-04",
+   "topic": "w132-galvanic",
+   "difficulty": 2,
+   "title": "The Nernst equation",
+   "prompt": "<p>A zinc-copper cell at 298 K has \\([\\text{Zn}^{2+}]=0.0100\\) M and \\([\\text{Cu}^{2+}]=1.00\\) M. Find the cell potential. \\(E^\\circ=1.10\\) V.</p><p class=\"small muted\">Use \\(R=8.314\\) J/(mol·K) and \\(F=96\\,485\\) C/mol.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1.15913",
+     "tol": 0.0116,
+     "unit": "V"
+    }
+   ],
+   "answerTex": "E=1.16\\ \\text{V}",
+   "hint": "<p>\\(E=E^\\circ-\\dfrac{RT}{nF}\\ln Q\\), with \\(Q=\\dfrac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]}\\).</p>",
+   "solution": "<p>\\(\\dfrac{RT}{nF}=\\dfrac{(8.314)(298)}{2(96\\,485)}=0.01284\\) V. \\(\\ln Q=\\ln0.0100=-4.605\\).</p><p>\\(E=1.10+0.01284(4.605)=1.16\\) V. Less product than standard, so a larger driving force.</p>"
+  },
+  {
+   "id": "w132-galvanic-05",
+   "topic": "w132-galvanic",
+   "difficulty": 3,
+   "title": "A concentration cell",
+   "prompt": "<p>Two copper electrodes dip into Cu²⁺ solutions of 0.0010 M and 1.0 M at 298 K, joined by a salt bridge. Find the cell potential.</p><p class=\"small muted\">Use \\(R=8.314\\) J/(mol·K) and \\(F=96\\,485\\) C/mol.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.0886898",
+     "tol": 0.000887,
+     "unit": "V"
+    }
+   ],
+   "answerTex": "E=0.0887\\ \\text{V}",
+   "hint": "<p>\\(E^\\circ=0\\) because both half-cells are the same. The dilute side is the anode, so \\(Q=\\dfrac{0.0010}{1.0}\\).</p>",
+   "solution": "<p>\\(E=0-\\dfrac{RT}{2F}\\ln(0.0010)=0.01284(6.908)=0.0887\\) V.</p>"
+  },
+  {
+   "id": "w132-galvanic-06",
+   "topic": "w132-galvanic",
+   "difficulty": 2,
+   "title": "Choosing a sacrificial anode",
+   "prompt": "<p>Standard reduction potentials (V): Zn²⁺/Zn −0.76, Fe²⁺/Fe −0.44, Sn²⁺/Sn −0.14, Pb²⁺/Pb −0.13, Cu²⁺/Cu +0.34, Ag⁺/Ag +0.80. Which metal, connected to a steel hull, would protect the iron from corroding?</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "options": [
+      "Zinc",
+      "Copper",
+      "Silver",
+      "Tin",
+      "Lead"
+     ],
+     "answer": 0
+    }
+   ],
+   "answerTex": "\\text{zinc}",
+   "hint": "<p>The protecting metal must be oxidised more easily than iron: its reduction potential has to be lower.</p>",
+   "solution": "<p>Only zinc (−0.76 V) lies below iron (−0.44 V). It becomes the anode and corrodes in place of the iron. Any of the others would make iron the anode and speed up its corrosion.</p>"
+  },
+  {
+   "id": "w132-electrolysis-01",
+   "topic": "w132-electrolysis",
+   "difficulty": 1,
+   "title": "Plating copper",
+   "prompt": "<p>A current of 2.50 A passes through a Cu²⁺ solution for 30.0 min. What mass of copper is deposited? (\\(M=63.55\\) g/mol)</p><p class=\"small muted\">Use \\(F=96\\,485\\) C/mol.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1.48197",
+     "tol": 0.0148,
+     "unit": "g"
+    }
+   ],
+   "answerTex": "m=1.48\\ \\text{g}",
+   "hint": "<p>Charge \\(=It\\). Moles of electrons \\(=Q/F\\). Each Cu²⁺ needs two electrons.</p>",
+   "solution": "<p>\\(Q=2.50(1800)=4500\\) C. Moles of e⁻ \\(=\\dfrac{4500}{96\\,485}=0.04664\\). Moles of Cu \\(=0.02332\\).</p><p>\\(m=0.02332(63.55)=1.48\\) g.</p>"
+  },
+  {
+   "id": "w132-electrolysis-02",
+   "topic": "w132-electrolysis",
+   "difficulty": 2,
+   "title": "Time to plate silver",
+   "prompt": "<p>How long does it take to deposit 5.00 g of silver from Ag⁺ with a current of 1.50 A? Answer in minutes. (\\(M=107.87\\) g/mol)</p><p class=\"small muted\">Use \\(F=96\\,485\\) C/mol.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "49.692",
+     "tol": 0.497,
+     "unit": "min"
+    }
+   ],
+   "answerTex": "t=49.7\\ \\text{min}",
+   "hint": "<p>Work backward: mass → moles of Ag → moles of electrons (one each) → charge → time.</p>",
+   "solution": "<p>Moles of Ag \\(=\\dfrac{5.00}{107.87}=0.04635\\). \\(Q=0.04635(96\\,485)=4472\\) C.</p><p>\\(t=\\dfrac{4472}{1.50}=2982\\) s \\(=49.7\\) min.</p>"
+  },
+  {
+   "id": "w132-electrolysis-03",
+   "topic": "w132-electrolysis",
+   "difficulty": 2,
+   "title": "An aluminium smelting cell",
+   "prompt": "<p>A smelting cell runs at \\(1.00\\times10^5\\) A, reducing Al³⁺ to aluminium (\\(M=26.98\\) g/mol). What mass of aluminium does it make in 24.0 h, in kg?</p><p class=\"small muted\">Use \\(F=96\\,485\\) C/mol.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "805.331",
+     "tol": 8.05,
+     "unit": "kg"
+    }
+   ],
+   "answerTex": "m=805\\ \\text{kg}",
+   "hint": "<p>Three moles of electrons per mole of aluminium.</p>",
+   "solution": "<p>\\(Q=(1.00\\times10^5)(86\\,400)=8.64\\times10^9\\) C. Moles of e⁻ \\(=8.955\\times10^4\\). Moles of Al \\(=2.985\\times10^4\\).</p><p>\\(m=2.985\\times10^4(26.98)=8.05\\times10^5\\) g \\(=805\\) kg.</p>"
+  },
+  {
+   "id": "w132-electrolysis-04",
+   "topic": "w132-electrolysis",
+   "difficulty": 3,
+   "title": "How much a pipe loses to corrosion",
+   "prompt": "<p>A buried steel pipe corrodes with a steady corrosion current of 0.150 A, the iron going to Fe²⁺ (\\(M=55.85\\) g/mol). What mass of iron is lost in one year (365 days), in kg?</p><p class=\"small muted\">Use \\(F=96\\,485\\) C/mol.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1.36909",
+     "tol": 0.0137,
+     "unit": "kg"
+    }
+   ],
+   "answerTex": "m=1.37\\ \\text{kg}",
+   "hint": "<p>Corrosion is electrolysis run by nature: the same \\(Q=It\\) and Faraday\\u2019s law, with two electrons per iron atom.</p>",
+   "solution": "<p>\\(Q=0.150(365)(86\\,400)=4.73\\times10^6\\) C. Moles of e⁻ \\(=49.03\\). Moles of Fe \\(=24.51\\).</p><p>\\(m=24.51(55.85)=1369\\) g \\(=1.37\\) kg. A small current, left alone, removes a lot of metal.</p>"
+  },
+  {
+   "id": "w132-electrolysis-05",
+   "topic": "w132-electrolysis",
+   "difficulty": 2,
+   "title": "Hydrogen from water",
+   "prompt": "<p>Water is electrolysed with 10.0 A for 1.00 h. What volume of hydrogen is produced at 25 °C and 1 atm, where one mole of gas occupies 24.5 L?</p><p class=\"small muted\">Use \\(F=96\\,485\\) C/mol.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4.57066",
+     "tol": 0.0457,
+     "unit": "L"
+    }
+   ],
+   "answerTex": "V=4.57\\ \\text{L}",
+   "hint": "<p>\\(2\\,\\text{H}_2\\text{O}+2e^-\\to\\text{H}_2+2\\,\\text{OH}^-\\): two electrons per H₂.</p>",
+   "solution": "<p>\\(Q=36\\,000\\) C. Moles of e⁻ \\(=0.3731\\). Moles of H₂ \\(=0.1866\\). \\(V=0.1866(24.5)=4.57\\) L.</p>"
+  }
+ ]
+}

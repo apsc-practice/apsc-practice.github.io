@@ -1,0 +1,539 @@
+{
+ "id": "w132m1",
+ "title": "Practice Midterm",
+ "level": "standard",
+ "levelLabel": "Original practice paper",
+ "basis": "First-half topics",
+ "minutes": 90,
+ "totalMarks": 34,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 1,
+   "title": "Comparing entropies",
+   "topics": [
+    "w132-entropy"
+   ],
+   "statement": "<p>Which has the largest molar entropy at 25 °C?</p>",
+   "solution": "<p>Gases have far more accessible arrangements than liquids or solids. Water vapour: 188.8 J/(mol·K); liquid water: 69.9; a rigid crystal like diamond: 2.4.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w132-entropy",
+     "prompt": "",
+     "answerTex": "\\text{H}_2\\text{O}(g)",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "H₂O(g)",
+        "H₂O(l)",
+        "H₂O(s)",
+        "C(diamond)"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 1,
+   "title": "Signs and temperature",
+   "topics": [
+    "w132-gibbs"
+   ],
+   "statement": "<p>A reaction is endothermic and its entropy change is positive. It is spontaneous:</p>",
+   "solution": "<p>\\(\\Delta G=\\Delta H-T\\Delta S\\) with \\(\\Delta H>0\\) and \\(\\Delta S>0\\): negative only when \\(T\\Delta S\\) exceeds \\(\\Delta H\\), that is above \\(T=\\Delta H/\\Delta S\\).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w132-gibbs",
+     "prompt": "",
+     "answerTex": "\\text{only at high temperatures}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Only at high temperatures",
+        "Only at low temperatures",
+        "At all temperatures",
+        "At no temperature"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 1,
+   "title": "Compressing an equilibrium mixture",
+   "topics": [
+    "w132-equil"
+   ],
+   "statement": "<p>The mixture \\(\\text{N}_2(g)+3\\,\\text{H}_2(g)\\rightleftharpoons2\\,\\text{NH}_3(g)\\) is at equilibrium. The volume is halved at constant temperature. The reaction shifts:</p>",
+   "solution": "<p>Raising the pressure favours the side with fewer moles of gas: 2 on the right against 4 on the left. \\(K\\) depends only on temperature and does not change.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w132-equil",
+     "prompt": "",
+     "answerTex": "\\text{toward products}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Toward products",
+        "Toward reactants",
+        "Not at all",
+        "Toward products, and K increases"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 1,
+   "title": "pH of a strong base",
+   "topics": [
+    "w132-acid"
+   ],
+   "statement": "<p>The pH of \\(1.0\\times10^{-3}\\) M NaOH at 25 °C is:</p>",
+   "solution": "<p>\\(\\text{pOH}=3.0\\), so \\(\\text{pH}=14.0-3.0=11.0\\).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w132-acid",
+     "prompt": "",
+     "answerTex": "11.0",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "11.0",
+        "3.0",
+        "10.0",
+        "13.0",
+        "7.0"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 1,
+   "title": "At the boiling point",
+   "topics": [
+    "w132-phase"
+   ],
+   "statement": "<p>For a liquid boiling at its normal boiling point, \\(\\Delta G\\) of vaporisation is:</p>",
+   "solution": "<p>Liquid and vapour coexist at equilibrium there, so \\(\\Delta G=\\Delta H-T\\Delta S=0\\). That is why \\(T_b=\\Delta H_{\\text{vap}}/\\Delta S_{\\text{vap}}\\).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w132-phase",
+     "prompt": "",
+     "answerTex": "0",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Zero",
+        "Positive",
+        "Negative",
+        "Equal to ΔH of vaporisation"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 6,
+   "title": "Thermodynamics of a gas reaction",
+   "topics": [
+    "w132-gibbs"
+   ],
+   "statement": "<p>For \\(2\\,\\text{SO}_2(g)+\\text{O}_2(g)\\to2\\,\\text{SO}_3(g)\\), \\(\\Delta H^\\circ=-197.8\\) kJ. Standard molar entropies in J/(mol·K): SO₂ 248.2, O₂ 205.2, SO₃ 256.8.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>\\(\\Delta S^\\circ\\) for the reaction. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>\\(\\Delta G^\\circ\\) at 298 K. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The temperature above which the reaction is no longer spontaneous under standard conditions. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(\\Delta S^\\circ=2(256.8)-[2(248.2)+205.2]=513.6-701.6=-188.0\\) J/K.</p><p>(b) \\(\\Delta G^\\circ=-197.8-298(-0.1880)=-197.8+56.0=-142\\) kJ.</p><p>(c) \\(\\Delta G^\\circ=0\\) at \\(T=\\dfrac{197\\,800}{188.0}=1052\\) K \\(\\approx1.05\\times10^3\\) K.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": "<p>Exothermic with a loss of entropy: favourable when cool, unfavourable when hot. Industry runs this reaction as cool as the catalyst allows.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w132-gibbs",
+     "prompt": "\\(\\Delta S^\\circ\\) for the reaction.",
+     "answerTex": "-188\\ \\text{J/K}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-188",
+       "tol": 1.88,
+       "unit": "J/K"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w132-gibbs",
+     "prompt": "\\(\\Delta G^\\circ\\) at 298 K.",
+     "answerTex": "-142\\ \\text{kJ}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-141.776",
+       "tol": 1.42,
+       "unit": "kJ"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w132-gibbs",
+     "prompt": "The temperature above which the reaction is no longer spontaneous under standard conditions.",
+     "answerTex": "1.05\\times10^3\\ \\text{K}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1052.13",
+       "tol": 10.5,
+       "unit": "K"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 5,
+   "title": "Vapour pressure of ethanol",
+   "topics": [
+    "w132-phase"
+   ],
+   "statement": "<p>Ethanol has \\(\\Delta H_{\\text{vap}}=38.6\\) kJ/mol and a normal boiling point of 351.5 K.</p><p class=\"small muted\">Use \\(R=8.314\\) J/(mol·K).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Its entropy of vaporisation. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Its vapour pressure at 298 K. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(\\Delta S_{\\text{vap}}=\\dfrac{38\\,600}{351.5}=110\\) J/(mol·K).</p><p>(b) \\(\\ln\\dfrac P{1.00}=-\\dfrac{38\\,600}{8.314}\\left(\\dfrac1{298}-\\dfrac1{351.5}\\right)=-4643(5.108\\times10^{-4})=-2.371\\), so \\(P=0.0934\\) atm (about 71 torr).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w132-phase",
+     "prompt": "Its entropy of vaporisation.",
+     "answerTex": "110\\ \\text{J/(mol·K)}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "109.815",
+       "tol": 1.1,
+       "unit": "J/(mol·K)"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "w132-phase",
+     "prompt": "Its vapour pressure at 298 K.",
+     "answerTex": "0.0934\\ \\text{atm}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.0933578",
+       "tol": 0.000934,
+       "unit": "atm"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 5,
+   "title": "Dissociation of PCl₅",
+   "topics": [
+    "w132-equil"
+   ],
+   "statement": "<p>For \\(\\text{PCl}_5(g)\\rightleftharpoons\\text{PCl}_3(g)+\\text{Cl}_2(g)\\), \\(K_c=0.0400\\) at a certain temperature. A flask initially contains 0.500 M PCl₅ only.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The equilibrium concentration of Cl₂. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The equilibrium concentration of PCl₅. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The percentage of the PCl₅ that has dissociated. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>\\(\\dfrac{x^2}{0.500-x}=0.0400\\Rightarrow x^2+0.0400x-0.0200=0\\).</p><p>\\(x=\\dfrac{-0.0400+\\sqrt{0.0016+0.0800}}2=0.123\\) M. So \\([\\text{Cl}_2]=0.123\\) M, \\([\\text{PCl}_5]=0.377\\) M, and \\(\\dfrac{0.123}{0.500}=24.6\\%\\) has dissociated.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">1</span> method shown and the correct final answer. (c) <span class=\"mpt\">1</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": "<p>With a quarter of the reactant gone, the \"x is small\" shortcut fails (it would give 0.141 M). When \\(x\\) comes out above about 5% of the starting concentration, solve the quadratic.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w132-equil",
+     "prompt": "The equilibrium concentration of Cl₂.",
+     "answerTex": "0.123\\ \\text{M}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.122829",
+       "tol": 0.00123,
+       "unit": "M"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "w132-equil",
+     "prompt": "The equilibrium concentration of PCl₅.",
+     "answerTex": "0.377\\ \\text{M}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.377171",
+       "tol": 0.00377,
+       "unit": "M"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "w132-equil",
+     "prompt": "The percentage of the PCl₅ that has dissociated.",
+     "answerTex": "24.6\\%",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "24.5657",
+       "tol": 0.246,
+       "unit": "%"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 4,
+   "title": "Gibbs energy and the reaction quotient",
+   "topics": [
+    "w132-equil"
+   ],
+   "statement": "<p>A reaction has \\(K=4.50\\times10^{-3}\\) at 298 K.</p><p class=\"small muted\">Use \\(R=8.314\\) J/(mol·K).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>\\(\\Delta G^\\circ\\) <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>\\(\\Delta G\\) for a mixture with \\(Q=1.00\\times10^{-5}\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(\\Delta G^\\circ=-RT\\ln K=-(2478)\\ln(4.50\\times10^{-3})=+13.4\\) kJ/mol.</p><p>(b) \\(\\Delta G=RT\\ln\\dfrac QK=(2478)\\ln(2.22\\times10^{-3})=-15.1\\) kJ/mol. \\(Q&lt;K\\), so the reaction runs forward even though \\(\\Delta G^\\circ>0\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w132-equil",
+     "prompt": "\\(\\Delta G^\\circ\\)",
+     "answerTex": "+13.4\\ \\text{kJ/mol}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "13.388",
+       "tol": 0.134,
+       "unit": "kJ/mol"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w132-equil",
+     "prompt": "\\(\\Delta G\\) for a mixture with \\(Q=1.00\\times10^{-5}\\).",
+     "answerTex": "-15.1\\ \\text{kJ/mol}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-15.1361",
+       "tol": 0.151,
+       "unit": "kJ/mol"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 6,
+   "title": "A weak acid and its buffer",
+   "topics": [
+    "w132-acid"
+   ],
+   "statement": "<p>Hydrofluoric acid has \\(K_a=6.8\\times10^{-4}\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The pH of 0.250 M HF. Solve the quadratic. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The percent ionisation in that solution. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The pH after enough NaF is added to make \\([\\text{F}^-]=0.300\\) M. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(x^2+6.8\\times10^{-4}x-1.70\\times10^{-4}=0\\Rightarrow x=0.0127\\) M, \\(\\text{pH}=1.90\\).</p><p>(b) \\(\\dfrac{0.0127}{0.250}=5.08\\%\\), just over the 5% line, which is why the quadratic was needed.</p><p>(c) Now a buffer: \\(\\text{pH}=\\text{p}K_a+\\log\\dfrac{0.300}{0.250}=3.17+0.08=3.25\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">1</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w132-acid",
+     "prompt": "The pH of 0.250 M HF. Solve the quadratic.",
+     "answerTex": "1.90",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "pH",
+       "value": "1.8961",
+       "tol": 0.019
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "w132-acid",
+     "prompt": "The percent ionisation in that solution.",
+     "answerTex": "5.08\\%",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "5.08113",
+       "tol": 0.0508,
+       "unit": "%"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w132-acid",
+     "prompt": "The pH after enough NaF is added to make \\([\\text{F}^-]=0.300\\) M.",
+     "answerTex": "3.25",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "pH",
+       "value": "3.24667",
+       "tol": 0.0325
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 3,
+   "title": "Titrating a strong acid",
+   "topics": [
+    "w132-acid"
+   ],
+   "statement": "<p>20.0 mL of 0.150 M HCl is titrated with 0.100 M NaOH.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The volume of NaOH needed to reach the equivalence point. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The pH after 10.0 mL of NaOH has been added. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(20.0(0.150)=3.00\\) mmol of acid needs 30.0 mL of 0.100 M base.</p><p>(b) 1.00 mmol has been neutralised, leaving 2.00 mmol of H⁺ in 30.0 mL: \\([\\text{H}^+]=0.0667\\) M, \\(\\text{pH}=1.18\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1,
+     "topic": "w132-acid",
+     "prompt": "The volume of NaOH needed to reach the equivalence point.",
+     "answerTex": "30.0\\ \\text{mL}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "30",
+       "tol": 0.3,
+       "unit": "mL"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w132-acid",
+     "prompt": "The pH after 10.0 mL of NaOH has been added.",
+     "answerTex": "1.18",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "pH",
+       "value": "1.17609",
+       "tol": 0.0118
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  }
+ ]
+}

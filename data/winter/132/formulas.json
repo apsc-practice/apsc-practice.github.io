@@ -1,0 +1,57 @@
+{
+ "title": "Formula and concept sheet",
+ "heading": "Equations, when to use them and traps",
+ "searchHint": "Search: entropy, Clausius, buffer, half-life, Nernst…",
+ "lede": "The equations for the whole course on one page, grouped by topic. Sections 1 to 4 are first-half material and 5 to 8 come after. Whether a data sheet is provided or allowed on your tests is up to your instructor.",
+ "pdf": null,
+ "sections": [
+  {
+   "id": "constants",
+   "num": 1,
+   "title": "Constants and conversions",
+   "html": "<table><thead><tr><th>Quantity</th><th>Value</th></tr></thead><tbody>\n<tr><td>Gas constant \\(R\\)</td><td>8.314 J/(mol·K) = 0.08206 L·atm/(mol·K)</td></tr><tr><td>Faraday constant \\(F\\)</td><td>96 485 C/mol</td></tr>\n<tr><td>\\(RT\\) at 298 K</td><td>2478 J/mol</td></tr><tr><td>\\(RT/F\\) at 298 K</td><td>0.0257 V</td></tr>\n<tr><td>\\(K_w\\) at 25 °C</td><td>\\(1.0\\times10^{-14}\\)</td></tr><tr><td>Temperature</td><td>K = °C + 273.15</td></tr></tbody></table>"
+  },
+  {
+   "id": "thermo",
+   "num": 2,
+   "title": "Entropy and Gibbs energy",
+   "html": "<ul><li>\\(\\Delta S_{\\text{univ}}=\\Delta S_{\\text{sys}}+\\Delta S_{\\text{surr}}>0\\) for a spontaneous process; \\(\\Delta S_{\\text{surr}}=-\\Delta H/T\\).</li>\n<li>\\(\\Delta S^\\circ=\\sum nS^\\circ(\\text{products})-\\sum nS^\\circ(\\text{reactants})\\).</li><li>Phase change at equilibrium: \\(\\Delta S=\\Delta H/T\\).</li>\n<li>Ideal gas, constant \\(T\\): \\(\\Delta S=nR\\ln(V_2/V_1)\\). Heating: \\(\\Delta S=mc\\ln(T_2/T_1)\\).</li>\n<li>\\(\\Delta G=\\Delta H-T\\Delta S\\); \\(\\Delta G^\\circ=\\sum n\\Delta G_f^\\circ(\\text{products})-\\sum n\\Delta G_f^\\circ(\\text{reactants})\\).</li>\n<li>Crossover temperature: \\(T=\\Delta H/\\Delta S\\).</li><li>\\(\\Delta G=\\Delta G^\\circ+RT\\ln Q\\); \\(\\Delta G^\\circ=-RT\\ln K\\).</li></ul>"
+  },
+  {
+   "id": "phase",
+   "num": 3,
+   "title": "Phase equilibrium",
+   "html": "<ul><li>At a transition temperature: \\(\\Delta G=0\\), \\(T=\\Delta H/\\Delta S\\).</li>\n<li>Clausius-Clapeyron: \\(\\ln\\dfrac{P_2}{P_1}=-\\dfrac{\\Delta H_{\\text{vap}}}R\\left(\\dfrac1{T_2}-\\dfrac1{T_1}\\right)\\).</li>\n<li>Normal boiling point: vapour pressure = 1 atm.</li><li>Raoult's law: \\(P=x_{\\text{solvent}}P^\\circ\\).</li></ul>"
+  },
+  {
+   "id": "equilibrium",
+   "num": 4,
+   "title": "Chemical equilibrium, acids and bases",
+   "html": "<ul><li>\\(K=\\dfrac{[\\text{C}]^c[\\text{D}]^d}{[\\text{A}]^a[\\text{B}]^b}\\); leave out pure solids and liquids. \\(Q&lt;K\\): forward. \\(Q>K\\): reverse.</li>\n<li>Reverse: \\(1/K\\). Multiply by \\(n\\): \\(K^n\\). Add reactions: multiply their \\(K\\).</li>\n<li>van 't Hoff: \\(\\ln\\dfrac{K_2}{K_1}=-\\dfrac{\\Delta H^\\circ}R\\left(\\dfrac1{T_2}-\\dfrac1{T_1}\\right)\\).</li>\n<li>\\(\\text{pH}=-\\log[\\text{H}^+]\\); \\(\\text{pH}+\\text{pOH}=14.00\\); \\(K_aK_b=K_w\\).</li>\n<li>Weak acid: \\([\\text{H}^+]\\approx\\sqrt{K_aC}\\) (check 5%). Weak base: \\([\\text{OH}^-]\\approx\\sqrt{K_bC}\\).</li>\n<li>Buffer: \\(\\text{pH}=\\text{p}K_a+\\log\\dfrac{[\\text{A}^-]}{[\\text{HA}]}\\). Half-equivalence: \\(\\text{pH}=\\text{p}K_a\\).</li></ul>"
+  },
+  {
+   "id": "kinetics",
+   "num": 5,
+   "title": "Kinetics",
+   "html": "<ul><li>Rate \\(=k[\\text{A}]^m[\\text{B}]^n\\); orders from experiment.</li>\n<li>Zero order: \\([\\text{A}]=[\\text{A}]_0-kt\\); \\(t_{1/2}=[\\text{A}]_0/2k\\).</li><li>First order: \\([\\text{A}]=[\\text{A}]_0e^{-kt}\\); \\(t_{1/2}=\\ln2/k\\).</li>\n<li>Second order: \\(1/[\\text{A}]=1/[\\text{A}]_0+kt\\); \\(t_{1/2}=1/k[\\text{A}]_0\\).</li>\n<li>Arrhenius: \\(k=Ae^{-E_a/RT}\\); \\(\\ln\\dfrac{k_2}{k_1}=\\dfrac{E_a}R\\left(\\dfrac1{T_1}-\\dfrac1{T_2}\\right)\\).</li>\n<li>Mechanism: overall rate = rate of the slow step; eliminate intermediates with the preceding fast equilibrium.</li></ul>"
+  },
+  {
+   "id": "transfer",
+   "num": 6,
+   "title": "Heat and mass transfer",
+   "html": "<ul><li>Conduction: \\(q=kA\\,\\Delta T/L\\). Convection: \\(q=hA(T_s-T_\\infty)\\).</li><li>Layers in series: \\(q=A\\,\\Delta T/\\sum R_i\\), with \\(R=L/k\\) or \\(1/h\\).</li>\n<li>Cooling: \\(T-T_\\infty=(T_0-T_\\infty)e^{-t/\\tau}\\).</li><li>Fick's first law: \\(J=D\\,\\Delta C/\\Delta x\\). Diffusion time: \\(t\\approx x^2/2D\\).</li></ul>"
+  },
+  {
+   "id": "electrochem",
+   "num": 7,
+   "title": "Electrochemistry",
+   "html": "<ul><li>Oxidation at the anode, reduction at the cathode. Galvanic: anode negative. Electrolytic: anode positive.</li>\n<li>\\(E^\\circ_{\\text{cell}}=E^\\circ_{\\text{cathode}}-E^\\circ_{\\text{anode}}\\) (both as reduction potentials).</li>\n<li>\\(\\Delta G^\\circ=-nFE^\\circ\\); \\(\\ln K=nFE^\\circ/RT\\).</li><li>Nernst: \\(E=E^\\circ-\\dfrac{RT}{nF}\\ln Q\\).</li>\n<li>Faraday: moles of product \\(=\\dfrac{It}{nF}\\).</li></ul>\n<table><thead><tr><th>Half-reaction</th><th>E° (V)</th></tr></thead><tbody>\n<tr><td>Ag⁺ + e⁻ → Ag</td><td>+0.80</td></tr><tr><td>Cu²⁺ + 2e⁻ → Cu</td><td>+0.34</td></tr><tr><td>2H⁺ + 2e⁻ → H₂</td><td>0.00</td></tr>\n<tr><td>Pb²⁺ + 2e⁻ → Pb</td><td>−0.13</td></tr><tr><td>Sn²⁺ + 2e⁻ → Sn</td><td>−0.14</td></tr><tr><td>Fe²⁺ + 2e⁻ → Fe</td><td>−0.44</td></tr><tr><td>Zn²⁺ + 2e⁻ → Zn</td><td>−0.76</td></tr><tr><td>Al³⁺ + 3e⁻ → Al</td><td>−1.66</td></tr></tbody></table>"
+  },
+  {
+   "id": "corrosion",
+   "num": 8,
+   "title": "Corrosion",
+   "html": "<ul><li>Anode: \\(\\text{Fe}\\to\\text{Fe}^{2+}+2e^-\\). Cathode: \\(\\text{O}_2+2\\,\\text{H}_2\\text{O}+4e^-\\to4\\,\\text{OH}^-\\).</li>\n<li>Needs metal, oxygen, water and an ionic path. Salt speeds it up.</li>\n<li>Mass lost follows Faraday's law with the corrosion current.</li>\n<li>Protection: coatings; a sacrificial anode with a lower reduction potential than iron (Zn, Mg); an impressed current that keeps the steel negative.</li></ul>"
+  }
+ ]
+}

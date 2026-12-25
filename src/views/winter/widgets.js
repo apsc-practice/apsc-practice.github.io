@@ -131,6 +131,21 @@ export const WIDGETS = {
         readouts: [['τ = RC', `${fmt(tau)} s`], ['V at t = τ', `${fmt(V(tau))} V`], [p.mode === 'up' ? 'time to reach 99%' : 'time to fall to 1%', `${fmt(tau * Math.log(100))} s`], ['current at t = 0', `${fmt(p.E / p.R)} mA`]] };
     },
   },
+  // APSC 132: first-order decay with an Arrhenius rate constant.
+  kinetics: {
+    title: 'A first-order reaction and its temperature',
+    intro: 'The curve is [A]/[A]₀ = e^(−kt), with k = A·e^(−Ea/RT) and A fixed at 10¹³ s⁻¹. A few kelvin, or a few kJ/mol of activation energy, change the half-life by a large factor.',
+    controls: [{ k: 'T', label: 'Temperature (K)', min: 280, max: 360, step: 1, v: 300 }, { k: 'Ea', label: 'Eₐ (kJ/mol)', min: 60, max: 100, step: 1, v: 80 }],
+    draw(p) {
+      const k = 1e13 * Math.exp((-p.Ea * 1000) / (8.314 * p.T));
+      const half = Math.log(2) / k;
+      const F = frame({ x: [0, 60], y: [0, 1.05] });
+      let svg = F.grid({ xl: 't (s)', yl: '[A] / [A]₀' }) + F.line(0, 0.5, 60, 0.5, 'dash') + F.curve((t) => Math.exp(-k * t), 'c2');
+      if (half <= 60) svg += F.line(half, 0, half, 0.5, 'probe') + F.dot(half, 0.5, 'd2') + F.text(half, 0.5, 'half-life', 'start', 8, -8);
+      return { svg, legend: [['c2', 'fraction of reactant remaining']],
+        readouts: [['rate constant k', `${fmt(k, 4)} s⁻¹`], ['half-life', `${fmt(half, 2)} s`], ['left after 60 s', `${fmt(100 * Math.exp(-k * 60), 1)} %`]] };
+    },
+  },
 };
 
 // Build one widget inside host. Returns a cleanup function.

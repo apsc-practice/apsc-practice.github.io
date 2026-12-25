@@ -1,0 +1,705 @@
+{
+ "id": "w132f1",
+ "title": "Practice Final",
+ "level": "standard",
+ "levelLabel": "Original practice paper",
+ "basis": "Whole course, cumulative",
+ "minutes": 150,
+ "totalMarks": 53,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 1,
+   "title": "Water freezing below 0 °C",
+   "topics": [
+    "w132-entropy"
+   ],
+   "statement": "<p>Water freezes spontaneously at −10 °C. Which statement is correct?</p>",
+   "solution": "<p>Liquid becomes solid, so the water loses entropy. Freezing releases heat to the surroundings, raising their entropy by more than the water lost, so the total still increases.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w132-entropy",
+     "prompt": "",
+     "answerTex": "\\Delta S_{\\text{sys}}&lt;0,\\ \\Delta S_{\\text{surr}}>0",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "ΔS of the water is negative and ΔS of the surroundings is positive",
+        "ΔS of the water is positive and ΔS of the surroundings is negative",
+        "Both entropy changes are positive",
+        "Both entropy changes are negative"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 1,
+   "title": "Reversing a reaction",
+   "topics": [
+    "w132-equil"
+   ],
+   "statement": "<p>A reaction has \\(K=4.0\\). For the reverse reaction, \\(K\\) is:</p>",
+   "solution": "<p>Reversing a reaction inverts its equilibrium expression: \\(1/4.0=0.25\\).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w132-equil",
+     "prompt": "",
+     "answerTex": "0.25",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "0.25",
+        "4.0",
+        "−4.0",
+        "16",
+        "2.0"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 1,
+   "title": "Units of a rate constant",
+   "topics": [
+    "w132-rates"
+   ],
+   "statement": "<p>For a reaction that is second order overall, the units of \\(k\\) are:</p>",
+   "solution": "<p>Rate (M/s) \\(=k\\times\\text{M}^2\\), so \\(k\\) has units \\(\\text{M}^{-1}\\text{s}^{-1}\\).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w132-rates",
+     "prompt": "",
+     "answerTex": "\\text{M}^{-1}\\text{s}^{-1}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "M⁻¹ s⁻¹",
+        "s⁻¹",
+        "M s⁻¹",
+        "M⁻² s⁻¹"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 1,
+   "title": "Three half-lives",
+   "topics": [
+    "w132-rates"
+   ],
+   "statement": "<p>For a first-order reaction, the fraction of reactant remaining after three half-lives is:</p>",
+   "solution": "<p>\\(\\left(\\tfrac12\\right)^3=0.125\\).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w132-rates",
+     "prompt": "",
+     "answerTex": "0.125",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "0.125",
+        "0.333",
+        "0.167",
+        "0.250",
+        "0.500"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 1,
+   "title": "Electrodes in a galvanic cell",
+   "topics": [
+    "w132-galvanic"
+   ],
+   "statement": "<p>In a galvanic cell, oxidation takes place at:</p>",
+   "solution": "<p>Oxidation is always at the anode. In a galvanic cell the anode releases electrons into the wire, so it is the negative terminal. (In an electrolytic cell the anode is positive.)</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w132-galvanic",
+     "prompt": "",
+     "answerTex": "\\text{the anode (negative)}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "The anode, which is the negative electrode",
+        "The anode, which is the positive electrode",
+        "The cathode, which is the negative electrode",
+        "The cathode, which is the positive electrode"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 1,
+   "title": "Thicker walls",
+   "topics": [
+    "w132-transfer"
+   ],
+   "statement": "<p>The thickness of a wall is doubled with the same temperatures on its two faces. The rate of heat conduction is multiplied by:</p>",
+   "solution": "<p>\\(q=kA\\,\\Delta T/L\\): inversely proportional to the thickness.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w132-transfer",
+     "prompt": "",
+     "answerTex": "0.5",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "0.5",
+        "2",
+        "0.25",
+        "4",
+        "1"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 6,
+   "title": "Methanol synthesis",
+   "topics": [
+    "w132-gibbs"
+   ],
+   "statement": "<p>For \\(\\text{CO}(g)+2\\,\\text{H}_2(g)\\to\\text{CH}_3\\text{OH}(g)\\), \\(\\Delta H^\\circ=-90.2\\) kJ and \\(\\Delta S^\\circ=-219\\) J/K.</p><p class=\"small muted\">Use \\(R=8.314\\) J/(mol·K).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>\\(\\Delta G^\\circ\\) at 298 K. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>\\(\\ln K\\) at 298 K. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The temperature at which \\(\\Delta G^\\circ=0\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(\\Delta G^\\circ=-90.2-298(-0.219)=-90.2+65.3=-24.9\\) kJ.</p><p>(b) \\(\\ln K=\\dfrac{24\\,940}{(8.314)(298)}=10.1\\), so \\(K\\approx2.4\\times10^4\\).</p><p>(c) \\(T=\\dfrac{90\\,200}{219}=412\\) K. Above this the reaction is no longer favoured under standard conditions.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w132-gibbs",
+     "prompt": "\\(\\Delta G^\\circ\\) at 298 K.",
+     "answerTex": "-24.9\\ \\text{kJ}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-24.938",
+       "tol": 0.249,
+       "unit": "kJ"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w132-gibbs",
+     "prompt": "\\(\\ln K\\) at 298 K.",
+     "answerTex": "\\ln K=10.1",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "ln K",
+       "value": "10.0655",
+       "tol": 0.101
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w132-gibbs",
+     "prompt": "The temperature at which \\(\\Delta G^\\circ=0\\).",
+     "answerTex": "412\\ \\text{K}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "411.872",
+       "tol": 4.12,
+       "unit": "K"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 6,
+   "title": "An ammonia buffer",
+   "topics": [
+    "w132-acid"
+   ],
+   "statement": "<p>A buffer is made with 0.200 mol NH₃ and 0.300 mol NH₄Cl in 1.00 L. \\(K_b(\\text{NH}_3)=1.8\\times10^{-5}\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The pH of the buffer. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The pH after 0.0500 mol of HCl is added (no volume change). <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n</ol>",
+   "solution": "<p>The acid of the pair is NH₄⁺: \\(\\text{p}K_a=14.00-\\text{p}K_b=14.00-4.74=9.26\\).</p><p>(a) \\(\\text{pH}=9.26+\\log\\dfrac{0.200}{0.300}=9.26-0.18=9.08\\).</p><p>(b) HCl converts 0.0500 mol of NH₃ to NH₄⁺: 0.150 mol base, 0.350 mol acid. \\(\\text{pH}=9.26+\\log\\dfrac{0.150}{0.350}=8.89\\). A large dose of strong acid moved the pH by only 0.19.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w132-acid",
+     "prompt": "The pH of the buffer.",
+     "answerTex": "9.08",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "pH",
+       "value": "9.07918",
+       "tol": 0.0908
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "w132-acid",
+     "prompt": "The pH after 0.0500 mol of HCl is added (no volume change).",
+     "answerTex": "8.89",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "pH",
+       "value": "8.8873",
+       "tol": 0.0889
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 6,
+   "title": "A rate law from data",
+   "topics": [
+    "w132-rates"
+   ],
+   "statement": "<p>For \\(2\\,\\text{NO}+\\text{O}_2\\to2\\,\\text{NO}_2\\):</p><table><thead><tr><th>Run</th><th>[NO] (M)</th><th>[O₂] (M)</th><th>Rate (M/s)</th></tr></thead><tbody><tr><td>1</td><td>0.010</td><td>0.010</td><td>2.5 × 10⁻⁵</td></tr><tr><td>2</td><td>0.020</td><td>0.010</td><td>1.0 × 10⁻⁴</td></tr><tr><td>3</td><td>0.010</td><td>0.030</td><td>7.5 × 10⁻⁵</td></tr></tbody></table>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The order in NO. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The order in O₂. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The rate constant. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>The rate when [NO] = 0.030 M and [O₂] = 0.020 M. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) Runs 1 and 2: [NO] × 2, rate × 4: second order. (b) Runs 1 and 3: [O₂] × 3, rate × 3: first order.</p><p>(c) \\(k=\\dfrac{2.5\\times10^{-5}}{(0.010)^2(0.010)}=25.0\\ \\text{M}^{-2}\\text{s}^{-1}\\).</p><p>(d) Rate \\(=25.0(0.030)^2(0.020)=4.50\\times10^{-4}\\) M/s.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> method shown and the correct final answer. (b) <span class=\"mpt\">1</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer. (d) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1,
+     "topic": "w132-rates",
+     "prompt": "The order in NO.",
+     "answerTex": "2",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "w132-rates",
+     "prompt": "The order in O₂.",
+     "answerTex": "1",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w132-rates",
+     "prompt": "The rate constant.",
+     "answerTex": "25.0\\ \\text{M}^{-2}\\text{s}^{-1}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "25",
+       "tol": 0.25,
+       "unit": "M⁻² s⁻¹"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 2,
+     "topic": "w132-rates",
+     "prompt": "The rate when [NO] = 0.030 M and [O₂] = 0.020 M.",
+     "answerTex": "4.50\\times10^{-4}\\ \\text{M/s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.00045",
+       "tol": 4.5e-06,
+       "unit": "M/s"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 6,
+   "title": "First-order decomposition",
+   "topics": [
+    "w132-rates"
+   ],
+   "statement": "<p>A compound decomposes by first-order kinetics with \\(k=3.20\\times10^{-4}\\ \\text{s}^{-1}\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The half-life. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The time for the concentration to fall from 0.400 M to 0.100 M. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The concentration after 1.00 h, starting from 0.400 M. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(t_{1/2}=\\dfrac{0.693}{3.20\\times10^{-4}}=2.17\\times10^3\\) s.</p><p>(b) A fall to one quarter is two half-lives: \\(4.33\\times10^3\\) s.</p><p>(c) \\([\\text{A}]=0.400\\,e^{-(3.20\\times10^{-4})(3600)}=0.400\\,e^{-1.152}=0.126\\) M.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w132-rates",
+     "prompt": "The half-life.",
+     "answerTex": "2.17\\times10^3\\ \\text{s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2166.08",
+       "tol": 21.7,
+       "unit": "s"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w132-rates",
+     "prompt": "The time for the concentration to fall from 0.400 M to 0.100 M.",
+     "answerTex": "4.33\\times10^3\\ \\text{s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "4332.17",
+       "tol": 43.3,
+       "unit": "s"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w132-rates",
+     "prompt": "The concentration after 1.00 h, starting from 0.400 M.",
+     "answerTex": "0.126\\ \\text{M}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.126402",
+       "tol": 0.00126,
+       "unit": "M"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 6,
+   "title": "Arrhenius equation",
+   "topics": [
+    "w132-mech"
+   ],
+   "statement": "<p>A rate constant is \\(1.10\\times10^{-2}\\ \\text{s}^{-1}\\) at 600 K and \\(0.220\\ \\text{s}^{-1}\\) at 650 K.</p><p class=\"small muted\">Use \\(R=8.314\\) J/(mol·K).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The activation energy. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The rate constant at 700 K. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(E_a=\\dfrac{R\\ln(k_2/k_1)}{1/T_1-1/T_2}=\\dfrac{8.314\\ln20.0}{\\dfrac1{600}-\\dfrac1{650}}=\\dfrac{24.91}{1.282\\times10^{-4}}=1.94\\times10^5\\) J/mol.</p><p>(b) \\(\\ln\\dfrac{k_3}{0.220}=\\dfrac{E_a}R\\left(\\dfrac1{650}-\\dfrac1{700}\\right)=23\\,370(1.099\\times10^{-4})=2.568\\), so \\(k_3=0.220\\,e^{2.568}=2.87\\ \\text{s}^{-1}\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w132-mech",
+     "prompt": "The activation energy.",
+     "answerTex": "194\\ \\text{kJ/mol}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "194.271",
+       "tol": 1.94,
+       "unit": "kJ/mol"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "w132-mech",
+     "prompt": "The rate constant at 700 K.",
+     "answerTex": "2.87\\ \\text{s}^{-1}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2.86808",
+       "tol": 0.0287,
+       "unit": "s⁻¹"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "marks": 5,
+   "title": "Heat loss through a window",
+   "topics": [
+    "w132-transfer"
+   ],
+   "statement": "<p>A window pane is 4.00 mm thick with an area of 1.50 m². Glass has \\(k=0.80\\) W/(m·K).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The rate of heat flow when the two glass surfaces are at 15.0 °C and 12.0 °C. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The window is replaced by two such panes separated by a 10.0 mm layer of still air, \\(k=0.026\\) W/(m·K). Find the heat flow when the outer glass surfaces differ by 16.0 K. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(q=\\dfrac{kA\\,\\Delta T}L=\\dfrac{0.80(1.50)(3.0)}{0.00400}=900\\) W.</p><p>(b) Resistances in series, per unit area: \\(2\\left(\\dfrac{0.00400}{0.80}\\right)+\\dfrac{0.0100}{0.026}=0.0100+0.385=0.395\\ \\text{m}^2\\text{K/W}\\).</p><p>\\(q=\\dfrac{1.50(16.0)}{0.395}=60.8\\) W. Nearly all the resistance is in the air gap.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w132-transfer",
+     "prompt": "The rate of heat flow when the two glass surfaces are at 15.0 °C and 12.0 °C.",
+     "answerTex": "900\\ \\text{W}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "900",
+       "tol": 9.0,
+       "unit": "W"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "w132-transfer",
+     "prompt": "The window is replaced by two such panes separated by a 10.0 mm layer of still air, \\(k=0.026\\) W/(m·K). Find the heat flow when the outer glass surfaces differ by 16.0 K.",
+     "answerTex": "60.8\\ \\text{W}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "60.8187",
+       "tol": 0.608,
+       "unit": "W"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "marks": 7,
+   "title": "An iron-silver cell",
+   "topics": [
+    "w132-galvanic"
+   ],
+   "statement": "<p>A cell is built from Fe²⁺/Fe (\\(E^\\circ=-0.44\\) V) and Ag⁺/Ag (\\(E^\\circ=+0.80\\) V) half-cells at 298 K. The cell reaction is \\(\\text{Fe}+2\\,\\text{Ag}^+\\to\\text{Fe}^{2+}+2\\,\\text{Ag}\\).</p><p class=\"small muted\">Use \\(R=8.314\\) J/(mol·K) and \\(F=96\\,485\\) C/mol.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The standard cell potential. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>\\(\\Delta G^\\circ\\) for the cell reaction. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The cell potential when \\([\\text{Fe}^{2+}]=0.100\\) M and \\([\\text{Ag}^+]=0.0100\\) M. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(E^\\circ=0.80-(-0.44)=1.24\\) V. Silver is the cathode.</p><p>(b) \\(\\Delta G^\\circ=-nFE^\\circ=-2(96\\,485)(1.24)=-2.39\\times10^5\\) J.</p><p>(c) \\(Q=\\dfrac{[\\text{Fe}^{2+}]}{[\\text{Ag}^+]^2}=\\dfrac{0.100}{(0.0100)^2}=1000\\). \\(E=1.24-0.01284\\ln1000=1.24-0.089=1.15\\) V.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": "<p>The coefficient 2 on Ag⁺ squares its concentration in \\(Q\\) but does not change \\(E^\\circ\\). Potentials are not multiplied by stoichiometric coefficients.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w132-galvanic",
+     "prompt": "The standard cell potential.",
+     "answerTex": "1.24\\ \\text{V}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.24",
+       "tol": 0.0124,
+       "unit": "V"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w132-galvanic",
+     "prompt": "\\(\\Delta G^\\circ\\) for the cell reaction.",
+     "answerTex": "-239\\ \\text{kJ}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-239.283",
+       "tol": 2.39,
+       "unit": "kJ"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 3,
+     "topic": "w132-galvanic",
+     "prompt": "The cell potential when \\([\\text{Fe}^{2+}]=0.100\\) M and \\([\\text{Ag}^+]=0.0100\\) M.",
+     "answerTex": "1.15\\ \\text{V}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.15131",
+       "tol": 0.0115,
+       "unit": "V"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "marks": 5,
+   "title": "Nickel plating",
+   "topics": [
+    "w132-electrolysis"
+   ],
+   "statement": "<p>A part is nickel-plated from a Ni²⁺ bath at 3.00 A for 2.00 h. (\\(M=58.69\\) g/mol, density 8.90 g/cm³)</p><p class=\"small muted\">Use \\(F=96\\,485\\) C/mol.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The mass of nickel deposited. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The thickness of the layer if it covers 250 cm² evenly, in μm. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(Q=3.00(7200)=21\\,600\\) C. Moles of e⁻ \\(=0.2239\\); moles of Ni \\(=0.1119\\); \\(m=0.1119(58.69)=6.57\\) g.</p><p>(b) Volume \\(=\\dfrac{6.57}{8.90}=0.738\\ \\text{cm}^3\\). Thickness \\(=\\dfrac{0.738}{250}=2.95\\times10^{-3}\\) cm \\(=29.5\\ \\mu\\)m.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w132-electrolysis",
+     "prompt": "The mass of nickel deposited.",
+     "answerTex": "6.57\\ \\text{g}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "6.56944",
+       "tol": 0.0657,
+       "unit": "g"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w132-electrolysis",
+     "prompt": "The thickness of the layer if it covers 250 cm² evenly, in μm.",
+     "answerTex": "29.5\\ \\mu\\text{m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "29.5256",
+       "tol": 0.295,
+       "unit": "μm"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  }
+ ]
+}

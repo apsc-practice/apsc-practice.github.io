@@ -342,5 +342,115 @@ export const WINTER = [
    "guide": 10,
    "formulas": 8
   }
+ },
+ {
+  "num": "132",
+  "name": "Chemistry",
+  "tab": "Chemistry",
+  "long": "Chemistry of Natural and Engineered Systems",
+  "midScope": "Entropy, Gibbs energy, phase and chemical equilibrium, acids and bases",
+  "describe": "What decides whether a process goes, how far and how fast. The first half uses entropy and Gibbs energy to treat phase changes, chemical equilibrium and acid-base reactions; the second covers reaction rates and mechanisms, heat and mass transfer, and electrochemistry from galvanic cells to corrosion.",
+  "source": {
+   "label": "Queen’s academic calendar, APSC 132",
+   "url": "https://www.queensu.ca/academic-calendar/search/?P=APSC+132"
+  },
+  "note": "The Smith Engineering first-year course page also lists organic chemistry for this course; the calendar description does not, and organic chemistry is not covered here.",
+  "widget": "kinetics",
+  "topics": [
+   {
+    "key": "w132-entropy",
+    "name": "Entropy and the second law",
+    "half": "mid",
+    "blurb": "Entropy changes of the system and surroundings; what makes a process spontaneous."
+   },
+   {
+    "key": "w132-gibbs",
+    "name": "Gibbs energy",
+    "half": "mid",
+    "blurb": "ΔG = ΔH − TΔS, standard values and the effect of temperature and composition."
+   },
+   {
+    "key": "w132-phase",
+    "name": "Phase equilibrium",
+    "half": "mid",
+    "blurb": "Boiling points, vapour pressure and the Clausius-Clapeyron equation."
+   },
+   {
+    "key": "w132-equil",
+    "name": "Chemical equilibrium",
+    "half": "mid",
+    "blurb": "K and Q, ICE tables, ΔG° = −RT ln K and how K changes with temperature."
+   },
+   {
+    "key": "w132-acid",
+    "name": "Acids and bases in water",
+    "half": "mid",
+    "blurb": "pH, weak acids and bases, buffers and titrations."
+   },
+   {
+    "key": "w132-rates",
+    "name": "Reaction rates and rate laws",
+    "half": "final",
+    "blurb": "Orders from data, integrated rate laws and half-lives."
+   },
+   {
+    "key": "w132-mech",
+    "name": "Temperature and mechanisms",
+    "half": "final",
+    "blurb": "The Arrhenius equation, catalysts and rate laws from elementary steps."
+   },
+   {
+    "key": "w132-transfer",
+    "name": "Heat and mass transfer",
+    "half": "final",
+    "blurb": "Conduction, convection, cooling and diffusion."
+   },
+   {
+    "key": "w132-galvanic",
+    "name": "Galvanic cells",
+    "half": "final",
+    "blurb": "Cell potentials, ΔG = −nFE and the Nernst equation."
+   },
+   {
+    "key": "w132-electrolysis",
+    "name": "Electrolysis and corrosion",
+    "half": "final",
+    "blurb": "Faraday’s law for plating, metal production and corrosion."
+   }
+  ],
+  "exams": [
+   {
+    "id": "w132m1",
+    "slug": "m1",
+    "track": "mid",
+    "title": "Practice Midterm",
+    "level": "standard",
+    "basis": "First-half topics",
+    "lede": "Five multiple-choice questions and six long answers on entropy, Gibbs energy, phase and chemical equilibrium, and acids and bases.",
+    "marks": 34,
+    "questions": 11,
+    "minutes": 90,
+    "parts": 20
+   },
+   {
+    "id": "w132f1",
+    "slug": "f1",
+    "track": "final",
+    "title": "Practice Final",
+    "level": "standard",
+    "basis": "Whole course, cumulative",
+    "lede": "Six multiple-choice questions and eight long answers across the whole course.",
+    "marks": 53,
+    "questions": 14,
+    "minutes": 150,
+    "parts": 27
+   }
+  ],
+  "counts": {
+   "mid": 27,
+   "final": 28,
+   "guide": 10,
+   "formulas": 8
+  }
  }
 ];
