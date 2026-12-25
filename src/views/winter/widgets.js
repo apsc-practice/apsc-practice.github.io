@@ -146,6 +146,32 @@ export const WIDGETS = {
         readouts: [['rate constant k', `${fmt(k, 4)} s⁻¹`], ['half-life', `${fmt(half, 2)} s`], ['left after 60 s', `${fmt(100 * Math.exp(-k * 60), 1)} %`]] };
     },
   },
+  // APSC 182: reactions, shear and bending moment for a point load that can be moved.
+  beam: {
+    title: 'A point load on a simply supported beam',
+    intro: 'Slide the load along the 6 m span. The reactions follow from moments about each support, the shear diagram steps down by P at the load, and the bending moment peaks under it, where the shear changes sign.',
+    h: 440,
+    controls: [{ k: 'a', label: 'Load position a (m)', min: 0.5, max: 5.5, step: 0.25, v: 2 }, { k: 'P', label: 'Load P (kN)', min: 2, max: 20, step: 1, v: 12 }],
+    draw(p) {
+      const L = 6;
+      const A = (p.P * (L - p.a)) / L;
+      const B = (p.P * p.a) / L;
+      const M = A * p.a;
+      const S = frame({ x: [0, L], y: [0, 1], pad: [8, 16, 8, 44], h: 116 });
+      const V = frame({ x: [0, L], y: [-21, 21], pad: [8, 16, 20, 44], h: 150 });
+      const Mo = frame({ x: [0, L], y: [0, 32], pad: [8, 16, 26, 44], h: 170 });
+      const sketch = `<rect class="body" x="${S.X(0)}" y="${S.Y(0.58)}" width="${S.X(L) - S.X(0)}" height="${S.Y(0.5) - S.Y(0.58)}"/>
+        <path class="c1" d="M${S.X(0)} ${S.Y(0.5)}l-9 15h18Z"/><circle class="body" cx="${S.X(L)}" cy="${S.Y(0.5) + 8}" r="7.5"/>
+        ${S.arrow(p.a, 1, p.a, 0.6, 'c2')}${S.arrow(0, 0.02, 0, 0.3, 'c3')}${S.arrow(L, 0.02, L, 0.3, 'c3')}
+        ${S.text(p.a, 0.92, `P = ${fmt(p.P)} kN`, p.a > 4 ? 'end' : 'start', p.a > 4 ? -8 : 8, 4)}${S.text(0, 0.1, `A = ${fmt(A)} kN`, 'start', 8, 0)}${S.text(L, 0.1, `B = ${fmt(B)} kN`, 'end', -8, 0)}`;
+      const shear = V.grid({ yl: 'V (kN)' }) + V.poly([[0, 0], [0, A], [p.a, A], [p.a, 0]], 'area') + V.poly([[p.a, 0], [p.a, -B], [L, -B], [L, 0]], 'area2')
+        + `<polyline class="c2" points="${[[0, 0], [0, A], [p.a, A], [p.a, -B], [L, -B], [L, 0]].map(([x, y]) => `${V.X(x).toFixed(1)},${V.Y(y).toFixed(1)}`).join(' ')}"/>`;
+      const moment = Mo.grid({ xl: 'x (m)', yl: 'M (kN·m)' }) + Mo.poly([[0, 0], [p.a, M], [L, 0]], 'area') + `<polyline class="c2" points="${[[0, 0], [p.a, M], [L, 0]].map(([x, y]) => `${Mo.X(x).toFixed(1)},${Mo.Y(y).toFixed(1)}`).join(' ')}"/>` + Mo.dot(p.a, M, 'd2');
+      return { svg: `<g>${sketch}</g><g transform="translate(0 116)">${shear}</g><g transform="translate(0 266)">${moment}</g>`,
+        legend: [['c2', 'load, shear force and bending moment'], ['c3', 'support reactions']],
+        readouts: [['reaction at A', `${fmt(A)} kN`], ['reaction at B', `${fmt(B)} kN`], ['maximum moment, under the load', `${fmt(M)} kN·m`]] };
+    },
+  },
 };
 
 // Build one widget inside host. Returns a cleanup function.

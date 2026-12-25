@@ -1,0 +1,45 @@
+{
+ "title": "Formula and concept sheet",
+ "heading": "Equations, methods and traps",
+ "searchHint": "Search: moment, pin, truss, shear, stress…",
+ "lede": "The equations and procedures for the whole course on one page, grouped by topic. Sections 1 to 3 are first-half material and 4 to 6 come after. Whether a formula sheet is allowed on your tests is up to your instructor.",
+ "pdf": null,
+ "sections": [
+  {
+   "id": "vectors",
+   "num": 1,
+   "title": "Force vectors",
+   "html": "<ul><li>2D components: \\(F_x=F\\cos\\theta\\), \\(F_y=F\\sin\\theta\\) (θ from +x). \\(F=\\sqrt{F_x^2+F_y^2}\\), \\(\\theta=\\tan^{-1}(F_y/F_x)\\).</li>\n<li>3D: \\(\\mathbf F=F\\,\\mathbf u\\), \\(\\mathbf u_{AB}=\\dfrac{\\langle x_B-x_A,\\ y_B-y_A,\\ z_B-z_A\\rangle}{|AB|}\\).</li>\n<li>Direction angles: \\(\\cos\\alpha=F_x/F\\), \\(\\cos\\beta=F_y/F\\), \\(\\cos\\gamma=F_z/F\\); \\(\\cos^2\\alpha+\\cos^2\\beta+\\cos^2\\gamma=1\\).</li>\n<li>Component along a line with unit vector \\(\\mathbf u\\): \\(\\mathbf F\\cdot\\mathbf u\\). Angle between vectors: \\(\\cos\\theta=\\dfrac{\\mathbf A\\cdot\\mathbf B}{AB}\\).</li></ul>"
+  },
+  {
+   "id": "moments",
+   "num": 2,
+   "title": "Moments, couples and resultants",
+   "html": "<ul><li>\\(M=Fd\\) (perpendicular distance). 2D: \\(M_O=xF_y-yF_x\\), counterclockwise positive.</li>\n<li>3D: \\(\\mathbf M_O=\\mathbf r\\times\\mathbf F=\\langle r_yF_z-r_zF_y,\\ r_zF_x-r_xF_z,\\ r_xF_y-r_yF_x\\rangle\\).</li>\n<li>Couple: \\(M=Fd\\), a free vector.</li><li>Single equivalent force: \\(R=\\sum F\\) at \\(\\bar x=\\dfrac{\\sum x_iF_i}{\\sum F_i}\\).</li>\n<li>Uniform load \\(w\\) over length \\(L\\): \\(wL\\) at \\(L/2\\). Triangular load, peak \\(w\\): \\(\\tfrac12wL\\) at \\(\\tfrac23L\\) from the zero end.</li></ul>"
+  },
+  {
+   "id": "equilibrium",
+   "num": 3,
+   "title": "Equilibrium and supports",
+   "html": "<ul><li>2D: \\(\\sum F_x=0\\), \\(\\sum F_y=0\\), \\(\\sum M=0\\). 3D: three force and three moment equations.</li></ul>\n<table><thead><tr><th>Support (2D)</th><th>Reactions</th><th>Unknowns</th></tr></thead><tbody>\n<tr><td>Roller, rocker, smooth surface</td><td>force normal to the surface</td><td>1</td></tr><tr><td>Cable or link</td><td>force along it</td><td>1</td></tr>\n<tr><td>Pin or hinge</td><td>two force components</td><td>2</td></tr><tr><td>Fixed (built-in)</td><td>two force components and a moment</td><td>3</td></tr></tbody></table>\n<ul><li>Two-force member: forces equal, opposite and collinear along the line joining its two pins.</li>\n<li>Friction at impending slip: \\(F=\\mu_sN\\). Before that, \\(F\\le\\mu_sN\\) and equilibrium sets its value.</li></ul>"
+  },
+  {
+   "id": "structures",
+   "num": 4,
+   "title": "Trusses, frames and machines",
+   "html": "<ul><li>Determinate plane truss: \\(m+r=2j\\).</li><li>Joints: \\(\\sum F_x=0\\), \\(\\sum F_y=0\\) at each pin; assume tension, negative means compression.</li>\n<li>Sections: cut at most three unknown members; take moments where two of them meet.</li>\n<li>Zero-force members: unloaded two-member joint (not collinear), both zero; unloaded three-member joint with two collinear, the third is zero.</li>\n<li>Frames: dismember; equal and opposite pin forces on connected members; find two-force members first.</li></ul>"
+  },
+  {
+   "id": "beams",
+   "num": 5,
+   "title": "Shear force and bending moment",
+   "html": "<ul><li>\\(\\dfrac{dV}{dx}=-w\\), \\(\\dfrac{dM}{dx}=V\\); \\(\\Delta M\\) = area under the shear diagram.</li><li>Maximum \\(M\\) where \\(V=0\\) (or at a support or point load).</li></ul>\n<table><thead><tr><th>Simply supported, span L</th><th>V max</th><th>M max</th></tr></thead><tbody>\n<tr><td>Point load \\(P\\) at mid-span</td><td>\\(P/2\\)</td><td>\\(PL/4\\)</td></tr><tr><td>Point load \\(P\\) at \\(a\\) from the left, \\(b\\) from the right</td><td>larger of \\(Pb/L\\), \\(Pa/L\\)</td><td>\\(Pab/L\\)</td></tr>\n<tr><td>Uniform load \\(w\\)</td><td>\\(wL/2\\)</td><td>\\(wL^2/8\\)</td></tr></tbody></table>\n<table><thead><tr><th>Cantilever, length L</th><th>V at the wall</th><th>M at the wall</th></tr></thead><tbody>\n<tr><td>Point load \\(P\\) at the tip</td><td>\\(P\\)</td><td>\\(PL\\)</td></tr><tr><td>Uniform load \\(w\\)</td><td>\\(wL\\)</td><td>\\(wL^2/2\\)</td></tr></tbody></table>"
+  },
+  {
+   "id": "stress",
+   "num": 6,
+   "title": "Stress and strain",
+   "html": "<ul><li>Normal stress \\(\\sigma=F/A\\); shear stress \\(\\tau=V/A\\) (double shear: \\(V/2A\\)).</li><li>Strain \\(\\varepsilon=\\delta/L\\); Hooke's law \\(\\sigma=E\\varepsilon\\); \\(\\delta=\\dfrac{FL}{AE}\\).</li>\n<li>Bars in series: add the elongations of the segments.</li><li>Factor of safety: \\(\\text{FS}=\\sigma_{\\text{fail}}/\\sigma_{\\text{allow}}\\).</li>\n<li>Circle: \\(A=\\pi d^2/4\\). 1 MPa = 1 N/mm². 1 GPa = 1000 MPa.</li>\n<li>Typical \\(E\\): steel 200 GPa, aluminium 70 GPa.</li></ul>"
+  }
+ ]
+}

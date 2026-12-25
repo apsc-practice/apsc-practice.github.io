@@ -452,5 +452,103 @@ export const WINTER = [
    "guide": 10,
    "formulas": 8
   }
+ },
+ {
+  "num": "182",
+  "name": "Mechanics",
+  "tab": "Mechanics",
+  "long": "Applied Engineering Mechanics",
+  "midScope": "Force vectors, moments, equilibrium in 2D and 3D",
+  "describe": "Statics, and a first look at what loads do to a material. The first half builds from force vectors and moments to the equilibrium of rigid bodies in two and three dimensions; the second applies that to trusses, frames and machines, then looks inside a beam at shear force and bending moment, and ends with engineering stress and strain.",
+  "source": {
+   "label": "Queen’s academic calendar, APSC 182",
+   "url": "https://www.queensu.ca/academic-calendar/search/?P=APSC+182"
+  },
+  "note": "",
+  "widget": "beam",
+  "topics": [
+   {
+    "key": "w182-forces",
+    "name": "Force vectors and resultants",
+    "half": "mid",
+    "blurb": "Components in 2D and 3D, unit vectors and adding forces."
+   },
+   {
+    "key": "w182-moments",
+    "name": "Moments and couples",
+    "half": "mid",
+    "blurb": "The turning effect of a force, couples, and replacing loads by a single resultant."
+   },
+   {
+    "key": "w182-equil2d",
+    "name": "Equilibrium in two dimensions",
+    "half": "mid",
+    "blurb": "Free-body diagrams, support reactions and ΣF = 0, ΣM = 0."
+   },
+   {
+    "key": "w182-equil3d",
+    "name": "Equilibrium in three dimensions",
+    "half": "mid",
+    "blurb": "Cables in space, moments about axes and six equations of equilibrium."
+   },
+   {
+    "key": "w182-truss",
+    "name": "Trusses",
+    "half": "final",
+    "blurb": "Method of joints, method of sections and zero-force members."
+   },
+   {
+    "key": "w182-frames",
+    "name": "Frames and machines",
+    "half": "final",
+    "blurb": "Multi-force members, taking structures apart and two-force members."
+   },
+   {
+    "key": "w182-internal",
+    "name": "Shear force and bending moment",
+    "half": "final",
+    "blurb": "Internal forces at a section and the shear and moment diagrams."
+   },
+   {
+    "key": "w182-stress",
+    "name": "Stress and strain",
+    "half": "final",
+    "blurb": "Normal and shear stress, strain, Hooke’s law and factor of safety."
+   }
+  ],
+  "exams": [
+   {
+    "id": "w182m1",
+    "slug": "m1",
+    "track": "mid",
+    "title": "Practice Midterm",
+    "level": "standard",
+    "basis": "First-half topics",
+    "lede": "Four multiple-choice questions and six long answers on force vectors, moments and equilibrium in two and three dimensions.",
+    "marks": 37,
+    "questions": 10,
+    "minutes": 90,
+    "parts": 20
+   },
+   {
+    "id": "w182f1",
+    "slug": "f1",
+    "track": "final",
+    "title": "Practice Final",
+    "level": "standard",
+    "basis": "Whole course, cumulative",
+    "lede": "Five multiple-choice questions and eight long answers across the whole course.",
+    "marks": 47,
+    "questions": 13,
+    "minutes": 150,
+    "parts": 27
+   }
+  ],
+  "counts": {
+   "mid": 21,
+   "final": 21,
+   "guide": 8,
+   "formulas": 6
+  }
  }
 ];

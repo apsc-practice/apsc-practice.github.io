@@ -1,0 +1,536 @@
+{
+ "id": "w182m1",
+ "title": "Practice Midterm",
+ "level": "standard",
+ "levelLabel": "Original practice paper",
+ "basis": "First-half topics",
+ "minutes": 90,
+ "totalMarks": 37,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 1,
+   "title": "A component",
+   "topics": [
+    "w182-forces"
+   ],
+   "statement": "<p>A 200 N force acts at 150° counterclockwise from the \\(+x\\) axis. Its \\(x\\)-component is:</p>",
+   "solution": "<p>\\(F_x=200\\cos150°=-173\\) N. The force points up and to the left.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w182-forces",
+     "prompt": "",
+     "answerTex": "-173\\ \\text{N}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "−173 N",
+        "173 N",
+        "−100 N",
+        "100 N",
+        "−200 N"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 1,
+   "title": "Couples",
+   "topics": [
+    "w182-moments"
+   ],
+   "statement": "<p>Which statement about a couple is correct?</p>",
+   "solution": "<p>The two forces cancel as forces, and the moment \\(Fd\\) depends only on their separation. A couple can be moved anywhere on a rigid body without changing its effect.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w182-moments",
+     "prompt": "",
+     "answerTex": "\\text{same moment about every point}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Its moment is the same about every point",
+        "Its moment is zero about the midpoint between the forces",
+        "It has a non-zero resultant force",
+        "Its moment depends on where the couple is applied to the body"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 1,
+   "title": "A roller support",
+   "topics": [
+    "w182-equil2d"
+   ],
+   "statement": "<p>A roller support on a horizontal surface provides:</p>",
+   "solution": "<p>A roller cannot resist motion along the surface or rotation. It supplies one unknown: a force normal to the surface.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w182-equil2d",
+     "prompt": "",
+     "answerTex": "\\text{one force, normal to the surface}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "One force, perpendicular to the surface",
+        "Two force components",
+        "A force and a moment",
+        "One force, along the surface"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 1,
+   "title": "A fixed support",
+   "topics": [
+    "w182-equil2d"
+   ],
+   "statement": "<p>How many unknown reaction components does a fixed (built-in) support provide in a two-dimensional problem?</p>",
+   "solution": "<p>Two force components and a moment.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w182-equil2d",
+     "prompt": "",
+     "answerTex": "3",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "3",
+        "2",
+        "1",
+        "6",
+        "4"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 6,
+   "title": "Resultant of two cable forces",
+   "topics": [
+    "w182-forces"
+   ],
+   "statement": "<p>Two cables pull on a bracket. Cable 1 pulls with 800 N at 25.0° above the \\(+x\\) axis. Cable 2 pulls with 600 N at 110.0° from the \\(+x\\) axis.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The \\(x\\)-component of the resultant. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The \\(y\\)-component of the resultant. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The magnitude of the resultant. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>Its angle above the \\(+x\\) axis. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(R_x=800\\cos25.0°+600\\cos110.0°=725.0-205.2=520\\) N.</p><p>(b) \\(R_y=800\\sin25.0°+600\\sin110.0°=338.1+563.8=902\\) N.</p><p>(c) \\(R=\\sqrt{520^2+902^2}=1.04\\times10^3\\) N. (d) \\(\\tan^{-1}\\dfrac{902}{520}=60.0°\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">1</span> method shown and the correct final answer. (d) <span class=\"mpt\">1</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w182-forces",
+     "prompt": "The \\(x\\)-component of the resultant.",
+     "answerTex": "520\\ \\text{N}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "519.834",
+       "tol": 5.2,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w182-forces",
+     "prompt": "The \\(y\\)-component of the resultant.",
+     "answerTex": "902\\ \\text{N}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "901.91",
+       "tol": 9.02,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "w182-forces",
+     "prompt": "The magnitude of the resultant.",
+     "answerTex": "1.04\\times10^3\\ \\text{N}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1040.99",
+       "tol": 10.4,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1,
+     "topic": "w182-forces",
+     "prompt": "Its angle above the \\(+x\\) axis.",
+     "answerTex": "60.0°",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "60.0421",
+       "tol": 0.6,
+       "unit": "°"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 5,
+   "title": "Reducing parallel forces",
+   "topics": [
+    "w182-moments"
+   ],
+   "statement": "<p>Three vertical forces act on a 5.00 m horizontal bar: 300 N down at \\(x=1.00\\) m, 500 N down at \\(x=3.00\\) m and 200 N up at \\(x=5.00\\) m.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The magnitude of the resultant force (it acts downward). <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The \\(x\\) position at which the resultant acts. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The moment of the three forces about the point \\(x=2.00\\) m, counterclockwise positive. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(300+500-200=600\\) N down.</p><p>(b) Clockwise moments about \\(x=0\\): \\(300(1.00)+500(3.00)-200(5.00)=800\\) N·m. \\(\\bar x=\\dfrac{800}{600}=1.33\\) m.</p><p>(c) About \\(x=2.00\\) m: the 300 N force (1.00 m to the left, down) turns counterclockwise, \\(+300\\); the 500 N force (1.00 m right, down) is clockwise, \\(-500\\); the 200 N force (3.00 m right, up) is counterclockwise, \\(+600\\). Total \\(+400\\) N·m.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": "<p>The resultant, 600 N down at 1.33 m, is 0.667 m to the left of \\(x=2.00\\) m: \\(600(0.667)=400\\) N·m counterclockwise. ✓</p>",
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1,
+     "topic": "w182-moments",
+     "prompt": "The magnitude of the resultant force (it acts downward).",
+     "answerTex": "600\\ \\text{N}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "600",
+       "tol": 6.0,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w182-moments",
+     "prompt": "The \\(x\\) position at which the resultant acts.",
+     "answerTex": "1.33\\ \\text{m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.33333",
+       "tol": 0.0133,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w182-moments",
+     "prompt": "The moment of the three forces about the point \\(x=2.00\\) m, counterclockwise positive.",
+     "answerTex": "400\\ \\text{N·m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "400",
+       "tol": 4.0,
+       "unit": "N·m"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 5,
+   "title": "An overhanging beam",
+   "topics": [
+    "w182-equil2d"
+   ],
+   "statement": "<p>A 10.0 m beam has a pin at A (\\(x=0\\)) and a roller at B (\\(x=8.00\\) m), so it overhangs B by 2.00 m. It carries a uniform load of 2.00 kN/m over its whole length and a 12.0 kN point load at the overhanging end.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The reaction at B. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The reaction at A. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>The uniform load totals 20.0 kN at \\(x=5.00\\) m.</p><p>\\(\\sum M_A=0\\): \\(B(8.00)=20.0(5.00)+12.0(10.0)=220\\Rightarrow B=27.5\\) kN.</p><p>\\(A=20.0+12.0-27.5=4.50\\) kN upward.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": "<p>Loads on an overhang lever against the far support. A heavier end load would make A negative, meaning the beam would have to be held down there.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w182-equil2d",
+     "prompt": "The reaction at B.",
+     "answerTex": "27.5\\ \\text{kN}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "27.5",
+       "tol": 0.275,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w182-equil2d",
+     "prompt": "The reaction at A.",
+     "answerTex": "4.50\\ \\text{kN}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "4.5",
+       "tol": 0.045,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 7,
+   "title": "A sign on a bar",
+   "topics": [
+    "w182-equil2d"
+   ],
+   "statement": "<p>A uniform horizontal bar AB, 3.00 m long and weighing 400 N, is pinned to a wall at A. A cable from B to the wall makes 40.0° with the bar. A 900 N sign hangs from the bar 2.00 m from A.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The tension in the cable. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The horizontal component of the pin reaction at A. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The vertical component of the pin reaction at A. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(\\sum M_A=0\\): \\(T\\sin40.0°(3.00)=400(1.50)+900(2.00)=2400\\Rightarrow T=1.24\\times10^3\\) N.</p><p>(b) \\(A_x=T\\cos40.0°=953\\) N. (c) \\(A_y=400+900-T\\sin40.0°=1300-800=500\\) N.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w182-equil2d",
+     "prompt": "The tension in the cable.",
+     "answerTex": "1.24\\times10^3\\ \\text{N}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1244.58",
+       "tol": 12.4,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w182-equil2d",
+     "prompt": "The horizontal component of the pin reaction at A.",
+     "answerTex": "953\\ \\text{N}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "953.403",
+       "tol": 9.53,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w182-equil2d",
+     "prompt": "The vertical component of the pin reaction at A.",
+     "answerTex": "500\\ \\text{N}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "500",
+       "tol": 5.0,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 6,
+   "title": "Three cables in space",
+   "topics": [
+    "w182-equil3d"
+   ],
+   "statement": "<p>A 2.40 kN load hangs from a ring A at the origin (\\(z\\) upward). Three cables run from the ring to B(4, 0, 3), C(−2, 3, 3) and D(−2, −3, 3) m.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The tension in cable AB. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The tension in cable AC. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n</ol>",
+   "solution": "<p>Lengths: AB = 5 m; AC = AD = \\(\\sqrt{22}\\) m. By symmetry \\(T_{AC}=T_{AD}\\).</p><p>\\(x\\): \\(\\tfrac45T_{AB}-2\\cdot\\tfrac2{\\sqrt{22}}T_{AC}=0\\Rightarrow T_{AB}=\\tfrac5{\\sqrt{22}}T_{AC}\\).</p><p>\\(z\\): \\(\\tfrac35T_{AB}+2\\cdot\\tfrac3{\\sqrt{22}}T_{AC}=2.40\\Rightarrow\\tfrac9{\\sqrt{22}}T_{AC}=2.40\\).</p><p>\\(T_{AC}=1.25\\) kN and \\(T_{AB}=1.33\\) kN.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w182-equil3d",
+     "prompt": "The tension in cable AB.",
+     "answerTex": "1.33\\ \\text{kN}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.33333",
+       "tol": 0.0133,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "w182-equil3d",
+     "prompt": "The tension in cable AC.",
+     "answerTex": "1.25\\ \\text{kN}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.25078",
+       "tol": 0.0125,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 4,
+   "title": "A moment vector",
+   "topics": [
+    "w182-moments"
+   ],
+   "statement": "<p>A force \\(\\mathbf F=\\langle100,-50,200\\rangle\\) N acts at the point P(0.200, 0.300, 0) m.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The moment of the force about the origin. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The magnitude of that moment. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>\\(M_x=r_yF_z-r_zF_y=0.300(200)-0=60.0\\). \\(M_y=r_zF_x-r_xF_z=0-0.200(200)=-40.0\\). \\(M_z=r_xF_y-r_yF_x=0.200(-50)-0.300(100)=-40.0\\).</p><p>\\(|\\mathbf M|=\\sqrt{60.0^2+40.0^2+40.0^2}=82.5\\) N·m.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">1</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w182-moments",
+     "prompt": "The moment of the force about the origin.",
+     "answerTex": "\\langle60.0,-40.0,-40.0\\rangle\\ \\text{N·m}",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "M<sub>x</sub>",
+       "value": "60",
+       "tol": 0.6,
+       "unit": "N·m"
+      },
+      {
+       "kind": "number",
+       "label": "M<sub>y</sub>",
+       "value": "-40",
+       "tol": 0.4,
+       "unit": "N·m"
+      },
+      {
+       "kind": "number",
+       "label": "M<sub>z</sub>",
+       "value": "-40",
+       "tol": 0.4,
+       "unit": "N·m"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "w182-moments",
+     "prompt": "The magnitude of that moment.",
+     "answerTex": "82.5\\ \\text{N·m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "82.4621",
+       "tol": 0.825,
+       "unit": "N·m"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  }
+ ]
+}

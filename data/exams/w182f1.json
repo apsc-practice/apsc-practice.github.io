@@ -1,0 +1,704 @@
+{
+ "id": "w182f1",
+ "title": "Practice Final",
+ "level": "standard",
+ "levelLabel": "Original practice paper",
+ "basis": "Whole course, cumulative",
+ "minutes": 150,
+ "totalMarks": 47,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 1,
+   "title": "Magnitude of a force",
+   "topics": [
+    "w182-forces"
+   ],
+   "statement": "<p>The magnitude of \\(\\mathbf F=\\langle3,-4,12\\rangle\\) kN is:</p>",
+   "solution": "<p>\\(\\sqrt{9+16+144}=13\\) kN.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w182-forces",
+     "prompt": "",
+     "answerTex": "13\\ \\text{kN}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "13 kN",
+        "11 kN",
+        "19 kN",
+        "5 kN",
+        "169 kN"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 1,
+   "title": "Truss members",
+   "topics": [
+    "w182-truss"
+   ],
+   "statement": "<p>In an ideal truss, loaded only at its joints, each member carries:</p>",
+   "solution": "<p>Each member is pinned at both ends with no load in between, so it is a two-force member: the force runs along it, as tension or compression.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w182-truss",
+     "prompt": "",
+     "answerTex": "\\text{axial force only}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Axial force only",
+        "Shear force only",
+        "Axial force and bending moment",
+        "Bending moment only"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 1,
+   "title": "An unloaded stretch of beam",
+   "topics": [
+    "w182-internal"
+   ],
+   "statement": "<p>Along a length of beam with no load applied to it, the shear force is:</p>",
+   "solution": "<p>\\(\\dfrac{dV}{dx}=-w\\). With \\(w=0\\) the shear does not change, and the bending moment varies linearly.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w182-internal",
+     "prompt": "",
+     "answerTex": "\\text{constant}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Constant",
+        "Zero",
+        "Increasing linearly",
+        "Parabolic"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 1,
+   "title": "Units of strain",
+   "topics": [
+    "w182-stress"
+   ],
+   "statement": "<p>Normal strain has units of:</p>",
+   "solution": "<p>Strain is a change in length divided by a length.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w182-stress",
+     "prompt": "",
+     "answerTex": "\\text{dimensionless}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "None: it is dimensionless",
+        "Pa",
+        "N",
+        "m"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 1,
+   "title": "Scaling a rod",
+   "topics": [
+    "w182-stress"
+   ],
+   "statement": "<p>The diameter of a rod is doubled while the axial load stays the same. The normal stress is multiplied by:</p>",
+   "solution": "<p>The area goes as the diameter squared, so it is four times larger and the stress is a quarter.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w182-stress",
+     "prompt": "",
+     "answerTex": "0.25",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "0.25",
+        "0.5",
+        "2",
+        "4",
+        "1"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 5,
+   "title": "A triangular load",
+   "topics": [
+    "w182-equil2d"
+   ],
+   "statement": "<p>A 9.00 m beam is pinned at A and on a roller at B. It carries a distributed load that rises linearly from zero at A to 6.00 kN/m at B.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The reaction at B. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The reaction at A. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>The load is equivalent to \\(\\tfrac12(9.00)(6.00)=27.0\\) kN acting \\(\\tfrac23(9.00)=6.00\\) m from A.</p><p>\\(\\sum M_A=0\\): \\(B(9.00)=27.0(6.00)\\Rightarrow B=18.0\\) kN. \\(A=27.0-18.0=9.00\\) kN.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w182-equil2d",
+     "prompt": "The reaction at B.",
+     "answerTex": "18.0\\ \\text{kN}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "18",
+       "tol": 0.18,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w182-equil2d",
+     "prompt": "The reaction at A.",
+     "answerTex": "9.00\\ \\text{kN}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "9",
+       "tol": 0.09,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 8,
+   "title": "Method of joints",
+   "topics": [
+    "w182-truss"
+   ],
+   "statement": "<p>A truss has joints A(0, 0), B(6.00, 0) and C(3.00, 4.00) m, with a pin at A and a roller at B. At C it carries 24.0 kN downward and 9.00 kN horizontally to the right.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The reaction at B. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The magnitude of the force in BC (compression). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The magnitude of the force in AB (tension). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>The magnitude of the force in AC (compression). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(\\sum M_A=0\\): \\(B_y(6.00)=24.0(3.00)+9.00(4.00)=108\\Rightarrow B_y=18.0\\) kN. Then \\(A_y=6.00\\) kN and \\(A_x=-9.00\\) kN.</p><p>AC and BC have slope 3-4-5.</p><p>(b) Joint B, vertical: \\(18.0+\\tfrac45F_{BC}=0\\Rightarrow F_{BC}=-22.5\\) kN.</p><p>(c) Joint B, horizontal: \\(F_{AB}=-\\tfrac35F_{BC}=13.5\\) kN.</p><p>(d) Joint A, vertical: \\(6.00+\\tfrac45F_{AC}=0\\Rightarrow F_{AC}=-7.50\\) kN.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer. (d) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": "<p>Joint A, horizontal: \\(-9.00+13.5+\\tfrac35(-7.50)=0\\). ✓</p>",
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w182-truss",
+     "prompt": "The reaction at B.",
+     "answerTex": "18.0\\ \\text{kN}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "18",
+       "tol": 0.18,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w182-truss",
+     "prompt": "The magnitude of the force in BC (compression).",
+     "answerTex": "22.5\\ \\text{kN (C)}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "22.5",
+       "tol": 0.225,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w182-truss",
+     "prompt": "The magnitude of the force in AB (tension).",
+     "answerTex": "13.5\\ \\text{kN (T)}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "13.5",
+       "tol": 0.135,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 2,
+     "topic": "w182-truss",
+     "prompt": "The magnitude of the force in AC (compression).",
+     "answerTex": "7.50\\ \\text{kN (C)}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "7.5",
+       "tol": 0.075,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 7,
+   "title": "Method of sections",
+   "topics": [
+    "w182-truss"
+   ],
+   "statement": "<p>A truss has bottom-chord joints A, B, C, D, E at \\(x=0,3,6,9,12\\) m (\\(y=0\\)) and top-chord joints F, G, H at \\(x=3,6,9\\) m (\\(y=4\\) m). Members: the bottom chord, FG, GH, the end diagonals AF and HE, the verticals BF, CG, DH, and the diagonals FC and CH. Pin at A, roller at E. Loads: 40.0 kN down at B and 20.0 kN down at C.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The reaction at E. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The magnitude of the force in CD (tension). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The magnitude of the force in CH (tension). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>The magnitude of the force in GH (compression). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(\\sum M_A=0\\): \\(E(12)=40.0(3)+20.0(6)=240\\Rightarrow E=20.0\\) kN.</p><p>Cut through GH, CH and CD and keep the right part (D, E, H).</p><p>(b) Moments about H: \\(20.0(3)=F_{CD}(4)\\Rightarrow F_{CD}=15.0\\) kN, tension.</p><p>(c) Vertical forces: \\(20.0-\\tfrac45F_{CH}=0\\Rightarrow F_{CH}=25.0\\) kN, tension.</p><p>(d) Moments about C: \\(20.0(6)+F_{GH}(4)=0\\Rightarrow F_{GH}=-30.0\\) kN, compression.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer. (d) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": "<p>Keep whichever side of the cut has fewer forces on it. Here the right part carries only the reaction at E.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1,
+     "topic": "w182-truss",
+     "prompt": "The reaction at E.",
+     "answerTex": "20.0\\ \\text{kN}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "20",
+       "tol": 0.2,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w182-truss",
+     "prompt": "The magnitude of the force in CD (tension).",
+     "answerTex": "15.0\\ \\text{kN (T)}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "15",
+       "tol": 0.15,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w182-truss",
+     "prompt": "The magnitude of the force in CH (tension).",
+     "answerTex": "25.0\\ \\text{kN (T)}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "25",
+       "tol": 0.25,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 2,
+     "topic": "w182-truss",
+     "prompt": "The magnitude of the force in GH (compression).",
+     "answerTex": "30.0\\ \\text{kN (C)}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "30",
+       "tol": 0.3,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 5,
+   "title": "A propped beam",
+   "topics": [
+    "w182-frames"
+   ],
+   "statement": "<p>A horizontal beam ABC is pinned to a wall at A(0, 0) and carries a 3.00 kN downward load at C(4.00, 0) m. A strut runs from B(1.50, 0) to a pin D(0, −2.00) m on the wall.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The magnitude of the force in the strut. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The horizontal component of the pin force on the beam at A (to the right is positive). <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The vertical component of the pin force on the beam at A (up is positive). <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>BD is a two-force member of length 2.50 m, with direction ratios 0.6 horizontal and 0.8 vertical.</p><p>(a) \\(\\sum M_A=0\\) for the beam: \\(0.8F_{BD}(1.50)=3.00(4.00)\\Rightarrow F_{BD}=10.0\\) kN, compression.</p><p>On the beam at B: 6.00 kN to the right and 8.00 kN up. (b) \\(A_x=-6.00\\) kN. (c) \\(A_y=3.00-8.00=-5.00\\) kN.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">1</span> method shown and the correct final answer. (c) <span class=\"mpt\">1</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w182-frames",
+     "prompt": "The magnitude of the force in the strut.",
+     "answerTex": "10.0\\ \\text{kN (C)}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "10",
+       "tol": 0.1,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "w182-frames",
+     "prompt": "The horizontal component of the pin force on the beam at A (to the right is positive).",
+     "answerTex": "-6.00\\ \\text{kN}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-6",
+       "tol": 0.06,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "w182-frames",
+     "prompt": "The vertical component of the pin force on the beam at A (up is positive).",
+     "answerTex": "-5.00\\ \\text{kN}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-5",
+       "tol": 0.05,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 7,
+   "title": "Shear and moment in a beam",
+   "topics": [
+    "w182-internal"
+   ],
+   "statement": "<p>A simply supported beam of span 6.00 m carries a uniform load of 4.00 kN/m over its whole length and a 9.00 kN point load 2.00 m from the left support A.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The reaction at A. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The shear force just to the right of the point load. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The distance from A to the point of zero shear. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>The maximum bending moment. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(B=\\dfrac{24.0(3.00)+9.00(2.00)}{6.00}=15.0\\) kN, so \\(A=33.0-15.0=18.0\\) kN.</p><p>(b) \\(V=18.0-4.00(2.00)-9.00=1.00\\) kN.</p><p>(c) Beyond the load, \\(V=1.00-4.00(x-2.00)=0\\Rightarrow x=2.25\\) m.</p><p>(d) \\(M=18.0(2.25)-\\dfrac{4.00(2.25)^2}2-9.00(0.25)=40.50-10.13-2.25=28.1\\) kN·m.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer. (d) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1,
+     "topic": "w182-internal",
+     "prompt": "The reaction at A.",
+     "answerTex": "18.0\\ \\text{kN}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "18",
+       "tol": 0.18,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w182-internal",
+     "prompt": "The shear force just to the right of the point load.",
+     "answerTex": "1.00\\ \\text{kN}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1",
+       "tol": 0.01,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w182-internal",
+     "prompt": "The distance from A to the point of zero shear.",
+     "answerTex": "2.25\\ \\text{m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2.25",
+       "tol": 0.0225,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 2,
+     "topic": "w182-internal",
+     "prompt": "The maximum bending moment.",
+     "answerTex": "28.1\\ \\text{kN·m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "28.125",
+       "tol": 0.281,
+       "unit": "kN·m"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 5,
+   "title": "Designing a tie rod",
+   "topics": [
+    "w182-stress"
+   ],
+   "statement": "<p>A steel tie rod 2.40 m long must carry 45.0 kN in tension. The steel has \\(E=200\\) GPa and yields at 300 MPa, and a factor of safety of 2.00 against yielding is required.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The smallest acceptable cross-sectional area. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The matching diameter of a round rod. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The elongation of the rod at that stress. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(\\sigma_{\\text{allow}}=\\dfrac{300}{2.00}=150\\) MPa. \\(A=\\dfrac{45\\,000}{150}=300\\ \\text{mm}^2\\).</p><p>(b) \\(d=\\sqrt{\\dfrac{4(300)}\\pi}=19.5\\) mm.</p><p>(c) \\(\\delta=\\dfrac{\\sigma L}E=\\dfrac{150(2400)}{200\\,000}=1.80\\) mm.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">1</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w182-stress",
+     "prompt": "The smallest acceptable cross-sectional area.",
+     "answerTex": "300\\ \\text{mm}^2",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "300",
+       "tol": 3.0,
+       "unit": "mm²"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "w182-stress",
+     "prompt": "The matching diameter of a round rod.",
+     "answerTex": "19.5\\ \\text{mm}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "19.5441",
+       "tol": 0.195,
+       "unit": "mm"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w182-stress",
+     "prompt": "The elongation of the rod at that stress.",
+     "answerTex": "1.80\\ \\text{mm}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.8",
+       "tol": 0.018,
+       "unit": "mm"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "marks": 2,
+   "title": "Bolts in shear",
+   "topics": [
+    "w182-stress"
+   ],
+   "statement": "<p>A lap joint is held by two 12.0 mm diameter bolts in single shear and carries 18.0 kN. Find the average shear stress in each bolt.</p>",
+   "solution": "<p>Each bolt carries 9.00 kN on an area of \\(\\tfrac\\pi4(12.0)^2=113.1\\ \\text{mm}^2\\): \\(\\tau=\\dfrac{9000}{113.1}=79.6\\) MPa.</p>",
+   "marking": "<p><span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 2,
+     "topic": "w182-stress",
+     "prompt": "",
+     "answerTex": "79.6\\ \\text{MPa}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "79.5775",
+       "tol": 0.796,
+       "unit": "MPa"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "marks": 3,
+   "title": "A plate on three cables",
+   "topics": [
+    "w182-equil3d"
+   ],
+   "statement": "<p>A uniform horizontal plate, 3.00 m by 2.00 m and weighing 1.50 kN, hangs from three vertical cables at A(0, 0), B(3.00, 0) and C(1.50, 2.00) m, with one corner of the plate at the origin. Find the tension in each cable.</p>",
+   "solution": "<p>The weight acts at the centre, (1.50, 1.00) m.</p><p>Moments about the \\(x\\)-axis: \\(C(2.00)=1.50(1.00)\\Rightarrow C=0.750\\) kN.</p><p>Moments about the \\(y\\)-axis: \\(B(3.00)+C(1.50)=1.50(1.50)\\Rightarrow B=0.375\\) kN. Then \\(A=1.50-0.750-0.375=0.375\\) kN.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w182-equil3d",
+     "prompt": "",
+     "answerTex": "A=B=0.375\\ \\text{kN},\\quad C=0.750\\ \\text{kN}",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "A",
+       "value": "0.375",
+       "tol": 0.00375,
+       "unit": "kN"
+      },
+      {
+       "kind": "number",
+       "label": "B",
+       "value": "0.375",
+       "tol": 0.00375,
+       "unit": "kN"
+      },
+      {
+       "kind": "number",
+       "label": "C",
+       "value": "0.75",
+       "tol": 0.0075,
+       "unit": "kN"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  }
+ ]
+}

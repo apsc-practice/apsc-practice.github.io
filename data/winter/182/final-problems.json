@@ -1,0 +1,575 @@
+{
+ "version": 1,
+ "course": "APSC 182",
+ "scope": "final",
+ "topics": [
+  {
+   "key": "w182-truss",
+   "name": "Trusses"
+  },
+  {
+   "key": "w182-frames",
+   "name": "Frames and machines"
+  },
+  {
+   "key": "w182-internal",
+   "name": "Shear force and bending moment"
+  },
+  {
+   "key": "w182-stress",
+   "name": "Stress and strain"
+  }
+ ],
+ "problems": [
+  {
+   "id": "w182-truss-01",
+   "topic": "w182-truss",
+   "difficulty": 1,
+   "title": "How many members?",
+   "prompt": "<p>A plane truss has 6 joints and is held by a pin and a roller (3 reaction components). How many members must it have to be statically determinate?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "9"
+    }
+   ],
+   "answerTex": "9",
+   "hint": "<p>Each joint gives two equations. For a determinate truss, members + reactions = 2 × joints.</p>",
+   "solution": "<p>\\(m+3=2(6)\\Rightarrow m=9\\).</p>"
+  },
+  {
+   "id": "w182-truss-02",
+   "topic": "w182-truss",
+   "difficulty": 2,
+   "title": "A triangular truss with a vertical load",
+   "prompt": "<p>A truss has joints A(0, 0), B(4.00, 0) and C(2.00, 1.50) m, with a pin at A and a roller at B. A 12.0 kN load acts downward at C. Find the force in member AC and in member AB, and say which is in compression.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "force in AC",
+     "value": "10",
+     "tol": 0.1,
+     "unit": "kN"
+    },
+    {
+     "kind": "number",
+     "label": "force in AB",
+     "value": "8",
+     "tol": 0.08,
+     "unit": "kN"
+    },
+    {
+     "kind": "choice",
+     "label": "In compression",
+     "options": [
+      "AC",
+      "AB",
+      "Both",
+      "Neither"
+     ],
+     "answer": 0
+    }
+   ],
+   "answerTex": "F_{AC}=10.0\\ \\text{kN (C)},\\quad F_{AB}=8.00\\ \\text{kN (T)}",
+   "hint": "<p>By symmetry each reaction is 6.00 kN. Then use the method of joints at A, where AC has slope 3-4-5.</p>",
+   "solution": "<p>Joint A, vertical: \\(6.00+F_{AC}\\left(\\tfrac{1.50}{2.50}\\right)=0\\Rightarrow F_{AC}=-10.0\\) kN, so 10.0 kN in compression.</p><p>Joint A, horizontal: \\(F_{AB}+F_{AC}\\left(\\tfrac{2.00}{2.50}\\right)=0\\Rightarrow F_{AB}=+8.00\\) kN, tension.</p>"
+  },
+  {
+   "id": "w182-truss-03",
+   "topic": "w182-truss",
+   "difficulty": 2,
+   "title": "The same truss with a sideways load",
+   "prompt": "<p>The truss A(0, 0), B(4.00, 0), C(2.00, 1.50) m (pin at A, roller at B) now carries only a 6.00 kN horizontal load at C, to the right. Find the magnitude of the force in each member.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "AC",
+     "value": "3.75",
+     "tol": 0.0375,
+     "unit": "kN"
+    },
+    {
+     "kind": "number",
+     "label": "BC",
+     "value": "3.75",
+     "tol": 0.0375,
+     "unit": "kN"
+    },
+    {
+     "kind": "number",
+     "label": "AB",
+     "value": "3",
+     "tol": 0.03,
+     "unit": "kN"
+    }
+   ],
+   "answerTex": "F_{AC}=3.75\\ \\text{kN (T)},\\quad F_{BC}=3.75\\ \\text{kN (C)},\\quad F_{AB}=3.00\\ \\text{kN (T)}",
+   "hint": "<p>Find the reactions first: the roller at B can only push vertically, so the pin at A takes all of the horizontal load.</p>",
+   "solution": "<p>\\(\\sum M_A=0\\): \\(B_y(4.00)=6.00(1.50)\\Rightarrow B_y=2.25\\) kN up; \\(A_y=-2.25\\) kN; \\(A_x=-6.00\\) kN.</p><p>Joint B: \\(2.25+0.6F_{BC}=0\\Rightarrow F_{BC}=-3.75\\) kN (compression). \\(F_{AB}=-0.8F_{BC}=3.00\\) kN (tension).</p><p>Joint A: \\(-2.25+0.6F_{AC}=0\\Rightarrow F_{AC}=3.75\\) kN (tension).</p>"
+  },
+  {
+   "id": "w182-truss-04",
+   "topic": "w182-truss",
+   "difficulty": 3,
+   "title": "Method of sections",
+   "prompt": "<p>A truss has bottom-chord joints A, B, C, D, E at \\(x=0,3,6,9,12\\) m (all at \\(y=0\\)) and top-chord joints F, G, H at \\(x=3,6,9\\) m (\\(y=4\\) m). Its members are the bottom chord, the top chord FG and GH, the end diagonals AF and HE, the verticals BF, CG and DH, and the diagonals FC and CH. There is a pin at A and a roller at E. Loads of 20.0 kN act downward at B, C and D. Find the magnitude of the force in FG, in BC and in FC.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "FG",
+     "value": "30",
+     "tol": 0.3,
+     "unit": "kN"
+    },
+    {
+     "kind": "number",
+     "label": "BC",
+     "value": "22.5",
+     "tol": 0.225,
+     "unit": "kN"
+    },
+    {
+     "kind": "number",
+     "label": "FC",
+     "value": "12.5",
+     "tol": 0.125,
+     "unit": "kN"
+    }
+   ],
+   "answerTex": "F_{FG}=30.0\\ \\text{kN (C)},\\quad F_{BC}=22.5\\ \\text{kN (T)},\\quad F_{FC}=12.5\\ \\text{kN (T)}",
+   "hint": "<p>Each reaction is 30.0 kN. Cut through FG, FC and BC and keep the left part (joints A, B, F). Take moments about the point where two of the cut members meet.</p>",
+   "solution": "<p>Moments about C (FC and BC pass through it): \\(30.0(6)-20.0(3)+F_{FG}(4)=0\\Rightarrow F_{FG}=-30.0\\) kN, compression.</p><p>Moments about F: \\(30.0(3)-F_{BC}(4)=0\\Rightarrow F_{BC}=22.5\\) kN, tension.</p><p>Vertical forces: \\(30.0-20.0-\\tfrac45F_{FC}=0\\Rightarrow F_{FC}=12.5\\) kN, tension.</p><p>Check horizontally: \\(-30.0+22.5+\\tfrac35(12.5)=0\\). ✓</p>"
+  },
+  {
+   "id": "w182-truss-05",
+   "topic": "w182-truss",
+   "difficulty": 2,
+   "title": "Zero-force members",
+   "prompt": "<p>Two members that are not in line meet at a joint. There is no external load or support at that joint. What can you say about them?</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "options": [
+      "Both carry zero force",
+      "They carry equal tensions",
+      "One is in tension and the other in compression",
+      "Nothing without the rest of the truss"
+     ],
+     "answer": 0
+    }
+   ],
+   "answerTex": "\\text{both are zero-force members}",
+   "hint": "<p>Write \\(\\sum F=0\\) for the joint along the direction perpendicular to one of the members.</p>",
+   "solution": "<p>Perpendicular to the first member, only the second has a component, so it must be zero. With that gone, the first must be zero too. Spotting such joints before starting saves work.</p>"
+  },
+  {
+   "id": "w182-frames-01",
+   "topic": "w182-frames",
+   "difficulty": 2,
+   "title": "A beam propped by a strut",
+   "prompt": "<p>A horizontal beam ABC is pinned to a wall at A(0, 0) and carries a 4.00 kN downward load at C(3.00, 0) m. A strut runs from B(2.00, 0) to a pin D(0, −1.50) m on the wall. Find the force in the strut, and the horizontal and vertical components of the pin force on the beam at A (right and up are positive).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "strut",
+     "value": "10",
+     "tol": 0.1,
+     "unit": "kN"
+    },
+    {
+     "kind": "number",
+     "label": "A<sub>x</sub>",
+     "value": "-8",
+     "tol": 0.08,
+     "unit": "kN"
+    },
+    {
+     "kind": "number",
+     "label": "A<sub>y</sub>",
+     "value": "-2",
+     "tol": 0.02,
+     "unit": "kN"
+    }
+   ],
+   "answerTex": "F_{BD}=10.0\\ \\text{kN (C)},\\quad A_x=-8.00\\ \\text{kN},\\quad A_y=-2.00\\ \\text{kN}",
+   "hint": "<p>The strut is pinned at both ends with no load between, so it is a two-force member: its force acts along BD. Take moments about A for the beam.</p>",
+   "solution": "<p>BD has length 2.50 m; its vertical direction ratio is \\(\\tfrac{1.50}{2.50}=0.6\\).</p><p>\\(\\sum M_A=0\\): \\(0.6F_{BD}(2.00)=4.00(3.00)\\Rightarrow F_{BD}=10.0\\) kN, pushing up and to the right on the beam (compression).</p><p>On the beam at B: 8.00 kN right, 6.00 kN up. So \\(A_x=-8.00\\) kN and \\(A_y=4.00-6.00=-2.00\\) kN: the wall pin pulls the beam left and down.</p>"
+  },
+  {
+   "id": "w182-frames-02",
+   "topic": "w182-frames",
+   "difficulty": 2,
+   "title": "A pair of pliers",
+   "prompt": "<p>The handles of a pair of pliers are squeezed with 80.0 N, 150 mm from the pivot. The jaws grip a wire 30.0 mm from the pivot. Find the force on the wire and the force on the pivot pin.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "force on the wire",
+     "value": "400",
+     "tol": 4.0,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "force on the pin",
+     "value": "480",
+     "tol": 4.8,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "400\\ \\text{N},\\quad480\\ \\text{N}",
+   "hint": "<p>Take one handle as a free body: the hand force, the wire force and the pin force. Moments about the pin give the wire force.</p>",
+   "solution": "<p>\\(80.0(150)=F(30.0)\\Rightarrow F=400\\) N: a mechanical advantage of 5.</p><p>The hand force and the wire force act on opposite sides of the pin in the same direction, so the pin carries \\(80.0+400=480\\) N.</p>"
+  },
+  {
+   "id": "w182-frames-03",
+   "topic": "w182-frames",
+   "difficulty": 3,
+   "title": "An A-frame with a tie",
+   "prompt": "<p>Two legs AC and BC are pinned together at C(1.00, 2.00) m and stand on a smooth floor at A(0, 0) and B(2.00, 0). A horizontal tie joins the midpoints of the legs, D(0.500, 1.00) and E(1.50, 1.00). A 1.20 kN load acts downward on the pin at C. Find the tension in the tie and the magnitude of the force the pin at C exerts on leg AC.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "tie",
+     "value": "0.6",
+     "tol": 0.006,
+     "unit": "kN"
+    },
+    {
+     "kind": "number",
+     "label": "pin force on AC",
+     "value": "0.848528",
+     "tol": 0.00849,
+     "unit": "kN"
+    }
+   ],
+   "answerTex": "T=0.600\\ \\text{kN},\\quad C=0.849\\ \\text{kN}",
+   "hint": "<p>The floor is smooth, so each foot has a vertical reaction only: 0.600 kN by symmetry. Then isolate leg AC and take moments about C.</p>",
+   "solution": "<p>Leg AC: about C, the floor reaction has a lever arm of 1.00 m and the tie has a lever arm of 1.00 m.</p><p>\\(0.600(1.00)=T(1.00)\\Rightarrow T=0.600\\) kN, tension.</p><p>Forces on AC: \\(C_x=-T=-0.600\\) kN and \\(C_y=-0.600\\) kN. Magnitude \\(=\\sqrt{0.600^2+0.600^2}=0.849\\) kN.</p>"
+  },
+  {
+   "id": "w182-frames-04",
+   "topic": "w182-frames",
+   "difficulty": 2,
+   "title": "A block and tackle",
+   "prompt": "<p>A block and tackle supports a 1800 N load on four segments of one continuous rope. Ignoring friction and the weight of the pulleys, find the pull needed on the rope, and how much rope must be pulled to raise the load 0.500 m.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "pull",
+     "value": "450",
+     "tol": 4.5,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "rope pulled",
+     "value": "2",
+     "tol": 0.02,
+     "unit": "m"
+    }
+   ],
+   "answerTex": "450\\ \\text{N},\\quad2.00\\ \\text{m}",
+   "hint": "<p>Cut through the four supporting segments. One frictionless rope has the same tension everywhere.</p>",
+   "solution": "<p>\\(4T=1800\\Rightarrow T=450\\) N. Each of the four segments must shorten by 0.500 m, so 2.00 m of rope is pulled. Work in equals work out: \\(450(2.00)=1800(0.500)\\).</p>"
+  },
+  {
+   "id": "w182-internal-01",
+   "topic": "w182-internal",
+   "difficulty": 1,
+   "title": "A central point load",
+   "prompt": "<p>A simply supported beam of span 6.00 m carries a 12.0 kN point load at mid-span. Find the largest shear force and the largest bending moment.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "maximum shear",
+     "value": "6",
+     "tol": 0.06,
+     "unit": "kN"
+    },
+    {
+     "kind": "number",
+     "label": "maximum moment",
+     "value": "18",
+     "tol": 0.18,
+     "unit": "kN·m"
+    }
+   ],
+   "answerTex": "V_{\\max}=6.00\\ \\text{kN},\\quad M_{\\max}=18.0\\ \\text{kN·m}",
+   "hint": "<p>Each reaction is half the load. The moment is largest under the load.</p>",
+   "solution": "<p>\\(V=\\tfrac{12.0}2=6.00\\) kN on either side. \\(M_{\\max}=6.00(3.00)=18.0\\) kN·m (that is \\(PL/4\\)).</p>"
+  },
+  {
+   "id": "w182-internal-02",
+   "topic": "w182-internal",
+   "difficulty": 2,
+   "title": "A uniform load",
+   "prompt": "<p>A simply supported beam of span 5.00 m carries a uniform load of 4.00 kN/m. Find the largest shear force and the largest bending moment.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "maximum shear",
+     "value": "10",
+     "tol": 0.1,
+     "unit": "kN"
+    },
+    {
+     "kind": "number",
+     "label": "maximum moment",
+     "value": "12.5",
+     "tol": 0.125,
+     "unit": "kN·m"
+    }
+   ],
+   "answerTex": "V_{\\max}=10.0\\ \\text{kN},\\quad M_{\\max}=12.5\\ \\text{kN·m}",
+   "hint": "<p>The shear is largest at the supports and zero at mid-span, which is where the moment peaks.</p>",
+   "solution": "<p>\\(V_{\\max}=\\dfrac{wL}2=10.0\\) kN. \\(M_{\\max}=\\dfrac{wL^2}8=\\dfrac{4.00(25.0)}8=12.5\\) kN·m.</p>"
+  },
+  {
+   "id": "w182-internal-03",
+   "topic": "w182-internal",
+   "difficulty": 2,
+   "title": "Shear and moment at a section",
+   "prompt": "<p>An 8.00 m beam is pinned at A (\\(x=0\\)) and on a roller at B (\\(x=8.00\\) m). It carries 10.0 kN at \\(x=2.00\\) m and 6.00 kN at \\(x=6.00\\) m. Find the shear force and bending moment at \\(x=4.00\\) m. Use the convention that upward force on the left of the cut gives positive shear.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "shear",
+     "value": "-1",
+     "tol": 0.01,
+     "unit": "kN"
+    },
+    {
+     "kind": "number",
+     "label": "moment",
+     "value": "16",
+     "tol": 0.16,
+     "unit": "kN·m"
+    }
+   ],
+   "answerTex": "V=-1.00\\ \\text{kN},\\quad M=16.0\\ \\text{kN·m}",
+   "hint": "<p>Find the reaction at A, cut at \\(x=4.00\\) m and keep the left piece.</p>",
+   "solution": "<p>\\(B=\\dfrac{10.0(2.00)+6.00(6.00)}{8.00}=7.00\\) kN, \\(A=9.00\\) kN.</p><p>Left piece: \\(V=9.00-10.0=-1.00\\) kN. \\(M=9.00(4.00)-10.0(2.00)=16.0\\) kN·m.</p>"
+  },
+  {
+   "id": "w182-internal-04",
+   "topic": "w182-internal",
+   "difficulty": 2,
+   "title": "Inside a cantilever",
+   "prompt": "<p>A 3.00 m cantilever carries 2.00 kN/m along its length and 5.00 kN at the free end. Find the magnitude of the shear force and of the bending moment at a section 1.00 m from the free end.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "shear",
+     "value": "7",
+     "tol": 0.07,
+     "unit": "kN"
+    },
+    {
+     "kind": "number",
+     "label": "moment",
+     "value": "6",
+     "tol": 0.06,
+     "unit": "kN·m"
+    }
+   ],
+   "answerTex": "V=7.00\\ \\text{kN},\\quad M=6.00\\ \\text{kN·m}",
+   "hint": "<p>Cut the beam and keep the free-end piece, which has no reactions on it.</p>",
+   "solution": "<p>On the 1.00 m piece: 5.00 kN at the tip and 2.00 kN of distributed load centred 0.500 m from the cut.</p><p>\\(V=5.00+2.00=7.00\\) kN. \\(M=5.00(1.00)+2.00(0.500)=6.00\\) kN·m.</p>"
+  },
+  {
+   "id": "w182-internal-05",
+   "topic": "w182-internal",
+   "difficulty": 3,
+   "title": "Where the moment peaks",
+   "prompt": "<p>A simply supported beam of span 6.00 m carries 3.00 kN/m over its left half only. Find the distance from the left support to the point of maximum bending moment, and that moment.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "position",
+     "value": "2.25",
+     "tol": 0.0225,
+     "unit": "m"
+    },
+    {
+     "kind": "number",
+     "label": "maximum moment",
+     "value": "7.59375",
+     "tol": 0.0759,
+     "unit": "kN·m"
+    }
+   ],
+   "answerTex": "x=2.25\\ \\text{m},\\quad M_{\\max}=7.59\\ \\text{kN·m}",
+   "hint": "<p>The moment is largest where the shear passes through zero. Write \\(V(x)\\) in the loaded region.</p>",
+   "solution": "<p>Total load 9.00 kN at 1.50 m: \\(B=\\dfrac{9.00(1.50)}{6.00}=2.25\\) kN, \\(A=6.75\\) kN.</p><p>\\(V=6.75-3.00x=0\\Rightarrow x=2.25\\) m.</p><p>\\(M=6.75(2.25)-\\dfrac{3.00(2.25)^2}2=15.19-7.59=7.59\\) kN·m.</p>"
+  },
+  {
+   "id": "w182-internal-06",
+   "topic": "w182-internal",
+   "difficulty": 2,
+   "title": "Shear and moment are linked",
+   "prompt": "<p>At a point along a beam where the shear force passes through zero, the bending moment is:</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "options": [
+      "A local maximum or minimum",
+      "Zero",
+      "Changing fastest",
+      "Equal to the reaction"
+     ],
+     "answer": 0
+    }
+   ],
+   "answerTex": "\\text{a local maximum or minimum}",
+   "hint": "<p>\\(\\dfrac{dM}{dx}=V\\).</p>",
+   "solution": "<p>The shear is the slope of the moment diagram. Where the slope is zero the moment has a turning point. That is how the critical section of a beam is found.</p>"
+  },
+  {
+   "id": "w182-stress-01",
+   "topic": "w182-stress",
+   "difficulty": 1,
+   "title": "Normal stress in a rod",
+   "prompt": "<p>A 12.0 mm diameter rod carries a tensile force of 20.0 kN. Find the normal stress.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "176.839",
+     "tol": 1.77,
+     "unit": "MPa"
+    }
+   ],
+   "answerTex": "\\sigma=177\\ \\text{MPa}",
+   "hint": "<p>\\(\\sigma=F/A\\). With newtons and square millimetres the answer is in MPa.</p>",
+   "solution": "<p>\\(A=\\tfrac\\pi4(12.0)^2=113.1\\ \\text{mm}^2\\). \\(\\sigma=\\dfrac{20\\,000}{113.1}=177\\) MPa.</p>"
+  },
+  {
+   "id": "w182-stress-02",
+   "topic": "w182-stress",
+   "difficulty": 2,
+   "title": "Stress, strain and stretch",
+   "prompt": "<p>An aluminium bar (\\(E=70.0\\) GPa) with a 25.0 mm by 10.0 mm cross-section and a length of 1.50 m carries 40.0 kN in tension. Find the stress, the strain and the elongation.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "stress",
+     "value": "160",
+     "tol": 1.6,
+     "unit": "MPa"
+    },
+    {
+     "kind": "number",
+     "label": "strain",
+     "value": "0.00228571",
+     "tol": 2.29e-05
+    },
+    {
+     "kind": "number",
+     "label": "elongation",
+     "value": "3.42857",
+     "tol": 0.0343,
+     "unit": "mm"
+    }
+   ],
+   "answerTex": "\\sigma=160\\ \\text{MPa},\\quad\\varepsilon=2.29\\times10^{-3},\\quad\\delta=3.43\\ \\text{mm}",
+   "hint": "<p>\\(\\sigma=F/A\\), \\(\\varepsilon=\\sigma/E\\), \\(\\delta=\\varepsilon L\\).</p>",
+   "solution": "<p>\\(\\sigma=\\dfrac{40\\,000}{250}=160\\) MPa. \\(\\varepsilon=\\dfrac{160}{70\\,000}=2.29\\times10^{-3}\\). \\(\\delta=2.29\\times10^{-3}(1500)=3.43\\) mm.</p>"
+  },
+  {
+   "id": "w182-stress-03",
+   "topic": "w182-stress",
+   "difficulty": 2,
+   "title": "Sizing a rod with a factor of safety",
+   "prompt": "<p>A rod must carry 50.0 kN in tension. The steel yields at 250 MPa and a factor of safety of 2.50 is required. Find the smallest acceptable diameter.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "25.2313",
+     "tol": 0.252,
+     "unit": "mm"
+    }
+   ],
+   "answerTex": "d=25.2\\ \\text{mm}",
+   "hint": "<p>Allowable stress = yield stress ÷ factor of safety. Then \\(A=F/\\sigma_{\\text{allow}}\\).</p>",
+   "solution": "<p>\\(\\sigma_{\\text{allow}}=\\dfrac{250}{2.50}=100\\) MPa. \\(A=\\dfrac{50\\,000}{100}=500\\ \\text{mm}^2\\).</p><p>\\(d=\\sqrt{\\dfrac{4(500)}\\pi}=25.2\\) mm.</p>"
+  },
+  {
+   "id": "w182-stress-04",
+   "topic": "w182-stress",
+   "difficulty": 2,
+   "title": "Shear stress in a pin",
+   "prompt": "<p>A 10.0 mm diameter pin carries 6.00 kN. Find the average shear stress if the pin is in single shear, and if it is in double shear.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "single shear",
+     "value": "76.3944",
+     "tol": 0.764,
+     "unit": "MPa"
+    },
+    {
+     "kind": "number",
+     "label": "double shear",
+     "value": "38.1972",
+     "tol": 0.382,
+     "unit": "MPa"
+    }
+   ],
+   "answerTex": "76.4\\ \\text{MPa},\\quad38.2\\ \\text{MPa}",
+   "hint": "<p>\\(\\tau=V/A\\). In double shear the load is shared by two cross-sections of the pin.</p>",
+   "solution": "<p>\\(A=\\tfrac\\pi4(10.0)^2=78.5\\ \\text{mm}^2\\). Single shear: \\(\\dfrac{6000}{78.5}=76.4\\) MPa. Double shear: half of that, 38.2 MPa.</p>"
+  },
+  {
+   "id": "w182-stress-05",
+   "topic": "w182-stress",
+   "difficulty": 3,
+   "title": "A stepped bar",
+   "prompt": "<p>A steel bar (\\(E=200\\) GPa) has two segments in line: AB is 0.600 m long with area 400 mm², and BC is 0.300 m long with area 200 mm². It carries 30.0 kN in tension. Find the total elongation and the largest stress.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "elongation",
+     "value": "0.45",
+     "tol": 0.0045,
+     "unit": "mm"
+    },
+    {
+     "kind": "number",
+     "label": "largest stress",
+     "value": "150",
+     "tol": 1.5,
+     "unit": "MPa"
+    }
+   ],
+   "answerTex": "\\delta=0.450\\ \\text{mm},\\quad\\sigma_{\\max}=150\\ \\text{MPa}",
+   "hint": "<p>The force is the same in both segments. Add \\(\\delta=\\dfrac{FL}{AE}\\) for each.</p>",
+   "solution": "<p>AB: \\(\\dfrac{30\\,000(600)}{400(200\\,000)}=0.225\\) mm. BC: \\(\\dfrac{30\\,000(300)}{200(200\\,000)}=0.225\\) mm. Total 0.450 mm.</p><p>The thinner segment has the larger stress: \\(\\dfrac{30\\,000}{200}=150\\) MPa.</p>"
+  },
+  {
+   "id": "w182-stress-06",
+   "topic": "w182-stress",
+   "difficulty": 2,
+   "title": "Modulus from a tensile test",
+   "prompt": "<p>A test specimen has a diameter of 10.0 mm and a gauge length of 50.0 mm. Under a load of 15.7 kN the gauge length grows by 0.0500 mm. Find the stress and Young\\u2019s modulus.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "stress",
+     "value": "199.899",
+     "tol": 2.0,
+     "unit": "MPa"
+    },
+    {
+     "kind": "number",
+     "label": "modulus",
+     "value": "199.899",
+     "tol": 2.0,
+     "unit": "GPa"
+    }
+   ],
+   "answerTex": "\\sigma=200\\ \\text{MPa},\\quad E=200\\ \\text{GPa}",
+   "hint": "<p>\\(E=\\sigma/\\varepsilon\\), with \\(\\varepsilon=\\delta/L\\).</p>",
+   "solution": "<p>\\(\\sigma=\\dfrac{15\\,700}{78.5}=200\\) MPa. \\(\\varepsilon=\\dfrac{0.0500}{50.0}=1.00\\times10^{-3}\\). \\(E=\\dfrac{200}{1.00\\times10^{-3}}=2.00\\times10^5\\) MPa \\(=200\\) GPa.</p>"
+  }
+ ]
+}

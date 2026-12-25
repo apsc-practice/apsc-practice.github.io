@@ -1,0 +1,581 @@
+{
+ "version": 1,
+ "course": "APSC 182",
+ "scope": "mid",
+ "topics": [
+  {
+   "key": "w182-forces",
+   "name": "Force vectors and resultants"
+  },
+  {
+   "key": "w182-moments",
+   "name": "Moments and couples"
+  },
+  {
+   "key": "w182-equil2d",
+   "name": "Equilibrium in two dimensions"
+  },
+  {
+   "key": "w182-equil3d",
+   "name": "Equilibrium in three dimensions"
+  }
+ ],
+ "problems": [
+  {
+   "id": "w182-forces-01",
+   "topic": "w182-forces",
+   "difficulty": 1,
+   "title": "Components of a force",
+   "prompt": "<p>A 500 N force acts at 35.0° above the positive \\(x\\)-axis. Find its \\(x\\) and \\(y\\) components.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "F<sub>x</sub>",
+     "value": "409.576",
+     "tol": 4.1,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "F<sub>y</sub>",
+     "value": "286.788",
+     "tol": 2.87,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "F_x=410\\ \\text{N},\\quad F_y=287\\ \\text{N}",
+   "hint": "<p>\\(F_x=F\\cos\\theta\\), \\(F_y=F\\sin\\theta\\), with \\(\\theta\\) measured from the \\(x\\)-axis.</p>",
+   "solution": "<p>\\(F_x=500\\cos35.0°=410\\) N. \\(F_y=500\\sin35.0°=287\\) N.</p>"
+  },
+  {
+   "id": "w182-forces-02",
+   "topic": "w182-forces",
+   "difficulty": 2,
+   "title": "Two forces at right angles",
+   "prompt": "<p>A 300 N force acts at 20.0° and a 400 N force acts at 110.0°, both measured counterclockwise from the \\(+x\\) axis. Find the magnitude and direction of their resultant.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "magnitude",
+     "value": "500",
+     "tol": 5.0,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "direction from +x",
+     "value": "73.1301",
+     "tol": 0.731,
+     "unit": "°"
+    }
+   ],
+   "answerTex": "R=500\\ \\text{N at }73.1°",
+   "hint": "<p>The two forces are 90° apart, so the magnitude is a 3-4-5 triangle. For the angle, add components.</p>",
+   "solution": "<p>\\(R_x=300\\cos20°+400\\cos110°=281.9-136.8=145.1\\) N. \\(R_y=300\\sin20°+400\\sin110°=102.6+375.9=478.5\\) N.</p><p>\\(R=\\sqrt{145.1^2+478.5^2}=500\\) N at \\(\\tan^{-1}\\dfrac{478.5}{145.1}=73.1°\\).</p>"
+  },
+  {
+   "id": "w182-forces-03",
+   "topic": "w182-forces",
+   "difficulty": 2,
+   "title": "Three forces on a bracket",
+   "prompt": "<p>Three forces act at a point: 200 N along \\(+x\\), 150 N at 120° from \\(+x\\), and 100 N straight down. Find the magnitude of the resultant and its angle above the \\(+x\\) axis.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "magnitude",
+     "value": "128.527",
+     "tol": 1.29,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "angle",
+     "value": "13.454",
+     "tol": 0.135,
+     "unit": "°"
+    }
+   ],
+   "answerTex": "R=129\\ \\text{N at }13.5°",
+   "hint": "<p>Resolve each force into components, add the columns, then recombine.</p>",
+   "solution": "<p>\\(R_x=200+150\\cos120°+0=125.0\\) N. \\(R_y=0+150\\sin120°-100=29.9\\) N.</p><p>\\(R=\\sqrt{125.0^2+29.9^2}=129\\) N at \\(\\tan^{-1}\\dfrac{29.9}{125.0}=13.5°\\).</p>"
+  },
+  {
+   "id": "w182-forces-04",
+   "topic": "w182-forces",
+   "difficulty": 2,
+   "title": "A force along a line in space",
+   "prompt": "<p>A 900 N force is directed from A(0, 0, 0) toward B(2, −3, 6) m. Find its Cartesian components.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "F<sub>x</sub>",
+     "value": "257.143",
+     "tol": 2.57,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "F<sub>y</sub>",
+     "value": "-385.714",
+     "tol": 3.86,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "F<sub>z</sub>",
+     "value": "771.429",
+     "tol": 7.71,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "\\mathbf F=\\langle257,\\ -386,\\ 771\\rangle\\ \\text{N}",
+   "hint": "<p>\\(\\mathbf F=F\\,\\mathbf u_{AB}\\), where \\(\\mathbf u_{AB}\\) is the position vector from A to B divided by its length.</p>",
+   "solution": "<p>\\(\\mathbf r_{AB}=\\langle2,-3,6\\rangle\\) m, length \\(\\sqrt{4+9+36}=7\\) m.</p><p>\\(\\mathbf F=900\\left\\langle\\tfrac27,-\\tfrac37,\\tfrac67\\right\\rangle=\\langle257,-386,771\\rangle\\) N.</p>"
+  },
+  {
+   "id": "w182-forces-05",
+   "topic": "w182-forces",
+   "difficulty": 3,
+   "title": "Magnitude, direction angle and projection",
+   "prompt": "<p>A force is \\(\\mathbf F=\\langle60,-30,20\\rangle\\) N. Find its magnitude, the angle it makes with the \\(x\\)-axis, and its component along the line with direction \\(\\langle1,2,2\\rangle\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "magnitude",
+     "value": "70",
+     "tol": 0.7,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "angle with the x-axis",
+     "value": "31.0027",
+     "tol": 0.31,
+     "unit": "°"
+    },
+    {
+     "kind": "number",
+     "label": "component along the line",
+     "value": "13.3333",
+     "tol": 0.133,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "F=70.0\\ \\text{N},\\quad\\alpha=31.0°,\\quad13.3\\ \\text{N}",
+   "hint": "<p>\\(\\cos\\alpha=F_x/F\\). The component along a line is the dot product with the line\\u2019s unit vector.</p>",
+   "solution": "<p>\\(F=\\sqrt{3600+900+400}=70.0\\) N. \\(\\alpha=\\cos^{-1}\\dfrac{60}{70}=31.0°\\).</p><p>Unit vector of the line: \\(\\tfrac13\\langle1,2,2\\rangle\\). Component: \\(\\dfrac{60-60+40}3=13.3\\) N.</p>"
+  },
+  {
+   "id": "w182-moments-01",
+   "topic": "w182-moments",
+   "difficulty": 1,
+   "title": "Moment of a force on a wrench",
+   "prompt": "<p>A 250 N force is applied at right angles to a wrench, 0.400 m from the bolt. Find the moment about the bolt.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "100",
+     "tol": 1.0,
+     "unit": "N·m"
+    }
+   ],
+   "answerTex": "M=100\\ \\text{N·m}",
+   "hint": "<p>\\(M=Fd\\), with \\(d\\) the perpendicular distance from the point to the line of action.</p>",
+   "solution": "<p>\\(M=250(0.400)=100\\) N·m.</p>"
+  },
+  {
+   "id": "w182-moments-02",
+   "topic": "w182-moments",
+   "difficulty": 2,
+   "title": "Moment of an inclined force",
+   "prompt": "<p>A 400 N force at 30.0° above the horizontal acts at the point (3.00, 2.00) m. Find its moment about the origin, counterclockwise positive.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "-92.8203",
+     "tol": 0.928,
+     "unit": "N·m"
+    }
+   ],
+   "answerTex": "M_O=-92.8\\ \\text{N·m (clockwise)}",
+   "hint": "<p>Split the force into components and use \\(M_O=xF_y-yF_x\\).</p>",
+   "solution": "<p>\\(F_x=400\\cos30°=346.4\\) N, \\(F_y=200\\) N.</p><p>\\(M_O=3.00(200)-2.00(346.4)=600-692.8=-92.8\\) N·m. Negative means clockwise.</p>"
+  },
+  {
+   "id": "w182-moments-03",
+   "topic": "w182-moments",
+   "difficulty": 2,
+   "title": "A couple",
+   "prompt": "<p>Two parallel 150 N forces in opposite directions act 0.600 m apart. Find the moment of the couple. What pair of forces 0.200 m apart would give the same couple?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "moment",
+     "value": "90",
+     "tol": 0.9,
+     "unit": "N·m"
+    },
+    {
+     "kind": "number",
+     "label": "forces 0.200 m apart",
+     "value": "450",
+     "tol": 4.5,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "M=90.0\\ \\text{N·m},\\quad450\\ \\text{N}",
+   "hint": "<p>A couple has moment \\(Fd\\), the same about every point.</p>",
+   "solution": "<p>\\(M=150(0.600)=90.0\\) N·m. For \\(d=0.200\\) m: \\(F=\\dfrac{90.0}{0.200}=450\\) N.</p>"
+  },
+  {
+   "id": "w182-moments-04",
+   "topic": "w182-moments",
+   "difficulty": 2,
+   "title": "Replacing parallel forces by one",
+   "prompt": "<p>Three vertical forces act on a horizontal bar: 100 N down at \\(x=1.00\\) m, 200 N down at \\(x=3.00\\) m and 150 N up at \\(x=4.00\\) m. Find the magnitude of the resultant (it acts downward) and the \\(x\\) position where it acts.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "resultant",
+     "value": "150",
+     "tol": 1.5,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "position",
+     "value": "0.666667",
+     "tol": 0.00667,
+     "unit": "m"
+    }
+   ],
+   "answerTex": "R=150\\ \\text{N down at }x=0.667\\ \\text{m}",
+   "hint": "<p>The resultant must have the same total force and the same moment about any point. Take moments about \\(x=0\\).</p>",
+   "solution": "<p>\\(R=100+200-150=150\\) N down.</p><p>Moments about the origin (clockwise as positive): \\(100(1.00)+200(3.00)-150(4.00)=100\\) N·m. So \\(150\\,\\bar x=100\\), \\(\\bar x=0.667\\) m.</p>"
+  },
+  {
+   "id": "w182-moments-05",
+   "topic": "w182-moments",
+   "difficulty": 3,
+   "title": "A moment in three dimensions",
+   "prompt": "<p>A force \\(\\mathbf F=\\langle0,50,-20\\rangle\\) N acts at the point with position vector \\(\\mathbf r=\\langle2,0,1\\rangle\\) m. Find the moment about the origin, \\(\\mathbf M=\\mathbf r\\times\\mathbf F\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "M<sub>x</sub>",
+     "value": "-50",
+     "tol": 0.5,
+     "unit": "N·m"
+    },
+    {
+     "kind": "number",
+     "label": "M<sub>y</sub>",
+     "value": "40",
+     "tol": 0.4,
+     "unit": "N·m"
+    },
+    {
+     "kind": "number",
+     "label": "M<sub>z</sub>",
+     "value": "100",
+     "tol": 1.0,
+     "unit": "N·m"
+    }
+   ],
+   "answerTex": "\\mathbf M=\\langle-50,\\ 40,\\ 100\\rangle\\ \\text{N·m}",
+   "hint": "<p>Expand the cross product as a determinant with rows \\(\\mathbf i,\\mathbf j,\\mathbf k\\); \\(r_x,r_y,r_z\\); \\(F_x,F_y,F_z\\).</p>",
+   "solution": "<p>\\(M_x=r_yF_z-r_zF_y=0-1(50)=-50\\). \\(M_y=r_zF_x-r_xF_z=0-2(-20)=40\\). \\(M_z=r_xF_y-r_yF_x=2(50)-0=100\\).</p>"
+  },
+  {
+   "id": "w182-moments-06",
+   "topic": "w182-moments",
+   "difficulty": 2,
+   "title": "A triangular distributed load",
+   "prompt": "<p>A distributed load on a 6.00 m beam increases linearly from zero at the left end to 3.00 kN/m at the right end. Find the magnitude of the equivalent single force and its distance from the left end.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "force",
+     "value": "9",
+     "tol": 0.09,
+     "unit": "kN"
+    },
+    {
+     "kind": "number",
+     "label": "distance from the left end",
+     "value": "4",
+     "tol": 0.04,
+     "unit": "m"
+    }
+   ],
+   "answerTex": "9.00\\ \\text{kN at }4.00\\ \\text{m}",
+   "hint": "<p>The equivalent force is the area under the load diagram, acting through its centroid. A triangle\\u2019s centroid is two thirds of the way toward the tall end.</p>",
+   "solution": "<p>Area: \\(\\tfrac12(6.00)(3.00)=9.00\\) kN. Centroid: \\(\\tfrac23(6.00)=4.00\\) m from the left end.</p>"
+  },
+  {
+   "id": "w182-equil2d-01",
+   "topic": "w182-equil2d",
+   "difficulty": 1,
+   "title": "A simply supported beam",
+   "prompt": "<p>A 6.00 m beam has a pin at A (left end) and a roller at B (right end). A 12.0 kN load acts 2.00 m from A. Find the reactions.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "at A",
+     "value": "8",
+     "tol": 0.08,
+     "unit": "kN"
+    },
+    {
+     "kind": "number",
+     "label": "at B",
+     "value": "4",
+     "tol": 0.04,
+     "unit": "kN"
+    }
+   ],
+   "answerTex": "A=8.00\\ \\text{kN},\\quad B=4.00\\ \\text{kN}",
+   "hint": "<p>Take moments about A to find B, then sum the vertical forces.</p>",
+   "solution": "<p>\\(\\sum M_A=0\\): \\(B(6.00)=12.0(2.00)\\Rightarrow B=4.00\\) kN. \\(A=12.0-4.00=8.00\\) kN. The support nearer the load takes more.</p>"
+  },
+  {
+   "id": "w182-equil2d-02",
+   "topic": "w182-equil2d",
+   "difficulty": 2,
+   "title": "A distributed load and a point load",
+   "prompt": "<p>An 8.00 m beam, pinned at A and on a roller at B, carries a uniform load of 3.00 kN/m over its whole length and a 10.0 kN point load 6.00 m from A. Find the reactions.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "at A",
+     "value": "14.5",
+     "tol": 0.145,
+     "unit": "kN"
+    },
+    {
+     "kind": "number",
+     "label": "at B",
+     "value": "19.5",
+     "tol": 0.195,
+     "unit": "kN"
+    }
+   ],
+   "answerTex": "A=14.5\\ \\text{kN},\\quad B=19.5\\ \\text{kN}",
+   "hint": "<p>Replace the uniform load by its resultant, 24.0 kN at mid-span, for the equilibrium equations.</p>",
+   "solution": "<p>\\(\\sum M_A=0\\): \\(B(8.00)=24.0(4.00)+10.0(6.00)=156\\Rightarrow B=19.5\\) kN.</p><p>\\(A=24.0+10.0-19.5=14.5\\) kN.</p>"
+  },
+  {
+   "id": "w182-equil2d-03",
+   "topic": "w182-equil2d",
+   "difficulty": 2,
+   "title": "Reactions at a built-in end",
+   "prompt": "<p>A 3.00 m cantilever carries a uniform load of 2.00 kN/m and a 5.00 kN point load at its free end. Find the vertical reaction and the moment at the wall.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "vertical reaction",
+     "value": "11",
+     "tol": 0.11,
+     "unit": "kN"
+    },
+    {
+     "kind": "number",
+     "label": "moment",
+     "value": "24",
+     "tol": 0.24,
+     "unit": "kN·m"
+    }
+   ],
+   "answerTex": "V=11.0\\ \\text{kN},\\quad M=24.0\\ \\text{kN·m}",
+   "hint": "<p>A fixed support can supply a force and a moment. Take moments about the wall.</p>",
+   "solution": "<p>\\(V=2.00(3.00)+5.00=11.0\\) kN.</p><p>\\(M=5.00(3.00)+6.00(1.50)=24.0\\) kN·m.</p>"
+  },
+  {
+   "id": "w182-equil2d-04",
+   "topic": "w182-equil2d",
+   "difficulty": 2,
+   "title": "A boom held by a cable",
+   "prompt": "<p>A horizontal boom AB, 4.00 m long and weighing 200 N, is pinned to a wall at A. A cable runs from B back to the wall, making 30.0° with the boom. A 600 N load hangs from B. Find the cable tension and the horizontal and vertical components of the pin reaction at A.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "tension",
+     "value": "1400",
+     "tol": 14.0,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "A<sub>x</sub>",
+     "value": "1212.44",
+     "tol": 12.1,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "A<sub>y</sub>",
+     "value": "100",
+     "tol": 1.0,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "T=1400\\ \\text{N},\\quad A_x=1210\\ \\text{N},\\quad A_y=100\\ \\text{N}",
+   "hint": "<p>Moments about A remove both pin components and leave only the tension.</p>",
+   "solution": "<p>\\(\\sum M_A=0\\): \\(T\\sin30.0°(4.00)=600(4.00)+200(2.00)=2800\\Rightarrow T=1400\\) N.</p><p>\\(A_x=T\\cos30.0°=1210\\) N (toward the boom). \\(A_y=600+200-T\\sin30.0°=100\\) N upward.</p>"
+  },
+  {
+   "id": "w182-equil2d-05",
+   "topic": "w182-equil2d",
+   "difficulty": 3,
+   "title": "A ladder against a smooth wall",
+   "prompt": "<p>A 5.00 m ladder weighing 200 N leans against a smooth wall at 60.0° to the floor. A 700 N person stands 4.00 m along the ladder from its base. Find the force from the wall and the smallest coefficient of friction at the floor that prevents slipping.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "wall force",
+     "value": "381.051",
+     "tol": 3.81,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "minimum μ",
+     "value": "0.42339",
+     "tol": 0.00423
+    }
+   ],
+   "answerTex": "N_w=381\\ \\text{N},\\quad\\mu_{\\min}=0.423",
+   "hint": "<p>A smooth wall pushes horizontally only. Take moments about the base of the ladder.</p>",
+   "solution": "<p>\\(\\sum M_{\\text{base}}=0\\): \\(N_w(5.00\\sin60°)=200(2.50\\cos60°)+700(4.00\\cos60°)=250+1400\\).</p><p>\\(N_w=\\dfrac{1650}{4.330}=381\\) N. The floor must supply 381 N of friction and a normal force of 900 N, so \\(\\mu\\ge\\dfrac{381}{900}=0.423\\).</p>"
+  },
+  {
+   "id": "w182-equil2d-06",
+   "topic": "w182-equil2d",
+   "difficulty": 2,
+   "title": "A traffic light on two cables",
+   "prompt": "<p>A 50.0 kg traffic light hangs from two cables that make 20.0° and 30.0° with the horizontal. Find the tension in each. Use \\(g=9.80\\ \\text{m/s}^2\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "cable at 20.0°",
+     "value": "553.953",
+     "tol": 5.54,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "cable at 30.0°",
+     "value": "601.074",
+     "tol": 6.01,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "T_{20}=554\\ \\text{N},\\quad T_{30}=601\\ \\text{N}",
+   "hint": "<p>Three forces meet at a point. Write \\(\\sum F_x=0\\) and \\(\\sum F_y=0\\) at the light.</p>",
+   "solution": "<p>\\(W=490\\) N. Horizontal: \\(T_1\\cos20°=T_2\\cos30°\\). Vertical: \\(T_1\\sin20°+T_2\\sin30°=490\\).</p><p>Solving: \\(T_1=\\dfrac{490\\cos30°}{\\sin50°}=554\\) N and \\(T_2=\\dfrac{490\\cos20°}{\\sin50°}=601\\) N. The steeper cable carries more.</p>"
+  },
+  {
+   "id": "w182-equil3d-01",
+   "topic": "w182-equil3d",
+   "difficulty": 2,
+   "title": "Three symmetric cables",
+   "prompt": "<p>A 900 N chandelier hangs from three identical cables, each at 40.0° to the vertical and evenly spaced around it. Find the tension in each cable.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "391.622",
+     "tol": 3.92,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "T=392\\ \\text{N}",
+   "hint": "<p>By symmetry the horizontal components cancel. Only the vertical components carry the weight.</p>",
+   "solution": "<p>\\(3T\\cos40.0°=900\\Rightarrow T=392\\) N.</p>"
+  },
+  {
+   "id": "w182-equil3d-02",
+   "topic": "w182-equil3d",
+   "difficulty": 3,
+   "title": "A crate on three cables",
+   "prompt": "<p>A 1200 N crate hangs from a ring at the origin (\\(z\\) upward). Three cables run from the ring to B(3, 0, 4), C(−3, 2, 4) and D(−3, −2, 4) m. Find the tension in cable AB and in cable AC.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "cable AB",
+     "value": "750",
+     "tol": 7.5,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "cable AC",
+     "value": "403.887",
+     "tol": 4.04,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "T_{AB}=750\\ \\text{N},\\quad T_{AC}=T_{AD}=404\\ \\text{N}",
+   "hint": "<p>Write each tension as its magnitude times a unit vector along the cable, then set the sum of the \\(x\\), \\(y\\) and \\(z\\) components to zero. C and D are mirror images, so \\(T_{AC}=T_{AD}\\).</p>",
+   "solution": "<p>Lengths: AB = 5 m, AC = AD = \\(\\sqrt{29}\\) m.</p><p>\\(x\\): \\(\\tfrac35T_{AB}-2\\cdot\\tfrac3{\\sqrt{29}}T_{AC}=0\\). \\(z\\): \\(\\tfrac45T_{AB}+2\\cdot\\tfrac4{\\sqrt{29}}T_{AC}=1200\\).</p><p>From the first, \\(T_{AB}=\\tfrac{10}{\\sqrt{29}}T_{AC}\\). Substituting: \\(\\tfrac{16}{\\sqrt{29}}T_{AC}=1200\\Rightarrow T_{AC}=404\\) N and \\(T_{AB}=750\\) N.</p>"
+  },
+  {
+   "id": "w182-equil3d-03",
+   "topic": "w182-equil3d",
+   "difficulty": 2,
+   "title": "Moments about the axes",
+   "prompt": "<p>A 500 N force acts straight down (in the \\(-z\\) direction) at the point (0.300, 0.400, 0) m. Find its moment about the \\(x\\)-axis and about the \\(y\\)-axis.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "M<sub>x</sub>",
+     "value": "-200",
+     "tol": 2.0,
+     "unit": "N·m"
+    },
+    {
+     "kind": "number",
+     "label": "M<sub>y</sub>",
+     "value": "150",
+     "tol": 1.5,
+     "unit": "N·m"
+    }
+   ],
+   "answerTex": "M_x=-200\\ \\text{N·m},\\quad M_y=150\\ \\text{N·m}",
+   "hint": "<p>The moment about an axis is the matching component of \\(\\mathbf r\\times\\mathbf F\\).</p>",
+   "solution": "<p>\\(M_x=r_yF_z-r_zF_y=0.400(-500)=-200\\) N·m. \\(M_y=r_zF_x-r_xF_z=-0.300(-500)=150\\) N·m.</p>"
+  },
+  {
+   "id": "w182-equil3d-04",
+   "topic": "w182-equil3d",
+   "difficulty": 3,
+   "title": "A plate hung from three cables",
+   "prompt": "<p>A uniform horizontal plate, 2.00 m by 1.00 m and weighing 900 N, hangs from three vertical cables attached at A(0, 0), B(2.00, 0) and C(1.00, 1.00) m, with one corner of the plate at the origin. Find the tension in each cable.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "A",
+     "value": "225",
+     "tol": 2.25,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "B",
+     "value": "225",
+     "tol": 2.25,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "C",
+     "value": "450",
+     "tol": 4.5,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "A=B=225\\ \\text{N},\\quad C=450\\ \\text{N}",
+   "hint": "<p>The weight acts at the centre, (1.00, 0.500) m. Take moments about the \\(x\\)-axis first: only C and the weight are off that axis.</p>",
+   "solution": "<p>Moments about the \\(x\\)-axis: \\(C(1.00)=900(0.500)\\Rightarrow C=450\\) N.</p><p>Moments about the \\(y\\)-axis: \\(B(2.00)+C(1.00)=900(1.00)\\Rightarrow B=225\\) N.</p><p>Vertical forces: \\(A=900-450-225=225\\) N.</p>"
+  }
+ ]
+}
