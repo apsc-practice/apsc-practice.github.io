@@ -69,13 +69,13 @@ export default async function review({ el }) {
     };
 
     render(el, html`
-      <header class="page-head"><span class="eyebrow">Review mistakes</span><h1 class="page-title">What to fix before ${C.midLabel}</h1>
+      <header class="page-head"><span class="eyebrow">Review mistakes</span><h1 class="page-title">What to fix before ${C.winter ? 'the next test' : C.midLabel}</h1>
         <p class="page-lede">Every part where you lost marks on your latest attempt at each midterm, and every practice problem you have not solved yet. Retry each from a blank page. A correct retry clears it, or clear it yourself once you understand the mistake.</p></header>
       ${all.length ? html`
         <div class="cluster" style="justify-content:space-between;margin-bottom:26px">
           <div class="seg" role="group" aria-label="Source" id="src">
             <button type="button" data-f="all" aria-pressed="${filter === 'all'}">All (${open.length})</button>
-            <button type="button" data-f="exam" aria-pressed="${filter === 'exam'}">${C.id === 'physics' ? 'Papers' : 'Midterms'} (${open.filter((m) => m.kind === 'exam').length})</button>
+            <button type="button" data-f="exam" aria-pressed="${filter === 'exam'}">${C.id === 'physics' || C.winter ? 'Papers' : 'Midterms'} (${open.filter((m) => m.kind === 'exam').length})</button>
             <button type="button" data-f="problem" aria-pressed="${filter === 'problem'}">Problems (${open.filter((m) => m.kind === 'problem').length})</button>
           </div>
           <label class="cluster small"><input type="checkbox" id="cleared" ${showCleared ? html`checked` : ''}> Show cleared items</label>

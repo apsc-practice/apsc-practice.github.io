@@ -1,0 +1,101 @@
+{
+ "lede": "Twelve sections in the order of the course description. Each one gives the idea, the method as steps, a worked example to try before you open it, and the mistake that costs the most marks. Sections 1 to 5 are the first half; 6 to 12 come after.",
+ "sections": [
+  {
+   "id": "curves",
+   "num": 1,
+   "title": "Space curves, velocity and speed",
+   "half": "mid",
+   "topic": "w172-curves",
+   "html": "<div class=\"two\"><div class=\"card\"><h3>The idea</h3>\n<p>A vector function \\(\\mathbf r(t)=\\langle x(t),y(t),z(t)\\rangle\\) traces a curve in space as \\(t\\) runs. Differentiate each component and you get the velocity \\(\\mathbf v=\\mathbf r\\,'(t)\\), a vector tangent to the curve. Its length is the speed. Differentiate again for the acceleration.</p>\n<p>\\[\\text{speed}=|\\mathbf r\\,'(t)|,\\qquad L=\\int_a^b|\\mathbf r\\,'(t)|\\,dt.\\]</p>\n<p>Going backwards, integrate \\(\\mathbf a\\) to get \\(\\mathbf v\\) and \\(\\mathbf v\\) to get \\(\\mathbf r\\), one component at a time, and use the initial conditions to fix each constant.</p></div>\n<figure class=\"nb-fig\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"A helix with its velocity vector tangent to the curve\"><g class=\"ink\">\n<path class=\"thin\" d=\"M40 190 L40 30 M40 190 L290 190 M40 190 L8 214\"/>\n<path d=\"M70 170 C120 150 200 160 210 140 C218 122 110 128 100 108 C92 90 200 96 210 76 C218 58 120 62 108 44\"/>\n<path class=\"hi\" d=\"M210 140 L262 112 M262 112 l-13 1 M262 112 l-7 11\"/></g>\n<circle cx=\"210\" cy=\"140\" r=\"3.6\" fill=\"currentColor\"/>\n<text x=\"232\" y=\"100\" class=\"a\">v = r′(t)</text><text x=\"216\" y=\"158\">r(t)</text><text x=\"44\" y=\"28\" class=\"it\">z</text><text x=\"292\" y=\"186\" class=\"it\">y</text><text x=\"2\" y=\"206\" class=\"it\">x</text></svg>\n<figcaption>The velocity is tangent to the path. On this helix the speed is constant, so the acceleration only turns the velocity.</figcaption></figure></div>\n<details><summary>Worked example: the length of a curve (try it first)</summary><div class=\"inner\">\n<p>Find the length of \\(\\mathbf r(t)=\\langle 2t,\\ t^2,\\ \\tfrac13t^3\\rangle\\), \\(0\\le t\\le3\\).</p>\n<p>\\(\\mathbf r\\,'=\\langle2,2t,t^2\\rangle\\) and \\(|\\mathbf r\\,'|^2=4+4t^2+t^4=(t^2+2)^2\\). So \\(L=\\int_0^3(t^2+2)\\,dt=9+6=15\\).</p></div></details>\n<div class=\"trap\"><strong>Trap</strong><p>Speed is a number and velocity is a vector. \"Find the speed\" wants \\(|\\mathbf r\\,'(t)|\\), and the square root goes over the whole sum of squares, not term by term.</p></div>"
+  },
+  {
+   "id": "partials",
+   "num": 2,
+   "title": "Functions of several variables and partial derivatives",
+   "half": "mid",
+   "topic": "w172-partials",
+   "html": "<div class=\"card\"><h3>The idea</h3>\n<p>For \\(z=f(x,y)\\), the partial derivative \\(f_x\\) is the slope you see walking in the \\(x\\) direction with \\(y\\) held fixed; \\(f_y\\) is the same with the roles swapped. To compute \\(f_x\\), treat every \\(y\\) as a constant and differentiate as usual.</p>\n<p>Second partials: \\(f_{xx}\\), \\(f_{yy}\\) and the mixed partial \\(f_{xy}=f_{yx}\\) (they agree for the smooth functions in this course).</p>\n<p>The tangent plane at \\((a,b)\\) uses both slopes at once:</p>\n<p>\\[z=f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b).\\]</p></div>\n<details><summary>Worked example: a tangent plane (try it first)</summary><div class=\"inner\">\n<p>Tangent plane to \\(z=x^2+3xy-y^2\\) at \\((1,2)\\).</p>\n<p>\\(f(1,2)=3\\), \\(f_x=2x+3y=8\\), \\(f_y=3x-2y=-1\\). So \\(z=3+8(x-1)-(y-2)=8x-y-3\\).</p></div></details>\n<div class=\"trap\"><strong>Trap</strong><p>Evaluate the partials at the point <em>before</em> writing the plane. Leaving \\(x\\) and \\(y\\) inside \\(f_x\\) gives an equation that is not a plane.</p></div>"
+  },
+  {
+   "id": "linear",
+   "num": 3,
+   "title": "Differentials and error estimates",
+   "half": "mid",
+   "topic": "w172-linear",
+   "html": "<div class=\"card\"><h3>The idea</h3>\n<p>Close to \\((a,b)\\) the tangent plane is a good stand-in for the surface. That gives the linear approximation \\(f(a+\\Delta x,b+\\Delta y)\\approx f(a,b)+f_x\\,\\Delta x+f_y\\,\\Delta y\\), and the differential</p>\n<p>\\[df=f_x\\,dx+f_y\\,dy.\\]</p>\n<p><b>Error estimates.</b> If \\(x\\) and \\(y\\) are measured with errors of at most \\(dx\\) and \\(dy\\), the error in \\(f\\) is about \\(|f_x|\\,dx+|f_y|\\,dy\\). Take absolute values and add: the worst case is both errors pushing the same way.</p>\n<p><b>Shortcut for products of powers.</b> If \\(f=kx^py^q\\) then \\(\\dfrac{df}f=p\\dfrac{dx}x+q\\dfrac{dy}y\\): relative errors add, weighted by the exponents.</p></div>\n<details><summary>Worked example: error in a cylinder's volume (try it first)</summary><div class=\"inner\">\n<p>\\(V=\\pi r^2h\\) with \\(r=5.0\\pm0.1\\) cm and \\(h=12.0\\pm0.2\\) cm.</p>\n<p>\\(dV=2\\pi rh\\,dr+\\pi r^2\\,dh=12\\pi+5\\pi=17\\pi\\approx53\\) cm³, about 5.7% of \\(V=300\\pi\\).</p></div></details>\n<div class=\"trap\"><strong>Trap</strong><p>A question that says \"percentage error\" wants \\(df/f\\), not \\(df\\). Read which one is asked before you finish.</p></div>"
+  },
+  {
+   "id": "grad",
+   "num": 4,
+   "title": "Gradient, directional derivatives and the chain rule",
+   "half": "mid",
+   "topic": "w172-grad",
+   "html": "<div class=\"two\"><div class=\"card\"><h3>The idea</h3>\n<p>The gradient collects the partials into a vector, \\(\\nabla f=\\langle f_x,f_y\\rangle\\). Three facts carry most questions:</p>\n<ol><li>The rate of change of \\(f\\) in the direction of a <em>unit</em> vector \\(\\mathbf u\\) is \\(D_{\\mathbf u}f=\\nabla f\\cdot\\mathbf u\\).</li>\n<li>\\(\\nabla f\\) points in the direction of fastest increase, and that fastest rate is \\(|\\nabla f|\\).</li>\n<li>\\(\\nabla f\\) is perpendicular to the level curve (or level surface) through the point. That gives the normal for a tangent plane to \\(F(x,y,z)=k\\).</li></ol>\n<p><b>Chain rule.</b> If \\(z=f(x,y)\\) and \\(x,y\\) depend on \\(t\\): \\(\\dfrac{dz}{dt}=f_x\\dfrac{dx}{dt}+f_y\\dfrac{dy}{dt}\\). With two parameters, do the same for each one separately.</p></div>\n<figure class=\"nb-fig\"><svg viewBox=\"0 0 320 230\" role=\"img\" aria-label=\"Level curves of a hill with the gradient perpendicular to them\"><g class=\"ink\">\n<ellipse class=\"thin\" cx=\"150\" cy=\"118\" rx=\"130\" ry=\"92\"/><ellipse class=\"thin\" cx=\"150\" cy=\"118\" rx=\"96\" ry=\"66\"/><ellipse class=\"thin\" cx=\"150\" cy=\"118\" rx=\"60\" ry=\"40\"/><ellipse class=\"thin\" cx=\"150\" cy=\"118\" rx=\"26\" ry=\"16\"/>\n<path class=\"hi\" d=\"M226 78 L191 97 M191 97 l12 -1 M191 97 l7 -10\"/>\n<path class=\"dash\" d=\"M206 44 L250 118\"/></g>\n<circle cx=\"226\" cy=\"78\" r=\"3.6\" fill=\"currentColor\"/>\n<text x=\"168\" y=\"92\" class=\"a\">∇f</text><text x=\"232\" y=\"72\">P</text><text x=\"140\" y=\"122\">top</text><text x=\"252\" y=\"132\">tangent to the level curve</text></svg>\n<figcaption>Level curves of a hill. At P the gradient crosses the level curve at a right angle and points uphill.</figcaption></figure></div>\n<details><summary>Worked example: a directional derivative (try it first)</summary><div class=\"inner\">\n<p>\\(f=x^2+3xy\\) at \\((1,2)\\), in the direction of \\(\\langle3,-4\\rangle\\).</p>\n<p>\\(\\nabla f=\\langle2x+3y,3x\\rangle=\\langle8,3\\rangle\\). Unit vector \\(\\tfrac15\\langle3,-4\\rangle\\). \\(D_{\\mathbf u}f=\\tfrac15(24-12)=\\tfrac{12}5\\).</p></div></details>\n<div class=\"trap\"><strong>Trap</strong><p>Forgetting to divide the direction by its length. \\(\\nabla f\\cdot\\langle3,-4\\rangle=12\\) is five times too big.</p></div>"
+  },
+  {
+   "id": "optim",
+   "num": 5,
+   "title": "Maxima and minima",
+   "half": "mid",
+   "topic": "w172-optim",
+   "html": "<div class=\"card\"><h3>The method</h3>\n<ol><li><b>Critical points:</b> solve \\(f_x=0\\) and \\(f_y=0\\) together.</li>\n<li><b>Second derivative test:</b> compute \\(D=f_{xx}f_{yy}-(f_{xy})^2\\) at each one.\n<ul><li>\\(D>0\\) and \\(f_{xx}>0\\): local minimum.</li><li>\\(D>0\\) and \\(f_{xx}&lt;0\\): local maximum.</li><li>\\(D&lt;0\\): saddle point.</li><li>\\(D=0\\): the test says nothing.</li></ul></li>\n<li><b>Closed region:</b> for absolute extremes, also examine the boundary. Substitute the boundary equation to get a one-variable problem, and compare all candidate values, corners included.</li>\n<li><b>Word problems:</b> use the constraint to remove a variable, then do steps 1 and 2.</li></ol></div>\n<details><summary>Worked example: classify two critical points (try it first)</summary><div class=\"inner\">\n<p>\\(f=x^3+y^3-3xy\\). \\(f_x=3x^2-3y\\), \\(f_y=3y^2-3x\\) vanish at \\((0,0)\\) and \\((1,1)\\).</p>\n<p>\\(D=36xy-9\\): at \\((0,0)\\), \\(D=-9\\), a saddle; at \\((1,1)\\), \\(D=27\\) and \\(f_{xx}=6\\), a local minimum with \\(f=-1\\).</p></div></details>\n<div class=\"trap\"><strong>Trap</strong><p>When solving \\(f_x=0\\), \\(f_y=0\\), dividing by a variable throws away the solution where that variable is zero. Factor instead.</p></div>"
+  },
+  {
+   "id": "double",
+   "num": 6,
+   "title": "Double integrals",
+   "half": "final",
+   "topic": "w172-double",
+   "html": "<div class=\"two\"><div class=\"card\"><h3>The idea</h3>\n<p>\\(\\iint_Rf\\,dA\\) adds up \\(f\\) over a region. Over the region between \\(y=g_1(x)\\) and \\(y=g_2(x)\\) for \\(a\\le x\\le b\\):</p>\n<p>\\[\\iint_Rf\\,dA=\\int_a^b\\!\\!\\int_{g_1(x)}^{g_2(x)}f(x,y)\\,dy\\,dx.\\]</p>\n<ol><li>Sketch the region and mark where the boundary curves cross.</li>\n<li>Choose strips. Vertical strips: \\(y\\) runs curve to curve, \\(x\\) between numbers. Horizontal strips: the other way round.</li>\n<li>Inner limits may contain the outer variable. Outer limits are always numbers.</li>\n<li>If the inner integral cannot be done, reverse the order: describe the same region with the other kind of strip.</li></ol></div>\n<figure class=\"nb-fig\"><svg viewBox=\"0 0 320 230\" role=\"img\" aria-label=\"A region between a parabola and a line with a vertical strip\"><g class=\"ink\">\n<path class=\"thin\" d=\"M30 200 L300 200 M40 212 L40 20\"/>\n<path d=\"M40 200 Q150 196 250 40\"/><path d=\"M40 200 L250 40\"/>\n<path class=\"fillh\" d=\"M150 116 L150 177 L164 172 L164 106 Z\"/><path class=\"hi\" d=\"M150 116 L150 177 M164 106 L164 172\"/></g>\n<text x=\"256\" y=\"38\">y = x</text><text x=\"232\" y=\"110\">y = x²</text><text x=\"140\" y=\"216\" class=\"a\">dx</text><text x=\"170\" y=\"146\" class=\"a\">x² ≤ y ≤ x</text><text x=\"246\" y=\"216\">1</text></svg>\n<figcaption>A vertical strip runs from the lower curve to the upper one. Those are the inner limits.</figcaption></figure></div>\n<details><summary>Worked example: reversing the order (try it first)</summary><div class=\"inner\">\n<p>\\(\\int_0^1\\!\\int_x^1e^{y^2}\\,dy\\,dx\\). The region is \\(0\\le x\\le y\\le1\\). Integrating in \\(x\\) first: \\(\\int_0^1ye^{y^2}\\,dy=\\tfrac12(e-1)\\).</p></div></details>\n<div class=\"trap\"><strong>Trap</strong><p>Reversing the order is not swapping the integral signs. The limits have to be rebuilt from the sketch.</p></div>"
+  },
+  {
+   "id": "polar",
+   "num": 7,
+   "title": "Polar coordinates",
+   "half": "final",
+   "topic": "w172-polar",
+   "html": "<div class=\"two\"><div class=\"card\"><h3>The idea</h3>\n<p>Disks, rings and wedges are rectangles in polar coordinates. Substitute \\(x=r\\cos\\theta\\), \\(y=r\\sin\\theta\\), \\(x^2+y^2=r^2\\) and</p>\n<p>\\[dA=r\\,dr\\,d\\theta.\\]</p>\n<p>Use polar when the region is circular or the integrand contains \\(x^2+y^2\\). A full disk of radius \\(a\\) is \\(0\\le r\\le a\\), \\(0\\le\\theta\\le2\\pi\\); the first quadrant is \\(0\\le\\theta\\le\\pi/2\\); the upper half is \\(0\\le\\theta\\le\\pi\\).</p></div>\n<figure class=\"nb-fig\"><svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"A polar area element with sides dr and r d theta\"><g class=\"ink\">\n<path class=\"thin\" d=\"M30 196 L300 196 M30 196 L250 40 M30 196 L290 110\"/>\n<path class=\"thin\" d=\"M190 82 A196 196 0 0 1 216 134\"/><path class=\"thin\" d=\"M238 48 A254 254 0 0 1 272 116\"/>\n<path class=\"fillh\" d=\"M190 82 L238 48 A254 254 0 0 1 272 116 L216 134 A196 196 0 0 0 190 82 Z\"/>\n<path class=\"hi\" d=\"M190 82 L238 48 M216 134 L272 116\"/></g>\n<text x=\"196\" y=\"56\" class=\"a\">dr</text><text x=\"262\" y=\"78\" class=\"a\">r dθ</text><text x=\"96\" y=\"170\">dθ</text><text x=\"112\" y=\"124\">r</text><text x=\"212\" y=\"100\">dA</text></svg>\n<figcaption>The little patch is nearly a rectangle with sides dr and r dθ. That is where the extra r comes from.</figcaption></figure></div>\n<details><summary>Worked example: volume under a paraboloid (try it first)</summary><div class=\"inner\">\n<p>Under \\(z=9-x^2-y^2\\), above \\(z=0\\): \\(V=\\int_0^{2\\pi}\\!\\int_0^3(9-r^2)\\,r\\,dr\\,d\\theta=2\\pi\\left(\\tfrac{81}2-\\tfrac{81}4\\right)=\\tfrac{81\\pi}2\\).</p></div></details>\n<div class=\"trap\"><strong>Trap</strong><p>Leaving out the \\(r\\) in \\(dA\\). If your answer for the area of a disk comes out as \\(2\\pi a\\), that is what happened.</p></div>"
+  },
+  {
+   "id": "triple",
+   "num": 8,
+   "title": "Triple integrals and cylindrical coordinates",
+   "half": "final",
+   "topic": "w172-triple",
+   "html": "<div class=\"card\"><h3>The idea</h3>\n<p>\\(\\iiint_Ef\\,dV\\) adds up \\(f\\) over a solid; with \\(f=1\\) it is the volume. Set it up from the inside out: \\(z\\) runs from the bottom surface to the top surface, then a double integral over the shadow of the solid in the \\(xy\\)-plane.</p>\n<p>Cylindrical coordinates are polar coordinates with \\(z\\) kept: \\(x=r\\cos\\theta\\), \\(y=r\\sin\\theta\\), \\(z=z\\), and</p>\n<p>\\[dV=r\\,dz\\,dr\\,d\\theta.\\]</p>\n<p>Use them when the solid has an axis of symmetry: cylinders, cones \\(z=r\\), paraboloids \\(z=r^2\\). To find the shadow, set the top and bottom surfaces equal.</p></div>\n<details><summary>Worked example: between two paraboloids (try it first)</summary><div class=\"inner\">\n<p>Between \\(z=x^2+y^2\\) and \\(z=2-x^2-y^2\\). They meet at \\(r=1\\).</p>\n<p>\\(V=\\int_0^{2\\pi}\\!\\int_0^1\\!\\int_{r^2}^{2-r^2}r\\,dz\\,dr\\,d\\theta=2\\pi\\int_0^1(2r-2r^3)\\,dr=\\pi\\).</p></div></details>\n<div class=\"trap\"><strong>Trap</strong><p>Outer limits must not contain inner variables. If a \\(z\\) or an \\(r\\) survives to the last integral, the order of the limits is wrong.</p></div>"
+  },
+  {
+   "id": "mass",
+   "num": 9,
+   "title": "Mass, centre of mass and moments",
+   "half": "final",
+   "topic": "w172-mass",
+   "html": "<div class=\"card\"><h3>The formulas</h3>\n<p>For a plate with density \\(\\rho(x,y)\\) (mass per unit area):</p>\n<p>\\[m=\\iint\\rho\\,dA,\\qquad\\bar x=\\frac1m\\iint x\\,\\rho\\,dA,\\qquad\\bar y=\\frac1m\\iint y\\,\\rho\\,dA.\\]</p>\n<p>The integrals \\(M_y=\\iint x\\rho\\,dA\\) and \\(M_x=\\iint y\\rho\\,dA\\) are the first moments. The moment of inertia about an axis uses the squared distance from that axis; about the origin (the \\(z\\)-axis) it is \\(I_0=\\iint(x^2+y^2)\\rho\\,dA\\). For a solid, replace \\(dA\\) by \\(dV\\).</p>\n<p><b>Use symmetry.</b> If the shape and the density are both symmetric about a line, the centre of mass is on that line and you can skip one integral.</p></div>\n<details><summary>Worked example: a quarter disk with density xy (try it first)</summary><div class=\"inner\">\n<p>Quarter disk of radius 2 in the first quadrant, \\(\\rho=xy=r^2\\cos\\theta\\sin\\theta\\).</p>\n<p>\\(m=\\int_0^{\\pi/2}\\cos\\theta\\sin\\theta\\,d\\theta\\int_0^2r^3\\,dr=\\tfrac12\\cdot4=2\\). \\(\\iint x\\rho\\,dA=\\tfrac13\\cdot\\tfrac{32}5=\\tfrac{32}{15}\\), so \\(\\bar x=\\tfrac{16}{15}\\). By symmetry \\(\\bar y=\\tfrac{16}{15}\\) too.</p></div></details>\n<div class=\"trap\"><strong>Trap</strong><p>\\(\\bar x\\) is a moment divided by the mass. Stopping at \\(\\iint x\\rho\\,dA\\) gives a number with the wrong units.</p></div>"
+  },
+  {
+   "id": "series",
+   "num": 10,
+   "title": "Series and the ratio test",
+   "half": "final",
+   "topic": "w172-series",
+   "html": "<div class=\"card\"><h3>The idea</h3>\n<p>A series \\(\\sum a_n\\) converges if its partial sums settle on a number. Three tools cover this course:</p>\n<ol><li><b>Geometric series.</b> \\(\\displaystyle\\sum_{n=0}^\\infty ar^n=\\frac a{1-r}\\) if \\(|r|&lt;1\\), and it diverges otherwise. In general: first term over one minus the ratio.</li>\n<li><b>Divergence test.</b> If \\(a_n\\) does not go to 0, the series diverges. (If \\(a_n\\to0\\), the test says nothing.)</li>\n<li><b>Ratio test.</b> Let \\(L=\\lim\\left|\\dfrac{a_{n+1}}{a_n}\\right|\\). If \\(L&lt;1\\) the series converges; if \\(L>1\\) it diverges; if \\(L=1\\) the test fails. It works best on factorials and \\(n\\)th powers.</li></ol></div>\n<details><summary>Worked example: ratio test (try it first)</summary><div class=\"inner\">\n<p>\\(\\sum\\dfrac{n^2}{3^n}\\): \\(\\dfrac{(n+1)^2}{n^2}\\cdot\\dfrac13\\to\\dfrac13&lt;1\\), so it converges.</p></div></details>\n<div class=\"trap\"><strong>Trap</strong><p>Check where the sum starts. \\(\\sum_{n=1}^\\infty ar^n\\) has first term \\(ar\\), not \\(a\\).</p></div>"
+  },
+  {
+   "id": "power",
+   "num": 11,
+   "title": "Power series",
+   "half": "final",
+   "topic": "w172-power",
+   "html": "<div class=\"card\"><h3>The idea</h3>\n<p>A power series \\(\\sum c_n(x-a)^n\\) is a function of \\(x\\) defined wherever the series converges. That set is always an interval centred at \\(a\\): the series converges for \\(|x-a|&lt;R\\) and diverges for \\(|x-a|>R\\), where \\(R\\) is the radius of convergence.</p>\n<ol><li>Apply the ratio test with \\(x\\) left in. The limit comes out as \\(|x-a|\\) times a number.</li>\n<li>Set the limit less than 1 and solve for \\(|x-a|\\). That gives \\(R\\).</li>\n<li>Test each endpoint separately by substituting it. The ratio test always gives 1 there.</li></ol>\n<p>Inside the interval you may differentiate and integrate term by term. Starting from \\(\\dfrac1{1-x}=\\sum x^n\\), substitution and integration give series for \\(\\dfrac1{1+x^2}\\), \\(\\ln(1+x)\\) and \\(\\arctan x\\).</p></div>\n<details><summary>Worked example: an interval of convergence (try it first)</summary><div class=\"inner\">\n<p>\\(\\sum\\dfrac{(x+2)^n}{n\\,4^n}\\): the limit is \\(\\dfrac{|x+2|}4\\), so \\(R=4\\), centre \\(-2\\). At \\(x=2\\): \\(\\sum\\frac1n\\) diverges. At \\(x=-6\\): \\(\\sum\\frac{(-1)^n}n\\) converges. Interval \\([-6,2)\\).</p></div></details>\n<div class=\"trap\"><strong>Trap</strong><p>If the series has only even powers, the ratio contains \\(x^2\\). Solve for \\(|x|\\) at the end, or \\(R\\) comes out squared.</p></div>"
+  },
+  {
+   "id": "taylor",
+   "num": 12,
+   "title": "Taylor polynomials and error analysis",
+   "half": "final",
+   "topic": "w172-taylor",
+   "html": "<div data-widget=\"taylor\"></div>\n<div class=\"card\"><h3>The idea</h3>\n<p>The Taylor polynomial of degree \\(n\\) about \\(a\\) matches \\(f\\) and its first \\(n\\) derivatives at \\(a\\):</p>\n<p>\\[T_n(x)=f(a)+f'(a)(x-a)+\\frac{f''(a)}{2!}(x-a)^2+\\dots+\\frac{f^{(n)}(a)}{n!}(x-a)^n.\\]</p>\n<p>Know these about 0: \\(e^x=\\sum\\dfrac{x^n}{n!}\\), \\(\\sin x=x-\\dfrac{x^3}{3!}+\\dots\\), \\(\\cos x=1-\\dfrac{x^2}{2!}+\\dots\\), \\(\\dfrac1{1-x}=\\sum x^n\\), \\(\\ln(1+x)=x-\\dfrac{x^2}2+\\dfrac{x^3}3-\\dots\\) Substituting into a known series is faster than differentiating.</p>\n<p><b>How big is the error?</b></p>\n<ul><li><b>Taylor's inequality:</b> if \\(|f^{(n+1)}|\\le M\\) between \\(a\\) and \\(x\\), then \\(|f(x)-T_n(x)|\\le\\dfrac M{(n+1)!}|x-a|^{n+1}\\).</li>\n<li><b>Alternating series:</b> if the terms alternate in sign and shrink to 0, the error is no bigger than the first term left out.</li></ul></div>\n<details><summary>Worked example: estimate and bound (try it first)</summary><div class=\"inner\">\n<p>\\(\\cos(0.2)\\approx1-\\dfrac{0.04}2=0.98\\). The series alternates, so the error is at most \\(\\dfrac{0.2^4}{24}\\approx0.000067\\).</p></div></details>\n<div class=\"trap\"><strong>Trap</strong><p>The \\(n!\\) in the denominator. The coefficient of \\((x-a)^2\\) is \\(f''(a)/2\\), not \\(f''(a)\\).</p></div>"
+  }
+ ]
+}

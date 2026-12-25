@@ -1,0 +1,644 @@
+{
+ "version": 1,
+ "course": "APSC 172",
+ "scope": "final",
+ "topics": [
+  {
+   "key": "w172-double",
+   "name": "Double integrals"
+  },
+  {
+   "key": "w172-polar",
+   "name": "Polar coordinates"
+  },
+  {
+   "key": "w172-triple",
+   "name": "Triple integrals and cylindrical coordinates"
+  },
+  {
+   "key": "w172-mass",
+   "name": "Mass, centre of mass and moments"
+  },
+  {
+   "key": "w172-series",
+   "name": "Series and the ratio test"
+  },
+  {
+   "key": "w172-power",
+   "name": "Power series"
+  },
+  {
+   "key": "w172-taylor",
+   "name": "Taylor polynomials and error analysis"
+  }
+ ],
+ "problems": [
+  {
+   "id": "w172-double-01",
+   "topic": "w172-double",
+   "difficulty": 1,
+   "title": "An iterated integral over a rectangle",
+   "prompt": "<p>Evaluate \\(\\displaystyle\\int_0^2\\!\\!\\int_0^1(x+2y)\\,dy\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4"
+    }
+   ],
+   "answerTex": "4",
+   "hint": "<p>Do the inner integral in \\(y\\) first, holding \\(x\\) fixed.</p>",
+   "solution": "<p>Inner: \\(\\int_0^1(x+2y)\\,dy=\\big[xy+y^2\\big]_0^1=x+1\\).</p><p>Outer: \\(\\int_0^2(x+1)\\,dx=2+2=4\\).</p>"
+  },
+  {
+   "id": "w172-double-02",
+   "topic": "w172-double",
+   "difficulty": 2,
+   "title": "A region between two curves",
+   "prompt": "<p>Evaluate \\(\\displaystyle\\iint_R xy\\,dA\\), where \\(R\\) is the region between \\(y=x^2\\) and \\(y=x\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1/24"
+    }
+   ],
+   "answerTex": "\\tfrac1{24}",
+   "hint": "<p>The curves cross at \\(x=0\\) and \\(x=1\\), and \\(y=x\\) is on top there. Use vertical strips: \\(x^2\\le y\\le x\\).</p>",
+   "solution": "<p>\\(\\displaystyle\\int_0^1\\!\\!\\int_{x^2}^{x}xy\\,dy\\,dx=\\int_0^1x\\cdot\\frac{x^2-x^4}2\\,dx=\\frac12\\left(\\frac14-\\frac16\\right)=\\frac1{24}\\).</p>"
+  },
+  {
+   "id": "w172-double-03",
+   "topic": "w172-double",
+   "difficulty": 2,
+   "title": "Reversing the order",
+   "prompt": "<p>Evaluate \\(\\displaystyle\\int_0^1\\!\\!\\int_x^1e^{y^2}\\,dy\\,dx\\) by reversing the order of integration.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "(e-1)/2"
+    }
+   ],
+   "answerTex": "\\dfrac{e-1}2",
+   "hint": "<p>\\(e^{y^2}\\) has no elementary antiderivative in \\(y\\), so sketch the region \\(0\\le x\\le y\\le1\\) (a triangle) and integrate in \\(x\\) first.</p>",
+   "solution": "<p>The region is \\(0\\le y\\le1\\), \\(0\\le x\\le y\\).</p><p>\\(\\displaystyle\\int_0^1\\!\\!\\int_0^ye^{y^2}\\,dx\\,dy=\\int_0^1y\\,e^{y^2}\\,dy=\\Big[\\tfrac12e^{y^2}\\Big]_0^1=\\frac{e-1}2\\).</p>"
+  },
+  {
+   "id": "w172-double-04",
+   "topic": "w172-double",
+   "difficulty": 3,
+   "title": "Volume under a plane over a triangle",
+   "prompt": "<p>Find the volume of the solid under the plane \\(z=6-x-2y\\) and above the triangle in the \\(xy\\)-plane with vertices \\((0,0)\\), \\((2,0)\\) and \\((0,2)\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "8"
+    }
+   ],
+   "answerTex": "V=8",
+   "hint": "<p>The triangle is \\(0\\le x\\le2\\), \\(0\\le y\\le2-x\\). Volume is \\(\\iint(6-x-2y)\\,dA\\).</p>",
+   "solution": "<p>Inner: \\(\\int_0^{2-x}(6-x-2y)\\,dy=(6-x)(2-x)-(2-x)^2=(2-x)\\cdot4\\).</p><p>Outer: \\(\\int_0^24(2-x)\\,dx=4\\cdot2=8\\).</p>"
+  },
+  {
+   "id": "w172-polar-01",
+   "topic": "w172-polar",
+   "difficulty": 1,
+   "title": "Integrating over a disk",
+   "prompt": "<p>Evaluate \\(\\displaystyle\\iint_D(x^2+y^2)\\,dA\\), where \\(D\\) is the disk \\(x^2+y^2\\le4\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "8pi"
+    }
+   ],
+   "answerTex": "8\\pi",
+   "hint": "<p>In polar coordinates \\(x^2+y^2=r^2\\) and \\(dA=r\\,dr\\,d\\theta\\).</p>",
+   "solution": "<p>\\(\\displaystyle\\int_0^{2\\pi}\\!\\!\\int_0^2r^2\\cdot r\\,dr\\,d\\theta=2\\pi\\cdot\\frac{2^4}4=8\\pi\\).</p>"
+  },
+  {
+   "id": "w172-polar-02",
+   "topic": "w172-polar",
+   "difficulty": 2,
+   "title": "A Gaussian over a quarter disk",
+   "prompt": "<p>Evaluate \\(\\displaystyle\\iint_Re^{-(x^2+y^2)}\\,dA\\), where \\(R\\) is the part of the unit disk in the first quadrant.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "pi(1 - 1/e)/4"
+    }
+   ],
+   "answerTex": "\\dfrac\\pi4\\left(1-\\dfrac1e\\right)",
+   "hint": "<p>\\(0\\le r\\le1\\), \\(0\\le\\theta\\le\\pi/2\\). The extra \\(r\\) from \\(dA\\) is exactly what the substitution \\(u=r^2\\) needs.</p>",
+   "solution": "<p>\\(\\displaystyle\\int_0^{\\pi/2}\\!\\!\\int_0^1e^{-r^2}r\\,dr\\,d\\theta=\\frac\\pi2\\Big[-\\tfrac12e^{-r^2}\\Big]_0^1=\\frac\\pi4\\left(1-e^{-1}\\right)\\approx0.496\\).</p>"
+  },
+  {
+   "id": "w172-polar-03",
+   "topic": "w172-polar",
+   "difficulty": 2,
+   "title": "Volume under a paraboloid",
+   "prompt": "<p>Find the volume of the solid under \\(z=9-x^2-y^2\\) and above the \\(xy\\)-plane.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "81pi/2"
+    }
+   ],
+   "answerTex": "V=\\dfrac{81\\pi}2",
+   "hint": "<p>The surface meets \\(z=0\\) on the circle \\(r=3\\). Integrate the height \\(9-r^2\\) over that disk.</p>",
+   "solution": "<p>\\(\\displaystyle V=\\int_0^{2\\pi}\\!\\!\\int_0^3(9-r^2)\\,r\\,dr\\,d\\theta=2\\pi\\left[\\frac{9r^2}2-\\frac{r^4}4\\right]_0^3=2\\pi\\left(\\frac{81}2-\\frac{81}4\\right)=\\frac{81\\pi}2\\).</p>"
+  },
+  {
+   "id": "w172-polar-04",
+   "topic": "w172-polar",
+   "difficulty": 3,
+   "title": "Area inside a cardioid",
+   "prompt": "<p>Use a double integral in polar coordinates to find the area enclosed by the cardioid \\(r=1+\\cos\\theta\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "3pi/2"
+    }
+   ],
+   "answerTex": "A=\\dfrac{3\\pi}2",
+   "hint": "<p>\\(A=\\displaystyle\\int_0^{2\\pi}\\!\\!\\int_0^{1+\\cos\\theta}r\\,dr\\,d\\theta\\). You will need \\(\\cos^2\\theta=\\tfrac12(1+\\cos2\\theta)\\).</p>",
+   "solution": "<p>Inner: \\(\\tfrac12(1+\\cos\\theta)^2\\).</p><p>\\(A=\\displaystyle\\frac12\\int_0^{2\\pi}\\left(1+2\\cos\\theta+\\cos^2\\theta\\right)d\\theta=\\frac12\\left(2\\pi+0+\\pi\\right)=\\frac{3\\pi}2\\).</p>"
+  },
+  {
+   "id": "w172-triple-01",
+   "topic": "w172-triple",
+   "difficulty": 1,
+   "title": "A triple integral over a box",
+   "prompt": "<p>Evaluate \\(\\displaystyle\\int_0^1\\!\\!\\int_0^2\\!\\!\\int_0^3xyz\\,dz\\,dy\\,dx\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "9/2"
+    }
+   ],
+   "answerTex": "\\tfrac92",
+   "hint": "<p>The integrand is a product and the limits are constants, so the integral factors into three single integrals.</p>",
+   "solution": "<p>\\(\\displaystyle\\int_0^1x\\,dx\\cdot\\int_0^2y\\,dy\\cdot\\int_0^3z\\,dz=\\frac12\\cdot2\\cdot\\frac92=\\frac92\\).</p>"
+  },
+  {
+   "id": "w172-triple-02",
+   "topic": "w172-triple",
+   "difficulty": 2,
+   "title": "Volume of a tetrahedron",
+   "prompt": "<p>Find the volume of the tetrahedron cut from the first octant by the plane \\(x+2y+z=4\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "16/3"
+    }
+   ],
+   "answerTex": "V=\\tfrac{16}3",
+   "hint": "<p>\\(0\\le z\\le4-x-2y\\) above the triangle \\(0\\le y\\le(4-x)/2\\), \\(0\\le x\\le4\\).</p>",
+   "solution": "<p>\\(\\displaystyle V=\\int_0^4\\!\\!\\int_0^{(4-x)/2}(4-x-2y)\\,dy\\,dx=\\int_0^4\\frac{(4-x)^2}4\\,dx=\\frac{64}{12}=\\frac{16}3\\).</p><p>Check with \\(\\tfrac16\\times\\) the product of the intercepts: \\(\\tfrac16(4)(2)(4)=\\tfrac{16}3\\). ✓</p>"
+  },
+  {
+   "id": "w172-triple-03",
+   "topic": "w172-triple",
+   "difficulty": 2,
+   "title": "A bowl in cylindrical coordinates",
+   "prompt": "<p>Find the volume of the solid between the paraboloid \\(z=x^2+y^2\\) and the plane \\(z=4\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "8pi"
+    }
+   ],
+   "answerTex": "V=8\\pi",
+   "hint": "<p>In cylindrical coordinates the solid is \\(r^2\\le z\\le4\\), \\(0\\le r\\le2\\). \\(dV=r\\,dz\\,dr\\,d\\theta\\).</p>",
+   "solution": "<p>\\(\\displaystyle V=\\int_0^{2\\pi}\\!\\!\\int_0^2\\!\\!\\int_{r^2}^4r\\,dz\\,dr\\,d\\theta=2\\pi\\int_0^2(4r-r^3)\\,dr=2\\pi(8-4)=8\\pi\\).</p>"
+  },
+  {
+   "id": "w172-triple-04",
+   "topic": "w172-triple",
+   "difficulty": 3,
+   "title": "Distance from the axis, integrated over a cone",
+   "prompt": "<p>Evaluate \\(\\displaystyle\\iiint_E\\sqrt{x^2+y^2}\\,dV\\), where \\(E\\) is the solid above the cone \\(z=\\sqrt{x^2+y^2}\\) and below the plane \\(z=2\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "8pi/3"
+    }
+   ],
+   "answerTex": "\\dfrac{8\\pi}3",
+   "hint": "<p>Cylindrical coordinates: \\(r\\le z\\le2\\) for \\(0\\le r\\le2\\). The integrand is \\(r\\), and \\(dV\\) brings another \\(r\\).</p>",
+   "solution": "<p>\\(\\displaystyle\\int_0^{2\\pi}\\!\\!\\int_0^2\\!\\!\\int_r^2r\\cdot r\\,dz\\,dr\\,d\\theta=2\\pi\\int_0^2r^2(2-r)\\,dr=2\\pi\\left(\\frac{16}3-4\\right)=\\frac{8\\pi}3\\).</p>"
+  },
+  {
+   "id": "w172-mass-01",
+   "topic": "w172-mass",
+   "difficulty": 1,
+   "title": "A plate that gets denser to the right",
+   "prompt": "<p>A rectangular plate occupies \\(0\\le x\\le2\\), \\(0\\le y\\le1\\) (metres) and has density \\(\\rho(x,y)=1+x\\) kg/m². Find its mass and the \\(x\\)-coordinate of its centre of mass.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "mass",
+     "value": "4",
+     "unit": "kg"
+    },
+    {
+     "kind": "number",
+     "label": "x̄",
+     "value": "7/6",
+     "unit": "m"
+    }
+   ],
+   "answerTex": "m=4\\ \\text{kg},\\quad\\bar x=\\tfrac76\\ \\text{m}",
+   "hint": "<p>\\(m=\\iint\\rho\\,dA\\) and \\(\\bar x=\\dfrac1m\\iint x\\rho\\,dA\\).</p>",
+   "solution": "<p>\\(m=\\displaystyle\\int_0^2(1+x)\\,dx\\cdot\\int_0^1dy=4\\) kg.</p><p>\\(\\displaystyle\\iint x\\rho\\,dA=\\int_0^2(x+x^2)\\,dx=2+\\frac83=\\frac{14}3\\), so \\(\\bar x=\\dfrac{14/3}4=\\dfrac76\\) m, to the right of the middle as expected.</p>"
+  },
+  {
+   "id": "w172-mass-02",
+   "topic": "w172-mass",
+   "difficulty": 2,
+   "title": "Centre of mass of a triangular plate",
+   "prompt": "<p>A plate covers the triangle \\(0\\le x\\le1\\), \\(0\\le y\\le x\\) and has density \\(\\rho(x,y)=6y\\). Find its centre of mass \\((\\bar x,\\bar y)\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "x̄",
+     "value": "3/4"
+    },
+    {
+     "kind": "number",
+     "label": "ȳ",
+     "value": "1/2"
+    }
+   ],
+   "answerTex": "(\\bar x,\\bar y)=\\left(\\tfrac34,\\ \\tfrac12\\right)",
+   "hint": "<p>Compute the mass first; here it comes out to 1, which keeps the rest simple.</p>",
+   "solution": "<p>\\(m=\\displaystyle\\int_0^1\\!\\!\\int_0^x6y\\,dy\\,dx=\\int_0^13x^2\\,dx=1\\).</p><p>\\(\\bar x=\\displaystyle\\int_0^1\\!\\!\\int_0^xx\\cdot6y\\,dy\\,dx=\\int_0^13x^3\\,dx=\\frac34\\).</p><p>\\(\\bar y=\\displaystyle\\int_0^1\\!\\!\\int_0^xy\\cdot6y\\,dy\\,dx=\\int_0^12x^3\\,dx=\\frac12\\).</p>"
+  },
+  {
+   "id": "w172-mass-03",
+   "topic": "w172-mass",
+   "difficulty": 2,
+   "title": "A half disk with density growing outward",
+   "prompt": "<p>A half disk \\(x^2+y^2\\le4\\), \\(y\\ge0\\), has density equal to the distance from the origin, \\(\\rho=\\sqrt{x^2+y^2}\\). Find its mass and \\(\\bar y\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "mass",
+     "value": "8pi/3"
+    },
+    {
+     "kind": "number",
+     "label": "ȳ",
+     "value": "3/pi"
+    }
+   ],
+   "answerTex": "m=\\dfrac{8\\pi}3,\\quad\\bar y=\\dfrac3\\pi",
+   "hint": "<p>Polar: \\(\\rho=r\\), \\(y=r\\sin\\theta\\), \\(0\\le\\theta\\le\\pi\\), \\(0\\le r\\le2\\).</p>",
+   "solution": "<p>\\(m=\\displaystyle\\int_0^\\pi\\!\\!\\int_0^2r\\cdot r\\,dr\\,d\\theta=\\pi\\cdot\\frac83=\\frac{8\\pi}3\\).</p><p>\\(M_x=\\displaystyle\\int_0^\\pi\\!\\!\\int_0^2(r\\sin\\theta)\\,r\\cdot r\\,dr\\,d\\theta=\\Big[-\\cos\\theta\\Big]_0^\\pi\\cdot\\frac{16}4=2\\cdot4=8\\).</p><p>\\(\\bar y=\\dfrac8{8\\pi/3}=\\dfrac3\\pi\\approx0.955\\). By symmetry \\(\\bar x=0\\).</p>"
+  },
+  {
+   "id": "w172-mass-04",
+   "topic": "w172-mass",
+   "difficulty": 3,
+   "title": "Moment of inertia of a disk",
+   "prompt": "<p>A uniform disk of radius 2 m has density 3 kg/m². Find its moment of inertia about the axis through its centre perpendicular to the disk, \\(I=\\iint r^2\\rho\\,dA\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "24pi",
+     "unit": "kg·m²"
+    }
+   ],
+   "answerTex": "I=24\\pi\\approx75.4\\ \\text{kg·m}^2",
+   "hint": "<p>\\(r\\) is the distance from the axis. In polar coordinates the integrand is \\(r^2\\cdot3\\cdot r\\).</p>",
+   "solution": "<p>\\(I=\\displaystyle\\int_0^{2\\pi}\\!\\!\\int_0^23r^3\\,dr\\,d\\theta=2\\pi\\cdot3\\cdot\\frac{16}4=24\\pi\\) kg·m².</p><p>Check against \\(\\tfrac12MR^2\\): \\(M=3\\pi(2)^2=12\\pi\\), so \\(\\tfrac12(12\\pi)(4)=24\\pi\\). ✓</p>"
+  },
+  {
+   "id": "w172-mass-05",
+   "topic": "w172-mass",
+   "difficulty": 3,
+   "title": "Centre of mass of a solid cone",
+   "prompt": "<p>A uniform solid cone has its tip at the origin and occupies \\(\\sqrt{x^2+y^2}\\le z\\le4\\). Find the height \\(\\bar z\\) of its centre of mass.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "3"
+    }
+   ],
+   "answerTex": "\\bar z=3",
+   "hint": "<p>\\(\\bar z=\\dfrac{\\iiint z\\,dV}{\\iiint dV}\\). Slicing by horizontal disks is quickest: at height \\(z\\) the disk has radius \\(z\\).</p>",
+   "solution": "<p>Volume: \\(\\displaystyle\\int_0^4\\pi z^2\\,dz=\\frac{64\\pi}3\\).</p><p>\\(\\displaystyle\\iiint z\\,dV=\\int_0^4z\\cdot\\pi z^2\\,dz=64\\pi\\).</p><p>\\(\\bar z=\\dfrac{64\\pi}{64\\pi/3}=3\\): three quarters of the way from the tip to the base.</p>"
+  },
+  {
+   "id": "w172-series-01",
+   "topic": "w172-series",
+   "difficulty": 1,
+   "title": "Sum of a geometric series",
+   "prompt": "<p>Find the sum \\(\\displaystyle\\sum_{n=0}^\\infty3\\left(\\frac25\\right)^n\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "5"
+    }
+   ],
+   "answerTex": "5",
+   "hint": "<p>\\(\\sum_{n=0}^\\infty ar^n=\\dfrac a{1-r}\\) when \\(|r|&lt;1\\).</p>",
+   "solution": "<p>\\(a=3\\), \\(r=\\tfrac25\\): the sum is \\(\\dfrac3{1-2/5}=5\\).</p>"
+  },
+  {
+   "id": "w172-series-02",
+   "topic": "w172-series",
+   "difficulty": 2,
+   "title": "A geometric series in disguise",
+   "prompt": "<p>Find the sum \\(\\displaystyle\\sum_{n=1}^\\infty\\frac{2^{n+1}}{3^n}\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4"
+    }
+   ],
+   "answerTex": "4",
+   "hint": "<p>Rewrite the term as \\(2\\left(\\tfrac23\\right)^n\\). The sum starts at \\(n=1\\), so the first term is not \\(a=2\\).</p>",
+   "solution": "<p>\\(\\dfrac{2^{n+1}}{3^n}=2\\left(\\dfrac23\\right)^n\\). First term (\\(n=1\\)): \\(\\tfrac43\\); ratio \\(\\tfrac23\\).</p><p>Sum \\(=\\dfrac{4/3}{1-2/3}=4\\).</p>"
+  },
+  {
+   "id": "w172-series-03",
+   "topic": "w172-series",
+   "difficulty": 2,
+   "title": "Ratio test with a polynomial factor",
+   "prompt": "<p>Apply the ratio test to \\(\\displaystyle\\sum_{n=1}^\\infty\\frac{n^2}{3^n}\\). Give the limit \\(L=\\lim\\left|\\dfrac{a_{n+1}}{a_n}\\right|\\) and state the conclusion.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "L",
+     "value": "1/3"
+    },
+    {
+     "kind": "choice",
+     "label": "The series",
+     "options": [
+      "Converges",
+      "Diverges",
+      "The test is inconclusive"
+     ],
+     "answer": 0
+    }
+   ],
+   "answerTex": "L=\\tfrac13&lt;1:\\ \\text{converges}",
+   "hint": "<p>Polynomial factors contribute a limit of 1; the exponential decides.</p>",
+   "solution": "<p>\\(\\left|\\dfrac{a_{n+1}}{a_n}\\right|=\\dfrac{(n+1)^2}{n^2}\\cdot\\dfrac{3^n}{3^{n+1}}\\to1\\cdot\\dfrac13=\\dfrac13\\).</p><p>\\(L&lt;1\\), so the series converges (absolutely).</p>"
+  },
+  {
+   "id": "w172-series-04",
+   "topic": "w172-series",
+   "difficulty": 2,
+   "title": "Factorials against exponentials",
+   "prompt": "<p>Decide whether each series converges or diverges.</p><p>(a) \\(\\displaystyle\\sum_{n=1}^\\infty\\frac{n!}{10^n}\\)&emsp;(b) \\(\\displaystyle\\sum_{n=1}^\\infty\\frac{5^n}{n!}\\)&emsp;(c) \\(\\displaystyle\\sum_{n=1}^\\infty\\frac{n}{2n+1}\\)</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "label": "(a)",
+     "options": [
+      "Converges",
+      "Diverges"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "label": "(b)",
+     "options": [
+      "Converges",
+      "Diverges"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "label": "(c)",
+     "options": [
+      "Converges",
+      "Diverges"
+     ],
+     "answer": 1
+    }
+   ],
+   "answerTex": "\\text{(a) diverges}\\quad\\text{(b) converges}\\quad\\text{(c) diverges}",
+   "hint": "<p>Use the ratio test for (a) and (b). For (c), look at what the terms themselves approach.</p>",
+   "solution": "<p>(a) \\(\\dfrac{a_{n+1}}{a_n}=\\dfrac{n+1}{10}\\to\\infty\\): diverges. A factorial eventually beats any exponential.</p><p>(b) \\(\\dfrac{a_{n+1}}{a_n}=\\dfrac5{n+1}\\to0&lt;1\\): converges (its sum is \\(e^5-1\\)).</p><p>(c) \\(a_n\\to\\tfrac12\\ne0\\): diverges by the divergence test. The ratio test would give \\(L=1\\) and tell you nothing.</p>"
+  },
+  {
+   "id": "w172-series-05",
+   "topic": "w172-series",
+   "difficulty": 3,
+   "title": "Total distance of a bouncing ball",
+   "prompt": "<p>A ball is dropped from a height of 3 m. Each bounce returns it to 60% of the height it just fell from. Find the total distance it travels before coming to rest.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "12",
+     "unit": "m"
+    }
+   ],
+   "answerTex": "12\\ \\text{m}",
+   "hint": "<p>After the first 3 m drop, every bounce is travelled twice: up and back down.</p>",
+   "solution": "<p>Distance \\(=3+2\\left(3(0.6)+3(0.6)^2+\\dots\\right)=3+2\\cdot\\dfrac{1.8}{1-0.6}=3+9=12\\) m.</p>"
+  },
+  {
+   "id": "w172-power-01",
+   "topic": "w172-power",
+   "difficulty": 1,
+   "title": "Radius of convergence",
+   "prompt": "<p>Find the radius of convergence of \\(\\displaystyle\\sum_{n=1}^\\infty\\frac{x^n}{n\\,2^n}\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "R",
+     "value": "2"
+    }
+   ],
+   "answerTex": "R=2",
+   "hint": "<p>Apply the ratio test to the terms, with \\(x\\) left in. The series converges where the limit is less than 1.</p>",
+   "solution": "<p>\\(\\left|\\dfrac{a_{n+1}}{a_n}\\right|=|x|\\cdot\\dfrac n{n+1}\\cdot\\dfrac12\\to\\dfrac{|x|}2\\). Convergence needs \\(\\dfrac{|x|}2&lt;1\\), so \\(R=2\\).</p>"
+  },
+  {
+   "id": "w172-power-02",
+   "topic": "w172-power",
+   "difficulty": 2,
+   "title": "Centre, radius and endpoints",
+   "prompt": "<p>For \\(\\displaystyle\\sum_{n=1}^\\infty\\frac{(x-1)^n}{n^2\\,3^n}\\), find the radius of convergence and the two endpoints of the interval of convergence.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "R",
+     "value": "3"
+    },
+    {
+     "kind": "number",
+     "label": "left endpoint",
+     "value": "-2"
+    },
+    {
+     "kind": "number",
+     "label": "right endpoint",
+     "value": "4"
+    }
+   ],
+   "answerTex": "R=3,\\quad\\text{interval from }-2\\text{ to }4",
+   "hint": "<p>The series is centred at \\(x=1\\). The interval is \\(|x-1|&lt;R\\), plus whatever happens at the ends.</p>",
+   "solution": "<p>Ratio test: \\(\\dfrac{|x-1|}3\\cdot\\dfrac{n^2}{(n+1)^2}\\to\\dfrac{|x-1|}3&lt;1\\), so \\(R=3\\) and the open interval is \\(-2&lt;x&lt;4\\).</p><p>At either end the terms have size \\(\\dfrac1{n^2}\\), and \\(\\sum1/n^2\\) converges, so both endpoints are included: \\([-2,4]\\).</p>"
+  },
+  {
+   "id": "w172-power-03",
+   "topic": "w172-power",
+   "difficulty": 2,
+   "title": "Only even powers",
+   "prompt": "<p>Find the radius of convergence of \\(\\displaystyle\\sum_{n=0}^\\infty\\frac{4^n\\,x^{2n}}{n+1}\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "R",
+     "value": "1/2"
+    }
+   ],
+   "answerTex": "R=\\tfrac12",
+   "hint": "<p>The ratio of consecutive terms contains \\(x^2\\), not \\(x\\). Solve the inequality for \\(|x|\\) at the end.</p>",
+   "solution": "<p>\\(\\left|\\dfrac{a_{n+1}}{a_n}\\right|=4x^2\\cdot\\dfrac{n+1}{n+2}\\to4x^2\\). Need \\(4x^2&lt;1\\Rightarrow|x|&lt;\\tfrac12\\). So \\(R=\\tfrac12\\), not \\(\\tfrac14\\).</p>"
+  },
+  {
+   "id": "w172-power-04",
+   "topic": "w172-power",
+   "difficulty": 3,
+   "title": "From the geometric series to arctan",
+   "prompt": "<p>Starting from \\(\\dfrac1{1+x^2}=\\displaystyle\\sum_{n=0}^\\infty(-1)^nx^{2n}\\) and integrating term by term gives a series for \\(\\arctan x\\). Find the coefficient of \\(x^5\\) in that series, and use the series to find the exact sum \\(\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^n}{2n+1}\\left(\\frac1{\\sqrt3}\\right)^{2n+1}\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "coefficient of x⁵",
+     "value": "1/5"
+    },
+    {
+     "kind": "number",
+     "label": "sum",
+     "value": "pi/6"
+    }
+   ],
+   "answerTex": "\\tfrac15,\\qquad\\arctan\\tfrac1{\\sqrt3}=\\tfrac\\pi6",
+   "hint": "<p>Integrating \\(x^{2n}\\) gives \\(\\dfrac{x^{2n+1}}{2n+1}\\); the constant is 0 because \\(\\arctan0=0\\). The sum is the series evaluated at one value of \\(x\\).</p>",
+   "solution": "<p>\\(\\arctan x=\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^nx^{2n+1}}{2n+1}=x-\\frac{x^3}3+\\frac{x^5}5-\\dots\\), so the coefficient of \\(x^5\\) is \\(\\tfrac15\\).</p><p>The given sum is this series at \\(x=\\tfrac1{\\sqrt3}\\) (inside \\(|x|&lt;1\\)): \\(\\arctan\\tfrac1{\\sqrt3}=\\tfrac\\pi6\\).</p>"
+  },
+  {
+   "id": "w172-taylor-01",
+   "topic": "w172-taylor",
+   "difficulty": 1,
+   "title": "A second-degree Taylor polynomial",
+   "prompt": "<p>Find the Taylor polynomial of degree 2 for \\(f(x)=e^{2x}\\) about \\(x=0\\).</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "label": "T₂(x) =",
+     "value": "1 + 2*x + 2*x^2",
+     "vars": {
+      "x": [
+       -1.5,
+       1.5
+      ]
+     }
+    }
+   ],
+   "answerTex": "T_2(x)=1+2x+2x^2",
+   "hint": "<p>\\(T_2(x)=f(0)+f'(0)x+\\dfrac{f''(0)}{2!}x^2\\).</p>",
+   "solution": "<p>\\(f(0)=1\\), \\(f'(0)=2\\), \\(f''(0)=4\\). \\(T_2(x)=1+2x+\\tfrac42x^2=1+2x+2x^2\\).</p><p>Or substitute \\(2x\\) into \\(e^u\\approx1+u+\\tfrac{u^2}2\\).</p>"
+  },
+  {
+   "id": "w172-taylor-02",
+   "topic": "w172-taylor",
+   "difficulty": 2,
+   "title": "Estimating a logarithm",
+   "prompt": "<p>Use the degree-3 Taylor polynomial of \\(\\ln(1+x)\\) about 0 to estimate \\(\\ln(1.2)\\). Give at least four significant figures.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.2 - 0.02 + 0.008/3"
+    }
+   ],
+   "answerTex": "\\ln1.2\\approx0.1827",
+   "hint": "<p>\\(\\ln(1+x)\\approx x-\\dfrac{x^2}2+\\dfrac{x^3}3\\), with \\(x=0.2\\).</p>",
+   "solution": "<p>\\(0.2-\\dfrac{0.04}2+\\dfrac{0.008}3=0.2-0.02+0.00267=0.18267\\).</p><p>The true value is 0.18232; the error is about the size of the next term, \\(\\dfrac{0.2^4}4=0.0004\\).</p>"
+  },
+  {
+   "id": "w172-taylor-03",
+   "topic": "w172-taylor",
+   "difficulty": 2,
+   "title": "A Taylor polynomial away from zero",
+   "prompt": "<p>Find the Taylor polynomial of degree 2 for \\(f(x)=\\sqrt x\\) about \\(a=4\\).</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "label": "T₂(x) =",
+     "value": "2 + (x-4)/4 - (x-4)^2/64",
+     "vars": {
+      "x": [
+       2,
+       7
+      ]
+     }
+    }
+   ],
+   "answerTex": "T_2(x)=2+\\dfrac{x-4}4-\\dfrac{(x-4)^2}{64}",
+   "hint": "<p>\\(T_2(x)=f(4)+f'(4)(x-4)+\\dfrac{f''(4)}2(x-4)^2\\). Leave it in powers of \\((x-4)\\).</p>",
+   "solution": "<p>\\(f(4)=2\\). \\(f'(x)=\\tfrac12x^{-1/2}\\), \\(f'(4)=\\tfrac14\\). \\(f''(x)=-\\tfrac14x^{-3/2}\\), \\(f''(4)=-\\tfrac1{32}\\).</p><p>\\(T_2(x)=2+\\tfrac14(x-4)-\\tfrac1{64}(x-4)^2\\).</p>"
+  },
+  {
+   "id": "w172-taylor-04",
+   "topic": "w172-taylor",
+   "difficulty": 2,
+   "title": "A limit by series",
+   "prompt": "<p>Use a Taylor series to evaluate \\(\\displaystyle\\lim_{x\\to0}\\frac{\\sin x-x}{x^3}\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "-1/6"
+    }
+   ],
+   "answerTex": "-\\tfrac16",
+   "hint": "<p>Replace \\(\\sin x\\) by \\(x-\\dfrac{x^3}6+\\dfrac{x^5}{120}-\\dots\\) and cancel.</p>",
+   "solution": "<p>\\(\\sin x-x=-\\dfrac{x^3}6+\\dfrac{x^5}{120}-\\dots\\), so the quotient is \\(-\\dfrac16+\\dfrac{x^2}{120}-\\dots\\to-\\dfrac16\\).</p>"
+  },
+  {
+   "id": "w172-taylor-05",
+   "topic": "w172-taylor",
+   "difficulty": 3,
+   "title": "Taylor’s inequality",
+   "prompt": "<p>The polynomial \\(T_2(x)=1+x+\\dfrac{x^2}2\\) approximates \\(e^x\\). Use Taylor\\u2019s inequality \\(|R_2(x)|\\le\\dfrac{M}{3!}|x|^3\\) with \\(M=2\\) (a bound for \\(e^x\\) on \\([0,0.5]\\)) to bound the error at \\(x=0.5\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1/24"
+    }
+   ],
+   "answerTex": "|R_2|\\le\\tfrac1{24}\\approx0.0417",
+   "hint": "<p>\\(M\\) bounds the third derivative, which is \\(e^x\\) itself, and \\(e^{0.5}\\approx1.65&lt;2\\).</p>",
+   "solution": "<p>\\(|R_2(0.5)|\\le\\dfrac2{6}(0.5)^3=\\dfrac{0.25}6=\\dfrac1{24}\\approx0.042\\).</p><p>The actual error is \\(e^{0.5}-1.625=0.0237\\), comfortably inside the bound.</p>"
+  },
+  {
+   "id": "w172-taylor-06",
+   "topic": "w172-taylor",
+   "difficulty": 3,
+   "title": "An alternating series estimate",
+   "prompt": "<p>Approximate \\(\\sin(0.5)\\) with \\(x-\\dfrac{x^3}6\\). Give the approximation as a fraction, and use the alternating series estimate to bound the error.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "approximation",
+     "value": "23/48"
+    },
+    {
+     "kind": "number",
+     "label": "error bound",
+     "value": "1/3840"
+    }
+   ],
+   "answerTex": "\\sin0.5\\approx\\tfrac{23}{48}=0.47917,\\quad\\text{error}\\le\\tfrac1{3840}\\approx0.00026",
+   "hint": "<p>For an alternating series with decreasing terms, the error is at most the first term left out: here \\(\\dfrac{x^5}{120}\\).</p>",
+   "solution": "<p>\\(0.5-\\dfrac{0.125}6=\\dfrac12-\\dfrac1{48}=\\dfrac{23}{48}\\approx0.47917\\).</p><p>Error \\(\\le\\dfrac{0.5^5}{120}=\\dfrac1{3840}\\approx0.00026\\). (True value 0.47943; actual error 0.00026.)</p>"
+  }
+ ]
+}

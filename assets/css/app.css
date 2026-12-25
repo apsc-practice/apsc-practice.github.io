@@ -1606,3 +1606,102 @@ html[data-course="rocks"] { --accent: #a8481f; --accent-2: #863815; --accent-tin
 .pq-empty { color: var(--muted); }
 @media (max-width: 640px) { .pq-controls .kchips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; scrollbar-width: thin; } .pq-controls .kchip { flex: none; } .pq { padding: 14px 14px 12px; } .pq-count { margin-left: 0; width: 100%; } .pq-mark { margin-left: 0; } }
 @media print { .pq-controls, .pq-mark { display: none !important; } .pq details { display: block; } }
+
+/* ---------------------------------------------------------------- Winter-term courses */
+/* Fall / Winter switch beside the course tabs; each term shows its own tabs. */
+.ctab[hidden] { display: none; }
+.term-switch { display: flex; align-items: center; gap: 2px; margin-right: 12px; flex: none; }
+.term-switch button { border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: none; cursor: pointer; padding: 9px 5px 7px; font: 600 10.5px/1 var(--font-ui); letter-spacing: .11em; text-transform: uppercase; color: var(--faint); transition: color var(--dur-fast), border-color var(--dur-fast); }
+.term-switch button:hover { color: var(--ink); }
+.term-switch button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+@media (max-width: 1380px) { .ctab[data-term="winter"]:not([aria-current="page"]) .code { display: none; } }
+@media (max-width: 640px) { .term-switch { margin-right: 8px; } .term-switch button { padding: 9px 3px 7px; font-size: 10px; letter-spacing: .08em; } }
+
+.ctab[data-course="apsc172"] .dot, .ctab[data-course="apsc112"] .dot { background: #2c4a7c; }
+.ctab[data-course="apsc174"] .dot { background: #1f6a66; }
+.ctab[data-course="apsc132"] .dot { background: #2448c4; }
+.ctab[data-course="apsc182"] .dot { background: #6b5234; }
+.ctab[data-course="apsc142"] .dot { background: #2f6b3c; }
+html[data-course="apsc174"] { --accent: #1f6a66; --accent-2: #17514e; --accent-tint: #e2f0ee; --accent-line: #b0d2ce; }
+html[data-course="apsc132"] { --accent: #2448c4; --accent-2: #1a369c; --accent-tint: #e4eafb; --accent-line: #b7c4ee; }
+html[data-course="apsc182"] { --accent: #6b5234; --accent-2: #523e26; --accent-tint: #f0e9df; --accent-line: #d6c7b1; }
+html[data-course="apsc142"] { --accent: #2f6b3c; --accent-2: #23522d; --accent-tint: #e4f0e6; --accent-line: #b5d2ba; }
+@media (prefers-color-scheme: dark) {
+  .ctab[data-course="apsc172"] .dot, .ctab[data-course="apsc112"] .dot { background: #a3b8dc; }
+  .ctab[data-course="apsc174"] .dot { background: #6fc9c2; }
+  .ctab[data-course="apsc132"] .dot { background: #93a9ff; }
+  .ctab[data-course="apsc182"] .dot { background: #d3b287; }
+  .ctab[data-course="apsc142"] .dot { background: #86cb95; }
+  html[data-course="apsc174"] { --accent: #6fc9c2; --accent-2: #97dbd5; --accent-ink: #081514; --accent-tint: #14302e; --accent-line: #2a5552; }
+  html[data-course="apsc132"] { --accent: #93a9ff; --accent-2: #b6c5ff; --accent-ink: #0c1316; --accent-tint: #1b2850; --accent-line: #34467f; }
+  html[data-course="apsc182"] { --accent: #d3b287; --accent-2: #e3c9a6; --accent-ink: #17110a; --accent-tint: #33291c; --accent-line: #5a4a34; }
+  html[data-course="apsc142"] { --accent: #86cb95; --accent-2: #a9dcb4; --accent-ink: #09150c; --accent-tint: #17301c; --accent-line: #2f5637; }
+}
+
+/* the "where this comes from" line on every winter page */
+.w-source { max-width: 52rem; margin: 0 0 26px; padding: 2px 0 2px 14px; border-left: 2px solid var(--rule-2); font-size: 13.5px; line-height: 1.55; color: var(--muted); }
+.w-source b { color: var(--ink-2); font-weight: 600; }
+.w-topics ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.w-topics li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--rule); font-size: 14.5px; }
+.w-topics li b { display: block; font-weight: 600; }
+.w-topics li span { display: block; color: var(--muted); font-size: 13.5px; line-height: 1.45; margin-top: 2px; }
+.w-topics li a { flex: none; font-size: 13px; }
+.w-more { font-size: 13.5px; margin: 14px 0 0; }
+.w-guide .card > h3 + p { margin-top: 0; }
+.w-guide p { margin: 8px 0; }
+.w-guide .two { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 16px 28px; align-items: start; }
+@media (max-width: 820px) { .w-guide .two { grid-template-columns: minmax(0, 1fr); } }
+.w-guide .katex-display { margin: 10px 0; overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+.w-guide pre, .reading pre { font: 400 13px/1.55 var(--font-mono); background: var(--paper); border: 1px solid var(--rule); border-radius: var(--radius-sm); padding: 10px 12px; overflow-x: auto; margin: 8px 0; }
+.reading code, .answer-prompt code { font-family: var(--font-mono); font-size: .9em; }
+.answer-field[data-kind="text"] .text-input { font-family: var(--font-mono); }
+
+/* Notebook figures: pencil strokes on graph paper. The #nb-hand filter adds the wobble. */
+.nb-fig { margin: 4px 0 10px; }
+.nb-fig svg { display: block; width: 100%; max-width: 420px; height: auto; border: 1px solid var(--rule); border-radius: var(--radius-sm);
+  background-color: var(--sheet); background-image: linear-gradient(var(--grid-line) 1px, transparent 1px), linear-gradient(90deg, var(--grid-line) 1px, transparent 1px); background-size: 16px 16px; }
+.nb-fig.wide svg { max-width: 640px; }
+.nb-fig figcaption { font: 400 12.5px/1.45 var(--font-ui); color: var(--muted); margin-top: 6px; max-width: 40rem; }
+.nb-fig .ink { filter: url(#nb-hand); fill: none; stroke: var(--ink); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.nb-fig .ink .thin { stroke-width: 1; }
+.nb-fig .ink .hi { stroke: var(--accent); stroke-width: 2.2; }
+.nb-fig .ink .hi2 { stroke: var(--final); stroke-width: 2.2; }
+.nb-fig .ink .dash { stroke-dasharray: 5 5; stroke-width: 1.1; }
+.nb-fig .ink .fillh { fill: color-mix(in srgb, var(--accent) 14%, transparent); }
+.nb-fig .ink .solid { fill: var(--ink); }
+.nb-fig text { font: 500 12.5px/1 var(--font-mono); fill: var(--ink-2); }
+.nb-fig text.a { fill: var(--accent); }
+.nb-fig text.b { fill: var(--final); }
+.nb-fig text.it { font: italic 500 14px/1 var(--font-read); }
+
+/* Adjustable graphs */
+.nb-widget { background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius); padding: 16px 18px 6px; margin: 0 0 14px; }
+.nb-head h3 { font: 600 16px/1.3 var(--font-ui); margin: 0 0 4px; }
+.nb-head p { font-size: 13.5px; color: var(--muted); margin: 0 0 12px; max-width: 44rem; }
+.nb-tag { display: block; font: 600 10.5px/1 var(--font-ui); letter-spacing: .11em; text-transform: uppercase; color: var(--accent); margin-bottom: 7px; }
+.nb-widget .lab-controls { margin-bottom: 10px; }
+.nb-widget .lab-controls output { min-width: 3.2em; }
+.nb-plot { display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: var(--radius-sm); background: var(--sheet-2); }
+.nb-plot .g { stroke: var(--rule); stroke-width: 1; }
+.nb-plot .ax { stroke: var(--rule-2); stroke-width: 1.4; }
+.nb-plot .t { font: 400 11px/1 var(--font-mono); fill: var(--muted); }
+.nb-plot .t.lab { fill: var(--ink-2); font-weight: 500; }
+.nb-plot path, .nb-plot polyline, .nb-plot polygon { fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.nb-plot .c1 { stroke: var(--ink); }
+.nb-plot .c2 { stroke: var(--accent); stroke-width: 2.4; }
+.nb-plot .c3 { stroke: var(--final); stroke-width: 2.2; }
+.nb-plot .dash { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 5 5; }
+.nb-plot .probe { stroke: var(--bad); stroke-width: 1; stroke-dasharray: 3 4; }
+.nb-plot .d1 { fill: var(--ink); }
+.nb-plot .d2 { fill: var(--accent); }
+.nb-plot .d3 { fill: var(--final); }
+.nb-plot .area { fill: color-mix(in srgb, var(--accent) 16%, transparent); stroke: none; }
+.nb-plot .area2 { fill: color-mix(in srgb, var(--final) 16%, transparent); stroke: none; }
+.nb-plot .body { fill: color-mix(in srgb, var(--ink) 8%, transparent); stroke: var(--ink); stroke-width: 1.6; }
+.nb-legend { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 8px; font-size: 12.5px; color: var(--muted); }
+.nb-legend i { display: inline-block; width: 18px; height: 0; border-top: 2.4px solid var(--ink); vertical-align: middle; margin-right: 6px; }
+.nb-legend i.c2 { border-color: var(--accent); }
+.nb-legend i.c3 { border-color: var(--final); }
+.nb-widget .readouts { margin-top: 10px; }
+.nb-widget .readout:last-child, .nb-widget .readout { border-bottom: 0; }
+.w-guide .pdoc-section { scroll-margin-top: calc(var(--bar-h) + 18px); }

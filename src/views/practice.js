@@ -4,6 +4,7 @@ import * as store from '../lib/store.js';
 import { courseOf, practiceBank, bankTopics } from '../lib/course.js';
 import * as calcFinal from '../components/final-bits.js';
 import * as physBits from '../components/physics-bits.js';
+import * as winterBits from '../components/winter-bits.js';
 import { renderMath } from '../lib/katex.js';
 
 // The Midterm 2 bank of the current course (dashboards and review count against it).
@@ -16,7 +17,7 @@ export default async function practice({ el, query, navigate }) {
   const C = courseOf();
   const B = practiceBank();
   const isFinal = B.scope === 'final';
-  const { scopeFinal, finalTabs } = C.id === 'physics' ? physBits : calcFinal;
+  const { scopeFinal, finalTabs } = C.winter ? winterBits : C.id === 'physics' ? physBits : calcFinal;
   if (isFinal) el.className = 'view track-final';
   render(el, loadingState('Loading problems'));
   let bank;
@@ -60,10 +61,10 @@ export default async function practice({ el, query, navigate }) {
   };
 
   render(el, html`
-    ${isFinal ? scopeFinal() : ''}
+    ${isFinal ? scopeFinal() : C.winter ? winterBits.scopeMid() : ''}
     <header class="page-head">
       <span class="eyebrow">${isFinal ? 'Final exam · practice problems' : 'Practice problems'}</span>
-      <h1 class="page-title">${isFinal ? 'Every final topic, checked as you go' : 'Short problems, checked as you go'}</h1>
+      <h1 class="page-title">${B.heading || (isFinal ? 'Every final topic, checked as you go' : 'Short problems, checked as you go')}</h1>
       <p class="page-lede">${B.lede(bank.problems.length, TOPIC_ORDER.length)}</p>
     </header>
     ${isFinal ? finalTabs(B.base) : ''}

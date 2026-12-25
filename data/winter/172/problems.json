@@ -1,0 +1,525 @@
+{
+ "version": 1,
+ "course": "APSC 172",
+ "scope": "mid",
+ "topics": [
+  {
+   "key": "w172-curves",
+   "name": "Space curves, velocity and speed"
+  },
+  {
+   "key": "w172-partials",
+   "name": "Functions of several variables and partial derivatives"
+  },
+  {
+   "key": "w172-linear",
+   "name": "Differentials and error estimates"
+  },
+  {
+   "key": "w172-grad",
+   "name": "Gradient, directional derivatives and the chain rule"
+  },
+  {
+   "key": "w172-optim",
+   "name": "Maxima and minima"
+  }
+ ],
+ "problems": [
+  {
+   "id": "w172-curves-01",
+   "topic": "w172-curves",
+   "difficulty": 1,
+   "title": "Speed on a helix",
+   "prompt": "<p>A particle moves along \\(\\mathbf r(t)=\\langle 3\\cos t,\\ 3\\sin t,\\ 4t\\rangle\\) (metres, seconds). Find its speed.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "5",
+     "unit": "m/s"
+    }
+   ],
+   "answerTex": "5\\ \\text{m/s}",
+   "hint": "<p>Speed is the length of the velocity vector \\(\\mathbf r\\,'(t)\\).</p>",
+   "solution": "<p>\\(\\mathbf v(t)=\\mathbf r\\,'(t)=\\langle -3\\sin t,\\ 3\\cos t,\\ 4\\rangle\\).</p><p>\\(|\\mathbf v|=\\sqrt{9\\sin^2t+9\\cos^2t+16}=\\sqrt{25}=5\\) m/s. The speed is constant even though the direction keeps changing.</p>"
+  },
+  {
+   "id": "w172-curves-02",
+   "topic": "w172-curves",
+   "difficulty": 2,
+   "title": "Arc length with a perfect square",
+   "prompt": "<p>Find the length of the curve \\(\\mathbf r(t)=\\langle t^2,\\ 2t,\\ \\ln t\\rangle\\) for \\(1\\le t\\le e\\). Give the exact value.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "e^2"
+    }
+   ],
+   "answerTex": "L=e^2",
+   "hint": "<p>\\(L=\\int_a^b|\\mathbf r\\,'(t)|\\,dt\\). Look for a perfect square under the root.</p>",
+   "solution": "<p>\\(\\mathbf r\\,'(t)=\\langle 2t,\\ 2,\\ 1/t\\rangle\\), so \\(|\\mathbf r\\,'|^2=4t^2+4+\\dfrac1{t^2}=\\left(2t+\\dfrac1t\\right)^2\\).</p><p>\\(L=\\displaystyle\\int_1^e\\left(2t+\\frac1t\\right)dt=\\Big[t^2+\\ln t\\Big]_1^e=(e^2+1)-(1+0)=e^2\\).</p>"
+  },
+  {
+   "id": "w172-curves-03",
+   "topic": "w172-curves",
+   "difficulty": 2,
+   "title": "Speed and acceleration at an instant",
+   "prompt": "<p>The position of a drone is \\(\\mathbf r(t)=\\langle t^2,\\ t^3-3t,\\ 2t\\rangle\\). At \\(t=2\\), find its speed and the magnitude of its acceleration.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "speed",
+     "value": "sqrt(101)"
+    },
+    {
+     "kind": "number",
+     "label": "|a|",
+     "value": "2sqrt(37)"
+    }
+   ],
+   "answerTex": "|\\mathbf v|=\\sqrt{101},\\quad |\\mathbf a|=2\\sqrt{37}",
+   "hint": "<p>Differentiate once for velocity and again for acceleration, then substitute \\(t=2\\) and take lengths.</p>",
+   "solution": "<p>\\(\\mathbf v=\\langle 2t,\\ 3t^2-3,\\ 2\\rangle\\), so \\(\\mathbf v(2)=\\langle 4,9,2\\rangle\\) and \\(|\\mathbf v|=\\sqrt{16+81+4}=\\sqrt{101}\\approx10.0\\).</p><p>\\(\\mathbf a=\\langle 2,\\ 6t,\\ 0\\rangle\\), so \\(\\mathbf a(2)=\\langle 2,12,0\\rangle\\) and \\(|\\mathbf a|=\\sqrt{148}=2\\sqrt{37}\\approx12.2\\).</p>"
+  },
+  {
+   "id": "w172-curves-04",
+   "topic": "w172-curves",
+   "difficulty": 3,
+   "title": "From acceleration back to position",
+   "prompt": "<p>A particle has acceleration \\(\\mathbf a(t)=\\langle 6t,\\ 0,\\ -10\\rangle\\), initial velocity \\(\\mathbf v(0)=\\langle 0,2,5\\rangle\\) and initial position \\(\\mathbf r(0)=\\langle 1,0,0\\rangle\\). It returns to the plane \\(z=0\\) at some time \\(t>0\\). Find its distance from the origin at that instant, and its speed then.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "distance from the origin",
+     "value": "2sqrt(2)"
+    },
+    {
+     "kind": "number",
+     "label": "speed",
+     "value": "sqrt(38)"
+    }
+   ],
+   "answerTex": "|\\mathbf r|=2\\sqrt2,\\quad|\\mathbf v|=\\sqrt{38}",
+   "hint": "<p>Integrate each component twice, using the initial conditions for the constants. Then solve \\(z(t)=0\\).</p>",
+   "solution": "<p>\\(\\mathbf v(t)=\\langle 3t^2,\\ 2,\\ 5-10t\\rangle\\) and \\(\\mathbf r(t)=\\langle 1+t^3,\\ 2t,\\ 5t-5t^2\\rangle\\).</p><p>\\(z=5t(1-t)=0\\) gives \\(t=1\\). Then \\(\\mathbf r(1)=\\langle 2,2,0\\rangle\\), distance \\(\\sqrt8=2\\sqrt2\\).</p><p>\\(\\mathbf v(1)=\\langle 3,2,-5\\rangle\\), speed \\(\\sqrt{9+4+25}=\\sqrt{38}\\).</p>"
+  },
+  {
+   "id": "w172-partials-01",
+   "topic": "w172-partials",
+   "difficulty": 1,
+   "title": "Two first partials",
+   "prompt": "<p>Let \\(f(x,y)=x^3y^2+\\sin(xy)\\). Find \\(f_x\\) and \\(f_y\\).</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "label": "f<sub>x</sub>",
+     "value": "3*x^2*y^2 + y*cos(x*y)",
+     "vars": {
+      "x": [
+       0.4,
+       1.9
+      ],
+      "y": [
+       0.4,
+       1.9
+      ]
+     }
+    },
+    {
+     "kind": "expr",
+     "label": "f<sub>y</sub>",
+     "value": "2*x^3*y + x*cos(x*y)",
+     "vars": {
+      "x": [
+       0.4,
+       1.9
+      ],
+      "y": [
+       0.4,
+       1.9
+      ]
+     }
+    }
+   ],
+   "answerTex": "f_x=3x^2y^2+y\\cos(xy),\\quad f_y=2x^3y+x\\cos(xy)",
+   "hint": "<p>For \\(f_x\\) treat \\(y\\) as a constant; for \\(f_y\\) treat \\(x\\) as a constant. The sine needs the chain rule.</p>",
+   "solution": "<p>\\(f_x=3x^2y^2+\\cos(xy)\\cdot y\\). \\(f_y=2x^3y+\\cos(xy)\\cdot x\\).</p>"
+  },
+  {
+   "id": "w172-partials-02",
+   "topic": "w172-partials",
+   "difficulty": 2,
+   "title": "Second partials at a point",
+   "prompt": "<p>Let \\(f(x,y)=x\\,e^{2y}+\\dfrac yx\\). Find \\(f_{xy}(1,0)\\) and \\(f_{yy}(1,0)\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "f<sub>xy</sub>(1, 0)",
+     "value": "1"
+    },
+    {
+     "kind": "number",
+     "label": "f<sub>yy</sub>(1, 0)",
+     "value": "4"
+    }
+   ],
+   "answerTex": "f_{xy}(1,0)=1,\\quad f_{yy}(1,0)=4",
+   "hint": "<p>Find \\(f_x\\) and \\(f_y\\) first, then differentiate again. \\(f_{xy}\\) and \\(f_{yx}\\) agree, so use whichever is easier.</p>",
+   "solution": "<p>\\(f_x=e^{2y}-\\dfrac y{x^2}\\), so \\(f_{xy}=2e^{2y}-\\dfrac1{x^2}\\) and \\(f_{xy}(1,0)=2-1=1\\).</p><p>\\(f_y=2xe^{2y}+\\dfrac1x\\), so \\(f_{yy}=4xe^{2y}\\) and \\(f_{yy}(1,0)=4\\).</p>"
+  },
+  {
+   "id": "w172-partials-03",
+   "topic": "w172-partials",
+   "difficulty": 2,
+   "title": "Tangent plane to a surface",
+   "prompt": "<p>Find the tangent plane to \\(z=x^2+3xy-y^2\\) at the point where \\((x,y)=(1,2)\\). Write it as \\(z=\\dots\\)</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "label": "z =",
+     "value": "8*x - y - 3",
+     "vars": {
+      "x": [
+       0.4,
+       1.9
+      ],
+      "y": [
+       0.4,
+       1.9
+      ]
+     }
+    }
+   ],
+   "answerTex": "z=8x-y-3",
+   "hint": "<p>\\(z=f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b)\\).</p>",
+   "solution": "<p>\\(f(1,2)=1+6-4=3\\). \\(f_x=2x+3y=8\\) and \\(f_y=3x-2y=-1\\) at \\((1,2)\\).</p><p>\\(z=3+8(x-1)-(y-2)=8x-y-3\\).</p>"
+  },
+  {
+   "id": "w172-partials-04",
+   "topic": "w172-partials",
+   "difficulty": 3,
+   "title": "Rates of change of a temperature field",
+   "prompt": "<p>The temperature on a plate is \\(T(x,y)=100\\,e^{-x^2/4-y^2}\\) (°C, with \\(x,y\\) in cm). At the point \\((2,1)\\), find the rate of change of \\(T\\) in the \\(x\\) direction and in the \\(y\\) direction. Exact values.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "∂T/∂x",
+     "value": "-100e^(-2)",
+     "unit": "°C/cm"
+    },
+    {
+     "kind": "number",
+     "label": "∂T/∂y",
+     "value": "-200e^(-2)",
+     "unit": "°C/cm"
+    }
+   ],
+   "answerTex": "T_x=-100e^{-2}\\approx-13.5,\\quad T_y=-200e^{-2}\\approx-27.1\\ \\text{°C/cm}",
+   "hint": "<p>Each partial is the exponential times the derivative of the exponent. Evaluate the exponent at the point first: \\(-\\tfrac44-1=-2\\).</p>",
+   "solution": "<p>\\(T_x=100e^{-x^2/4-y^2}\\cdot\\left(-\\dfrac x2\\right)\\). At \\((2,1)\\): \\(100e^{-2}(-1)=-100e^{-2}\\approx-13.5\\).</p><p>\\(T_y=100e^{-x^2/4-y^2}\\cdot(-2y)\\). At \\((2,1)\\): \\(-200e^{-2}\\approx-27.1\\).</p><p>The plate cools twice as fast per centimetre in the \\(y\\) direction.</p>"
+  },
+  {
+   "id": "w172-linear-01",
+   "topic": "w172-linear",
+   "difficulty": 1,
+   "title": "Linear approximation of a distance",
+   "prompt": "<p>Use the linearization of \\(f(x,y)=\\sqrt{x^2+y^2}\\) at \\((3,4)\\) to estimate \\(f(3.02,\\ 3.97)\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4.988"
+    }
+   ],
+   "answerTex": "4.988",
+   "hint": "<p>\\(L(x,y)=f(3,4)+f_x(3,4)\\,\\Delta x+f_y(3,4)\\,\\Delta y\\) with \\(\\Delta x=0.02\\), \\(\\Delta y=-0.03\\).</p>",
+   "solution": "<p>\\(f(3,4)=5\\), \\(f_x=\\dfrac x{\\sqrt{x^2+y^2}}=\\dfrac35\\), \\(f_y=\\dfrac45\\).</p><p>\\(L=5+\\tfrac35(0.02)+\\tfrac45(-0.03)=5+0.012-0.024=4.988\\). (The true value is 4.98812.)</p>"
+  },
+  {
+   "id": "w172-linear-02",
+   "topic": "w172-linear",
+   "difficulty": 2,
+   "title": "Error in the volume of a cylinder",
+   "prompt": "<p>A cylinder is measured as \\(r=5.0\\pm0.1\\) cm and \\(h=12.0\\pm0.2\\) cm. Use differentials to estimate the maximum error in the volume \\(V=\\pi r^2h\\). Give an exact multiple of \\(\\pi\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "17pi",
+     "unit": "cm³"
+    }
+   ],
+   "answerTex": "dV=17\\pi\\approx53.4\\ \\text{cm}^3",
+   "hint": "<p>\\(dV=V_r\\,dr+V_h\\,dh\\). For the maximum error, add the two contributions with the same sign.</p>",
+   "solution": "<p>\\(dV=2\\pi rh\\,dr+\\pi r^2\\,dh=2\\pi(5)(12)(0.1)+\\pi(25)(0.2)=12\\pi+5\\pi=17\\pi\\approx53.4\\) cm³.</p><p>For scale, \\(V=300\\pi\\), so the relative error is about 5.7%.</p>"
+  },
+  {
+   "id": "w172-linear-03",
+   "topic": "w172-linear",
+   "difficulty": 2,
+   "title": "Percentage error in a pendulum period",
+   "prompt": "<p>The period of a pendulum is \\(T=2\\pi\\sqrt{L/g}\\). If \\(L\\) is known to within 2% and \\(g\\) to within 1%, estimate the maximum percentage error in \\(T\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1.5",
+     "unit": "%"
+    }
+   ],
+   "answerTex": "1.5\\%",
+   "hint": "<p>Take logs before differentiating: \\(\\ln T=\\ln2\\pi+\\tfrac12\\ln L-\\tfrac12\\ln g\\). Relative errors then add with the exponents as weights.</p>",
+   "solution": "<p>\\(\\dfrac{dT}T=\\dfrac12\\dfrac{dL}L-\\dfrac12\\dfrac{dg}g\\).</p><p>Worst case the two terms have the same sign: \\(\\tfrac12(2\\%)+\\tfrac12(1\\%)=1.5\\%\\).</p>"
+  },
+  {
+   "id": "w172-linear-04",
+   "topic": "w172-linear",
+   "difficulty": 3,
+   "title": "Two resistors in parallel",
+   "prompt": "<p>Two resistors in parallel have combined resistance \\(R\\) with \\(\\dfrac1R=\\dfrac1{R_1}+\\dfrac1{R_2}\\). They are measured as \\(R_1=6\\ \\Omega\\) and \\(R_2=3\\ \\Omega\\), each to within \\(0.1\\ \\Omega\\). Estimate the maximum error in \\(R\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "1/18",
+     "unit": "Ω"
+    }
+   ],
+   "answerTex": "dR=\\tfrac1{18}\\approx0.0556\\ \\Omega",
+   "hint": "<p>Differentiate \\(1/R=1/R_1+1/R_2\\) implicitly: \\(\\dfrac{\\partial R}{\\partial R_1}=\\dfrac{R^2}{R_1^2}\\), and the same pattern for \\(R_2\\).</p>",
+   "solution": "<p>\\(R=\\dfrac{6\\cdot3}{6+3}=2\\ \\Omega\\).</p><p>\\(-\\dfrac1{R^2}\\dfrac{\\partial R}{\\partial R_1}=-\\dfrac1{R_1^2}\\Rightarrow\\dfrac{\\partial R}{\\partial R_1}=\\dfrac{4}{36}=\\dfrac19\\), and \\(\\dfrac{\\partial R}{\\partial R_2}=\\dfrac49\\).</p><p>\\(dR=\\left(\\tfrac19+\\tfrac49\\right)(0.1)=\\tfrac1{18}\\approx0.056\\ \\Omega\\). The smaller resistor contributes four times as much error.</p>"
+  },
+  {
+   "id": "w172-grad-01",
+   "topic": "w172-grad",
+   "difficulty": 1,
+   "title": "A gradient at a point",
+   "prompt": "<p>Find \\(\\nabla f(2,1)\\) for \\(f(x,y)=x^2y-y^3\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "x-component",
+     "value": "4"
+    },
+    {
+     "kind": "number",
+     "label": "y-component",
+     "value": "1"
+    }
+   ],
+   "answerTex": "\\nabla f(2,1)=\\langle 4,\\ 1\\rangle",
+   "hint": "<p>\\(\\nabla f=\\langle f_x,\\ f_y\\rangle\\).</p>",
+   "solution": "<p>\\(\\nabla f=\\langle 2xy,\\ x^2-3y^2\\rangle\\). At \\((2,1)\\): \\(\\langle 4,\\ 4-3\\rangle=\\langle4,1\\rangle\\).</p>"
+  },
+  {
+   "id": "w172-grad-02",
+   "topic": "w172-grad",
+   "difficulty": 2,
+   "title": "Directional derivative in space",
+   "prompt": "<p>Find the rate of change of \\(f(x,y,z)=x^2y+yz\\) at \\((1,2,-1)\\) in the direction of \\(\\mathbf v=\\langle 2,-1,2\\rangle\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4"
+    }
+   ],
+   "answerTex": "D_{\\mathbf u}f=4",
+   "hint": "<p>\\(D_{\\mathbf u}f=\\nabla f\\cdot\\mathbf u\\), and \\(\\mathbf u\\) has to be a unit vector. \\(|\\mathbf v|=3\\).</p>",
+   "solution": "<p>\\(\\nabla f=\\langle 2xy,\\ x^2+z,\\ y\\rangle=\\langle 4,0,2\\rangle\\) at the point.</p><p>\\(\\mathbf u=\\tfrac13\\langle 2,-1,2\\rangle\\), so \\(D_{\\mathbf u}f=\\tfrac13(8+0+4)=4\\).</p>"
+  },
+  {
+   "id": "w172-grad-03",
+   "topic": "w172-grad",
+   "difficulty": 2,
+   "title": "Steepest climb and a walk toward the origin",
+   "prompt": "<p>The height of a hill is \\(h(x,y)=80-x^2-2y^2\\). At the point \\((3,1)\\), find (a) the greatest rate of increase of \\(h\\), and (b) the rate of change of \\(h\\) if you walk straight toward the origin.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "(a) greatest rate",
+     "value": "2sqrt(13)"
+    },
+    {
+     "kind": "number",
+     "label": "(b) toward the origin",
+     "value": "22/sqrt(10)"
+    }
+   ],
+   "answerTex": "\\text{(a) }2\\sqrt{13}\\approx7.21\\qquad\\text{(b) }\\tfrac{22}{\\sqrt{10}}\\approx6.96",
+   "hint": "<p>The greatest rate is \\(|\\nabla h|\\). For (b) the direction is from \\((3,1)\\) to \\((0,0)\\): \\(\\langle-3,-1\\rangle\\), normalised.</p>",
+   "solution": "<p>\\(\\nabla h=\\langle-2x,\\ -4y\\rangle=\\langle-6,-4\\rangle\\). (a) \\(|\\nabla h|=\\sqrt{52}=2\\sqrt{13}\\).</p><p>(b) \\(\\mathbf u=\\dfrac{\\langle-3,-1\\rangle}{\\sqrt{10}}\\), so \\(D_{\\mathbf u}h=\\dfrac{18+4}{\\sqrt{10}}=\\dfrac{22}{\\sqrt{10}}\\approx6.96\\), a little less than the maximum because the origin is not straight uphill.</p>"
+  },
+  {
+   "id": "w172-grad-04",
+   "topic": "w172-grad",
+   "difficulty": 3,
+   "title": "Chain rule along a path",
+   "prompt": "<p>Let \\(z=x^2+xy\\) with \\(x=2t+1\\) and \\(y=t^2\\). Use the chain rule to find \\(\\dfrac{dz}{dt}\\) at \\(t=1\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "20"
+    }
+   ],
+   "answerTex": "\\dfrac{dz}{dt}=20",
+   "hint": "<p>\\(\\dfrac{dz}{dt}=z_x\\dfrac{dx}{dt}+z_y\\dfrac{dy}{dt}\\), with the partials evaluated at the point \\((x,y)\\) the path has reached.</p>",
+   "solution": "<p>At \\(t=1\\): \\(x=3\\), \\(y=1\\). \\(z_x=2x+y=7\\), \\(z_y=x=3\\), \\(\\dfrac{dx}{dt}=2\\), \\(\\dfrac{dy}{dt}=2t=2\\).</p><p>\\(\\dfrac{dz}{dt}=7(2)+3(2)=20\\).</p><p>Check by substituting first: \\(z=(2t+1)^2+(2t+1)t^2\\), \\(z'=4(2t+1)+2t^2+2t(2t+1)=12+2+6=20\\). ✓</p>"
+  },
+  {
+   "id": "w172-grad-05",
+   "topic": "w172-grad",
+   "difficulty": 3,
+   "title": "Tangent plane to a level surface",
+   "prompt": "<p>Find the tangent plane to the ellipsoid \\(x^2+2y^2+3z^2=21\\) at the point \\((4,1,1)\\). Solve your equation for \\(z\\).</p>",
+   "fields": [
+    {
+     "kind": "expr",
+     "label": "z =",
+     "value": "(21 - 4*x - 2*y)/3",
+     "vars": {
+      "x": [
+       0.4,
+       1.9
+      ],
+      "y": [
+       0.4,
+       1.9
+      ]
+     }
+    }
+   ],
+   "answerTex": "4x+2y+3z=21\\ \\Rightarrow\\ z=\\dfrac{21-4x-2y}{3}",
+   "hint": "<p>The gradient of \\(F(x,y,z)=x^2+2y^2+3z^2\\) is normal to the level surface \\(F=21\\).</p>",
+   "solution": "<p>\\(\\nabla F=\\langle 2x,4y,6z\\rangle=\\langle 8,4,6\\rangle\\) at \\((4,1,1)\\).</p><p>Plane: \\(8(x-4)+4(y-1)+6(z-1)=0\\Rightarrow 4x+2y+3z=21\\), so \\(z=\\dfrac{21-4x-2y}3\\).</p>"
+  },
+  {
+   "id": "w172-optim-01",
+   "topic": "w172-optim",
+   "difficulty": 1,
+   "title": "One critical point",
+   "prompt": "<p>Find the critical point of \\(f(x,y)=x^2+y^2-4x+6y+5\\) and the minimum value of \\(f\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "x",
+     "value": "2"
+    },
+    {
+     "kind": "number",
+     "label": "y",
+     "value": "-3"
+    },
+    {
+     "kind": "number",
+     "label": "minimum value",
+     "value": "-8"
+    }
+   ],
+   "answerTex": "(2,-3),\\quad f=-8",
+   "hint": "<p>Set \\(f_x=0\\) and \\(f_y=0\\). Completing the square confirms it is a minimum.</p>",
+   "solution": "<p>\\(f_x=2x-4=0\\Rightarrow x=2\\); \\(f_y=2y+6=0\\Rightarrow y=-3\\).</p><p>\\(f(2,-3)=4+9-8-18+5=-8\\). Since \\(f=(x-2)^2+(y+3)^2-8\\), this is the minimum.</p>"
+  },
+  {
+   "id": "w172-optim-02",
+   "topic": "w172-optim",
+   "difficulty": 2,
+   "title": "Second derivative test",
+   "prompt": "<p>The function \\(f(x,y)=x^3-3x+y^2\\) has critical points at \\((1,0)\\) and \\((-1,0)\\). Find the local minimum value of \\(f\\), and classify the point \\((-1,0)\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "local minimum value",
+     "value": "-2"
+    },
+    {
+     "kind": "choice",
+     "label": "The point (−1, 0) is a",
+     "options": [
+      "Local minimum",
+      "Local maximum",
+      "Saddle point",
+      "The test is inconclusive"
+     ],
+     "answer": 2
+    }
+   ],
+   "answerTex": "f(1,0)=-2\\ \\text{(local min)};\\quad(-1,0)\\ \\text{is a saddle point}",
+   "hint": "<p>\\(D=f_{xx}f_{yy}-f_{xy}^2\\). \\(D>0\\) with \\(f_{xx}>0\\) is a minimum; \\(D&lt;0\\) is a saddle.</p>",
+   "solution": "<p>\\(f_{xx}=6x\\), \\(f_{yy}=2\\), \\(f_{xy}=0\\), so \\(D=12x\\).</p><p>At \\((1,0)\\): \\(D=12>0\\) and \\(f_{xx}=6>0\\): local minimum, \\(f=1-3=-2\\).</p><p>At \\((-1,0)\\): \\(D=-12&lt;0\\): saddle point.</p>"
+  },
+  {
+   "id": "w172-optim-03",
+   "topic": "w172-optim",
+   "difficulty": 2,
+   "title": "A maximum from two linear equations",
+   "prompt": "<p>Find the critical point of \\(f(x,y)=xy-x^2-y^2-2x-2y+4\\) and the value of \\(f\\) there. (It is a local maximum.)</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "x",
+     "value": "-2"
+    },
+    {
+     "kind": "number",
+     "label": "y",
+     "value": "-2"
+    },
+    {
+     "kind": "number",
+     "label": "f",
+     "value": "8"
+    }
+   ],
+   "answerTex": "(-2,-2),\\quad f=8",
+   "hint": "<p>The two equations \\(f_x=0\\), \\(f_y=0\\) are linear. Solve one for \\(y\\) and substitute.</p>",
+   "solution": "<p>\\(f_x=y-2x-2=0\\) and \\(f_y=x-2y-2=0\\). From the first, \\(y=2x+2\\); then \\(x-4x-4-2=0\\Rightarrow x=-2\\), \\(y=-2\\).</p><p>\\(f(-2,-2)=4-4-4+4+4+4=8\\). \\(D=(-2)(-2)-1^2=3>0\\) with \\(f_{xx}=-2&lt;0\\): a local maximum.</p>"
+  },
+  {
+   "id": "w172-optim-04",
+   "topic": "w172-optim",
+   "difficulty": 3,
+   "title": "Open-top box with least material",
+   "prompt": "<p>An open-top rectangular box must hold \\(32\\ \\text{m}^3\\). Find the side of its (square) base and its height so that the surface area is as small as possible, and give that area.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "base side",
+     "value": "4",
+     "unit": "m"
+    },
+    {
+     "kind": "number",
+     "label": "height",
+     "value": "2",
+     "unit": "m"
+    },
+    {
+     "kind": "number",
+     "label": "area",
+     "value": "48",
+     "unit": "m²"
+    }
+   ],
+   "answerTex": "4\\times4\\times2\\ \\text{m},\\quad A=48\\ \\text{m}^2",
+   "hint": "<p>With base \\(x\\) by \\(y\\) and height \\(z=32/(xy)\\), the area is \\(A=xy+2xz+2yz=xy+\\dfrac{64}y+\\dfrac{64}x\\). Set both partials to zero.</p>",
+   "solution": "<p>\\(A_x=y-\\dfrac{64}{x^2}=0\\) and \\(A_y=x-\\dfrac{64}{y^2}=0\\). By symmetry \\(x=y\\), so \\(x^3=64\\), \\(x=y=4\\) m and \\(z=\\dfrac{32}{16}=2\\) m.</p><p>\\(A=16+16+16=48\\ \\text{m}^2\\). The height is half the base side, the usual result for an open box.</p>"
+  },
+  {
+   "id": "w172-optim-05",
+   "topic": "w172-optim",
+   "difficulty": 3,
+   "title": "Extreme values on a closed disk",
+   "prompt": "<p>Find the absolute maximum and minimum values of \\(f(x,y)=x^2+y^2-2x\\) on the disk \\(x^2+y^2\\le4\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "absolute maximum",
+     "value": "8"
+    },
+    {
+     "kind": "number",
+     "label": "absolute minimum",
+     "value": "-1"
+    }
+   ],
+   "answerTex": "\\max=8\\text{ at }(-2,0),\\quad\\min=-1\\text{ at }(1,0)",
+   "hint": "<p>Check critical points inside the disk, then the boundary. On the boundary \\(x^2+y^2=4\\), so \\(f\\) simplifies to a function of \\(x\\) alone.</p>",
+   "solution": "<p>Inside: \\(f_x=2x-2=0\\), \\(f_y=2y=0\\) gives \\((1,0)\\), which is in the disk; \\(f=-1\\).</p><p>Boundary: \\(f=4-2x\\) for \\(-2\\le x\\le2\\), which runs from 8 at \\(x=-2\\) down to 0 at \\(x=2\\).</p><p>Comparing \\(-1\\), 0 and 8: the maximum is 8 at \\((-2,0)\\) and the minimum is \\(-1\\) at \\((1,0)\\).</p>"
+  }
+ ]
+}

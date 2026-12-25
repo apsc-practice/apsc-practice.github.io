@@ -27,7 +27,7 @@ export default async function examOverview({ el, params, navigate }) {
     render(el, html`
       <nav class="breadcrumb" aria-label="Breadcrumb"><a href="${P.list}">${P.listLabel}</a><span aria-hidden="true">/</span><span>${data.title}</span></nav>
       <header class="page-head">
-        <span class="eyebrow">${data.level === 'challenge' ? 'Challenge' : 'Real-test difficulty'} · ${meta.basis}</span>
+        <span class="eyebrow">${data.level === 'challenge' ? 'Challenge' : data.levelLabel || 'Real-test difficulty'} · ${meta.basis}</span>
         <h1 class="page-title">${data.title}</h1>
         <p class="page-lede">${data.questions.length} questions · ${data.totalMarks} marks · ${dur(data.minutes || 120).toLowerCase()}. ${C.aids} Show all your work and include units.</p>
       </header>

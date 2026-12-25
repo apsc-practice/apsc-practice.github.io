@@ -6,6 +6,7 @@ import { TEST, EXAMS } from '../data/catalog.js';
 import { PAPERS, FINAL_TOPICS, FINAL_TOPIC_ORDER } from '../data/final.js';
 import { finalTopicTotals, paperProgress, examDateInfo } from '../components/final-bits.js';
 import { meters } from '../components/meters.js';
+import { isWinterId } from '../lib/winter.js';
 
 function countdownText(ms) {
   if (ms <= 0) return 'Midterm 2 has started or finished';
@@ -22,8 +23,9 @@ export default async function course({ el }) {
   const written = EXAMS.filter((e) => store.attemptsFor(e.id).some((a) => a.status === 'submitted' && a.summary));
   let best = null;
   for (const e of EXAMS) for (const a of store.attemptsFor(e.id)) if (a.status === 'submitted' && a.summary) { const p = pct(a.summary.got, a.summary.max); if (best === null || p > best) best = p; }
-  const live = store.inProgress()[0];
-  const solved = Object.values(s.problems).filter((p) => p.solved).length;
+  // winter-term courses keep their own counts (ids start with w172, w174, ...)
+  const live = store.inProgress().filter((a) => !isWinterId(a.exam))[0];
+  const solved = Object.entries(s.problems).filter(([id, p]) => !isWinterId(id) && p.solved).length;
   const nextMid = EXAMS.find((e) => !store.attemptsFor(e.id).length);
 
   // Final progress

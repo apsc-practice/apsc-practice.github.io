@@ -1,0 +1,452 @@
+{
+ "id": "w172m1",
+ "title": "Practice Midterm",
+ "level": "standard",
+ "levelLabel": "Original practice paper",
+ "basis": "First-half topics",
+ "minutes": 90,
+ "totalMarks": 40,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 5,
+   "title": "Speed and arc length",
+   "topics": [
+    "w172-curves"
+   ],
+   "statement": "<p>A particle moves along \\(\\mathbf r(t)=\\left\\langle 2t,\\ t^2,\\ \\tfrac13t^3\\right\\rangle\\) for \\(t\\ge0\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Its speed at \\(t=1\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The length of its path from \\(t=0\\) to \\(t=3\\). <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n</ol>",
+   "solution": "<p>\\(\\mathbf v=\\langle 2,\\ 2t,\\ t^2\\rangle\\), so \\(|\\mathbf v|^2=4+4t^2+t^4=(t^2+2)^2\\) and the speed is \\(t^2+2\\).</p><p>(a) At \\(t=1\\): 3.</p><p>(b) \\(L=\\int_0^3(t^2+2)\\,dt=9+6=15\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": "<p>When an arc-length question is meant to be done by hand, the quantity under the root is almost always a perfect square. Expand and look for it before reaching for a substitution.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w172-curves",
+     "prompt": "Its speed at \\(t=1\\).",
+     "answerTex": "3",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "w172-curves",
+     "prompt": "The length of its path from \\(t=0\\) to \\(t=3\\).",
+     "answerTex": "15",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "15"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 2,
+   "title": "Constant speed",
+   "topics": [
+    "w172-curves"
+   ],
+   "statement": "<p>A particle moves so that its speed is constant but its velocity is not. Which statement must be true at every instant?</p>",
+   "solution": "<p>Constant speed means \\(\\mathbf v\\cdot\\mathbf v\\) is constant. Differentiating, \\(2\\,\\mathbf a\\cdot\\mathbf v=0\\): the acceleration is always perpendicular to the velocity, so it turns the path without changing the speed. The helix \\(\\langle\\cos t,\\sin t,t\\rangle\\) is an example.</p>",
+   "marking": "<p><span class=\"mpt\">2</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 2,
+     "topic": "w172-curves",
+     "prompt": "",
+     "answerTex": "\\mathbf a\\cdot\\mathbf v=0",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "\\(\\mathbf a\\cdot\\mathbf v=0\\)",
+        "\\(\\mathbf a=\\mathbf 0\\)",
+        "\\(\\mathbf a\\) is parallel to \\(\\mathbf v\\)",
+        "\\(|\\mathbf a|\\) is constant",
+        "\\(\\mathbf r\\cdot\\mathbf v=0\\)"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 4,
+   "title": "Partial derivatives of a logarithm",
+   "topics": [
+    "w172-partials"
+   ],
+   "statement": "<p>Let \\(f(x,y)=\\ln(x^2+y)\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>\\(f_x(1,3)\\) <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>\\(f_{yy}(1,3)\\) <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(f_x=\\dfrac{2x}{x^2+y}=\\dfrac24=\\dfrac12\\).</p><p>(b) \\(f_y=\\dfrac1{x^2+y}\\), so \\(f_{yy}=-\\dfrac1{(x^2+y)^2}=-\\dfrac1{16}\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w172-partials",
+     "prompt": "\\(f_x(1,3)\\)",
+     "answerTex": "\\tfrac12",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1/2"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w172-partials",
+     "prompt": "\\(f_{yy}(1,3)\\)",
+     "answerTex": "-\\tfrac1{16}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-1/16"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 4,
+   "title": "Tangent plane",
+   "topics": [
+    "w172-partials"
+   ],
+   "statement": "<p>Find the tangent plane to the surface \\(z=x\\,e^{y}\\) at the point \\((2,0,2)\\). Write it as \\(z=\\dots\\)</p>",
+   "solution": "<p>\\(f_x=e^y=1\\) and \\(f_y=xe^y=2\\) at \\((2,0)\\).</p><p>\\(z=2+1(x-2)+2(y-0)=x+2y\\).</p>",
+   "marking": "<p><span class=\"mpt\">4</span> method shown and the correct final answer.</p>",
+   "verify": "<p>The plane passes through the point: \\(2+2(0)=2\\). ✓</p>",
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 4,
+     "topic": "w172-partials",
+     "prompt": "",
+     "answerTex": "z=x+2y",
+     "fields": [
+      {
+       "kind": "expr",
+       "label": "z =",
+       "value": "x + 2*y",
+       "vars": {
+        "x": [
+         0.4,
+         1.9
+        ],
+        "y": [
+         0.4,
+         1.9
+        ]
+       }
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 5,
+   "title": "Error in a kinetic energy",
+   "topics": [
+    "w172-linear"
+   ],
+   "statement": "<p>The kinetic energy of a cart is \\(K=\\tfrac12mv^2\\). The measurements are \\(m=2.00\\pm0.02\\) kg and \\(v=3.00\\pm0.05\\) m/s.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Use differentials to estimate the maximum error in \\(K\\). <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Express that as a percentage of \\(K\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(dK=\\tfrac12v^2\\,dm+mv\\,dv=4.5(0.02)+6(0.05)=0.09+0.30=0.39\\) J.</p><p>(b) \\(K=\\tfrac12(2)(9)=9\\) J, so \\(\\dfrac{0.39}9=4.33\\%\\). Equivalently \\(\\dfrac{dm}m+2\\dfrac{dv}v=1\\%+3.33\\%\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": "<p>The speed error counts twice because \\(v\\) is squared. In a product of powers, each relative error is multiplied by its exponent.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w172-linear",
+     "prompt": "Use differentials to estimate the maximum error in \\(K\\).",
+     "answerTex": "0.39\\ \\text{J}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.39",
+       "unit": "J"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w172-linear",
+     "prompt": "Express that as a percentage of \\(K\\).",
+     "answerTex": "\\tfrac{13}3\\%\\approx4.33\\%",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "13/3",
+       "unit": "%"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 5,
+   "title": "Gradient and directional derivative",
+   "topics": [
+    "w172-grad"
+   ],
+   "statement": "<p>Let \\(f(x,y)=x^2+3xy\\) and let \\(P\\) be the point \\((1,2)\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The gradient \\(\\nabla f\\) at \\(P\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The directional derivative at \\(P\\) in the direction of \\(\\langle 3,-4\\rangle\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The largest possible directional derivative at \\(P\\). <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(\\nabla f=\\langle 2x+3y,\\ 3x\\rangle=\\langle 8,3\\rangle\\).</p><p>(b) \\(\\mathbf u=\\tfrac15\\langle3,-4\\rangle\\); \\(D_{\\mathbf u}f=\\tfrac15(24-12)=\\tfrac{12}5\\).</p><p>(c) \\(|\\nabla f|=\\sqrt{64+9}=\\sqrt{73}\\approx8.54\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">1</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w172-grad",
+     "prompt": "The gradient \\(\\nabla f\\) at \\(P\\).",
+     "answerTex": "\\langle 8,3\\rangle",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "x-component",
+       "value": "8"
+      },
+      {
+       "kind": "number",
+       "label": "y-component",
+       "value": "3"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w172-grad",
+     "prompt": "The directional derivative at \\(P\\) in the direction of \\(\\langle 3,-4\\rangle\\).",
+     "answerTex": "\\tfrac{12}5",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "12/5"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "w172-grad",
+     "prompt": "The largest possible directional derivative at \\(P\\).",
+     "answerTex": "\\sqrt{73}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "sqrt(73)"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 4,
+   "title": "Chain rule with two parameters",
+   "topics": [
+    "w172-grad"
+   ],
+   "statement": "<p>Let \\(z=e^{x}y\\) where \\(x=st\\) and \\(y=s-t\\). Find \\(\\dfrac{\\partial z}{\\partial s}\\) when \\(s=2\\) and \\(t=1\\). Exact value.</p>",
+   "solution": "<p>At \\((s,t)=(2,1)\\): \\(x=2\\), \\(y=1\\).</p><p>\\(\\dfrac{\\partial z}{\\partial s}=z_x\\,x_s+z_y\\,y_s=(e^xy)(t)+(e^x)(1)=e^2(1)(1)+e^2=2e^2\\).</p>",
+   "marking": "<p><span class=\"mpt\">4</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 4,
+     "topic": "w172-grad",
+     "prompt": "",
+     "answerTex": "2e^2",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2e^2"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 6,
+   "title": "Classifying critical points",
+   "topics": [
+    "w172-optim"
+   ],
+   "statement": "<p>The function \\(f(x,y)=x^3+y^3-3xy\\) has two critical points. One is the origin.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The other critical point. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The origin is a <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The value of \\(f\\) at its local minimum. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>\\(f_x=3x^2-3y=0\\Rightarrow y=x^2\\); \\(f_y=3y^2-3x=0\\Rightarrow x=y^2\\). So \\(x=x^4\\): \\(x=0\\) or \\(x=1\\), giving \\((0,0)\\) and \\((1,1)\\).</p><p>\\(D=f_{xx}f_{yy}-f_{xy}^2=36xy-9\\). At \\((0,0)\\): \\(D=-9&lt;0\\), a saddle. At \\((1,1)\\): \\(D=27>0\\), \\(f_{xx}=6>0\\), a local minimum with \\(f=1+1-3=-1\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> for the correct option. (c) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w172-optim",
+     "prompt": "The other critical point.",
+     "answerTex": "(1,1)",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "x",
+       "value": "1"
+      },
+      {
+       "kind": "number",
+       "label": "y",
+       "value": "1"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w172-optim",
+     "prompt": "The origin is a",
+     "answerTex": "\\text{saddle point}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Local minimum",
+        "Local maximum",
+        "Saddle point",
+        "None of these"
+       ],
+       "answer": 2
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w172-optim",
+     "prompt": "The value of \\(f\\) at its local minimum.",
+     "answerTex": "-1",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-1"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 5,
+   "title": "Closest point on a plane",
+   "topics": [
+    "w172-optim"
+   ],
+   "statement": "<p>Find the point on the plane \\(x+2y+2z=9\\) that is closest to the origin.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The point. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Its distance from the origin. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>Minimise \\(d^2=x^2+y^2+z^2\\) with \\(x=9-2y-2z\\): \\(g(y,z)=(9-2y-2z)^2+y^2+z^2\\).</p><p>\\(g_y=-4(9-2y-2z)+2y=0\\) and \\(g_z=-4(9-2y-2z)+2z=0\\) give \\(y=z\\) and then \\(-36+16y+2y=0\\Rightarrow y=z=2\\), \\(x=1\\).</p><p>Distance \\(=\\sqrt{1+4+4}=3\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": "<p>The closest point lies along the normal \\(\\langle1,2,2\\rangle\\): \\((1,2,2)=1\\cdot\\langle1,2,2\\rangle\\), and \\(1+4+4=9\\) puts it on the plane. ✓</p>",
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w172-optim",
+     "prompt": "The point.",
+     "answerTex": "(1,2,2)",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "x",
+       "value": "1"
+      },
+      {
+       "kind": "number",
+       "label": "y",
+       "value": "2"
+      },
+      {
+       "kind": "number",
+       "label": "z",
+       "value": "2"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w172-optim",
+     "prompt": "Its distance from the origin.",
+     "answerTex": "3",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  }
+ ]
+}

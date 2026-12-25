@@ -4,6 +4,7 @@
 // /calculus/... and /physics/... .
 import * as calc from '../data/catalog.js';
 import * as phys from '../data/physics-catalog.js';
+import { WINTER_COURSES, winterOf, winterExam, winterExamPaths, winterTopicName, winterBank } from './winter.js';
 
 export const COURSES = {
   calculus: {
@@ -48,17 +49,26 @@ export const COURSES = {
   },
 };
 
+// The winter-term courses use the same shape (see lib/winter.js).
+Object.assign(COURSES, WINTER_COURSES);
+
 export function courseOf(path = location.pathname) {
+  const w = winterOf(path);
+  if (w) return w;
   for (const id of ['physics', 'chem', 'rocks']) if (path === `/${id}` || path.startsWith(`/${id}/`)) return COURSES[id];
   return COURSES.calculus;
 }
 export function cat(path = location.pathname) {
+  const w = winterOf(path);
+  if (w) return w.cat;
   return courseOf(path).id === 'physics' ? phys : calc;
 }
 
 // Paths for one exam, from its id. Calculus midterms are m1–m5; physics midterms pm1–pm5;
 // physics practice finals pfa–pfe live under the final track; pdiag is the physics diagnostic.
 export function examPaths(id) {
+  const w = winterExamPaths(id);
+  if (w) return w;
   if (/^m[1-5]$/.test(id)) return { course: 'calculus', kind: 'midterm', list: '/calculus/midterm2/midterms', listLabel: 'Practice midterms', base: `/calculus/midterm2/midterms/${id}`, noun: 'midterm', review: '/calculus/review' };
   if (/^pm[1-5]$/.test(id)) return { course: 'physics', kind: 'midterm', list: '/physics/midterm2/midterms', listLabel: 'Practice midterms', base: `/physics/midterm2/midterms/${id}`, noun: 'midterm', review: '/physics/review' };
   if (/^pf[a-e]$/.test(id)) return { course: 'physics', kind: 'final', list: '/physics/final/finals', listLabel: 'Practice finals', base: `/physics/final/finals/${id[2]}`, keys: `/physics/final/keys/${id[2]}`, noun: 'practice final', review: '/physics/review' };
@@ -68,12 +78,12 @@ export function examPaths(id) {
 export const examCourse = (id) => examPaths(id).course;
 
 export function examMeta(id) {
-  return calc.examMeta(id) || phys.examMeta(id) || null;
+  return calc.examMeta(id) || phys.examMeta(id) || winterExam(id)?.exam || null;
 }
 export function topicName(k) {
   if (calc.TOPICS[k]) return calc.TOPICS[k].name;
   if (phys.TOPICS[k]) return phys.TOPICS[k].name;
-  return k;
+  return winterTopicName(k) || k;
 }
 
 // Which practice-problem bank a page uses. Each course's Midterm 2 track has its own bank;
@@ -93,9 +103,10 @@ export const PHYS_FINAL_BANK = {
   lede: (n, k) => `${n} problems across ${k} sections, one for every topic in the AT 1–6 course notes, rotation and equilibrium included. Each section starts with a warm-up and a standard problem and builds to test level. Answers are checked to 3 significant figures, so keep units in mind and do not round early. Every problem has a hint about which principle applies and a worked solution with a check.`,
 };
 // The final-track bank for a course (null if it has none).
-export const finalBankOf = (C) => (C.id === 'physics' ? PHYS_FINAL_BANK : CALC_FINAL_BANK);
+export const finalBankOf = (C) => (C.winter ? winterBank(C, C.final) : C.id === 'physics' ? PHYS_FINAL_BANK : CALC_FINAL_BANK);
 export function practiceBank(path = location.pathname) {
   const C = courseOf(path);
+  if (C.winter) return winterBank(C, path);
   if (C.id === 'calculus' && path.startsWith('/calculus/final')) return CALC_FINAL_BANK;
   if (C.id === 'physics' && path.startsWith('/physics/final')) return PHYS_FINAL_BANK;
   return {

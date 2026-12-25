@@ -6,6 +6,7 @@ import { TEST as PTEST } from './data/physics-catalog.js';
 import { COURSES, courseOf, examCourse } from './lib/course.js';
 import { SITE_URL, wireShareButtons } from './lib/share.js';
 import { FEEDBACK_ON } from './lib/feedback.js';
+import { WINTER_LIST, isWinterId } from './lib/winter.js';
 
 const T2 = '/calculus/midterm2';
 const ROUTES = [
@@ -115,9 +116,40 @@ const ROUTES = [
   { re: /^\/rocks\/midterm\/calculations$/, nav: 'kit-calculations', page: 'calculations', load: () => import('./views/rocks/pages.js') },
   { re: /^\/rocks\/midterm\/drills$/, nav: 'kit-drills', load: () => import('./views/rocks/drills.js') },
   { re: /^\/rocks\/midterm\/flashcards$/, nav: 'kit-flashcards', load: () => import('./views/rocks/flashcards.js') },
+  ...winterRoutes(),
   { re: /^\/support$/, nav: 'support', load: () => import('./views/support.js') },
   { re: /^\/feedback$/, nav: 'feedback', load: () => import('./views/feedback.js') },
 ];
+
+// Winter-term courses: one set of routes per course in the catalogue, all on the shared views.
+// /apsc172, /apsc172/guide, /apsc172/formulas, /apsc172/midterm/..., /apsc172/final/..., /apsc172/review
+function winterRoutes() {
+  if (!WINTER_LIST.length) return [];
+  const W = `/(apsc(?:${WINTER_LIST.map((c) => c.num).join('|')}))`;
+  const re = (tail) => new RegExp(`^${W}${tail}$`);
+  const exam = (q) => ({ ...q, exam: `w${q.w.slice(4)}${q.slug}` });
+  const out = [
+    { re: re(''), nav: 'course', load: () => import('./views/winter/course.js') },
+    { re: re('/(?:midterm|final)'), nav: 'course', load: () => import('./views/winter/course.js') },
+    { re: re('/guide'), nav: 'w-guide', load: () => import('./views/winter/guide.js') },
+    { re: re('/formulas'), nav: 'w-formulas', load: () => import('./views/formulas.js') },
+    { re: re('/review'), nav: 'review', load: () => import('./views/review.js') },
+  ];
+  for (const [seg, list, nav, pnav, slug] of [['midterm', 'midterms', 'midterms', 'practice', 'm\\d'], ['final', 'finals', 'finals', 'final-practice', 'f\\d']]) {
+    const base = `/${seg}/${list}`;
+    out.push(
+      { re: re(base), nav, track: seg, load: () => import('./views/winter/papers.js') },
+      { re: re(`${base}/(${slug})`), nav, keys: ['w', 'slug'], fix: exam, load: () => import('./views/exam-overview.js') },
+      { re: re(`${base}/(${slug})/attempt/([\\w-]+)`), nav, keys: ['w', 'slug', 'attempt'], fix: exam, load: () => import('./views/exam-session.js'), wide: true },
+      { re: re(`${base}/(${slug})/results/([\\w-]+)`), nav, keys: ['w', 'slug', 'attempt'], fix: exam, load: () => import('./views/exam-results.js') },
+      { re: re(`${base}/(${slug})/solutions`), nav, keys: ['w', 'slug'], fix: exam, load: () => import('./views/exam-solutions.js') },
+      { re: re(`${base}/(${slug})/question/(\\d+)`), nav, keys: ['w', 'slug', 'q'], fix: exam, load: () => import('./views/question-practice.js') },
+      { re: re(`/${seg}/practice`), nav: pnav, load: () => import('./views/practice.js') },
+      { re: re(`/${seg}/practice/([\\w-]+)`), nav: pnav, keys: ['w', 'id'], load: () => import('./views/problem.js') },
+    );
+  }
+  return out;
+}
 
 // Links shared before the First Year Engineering update keep working.
 const LEGACY = [
@@ -233,6 +265,7 @@ function finish(view, res, scroll) {
 // robots rule are set here once the route is known. Personal pages (saved attempts,
 // results, the review list) and unknown paths are kept out of search results.
 const DEFAULT_DESC = $('meta[name="description"]')?.getAttribute('content') || '';
+const WINTER_PRIVATE = /^\/apsc\d{3}\/(review$|(midterm\/midterms|final\/finals)\/[a-z]\d\/(attempt|results)\/)/;
 const PRIVATE = /^\/(calculus\/(review$|midterm2\/midterms\/m[1-5]\/(attempt|results)\/)|physics\/(review$|midterm2\/midterms\/pm[1-5]\/(attempt|results)\/|final\/(finals\/[a-e]|diagnostic)\/(attempt|results)\/))/;
 
 function physicsDescription(path) {
@@ -299,7 +332,23 @@ function kitDescription(path) {
   return DEFAULT_DESC;
 }
 
+function winterDescription(path) {
+  const c = courseOf(path);
+  const mid = c.exams.filter((e) => e.track === 'mid').length;
+  const fin = c.exams.filter((e) => e.track === 'final').length;
+  const n = c.counts.mid + c.counts.final;
+  const tail = 'Free, unofficial and built from the published course description.';
+  if (path.endsWith('/guide')) return `${c.code} ${c.long} study guide: ${c.counts.guide} sections in topic order, each with the idea, the method, a worked example and the usual trap. ${tail}`;
+  if (path.endsWith('/formulas')) return `${c.code} ${c.long} formula and concept sheet: ${c.counts.formulas} searchable sections with the formulas, when each applies and the mistakes to avoid. ${tail}`;
+  if (path.includes('/midterm/practice')) return `${c.code} practice problems for the first half of the course (${c.counts.mid} problems), with answer checking, hints and full worked solutions.`;
+  if (path.includes('/final/practice')) return `${c.code} practice problems for the second half of the course (${c.counts.final} problems), with answer checking, hints and full worked solutions.`;
+  if (path.includes('/midterm/midterms')) return `An original ${c.code} practice midterm on the first half of the course, with answer checking and a worked solution key. ${tail}`;
+  if (path.includes('/final/finals')) return `An original, cumulative ${c.code} practice final with answer checking and a worked solution key. ${tail}`;
+  return `${c.code} ${c.long} at Queen\u2019s: a study guide, a formula sheet, ${n} practice problems with answer checking, ${mid} practice midterm${mid === 1 ? '' : 's'} and ${fin} cumulative practice final${fin === 1 ? '' : 's'} with worked solutions. ${tail}`;
+}
+
 function routeDescription(path) {
+  if (/^\/apsc\d{3}(\/|$)/.test(path) && courseOf(path).winter) return winterDescription(path);
   if (path === '/physics' || path.startsWith('/physics/')) return physicsDescription(path);
   if (/^\/(chem|rocks)(\/|$)/.test(path)) return kitDescription(path);
   let m;
@@ -337,7 +386,7 @@ function headTag(selector, create) {
 
 function setMeta(known, res) {
   const path = location.pathname.replace(/\/+$/, '') || '/';
-  const indexable = known && !PRIVATE.test(path);
+  const indexable = known && !PRIVATE.test(path) && !WINTER_PRIVATE.test(path);
   const desc = (res && res.description) || routeDescription(path);
   headTag('meta[name="description"]')?.setAttribute('content', desc);
 
@@ -384,6 +433,35 @@ document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && document
 // URL belongs to. index.html ships the calculus sidebar for no-JS readers and search engines.
 let chromeCourse = null;
 function sidebarHTML(c) {
+  if (c.winter) {
+    const mids = c.exams.filter((e) => e.track === 'mid').length;
+    const fins = c.exams.filter((e) => e.track === 'final').length;
+    return `
+      <a class="brand" href="${c.base}"><span class="brand-eyebrow">${c.code} · Winter term</span><span class="brand-name">${c.name}</span></a>
+      <ul class="nav"><li><a href="${c.base}" data-nav="course">Course overview</a></li></ul>
+      <div class="nav-group"><span class="gl">Whole course</span><span class="gs">By topic, from the course description</span></div>
+      <ul class="nav">
+        <li><a href="${c.base}/guide" data-nav="w-guide">Study guide</a></li>
+        <li><a href="${c.base}/formulas" data-nav="w-formulas">Formula sheet</a></li>
+      </ul>
+      <div class="nav-group"><span class="gl"><i class="sw t2"></i>Midterm prep</span><span class="gs">First half · ${c.midScope}</span></div>
+      <ul class="nav t2">
+        <li><a href="${c.mid}/midterms" data-nav="midterms">Practice midterm${mids === 1 ? '' : 's'}</a></li>
+        <li><a href="${c.mid}/practice" data-nav="practice">Practice problems</a></li>
+      </ul>
+      <div class="nav-group"><span class="gl"><i class="sw final"></i>Final exam prep</span><span class="gs">Whole course · cumulative</span></div>
+      <ul class="nav final">
+        <li><a href="${c.final}/finals" data-nav="finals">Practice final${fins === 1 ? '' : 's'}</a></li>
+        <li><a href="${c.final}/practice" data-nav="final-practice">Practice problems</a></li>
+      </ul>
+      <div class="nav-group"><span class="gl">Both</span></div>
+      <ul class="nav"><li><a href="${c.review}" data-nav="review">Review mistakes <span class="count" id="mistake-count"></span></a></li></ul>
+      <div class="sidebar-foot">
+        <span class="test-date">Unofficial</span>
+        <span class="small">Built from the published course description. Test dates and formats come from your instructor.</span>
+        <div class="sidebar-links">${FEEDBACK_ON ? '<a href="/feedback" data-nav="feedback">Send feedback</a>' : ''}<button type="button" class="link-btn" data-share>Share this site</button><a href="/support" data-nav="support">Support this site</a><a href="/support#about-me">About me</a></div>
+      </div>`;
+  }
   if (c.kit) {
     const chem = c.id === 'chem';
     const item = (path, key, label) => `<li><a href="${c.mid}/${path}" data-nav="kit-${key}">${label}</a></li>`;
@@ -478,8 +556,29 @@ function sidebarHTML(c) {
         <div class="sidebar-links">${FEEDBACK_ON ? '<a href="/feedback" data-nav="feedback">Send feedback</a>' : ''}<button type="button" class="link-btn" data-share>Share this site</button><a href="/support" data-nav="support">Support this site</a><a href="/support#about-me">About me</a></div>
       </div>`;
 }
+// The winter-term tabs are added beside the fall ones, with a Fall / Winter switch that
+// chooses which set is on show. Opening a course always shows its own term.
+function setTerm(term) {
+  $$('.course-tabs .ctab').forEach((a) => { a.hidden = (a.dataset.term || 'fall') !== term; });
+  $$('.term-switch button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.term === term)));
+}
+function buildTerms() {
+  const tabs = $('.course-tabs');
+  if (!tabs || !WINTER_LIST.length || $('.term-switch')) return;
+  const sw = document.createElement('div');
+  sw.className = 'term-switch';
+  sw.setAttribute('role', 'group');
+  sw.setAttribute('aria-label', 'Term');
+  sw.innerHTML = '<button type="button" data-term="fall" aria-pressed="true">Fall</button><button type="button" data-term="winter" aria-pressed="false">Winter</button>';
+  tabs.before(sw);
+  tabs.insertAdjacentHTML('beforeend', WINTER_LIST.map((c) => `<a class="ctab" href="${c.base}" data-course="${c.id}" data-term="winter" hidden><span class="dot"></span>${esc(c.tab)} <span class="code">${c.code}</span></a>`).join(''));
+  sw.addEventListener('click', (e) => { const b = e.target.closest('button[data-term]'); if (b) { setTerm(b.dataset.term); tabs.scrollLeft = 0; } });
+}
+buildTerms();
+
 function renderChrome(c) {
-  const onCourse = /^\/(calculus|physics|chem|rocks)(\/|$)/.test(location.pathname);
+  const onCourse = /^\/(calculus|physics|chem|rocks)(\/|$)/.test(location.pathname) || !!c.winter;
+  setTerm(c.winter ? 'winter' : 'fall');
   $$('.course-tabs .ctab').forEach((a) => {
     const active = onCourse && a.dataset.course === c.id;
     if (active) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
@@ -541,7 +640,8 @@ export function refreshMistakeCount(n) {
 }
 function initialMistakeCount() {
   const c = courseOf(location.pathname);
-  const n = store.mistakes().filter((m) => !m.resolved && (m.kind === 'exam' ? examCourse(m.exam) === c.id : (c.id === 'physics') === String(m.id).startsWith('p-'))).length;
+  const mine = (m) => (c.winter ? String(m.id).startsWith(c.pid) : !isWinterId(m.id) && (c.id === 'physics') === String(m.id).startsWith('p-'));
+  const n = store.mistakes().filter((m) => !m.resolved && (m.kind === 'exam' ? examCourse(m.exam) === c.id : mine(m))).length;
   refreshMistakeCount(n);
 }
 initialMistakeCount();

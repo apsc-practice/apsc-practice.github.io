@@ -1,0 +1,57 @@
+{
+ "title": "Formula and concept sheet",
+ "heading": "Formulas, methods and traps",
+ "searchHint": "Search: gradient, polar, ratio test, Taylor…",
+ "lede": "The formulas for the whole course on one page, grouped by topic, with a note on when each applies. Sections 1 to 4 are first-half material and 5 to 8 come after. Whether a formula sheet is allowed on your tests is up to your instructor.",
+ "pdf": null,
+ "sections": [
+  {
+   "id": "curves",
+   "num": 1,
+   "title": "Curves and motion",
+   "html": "<p>Position \\(\\mathbf r(t)=\\langle x(t),y(t),z(t)\\rangle\\), velocity \\(\\mathbf v=\\mathbf r\\,'(t)\\), acceleration \\(\\mathbf a=\\mathbf r\\,''(t)\\).</p>\n<ul><li>Speed: \\(|\\mathbf v|=\\sqrt{x'^2+y'^2+z'^2}\\).</li><li>Arc length: \\(L=\\displaystyle\\int_a^b|\\mathbf r\\,'(t)|\\,dt\\).</li>\n<li>Tangent line at \\(t_0\\): \\(\\mathbf r(t_0)+s\\,\\mathbf r\\,'(t_0)\\).</li><li>From acceleration: \\(\\mathbf v(t)=\\mathbf v(0)+\\int_0^t\\mathbf a\\,dt\\), \\(\\mathbf r(t)=\\mathbf r(0)+\\int_0^t\\mathbf v\\,dt\\).</li>\n<li><b>Trap:</b> constant speed does not mean zero acceleration; it means \\(\\mathbf a\\perp\\mathbf v\\).</li></ul>"
+  },
+  {
+   "id": "partials",
+   "num": 2,
+   "title": "Partial derivatives and tangent planes",
+   "html": "<ul><li>\\(f_x\\): differentiate in \\(x\\) with \\(y\\) held constant. \\(f_{xy}=f_{yx}\\).</li>\n<li>Tangent plane to \\(z=f(x,y)\\) at \\((a,b)\\): \\(z=f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b)\\).</li>\n<li>Linear approximation: \\(f(a+\\Delta x,b+\\Delta y)\\approx f(a,b)+f_x\\Delta x+f_y\\Delta y\\).</li>\n<li>Differential: \\(df=f_x\\,dx+f_y\\,dy\\). Maximum error: \\(|f_x|\\,dx+|f_y|\\,dy\\).</li>\n<li>For \\(f=kx^py^q\\): \\(\\dfrac{df}f=p\\dfrac{dx}x+q\\dfrac{dy}y\\).</li></ul>"
+  },
+  {
+   "id": "gradient",
+   "num": 3,
+   "title": "Gradient and chain rule",
+   "html": "<ul><li>\\(\\nabla f=\\langle f_x,f_y,f_z\\rangle\\).</li><li>Directional derivative: \\(D_{\\mathbf u}f=\\nabla f\\cdot\\mathbf u\\), with \\(|\\mathbf u|=1\\).</li>\n<li>Fastest increase: direction \\(\\nabla f\\), rate \\(|\\nabla f|\\). Fastest decrease: direction \\(-\\nabla f\\).</li>\n<li>\\(\\nabla F\\) is normal to the level surface \\(F(x,y,z)=k\\). Tangent plane: \\(\\nabla F(P)\\cdot\\langle x-x_0,y-y_0,z-z_0\\rangle=0\\).</li>\n<li>Chain rule: \\(\\dfrac{dz}{dt}=f_x\\dfrac{dx}{dt}+f_y\\dfrac{dy}{dt}\\); \\(\\dfrac{\\partial z}{\\partial s}=f_x\\dfrac{\\partial x}{\\partial s}+f_y\\dfrac{\\partial y}{\\partial s}\\).</li></ul>"
+  },
+  {
+   "id": "extrema",
+   "num": 4,
+   "title": "Maxima and minima",
+   "html": "<ul><li>Critical points: \\(f_x=0\\) and \\(f_y=0\\).</li><li>\\(D=f_{xx}f_{yy}-f_{xy}^2\\) at the critical point.</li></ul>\n<table><thead><tr><th>D</th><th>f<sub>xx</sub></th><th>Conclusion</th></tr></thead><tbody>\n<tr><td>positive</td><td>positive</td><td>local minimum</td></tr><tr><td>positive</td><td>negative</td><td>local maximum</td></tr>\n<tr><td>negative</td><td>any</td><td>saddle point</td></tr><tr><td>zero</td><td>any</td><td>no conclusion</td></tr></tbody></table>\n<ul><li>Absolute extremes on a closed, bounded region: compare \\(f\\) at interior critical points, along each boundary piece and at corners.</li></ul>"
+  },
+  {
+   "id": "double",
+   "num": 5,
+   "title": "Double integrals and polar coordinates",
+   "html": "<ul><li>Vertical strips: \\(\\displaystyle\\int_a^b\\!\\!\\int_{g_1(x)}^{g_2(x)}f\\,dy\\,dx\\). Horizontal strips: \\(\\displaystyle\\int_c^d\\!\\!\\int_{h_1(y)}^{h_2(y)}f\\,dx\\,dy\\).</li>\n<li>Area of \\(R\\): \\(\\iint_R1\\,dA\\). Volume under \\(z=f\\ge0\\): \\(\\iint_Rf\\,dA\\).</li>\n<li>Polar: \\(x=r\\cos\\theta\\), \\(y=r\\sin\\theta\\), \\(x^2+y^2=r^2\\), \\(dA=r\\,dr\\,d\\theta\\).</li>\n<li>Useful: \\(\\int_0^{2\\pi}\\cos^2\\theta\\,d\\theta=\\int_0^{2\\pi}\\sin^2\\theta\\,d\\theta=\\pi\\); \\(\\cos^2\\theta=\\tfrac12(1+\\cos2\\theta)\\).</li></ul>"
+  },
+  {
+   "id": "triple",
+   "num": 6,
+   "title": "Triple integrals, mass and moments",
+   "html": "<ul><li>\\(\\displaystyle\\iiint_Ef\\,dV=\\iint_D\\left[\\int_{\\text{bottom}}^{\\text{top}}f\\,dz\\right]dA\\). Volume: \\(f=1\\).</li>\n<li>Cylindrical: \\(dV=r\\,dz\\,dr\\,d\\theta\\). Cone \\(z=r\\), paraboloid \\(z=r^2\\), cylinder \\(r=a\\).</li>\n<li>Mass: \\(m=\\iint\\rho\\,dA\\) or \\(\\iiint\\rho\\,dV\\).</li><li>Centre of mass: \\(\\bar x=\\dfrac1m\\iint x\\rho\\,dA\\), \\(\\bar y=\\dfrac1m\\iint y\\rho\\,dA\\), \\(\\bar z=\\dfrac1m\\iiint z\\rho\\,dV\\).</li>\n<li>Moment of inertia about the \\(z\\)-axis: \\(I_z=\\iint(x^2+y^2)\\rho\\,dA\\). Uniform disk: \\(\\tfrac12MR^2\\).</li></ul>"
+  },
+  {
+   "id": "series",
+   "num": 7,
+   "title": "Series and power series",
+   "html": "<ul><li>Geometric: \\(\\displaystyle\\sum_{n=0}^\\infty ar^n=\\frac a{1-r}\\) for \\(|r|&lt;1\\). In general, first term ÷ (1 − ratio).</li>\n<li>Divergence test: if \\(a_n\\not\\to0\\), \\(\\sum a_n\\) diverges.</li>\n<li>Ratio test: \\(L=\\lim\\left|\\dfrac{a_{n+1}}{a_n}\\right|\\). \\(L&lt;1\\) converges, \\(L>1\\) diverges, \\(L=1\\) no conclusion.</li>\n<li>Useful limits: \\(\\dfrac{(n+1)!}{n!}=n+1\\); \\(\\left(\\dfrac{n+1}n\\right)^p\\to1\\); \\(\\sum\\dfrac1{n^p}\\) converges exactly when \\(p>1\\).</li>\n<li>Power series \\(\\sum c_n(x-a)^n\\): converges for \\(|x-a|&lt;R\\). Find \\(R\\) with the ratio test; test the endpoints \\(a\\pm R\\) separately.</li></ul>"
+  },
+  {
+   "id": "taylor",
+   "num": 8,
+   "title": "Taylor polynomials and error",
+   "html": "<p>\\[T_n(x)=\\sum_{k=0}^n\\frac{f^{(k)}(a)}{k!}(x-a)^k\\]</p>\n<table><thead><tr><th>Function</th><th>Series about 0</th><th>Valid for</th></tr></thead><tbody>\n<tr><td>\\(e^x\\)</td><td>\\(1+x+\\dfrac{x^2}{2!}+\\dfrac{x^3}{3!}+\\dots\\)</td><td>all \\(x\\)</td></tr>\n<tr><td>\\(\\sin x\\)</td><td>\\(x-\\dfrac{x^3}{3!}+\\dfrac{x^5}{5!}-\\dots\\)</td><td>all \\(x\\)</td></tr>\n<tr><td>\\(\\cos x\\)</td><td>\\(1-\\dfrac{x^2}{2!}+\\dfrac{x^4}{4!}-\\dots\\)</td><td>all \\(x\\)</td></tr>\n<tr><td>\\(\\dfrac1{1-x}\\)</td><td>\\(1+x+x^2+x^3+\\dots\\)</td><td>\\(|x|&lt;1\\)</td></tr>\n<tr><td>\\(\\ln(1+x)\\)</td><td>\\(x-\\dfrac{x^2}2+\\dfrac{x^3}3-\\dots\\)</td><td>\\(-1&lt;x\\le1\\)</td></tr>\n<tr><td>\\(\\arctan x\\)</td><td>\\(x-\\dfrac{x^3}3+\\dfrac{x^5}5-\\dots\\)</td><td>\\(|x|\\le1\\)</td></tr></tbody></table>\n<ul><li>Taylor's inequality: \\(|R_n(x)|\\le\\dfrac M{(n+1)!}|x-a|^{n+1}\\) where \\(|f^{(n+1)}|\\le M\\).</li>\n<li>Alternating series estimate: error ≤ the first omitted term.</li></ul>"
+  }
+ ]
+}

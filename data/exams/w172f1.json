@@ -1,0 +1,582 @@
+{
+ "id": "w172f1",
+ "title": "Practice Final",
+ "level": "standard",
+ "levelLabel": "Original practice paper",
+ "basis": "Whole course, cumulative",
+ "minutes": 150,
+ "totalMarks": 60,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 4,
+   "title": "Motion along a curve",
+   "topics": [
+    "w172-curves"
+   ],
+   "statement": "<p>A particle has position \\(\\mathbf r(t)=\\langle 6t,\\ 3t^2,\\ t^3\\rangle\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Its speed at \\(t=1\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The distance it travels from \\(t=0\\) to \\(t=2\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>\\(\\mathbf v=\\langle 6,6t,3t^2\\rangle\\); \\(|\\mathbf v|^2=36+36t^2+9t^4=(3t^2+6)^2\\).</p><p>(a) \\(3+6=9\\). (b) \\(\\int_0^2(3t^2+6)\\,dt=8+12=20\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w172-curves",
+     "prompt": "Its speed at \\(t=1\\).",
+     "answerTex": "9",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "9"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w172-curves",
+     "prompt": "The distance it travels from \\(t=0\\) to \\(t=2\\).",
+     "answerTex": "20",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "20"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 3,
+   "title": "Linear approximation",
+   "topics": [
+    "w172-linear"
+   ],
+   "statement": "<p>Use the linearization of \\(f(x,y)=x^2y-2y^2\\) at \\((2,1)\\) to estimate \\(f(2.1,\\ 0.9)\\).</p>",
+   "solution": "<p>\\(f(2,1)=4-2=2\\). \\(f_x=2xy=4\\), \\(f_y=x^2-4y=0\\).</p><p>\\(L=2+4(0.1)+0(-0.1)=2.4\\). Because \\(f_y=0\\) here, the change in \\(y\\) has no first-order effect.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w172-linear",
+     "prompt": "",
+     "answerTex": "2.4",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2.4"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 3,
+   "title": "Error estimate",
+   "topics": [
+    "w172-linear"
+   ],
+   "statement": "<p>The radius of a sphere is measured as 10.0 cm with a possible error of 0.05 cm. Use differentials to estimate the maximum error in its volume. Give an exact multiple of \\(\\pi\\).</p>",
+   "solution": "<p>\\(V=\\tfrac43\\pi r^3\\), so \\(dV=4\\pi r^2\\,dr=4\\pi(100)(0.05)=20\\pi\\approx62.8\\) cm³.</p>",
+   "marking": "<p><span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 3,
+     "topic": "w172-linear",
+     "prompt": "",
+     "answerTex": "20\\pi\\ \\text{cm}^3",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "20pi",
+       "unit": "cm³"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 5,
+   "title": "A temperature gradient",
+   "topics": [
+    "w172-grad"
+   ],
+   "statement": "<p>The temperature on a plate is \\(T(x,y)=\\dfrac{100}{1+x^2+y^2}\\). Consider the point \\((1,2)\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The magnitude of \\(\\nabla T\\) there. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The rate of change of \\(T\\) in the positive \\(x\\) direction. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>\\(\\nabla T=-\\dfrac{100}{(1+x^2+y^2)^2}\\langle 2x,2y\\rangle=-\\dfrac{100}{36}\\langle 2,4\\rangle=\\left\\langle-\\dfrac{50}9,-\\dfrac{100}9\\right\\rangle\\).</p><p>(a) \\(|\\nabla T|=\\dfrac{50}9\\sqrt{1+4}=\\dfrac{50\\sqrt5}9\\).</p><p>(b) In the direction \\(\\langle1,0\\rangle\\) the rate is the first component, \\(-\\dfrac{50}9\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w172-grad",
+     "prompt": "The magnitude of \\(\\nabla T\\) there.",
+     "answerTex": "\\tfrac{50\\sqrt5}9\\approx12.4",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "50sqrt(5)/9"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w172-grad",
+     "prompt": "The rate of change of \\(T\\) in the positive \\(x\\) direction.",
+     "answerTex": "-\\tfrac{50}9",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-50/9"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 5,
+   "title": "Critical point of a quadratic",
+   "topics": [
+    "w172-optim"
+   ],
+   "statement": "<p>Let \\(f(x,y)=2x^2+y^2-xy-7y\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The critical point. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The value of \\(f\\) there. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The critical point is a <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>\\(f_x=4x-y=0\\), \\(f_y=2y-x-7=0\\). So \\(y=4x\\) and \\(8x-x=7\\): \\((1,4)\\).</p><p>\\(f(1,4)=2+16-4-28=-14\\).</p><p>\\(D=(4)(2)-(-1)^2=7>0\\) and \\(f_{xx}=4>0\\): local minimum.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w172-optim",
+     "prompt": "The critical point.",
+     "answerTex": "(1,4)",
+     "fields": [
+      {
+       "kind": "number",
+       "label": "x",
+       "value": "1"
+      },
+      {
+       "kind": "number",
+       "label": "y",
+       "value": "4"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w172-optim",
+     "prompt": "The value of \\(f\\) there.",
+     "answerTex": "-14",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "-14"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "w172-optim",
+     "prompt": "The critical point is a",
+     "answerTex": "\\text{local minimum}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Local minimum",
+        "Local maximum",
+        "Saddle point"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 4,
+   "title": "Reversing the order of integration",
+   "topics": [
+    "w172-double"
+   ],
+   "statement": "<p>Evaluate \\(\\displaystyle\\int_0^1\\!\\!\\int_y^1\\cos(x^2)\\,dx\\,dy\\).</p>",
+   "solution": "<p>The region is \\(0\\le y\\le x\\le1\\). Integrating in \\(y\\) first:</p><p>\\(\\displaystyle\\int_0^1\\!\\!\\int_0^x\\cos(x^2)\\,dy\\,dx=\\int_0^1x\\cos(x^2)\\,dx=\\Big[\\tfrac12\\sin(x^2)\\Big]_0^1=\\tfrac12\\sin1\\).</p>",
+   "marking": "<p><span class=\"mpt\">4</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": "<p>An inner integral with no elementary antiderivative is the signal to sketch the region and swap the order.</p>",
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 4,
+     "topic": "w172-double",
+     "prompt": "",
+     "answerTex": "\\tfrac12\\sin1\\approx0.421",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "sin(1)/2"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 5,
+   "title": "A double integral between a line and a parabola",
+   "topics": [
+    "w172-double"
+   ],
+   "statement": "<p>Evaluate \\(\\displaystyle\\iint_R(x+y)\\,dA\\), where \\(R\\) is the region bounded by \\(y=x^2\\) and \\(y=2x\\).</p>",
+   "solution": "<p>The curves meet at \\(x=0\\) and \\(x=2\\), with the line on top.</p><p>Inner: \\(\\int_{x^2}^{2x}(x+y)\\,dy=x(2x-x^2)+\\tfrac12(4x^2-x^4)=4x^2-x^3-\\tfrac12x^4\\).</p><p>Outer: \\(\\int_0^2\\left(4x^2-x^3-\\tfrac12x^4\\right)dx=\\dfrac{32}3-4-\\dfrac{16}5=\\dfrac{52}{15}\\).</p>",
+   "marking": "<p><span class=\"mpt\">5</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 5,
+     "topic": "w172-double",
+     "prompt": "",
+     "answerTex": "\\tfrac{52}{15}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "52/15"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 4,
+   "title": "Polar coordinates",
+   "topics": [
+    "w172-polar"
+   ],
+   "statement": "<p>Evaluate \\(\\displaystyle\\iint_Ry\\,dA\\), where \\(R\\) is the half ring \\(1\\le x^2+y^2\\le4\\), \\(y\\ge0\\).</p>",
+   "solution": "<p>\\(\\displaystyle\\int_0^\\pi\\!\\!\\int_1^2(r\\sin\\theta)\\,r\\,dr\\,d\\theta=\\Big[-\\cos\\theta\\Big]_0^\\pi\\cdot\\Big[\\tfrac{r^3}3\\Big]_1^2=2\\cdot\\frac73=\\frac{14}3\\).</p>",
+   "marking": "<p><span class=\"mpt\">4</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 4,
+     "topic": "w172-polar",
+     "prompt": "",
+     "answerTex": "\\tfrac{14}3",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "14/3"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 5,
+   "title": "Volume between two paraboloids",
+   "topics": [
+    "w172-triple"
+   ],
+   "statement": "<p>Find the volume of the solid enclosed between \\(z=x^2+y^2\\) and \\(z=2-x^2-y^2\\).</p>",
+   "solution": "<p>The surfaces meet where \\(r^2=2-r^2\\), that is \\(r=1\\).</p><p>\\(\\displaystyle V=\\int_0^{2\\pi}\\!\\!\\int_0^1\\!\\!\\int_{r^2}^{2-r^2}r\\,dz\\,dr\\,d\\theta=2\\pi\\int_0^1(2r-2r^3)\\,dr=2\\pi\\left(1-\\tfrac12\\right)=\\pi\\).</p>",
+   "marking": "<p><span class=\"mpt\">5</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 5,
+     "topic": "w172-triple",
+     "prompt": "",
+     "answerTex": "\\pi",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "pi"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 6,
+   "title": "Mass and centre of mass",
+   "topics": [
+    "w172-mass"
+   ],
+   "statement": "<p>A plate covers the quarter disk \\(x^2+y^2\\le4\\), \\(x\\ge0\\), \\(y\\ge0\\), and has density \\(\\rho(x,y)=xy\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Its mass. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The \\(x\\)-coordinate of its centre of mass. <span class=\"marks\" title=\"4 marks\">[4]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(m=\\displaystyle\\int_0^{\\pi/2}\\!\\!\\cos\\theta\\sin\\theta\\,d\\theta\\int_0^2r^3\\,dr=\\frac12\\cdot4=2\\).</p><p>(b) \\(\\displaystyle\\iint x\\rho\\,dA=\\int_0^{\\pi/2}\\!\\!\\cos^2\\theta\\sin\\theta\\,d\\theta\\int_0^2r^4\\,dr=\\frac13\\cdot\\frac{32}5=\\frac{32}{15}\\), so \\(\\bar x=\\dfrac{32/15}2=\\dfrac{16}{15}\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">4</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w172-mass",
+     "prompt": "Its mass.",
+     "answerTex": "2",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 4,
+     "topic": "w172-mass",
+     "prompt": "The \\(x\\)-coordinate of its centre of mass.",
+     "answerTex": "\\tfrac{16}{15}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "16/15"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 5,
+   "title": "Series",
+   "topics": [
+    "w172-series"
+   ],
+   "statement": "<p>Two series.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Find the sum \\(\\displaystyle\\sum_{n=1}^\\infty\\frac5{4^n}\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>For \\(\\displaystyle\\sum_{n=1}^\\infty\\frac{n\\,3^n}{5^n}\\), find the ratio-test limit \\(L\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The series in (b) <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>(a) First term \\(\\tfrac54\\), ratio \\(\\tfrac14\\): \\(\\dfrac{5/4}{3/4}=\\dfrac53\\).</p><p>(b) \\(\\dfrac{n+1}n\\cdot\\dfrac35\\to\\dfrac35\\). (c) \\(L&lt;1\\): converges.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w172-series",
+     "prompt": "Find the sum \\(\\displaystyle\\sum_{n=1}^\\infty\\frac5{4^n}\\).",
+     "answerTex": "\\tfrac53",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "5/3"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w172-series",
+     "prompt": "For \\(\\displaystyle\\sum_{n=1}^\\infty\\frac{n\\,3^n}{5^n}\\), find the ratio-test limit \\(L\\).",
+     "answerTex": "\\tfrac35",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3/5"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "w172-series",
+     "prompt": "The series in (b)",
+     "answerTex": "\\text{converges}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Converges",
+        "Diverges"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "marks": 5,
+   "title": "Interval of convergence",
+   "topics": [
+    "w172-power"
+   ],
+   "statement": "<p>Consider the power series \\(\\displaystyle\\sum_{n=1}^\\infty\\frac{(x+2)^n}{n\\,4^n}\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Its radius of convergence. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>Its interval of convergence. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n</ol>",
+   "solution": "<p>(a) Ratio test: \\(\\dfrac{|x+2|}4\\cdot\\dfrac n{n+1}\\to\\dfrac{|x+2|}4&lt;1\\), so \\(R=4\\) about the centre \\(-2\\): \\(-6&lt;x&lt;2\\).</p><p>(b) At \\(x=2\\) the series is \\(\\sum\\frac1n\\), which diverges. At \\(x=-6\\) it is \\(\\sum\\frac{(-1)^n}n\\), which converges. Interval: \\([-6,2)\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">3</span> for the correct option.</p>",
+   "verify": null,
+   "insight": "<p>The ratio test never settles the endpoints. Substitute each one and test the resulting number series separately.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w172-power",
+     "prompt": "Its radius of convergence.",
+     "answerTex": "4",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "4"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "w172-power",
+     "prompt": "Its interval of convergence.",
+     "answerTex": "[-6,2)",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "\\([-6,\\,2)\\)",
+        "\\((-6,\\,2)\\)",
+        "\\((-6,\\,2]\\)",
+        "\\([-6,\\,2]\\)"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "marks": 6,
+   "title": "Taylor approximation and its error",
+   "topics": [
+    "w172-taylor"
+   ],
+   "statement": "<p>Let \\(f(x)=\\cos x\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>Its Taylor polynomial of degree 4 about 0. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The estimate of \\(\\cos(0.2)\\) from the first two non-zero terms. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The alternating-series bound on the error in (b). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(\\cos x=1-\\dfrac{x^2}{2!}+\\dfrac{x^4}{4!}-\\dots\\)</p><p>(b) \\(1-\\dfrac{0.04}2=0.98\\).</p><p>(c) The first term left out is \\(\\dfrac{0.2^4}{24}=\\dfrac{0.0016}{24}=\\dfrac1{15000}\\approx0.000067\\). (True value: 0.980067.)</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w172-taylor",
+     "prompt": "Its Taylor polynomial of degree 4 about 0.",
+     "answerTex": "1-\\tfrac{x^2}2+\\tfrac{x^4}{24}",
+     "fields": [
+      {
+       "kind": "expr",
+       "label": "T₄(x) =",
+       "value": "1 - x^2/2 + x^4/24",
+       "vars": {
+        "x": [
+         -2,
+         2
+        ]
+       }
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w172-taylor",
+     "prompt": "The estimate of \\(\\cos(0.2)\\) from the first two non-zero terms.",
+     "answerTex": "0.98",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.98"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w172-taylor",
+     "prompt": "The alternating-series bound on the error in (b).",
+     "answerTex": "\\tfrac1{15000}\\approx6.7\\times10^{-5}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1/15000"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  }
+ ]
+}

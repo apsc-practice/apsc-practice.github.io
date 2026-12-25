@@ -294,6 +294,14 @@ function checkPoints(field, input) {
   return { status: 'correct' };
 }
 
+// Short text answers (what a program prints): runs of spaces and line breaks count as one space.
+const normText = (s) => String(s).replace(/\s+/g, ' ').trim();
+function checkText(field, input) {
+  const u = normText(input);
+  const ok = [field.value, ...(field.accept || [])].some((v) => normText(v) === u);
+  return { status: ok ? 'correct' : 'incorrect' };
+}
+
 const KINDS = {
   number: checkNumber,
   range: checkRange,
@@ -301,6 +309,7 @@ const KINDS = {
   antiderivative: checkAntiderivative,
   choice: checkChoice,
   points: checkPoints,
+  text: checkText,
 };
 
 export function checkField(field, input) {

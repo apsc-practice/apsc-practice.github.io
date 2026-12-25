@@ -8,6 +8,7 @@ import { checkPart } from '../math/check.js';
 import { courseOf, practiceBank, bankTopics, finalBankOf } from '../lib/course.js';
 import * as calcFinal from '../components/final-bits.js';
 import * as physBits from '../components/physics-bits.js';
+import * as winterBits from '../components/winter-bits.js';
 
 const LEVEL = { 1: 'Warm-up', 2: 'Standard', 3: 'Test level' };
 const VERDICT = {
@@ -24,7 +25,7 @@ export default async function problem({ el, params, navigate }) {
   const C = courseOf();
   const B = practiceBank();
   const isFinal = B.scope === 'final';
-  const { scopeFinal } = C.id === 'physics' ? physBits : calcFinal;
+  const { scopeFinal } = C.winter ? winterBits : C.id === 'physics' ? physBits : calcFinal;
   if (isFinal) el.className = 'view track-final';
   render(el, loadingState('Loading the problem'));
   let bank;
@@ -60,7 +61,7 @@ export default async function problem({ el, params, navigate }) {
   const part = { id: 'whole', label: 'Answer', fields: p.fields, prompt: '', answerTex: p.answerTex, marks: 0 };
 
   render(el, html`
-    ${isFinal ? scopeFinal() : ''}
+    ${isFinal ? scopeFinal() : C.winter ? winterBits.scopeMid() : ''}
     <nav class="breadcrumb" aria-label="Breadcrumb">${isFinal ? html`<a href="${C.final}">Final exam</a><span aria-hidden="true">/</span>` : ''}<a href="${B.base}">Practice problems</a><span aria-hidden="true">/</span><a href="${B.base}?topic=${p.topic}">${topicName(p.topic)}</a></nav>
     <header class="page-head"><span class="eyebrow">${topicName(p.topic)} · ${LEVEL[p.difficulty] || ''}</span><h1 class="page-title">${p.title}</h1>
       ${rec?.solved ? html`<p>${statusBadge('correct', 'You have solved this one')}</p>` : ''}</header>

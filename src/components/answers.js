@@ -12,6 +12,7 @@ const PLACEHOLDER = {
   expr: 'an expression in the variables',
   antiderivative: 'e.g. (1/3)sin(3x) + C',
   points: 'e.g. (0, 2), (3, -1.5)',
+  text: 'exactly what is printed',
 };
 
 export const SYNTAX_HELP = html`<details class="syntax-help">
@@ -45,7 +46,7 @@ function fieldInput(field, name, value, disabled, aria = 'Answer') {
     ${label}
     <div class="input-row"><input class="text-input" id="${id}" name="${name}" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false"
       placeholder="${field.unit && field.kind === 'number' ? 'a number, e.g. 9.81 or 6.67e-11' : PLACEHOLDER[field.kind] || ''}" value="${value ?? ''}" ${disabled ? raw('disabled') : ''} ${field.label ? '' : raw(`aria-label="${aria}"`)}>${unit}</div>
-    ${disabled || field.kind === 'points' ? '' : keypad(field.kind)}
+    ${disabled || field.kind === 'points' || field.kind === 'text' ? '' : keypad(field.kind)}
     <div class="preview" aria-live="off"></div>
     <div class="field-result" aria-live="polite"></div>
   </div>`;
@@ -110,7 +111,7 @@ function hintFor(src) {
 
 function previewFor(kind, value, unit = '') {
   let v = String(value ?? '').trim();
-  if (!v) return { html: '' };
+  if (!v || kind === 'text') return { html: '' };
   try {
     if (kind === 'points') {
       const pts = parsePoints(v);
