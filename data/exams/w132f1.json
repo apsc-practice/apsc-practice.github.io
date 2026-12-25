@@ -28,7 +28,7 @@
      "marks": 1,
      "topic": "w132-entropy",
      "prompt": "",
-     "answerTex": "\\Delta S_{\\text{sys}}&lt;0,\\ \\Delta S_{\\text{surr}}>0",
+     "answerTex": "\\Delta S_{\\text{sys}}\\lt 0,\\ \\Delta S_{\\text{surr}}>0",
      "fields": [
       {
        "kind": "choice",

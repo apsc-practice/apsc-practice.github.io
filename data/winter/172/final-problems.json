@@ -381,7 +381,7 @@
      "answer": 0
     }
    ],
-   "answerTex": "L=\\tfrac13&lt;1:\\ \\text{converges}",
+   "answerTex": "L=\\tfrac13\\lt 1:\\ \\text{converges}",
    "hint": "<p>Polynomial factors contribute a limit of 1; the exponential decides.</p>",
    "solution": "<p>\\(\\left|\\dfrac{a_{n+1}}{a_n}\\right|=\\dfrac{(n+1)^2}{n^2}\\cdot\\dfrac{3^n}{3^{n+1}}\\to1\\cdot\\dfrac13=\\dfrac13\\).</p><p>\\(L&lt;1\\), so the series converges (absolutely).</p>"
   },
