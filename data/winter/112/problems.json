@@ -1,0 +1,686 @@
+{
+ "version": 1,
+ "course": "APSC 112",
+ "scope": "mid",
+ "topics": [
+  {
+   "key": "w112-shm",
+   "name": "Oscillations"
+  },
+  {
+   "key": "w112-waves",
+   "name": "Waves"
+  },
+  {
+   "key": "w112-charge",
+   "name": "Electric charge and Coulomb’s law"
+  },
+  {
+   "key": "w112-current",
+   "name": "Current, resistance and EMF"
+  },
+  {
+   "key": "w112-circuits",
+   "name": "DC circuits and measurements"
+  }
+ ],
+ "problems": [
+  {
+   "id": "w112-shm-01",
+   "topic": "w112-shm",
+   "difficulty": 1,
+   "title": "Period of a mass on a spring",
+   "prompt": "<p>A 0.500 kg mass oscillates on a spring with \\(k=200\\) N/m. Find the period and the frequency.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "period",
+     "value": "0.314159",
+     "tol": 0.00314,
+     "unit": "s"
+    },
+    {
+     "kind": "number",
+     "label": "frequency",
+     "value": "3.1831",
+     "tol": 0.0318,
+     "unit": "Hz"
+    }
+   ],
+   "answerTex": "T=0.314\\ \\text{s},\\quad f=3.18\\ \\text{Hz}",
+   "hint": "<p>\\(T=2\\pi\\sqrt{m/k}\\) and \\(f=1/T\\).</p>",
+   "solution": "<p>\\(T=2\\pi\\sqrt{\\dfrac{0.500}{200}}=2\\pi(0.0500)=0.314\\) s. \\(f=\\dfrac1T=3.18\\) Hz.</p>"
+  },
+  {
+   "id": "w112-shm-02",
+   "topic": "w112-shm",
+   "difficulty": 2,
+   "title": "Reading an equation of motion",
+   "prompt": "<p>A particle moves with \\(x(t)=0.080\\cos(5.0\\,t)\\), with \\(x\\) in metres and \\(t\\) in seconds. Find its maximum speed and maximum acceleration.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "maximum speed",
+     "value": "0.4",
+     "tol": 0.004,
+     "unit": "m/s"
+    },
+    {
+     "kind": "number",
+     "label": "maximum acceleration",
+     "value": "2",
+     "tol": 0.02,
+     "unit": "m/s²"
+    }
+   ],
+   "answerTex": "v_{\\max}=0.400\\ \\text{m/s},\\quad a_{\\max}=2.00\\ \\text{m/s}^2",
+   "hint": "<p>Compare with \\(x=A\\cos\\omega t\\). Then \\(v_{\\max}=A\\omega\\) and \\(a_{\\max}=A\\omega^2\\).</p>",
+   "solution": "<p>\\(A=0.080\\) m and \\(\\omega=5.0\\) rad/s.</p><p>\\(v_{\\max}=A\\omega=0.400\\) m/s. \\(a_{\\max}=A\\omega^2=0.080(25)=2.00\\ \\text{m/s}^2\\).</p>"
+  },
+  {
+   "id": "w112-shm-03",
+   "topic": "w112-shm",
+   "difficulty": 2,
+   "title": "Energy in an oscillation",
+   "prompt": "<p>A 0.600 kg block on a spring (\\(k=150\\) N/m) oscillates with amplitude 0.120 m on a frictionless surface. Find the total energy, and the speed of the block when it is 0.060 m from equilibrium.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "total energy",
+     "value": "1.08",
+     "tol": 0.0108,
+     "unit": "J"
+    },
+    {
+     "kind": "number",
+     "label": "speed",
+     "value": "1.64317",
+     "tol": 0.0164,
+     "unit": "m/s"
+    }
+   ],
+   "answerTex": "E=1.08\\ \\text{J},\\quad v=1.64\\ \\text{m/s}",
+   "hint": "<p>\\(E=\\tfrac12kA^2\\) is constant. At any position, \\(\\tfrac12mv^2+\\tfrac12kx^2=E\\).</p>",
+   "solution": "<p>\\(E=\\tfrac12(150)(0.120)^2=1.08\\) J.</p><p>\\(\\tfrac12mv^2=1.08-\\tfrac12(150)(0.060)^2=1.08-0.27=0.81\\) J, so \\(v=\\sqrt{\\dfrac{2(0.81)}{0.600}}=1.64\\) m/s.</p>"
+  },
+  {
+   "id": "w112-shm-04",
+   "topic": "w112-shm",
+   "difficulty": 2,
+   "title": "A pendulum here and on the Moon",
+   "prompt": "<p>Find the length of a simple pendulum with a period of 2.00 s where \\(g=9.80\\ \\text{m/s}^2\\). What would its period be on the Moon, where \\(g=1.62\\ \\text{m/s}^2\\)?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "length",
+     "value": "0.992948",
+     "tol": 0.00993,
+     "unit": "m"
+    },
+    {
+     "kind": "number",
+     "label": "period on the Moon",
+     "value": "4.9191",
+     "tol": 0.0492,
+     "unit": "s"
+    }
+   ],
+   "answerTex": "L=0.993\\ \\text{m},\\quad T_{\\text{Moon}}=4.92\\ \\text{s}",
+   "hint": "<p>\\(T=2\\pi\\sqrt{L/g}\\). Solve for \\(L\\), then reuse the formula with the new \\(g\\).</p>",
+   "solution": "<p>\\(L=\\dfrac{gT^2}{4\\pi^2}=\\dfrac{9.80(4.00)}{39.48}=0.993\\) m.</p><p>On the Moon: \\(T=2\\pi\\sqrt{\\dfrac{0.993}{1.62}}=4.92\\) s. The mass of the bob does not matter.</p>"
+  },
+  {
+   "id": "w112-shm-05",
+   "topic": "w112-shm",
+   "difficulty": 3,
+   "title": "A hanging mass",
+   "prompt": "<p>A 0.250 kg mass hung from a spring stretches it by 4.90 cm at equilibrium. Find the spring constant and the period of vertical oscillations. If the mass is pulled down a further 3.00 cm and released, find its maximum speed. Use \\(g=9.80\\ \\text{m/s}^2\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "spring constant",
+     "value": "50",
+     "tol": 0.5,
+     "unit": "N/m"
+    },
+    {
+     "kind": "number",
+     "label": "period",
+     "value": "0.444288",
+     "tol": 0.00444,
+     "unit": "s"
+    },
+    {
+     "kind": "number",
+     "label": "maximum speed",
+     "value": "0.424264",
+     "tol": 0.00424,
+     "unit": "m/s"
+    }
+   ],
+   "answerTex": "k=50.0\\ \\text{N/m},\\quad T=0.444\\ \\text{s},\\quad v_{\\max}=0.424\\ \\text{m/s}",
+   "hint": "<p>At equilibrium \\(k\\,\\Delta L=mg\\). The oscillation is about that equilibrium point, with the same \\(T=2\\pi\\sqrt{m/k}\\) as a horizontal spring.</p>",
+   "solution": "<p>\\(k=\\dfrac{mg}{\\Delta L}=\\dfrac{0.250(9.80)}{0.0490}=50.0\\) N/m.</p><p>\\(T=2\\pi\\sqrt{\\dfrac{0.250}{50.0}}=0.444\\) s, so \\(\\omega=14.1\\) rad/s.</p><p>\\(v_{\\max}=A\\omega=0.0300(14.1)=0.424\\) m/s.</p>"
+  },
+  {
+   "id": "w112-waves-01",
+   "topic": "w112-waves",
+   "difficulty": 1,
+   "title": "Wavelength of a sound",
+   "prompt": "<p>A 440 Hz sound travels through air at 343 m/s. Find its wavelength.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.779545",
+     "tol": 0.0078,
+     "unit": "m"
+    }
+   ],
+   "answerTex": "\\lambda=0.780\\ \\text{m}",
+   "hint": "<p>\\(v=f\\lambda\\).</p>",
+   "solution": "<p>\\(\\lambda=\\dfrac vf=\\dfrac{343}{440}=0.780\\) m.</p>"
+  },
+  {
+   "id": "w112-waves-02",
+   "topic": "w112-waves",
+   "difficulty": 2,
+   "title": "Speed and fundamental of a string",
+   "prompt": "<p>A string with linear density 5.00 g/m is under 80.0 N of tension and is fixed at both ends, 0.650 m apart. Find the wave speed and the fundamental frequency.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "wave speed",
+     "value": "126.491",
+     "tol": 1.26,
+     "unit": "m/s"
+    },
+    {
+     "kind": "number",
+     "label": "fundamental",
+     "value": "97.3009",
+     "tol": 0.973,
+     "unit": "Hz"
+    }
+   ],
+   "answerTex": "v=126\\ \\text{m/s},\\quad f_1=97.3\\ \\text{Hz}",
+   "hint": "<p>\\(v=\\sqrt{T/\\mu}\\) with \\(\\mu\\) in kg/m. The fundamental has half a wavelength on the string: \\(f_1=v/2L\\).</p>",
+   "solution": "<p>\\(v=\\sqrt{\\dfrac{80.0}{0.00500}}=126\\) m/s.</p><p>\\(f_1=\\dfrac v{2L}=\\dfrac{126.5}{1.30}=97.3\\) Hz.</p>"
+  },
+  {
+   "id": "w112-waves-03",
+   "topic": "w112-waves",
+   "difficulty": 2,
+   "title": "Reading a wave function",
+   "prompt": "<p>A wave on a rope is described by \\(y(x,t)=0.020\\sin(4.0x-120t)\\) in SI units. Find its wavelength, speed and frequency.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "wavelength",
+     "value": "1.5708",
+     "tol": 0.0157,
+     "unit": "m"
+    },
+    {
+     "kind": "number",
+     "label": "speed",
+     "value": "30",
+     "tol": 0.3,
+     "unit": "m/s"
+    },
+    {
+     "kind": "number",
+     "label": "frequency",
+     "value": "19.0986",
+     "tol": 0.191,
+     "unit": "Hz"
+    }
+   ],
+   "answerTex": "\\lambda=1.57\\ \\text{m},\\quad v=30.0\\ \\text{m/s},\\quad f=19.1\\ \\text{Hz}",
+   "hint": "<p>Compare with \\(y=A\\sin(kx-\\omega t)\\): \\(\\lambda=2\\pi/k\\), \\(v=\\omega/k\\), \\(f=\\omega/2\\pi\\).</p>",
+   "solution": "<p>\\(k=4.0\\ \\text{rad/m}\\), \\(\\omega=120\\) rad/s.</p><p>\\(\\lambda=\\dfrac{2\\pi}{4.0}=1.57\\) m; \\(v=\\dfrac{120}{4.0}=30.0\\) m/s; \\(f=\\dfrac{120}{2\\pi}=19.1\\) Hz. Check: \\(f\\lambda=30.0\\). ✓</p>"
+  },
+  {
+   "id": "w112-waves-04",
+   "topic": "w112-waves",
+   "difficulty": 2,
+   "title": "Open and closed tubes",
+   "prompt": "<p>A tube is 0.850 m long. Taking the speed of sound as 343 m/s, find its fundamental frequency (a) if it is open at both ends and (b) if it is closed at one end.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "(a) open at both ends",
+     "value": "201.765",
+     "tol": 2.02,
+     "unit": "Hz"
+    },
+    {
+     "kind": "number",
+     "label": "(b) closed at one end",
+     "value": "100.882",
+     "tol": 1.01,
+     "unit": "Hz"
+    }
+   ],
+   "answerTex": "\\text{(a) }202\\ \\text{Hz}\\qquad\\text{(b) }101\\ \\text{Hz}",
+   "hint": "<p>Open-open fits half a wavelength: \\(f_1=v/2L\\). Closed-open fits a quarter wavelength: \\(f_1=v/4L\\).</p>",
+   "solution": "<p>(a) \\(\\dfrac{343}{2(0.850)}=202\\) Hz. (b) \\(\\dfrac{343}{4(0.850)}=101\\) Hz, an octave lower.</p>"
+  },
+  {
+   "id": "w112-waves-05",
+   "topic": "w112-waves",
+   "difficulty": 3,
+   "title": "A fourth harmonic",
+   "prompt": "<p>A 2.00 m string fixed at both ends vibrates in its fourth harmonic at 240 Hz. Find the wavelength, the wave speed and, given a linear density of 2.50 g/m, the tension.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "wavelength",
+     "value": "1",
+     "tol": 0.01,
+     "unit": "m"
+    },
+    {
+     "kind": "number",
+     "label": "wave speed",
+     "value": "240",
+     "tol": 2.4,
+     "unit": "m/s"
+    },
+    {
+     "kind": "number",
+     "label": "tension",
+     "value": "144",
+     "tol": 1.44,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "\\lambda=1.00\\ \\text{m},\\quad v=240\\ \\text{m/s},\\quad T=144\\ \\text{N}",
+   "hint": "<p>The \\(n\\)th harmonic has \\(n\\) half-wavelengths on the string: \\(\\lambda_n=2L/n\\). Then \\(v=f\\lambda\\) and \\(T=\\mu v^2\\).</p>",
+   "solution": "<p>\\(\\lambda_4=\\dfrac{2(2.00)}4=1.00\\) m. \\(v=f\\lambda=240\\) m/s.</p><p>\\(T=\\mu v^2=0.00250(240)^2=144\\) N.</p>"
+  },
+  {
+   "id": "w112-charge-01",
+   "topic": "w112-charge",
+   "difficulty": 1,
+   "title": "Coulomb’s law",
+   "prompt": "<p>Find the magnitude of the force between a +3.00 μC charge and a −5.00 μC charge 0.200 m apart.</p><p class=\"small muted\">Use \\(k=8.99\\times10^9\\ \\text{N·m}^2/\\text{C}^2\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "3.37125",
+     "tol": 0.0337,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "F=3.37\\ \\text{N (attractive)}",
+   "hint": "<p>\\(F=k\\dfrac{|q_1q_2|}{r^2}\\). Convert μC to C.</p>",
+   "solution": "<p>\\(F=\\dfrac{8.99\\times10^9(3.00\\times10^{-6})(5.00\\times10^{-6})}{(0.200)^2}=3.37\\) N. Opposite signs, so the force is attractive.</p>"
+  },
+  {
+   "id": "w112-charge-02",
+   "topic": "w112-charge",
+   "difficulty": 2,
+   "title": "Counting electrons",
+   "prompt": "<p>An object carries a charge of −8.00 nC. How many excess electrons does it have? Use \\(e=1.602\\times10^{-19}\\) C.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4.99376e+10",
+     "tol": 499000000.0
+    }
+   ],
+   "answerTex": "n=4.99\\times10^{10}",
+   "hint": "<p>Charge is quantised: \\(|q|=ne\\).</p>",
+   "solution": "<p>\\(n=\\dfrac{8.00\\times10^{-9}}{1.602\\times10^{-19}}=4.99\\times10^{10}\\) electrons.</p>"
+  },
+  {
+   "id": "w112-charge-03",
+   "topic": "w112-charge",
+   "difficulty": 2,
+   "title": "Three charges on a line",
+   "prompt": "<p>Charges sit on the \\(x\\)-axis: \\(q_1=+2.00\\) μC at \\(x=0\\), \\(q_2=-3.00\\) μC at \\(x=0.300\\) m and \\(q_3=+4.00\\) μC at \\(x=0.500\\) m. Find the net force on \\(q_2\\), taking \\(+x\\) as positive.</p><p class=\"small muted\">Use \\(k=8.99\\times10^9\\ \\text{N·m}^2/\\text{C}^2\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2.09767",
+     "tol": 0.021,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "F=+2.10\\ \\text{N (toward }+x)",
+   "hint": "<p>Find each force separately, decide its direction from attract or repel, then add with signs.</p>",
+   "solution": "<p>From \\(q_1\\) (attractive, pulls toward \\(-x\\)): \\(\\dfrac{k(2.00)(3.00)\\times10^{-12}}{(0.300)^2}=0.599\\) N.</p><p>From \\(q_3\\) (attractive, pulls toward \\(+x\\)): \\(\\dfrac{k(4.00)(3.00)\\times10^{-12}}{(0.200)^2}=2.70\\) N.</p><p>Net: \\(2.70-0.599=+2.10\\) N.</p>"
+  },
+  {
+   "id": "w112-charge-04",
+   "topic": "w112-charge",
+   "difficulty": 3,
+   "title": "Where the forces cancel",
+   "prompt": "<p>A +4.00 μC charge is at \\(x=0\\) and a +1.00 μC charge is at \\(x=0.600\\) m. At what \\(x\\) between them would a third charge feel no net force?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "x",
+     "value": "0.4",
+     "tol": 0.004,
+     "unit": "m"
+    }
+   ],
+   "answerTex": "x=0.400\\ \\text{m}",
+   "hint": "<p>Set the two forces equal. The third charge and \\(k\\) cancel, leaving \\(\\dfrac4{x^2}=\\dfrac1{(0.600-x)^2}\\).</p>",
+   "solution": "<p>Taking square roots: \\(\\dfrac2x=\\dfrac1{0.600-x}\\Rightarrow1.200-2x=x\\Rightarrow x=0.400\\) m. The point is closer to the smaller charge.</p>"
+  },
+  {
+   "id": "w112-charge-05",
+   "topic": "w112-charge",
+   "difficulty": 3,
+   "title": "A force in two dimensions",
+   "prompt": "<p>Two +2.00 μC charges are fixed at \\((0,\\ 0.300\\ \\text{m})\\) and \\((0,\\ -0.300\\ \\text{m})\\). Find the magnitude of the net force on a +1.00 μC charge at \\((0.400\\ \\text{m},\\ 0)\\).</p><p class=\"small muted\">Use \\(k=8.99\\times10^9\\ \\text{N·m}^2/\\text{C}^2\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.115072",
+     "tol": 0.00115,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "F=0.115\\ \\text{N, along }+x",
+   "hint": "<p>Each fixed charge is 0.500 m away. By symmetry the \\(y\\)-components cancel and the \\(x\\)-components add.</p>",
+   "solution": "<p>Each force: \\(\\dfrac{k(2.00)(1.00)\\times10^{-12}}{(0.500)^2}=0.0719\\) N.</p><p>The \\(x\\)-component of each is \\(0.0719\\times\\dfrac{0.400}{0.500}\\). Net: \\(2(0.0719)(0.800)=0.115\\) N along \\(+x\\).</p>"
+  },
+  {
+   "id": "w112-current-01",
+   "topic": "w112-current",
+   "difficulty": 1,
+   "title": "Charge delivered",
+   "prompt": "<p>A steady current of 2.50 A flows for 4.00 minutes. How much charge passes a point in the wire?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "600",
+     "tol": 6.0,
+     "unit": "C"
+    }
+   ],
+   "answerTex": "Q=600\\ \\text{C}",
+   "hint": "<p>\\(Q=It\\), with \\(t\\) in seconds.</p>",
+   "solution": "<p>\\(Q=2.50(240)=600\\) C.</p>"
+  },
+  {
+   "id": "w112-current-02",
+   "topic": "w112-current",
+   "difficulty": 1,
+   "title": "Ohm’s law and power",
+   "prompt": "<p>A 48.0 Ω resistor is connected across 12.0 V. Find the current and the power dissipated.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "current",
+     "value": "0.25",
+     "tol": 0.0025,
+     "unit": "A"
+    },
+    {
+     "kind": "number",
+     "label": "power",
+     "value": "3",
+     "tol": 0.03,
+     "unit": "W"
+    }
+   ],
+   "answerTex": "I=0.250\\ \\text{A},\\quad P=3.00\\ \\text{W}",
+   "hint": "<p>\\(I=V/R\\) and \\(P=IV\\).</p>",
+   "solution": "<p>\\(I=\\dfrac{12.0}{48.0}=0.250\\) A. \\(P=IV=3.00\\) W.</p>"
+  },
+  {
+   "id": "w112-current-03",
+   "topic": "w112-current",
+   "difficulty": 2,
+   "title": "Resistance of a wire",
+   "prompt": "<p>Find the resistance of 25.0 m of copper wire of diameter 1.00 mm. The resistivity of copper is \\(1.68\\times10^{-8}\\ \\Omega\\cdot\\text{m}\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.534761",
+     "tol": 0.00535,
+     "unit": "Ω"
+    }
+   ],
+   "answerTex": "R=0.535\\ \\Omega",
+   "hint": "<p>\\(R=\\rho L/A\\), where \\(A=\\pi r^2\\) uses the radius, 0.500 mm.</p>",
+   "solution": "<p>\\(A=\\pi(0.500\\times10^{-3})^2=7.85\\times10^{-7}\\ \\text{m}^2\\).</p><p>\\(R=\\dfrac{1.68\\times10^{-8}(25.0)}{7.85\\times10^{-7}}=0.535\\ \\Omega\\).</p>"
+  },
+  {
+   "id": "w112-current-04",
+   "topic": "w112-current",
+   "difficulty": 2,
+   "title": "A battery with internal resistance",
+   "prompt": "<p>A battery with EMF 9.00 V and internal resistance 0.500 Ω is connected to a 4.00 Ω resistor. Find the current, the terminal voltage and the power delivered to the resistor.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "current",
+     "value": "2",
+     "tol": 0.02,
+     "unit": "A"
+    },
+    {
+     "kind": "number",
+     "label": "terminal voltage",
+     "value": "8",
+     "tol": 0.08,
+     "unit": "V"
+    },
+    {
+     "kind": "number",
+     "label": "power",
+     "value": "16",
+     "tol": 0.16,
+     "unit": "W"
+    }
+   ],
+   "answerTex": "I=2.00\\ \\text{A},\\quad V=8.00\\ \\text{V},\\quad P=16.0\\ \\text{W}",
+   "hint": "<p>The internal resistance is in series with the load: \\(I=\\mathcal E/(R+r)\\). The terminal voltage is \\(\\mathcal E-Ir\\).</p>",
+   "solution": "<p>\\(I=\\dfrac{9.00}{4.50}=2.00\\) A. \\(V=9.00-2.00(0.500)=8.00\\) V. \\(P=I^2R=16.0\\) W.</p>"
+  },
+  {
+   "id": "w112-current-05",
+   "topic": "w112-current",
+   "difficulty": 3,
+   "title": "A space heater",
+   "prompt": "<p>A heater is rated 1500 W at 120 V. Find its resistance, the current it draws, and the energy it uses in 3.00 hours, in kWh.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "resistance",
+     "value": "9.6",
+     "tol": 0.096,
+     "unit": "Ω"
+    },
+    {
+     "kind": "number",
+     "label": "current",
+     "value": "12.5",
+     "tol": 0.125,
+     "unit": "A"
+    },
+    {
+     "kind": "number",
+     "label": "energy",
+     "value": "4.5",
+     "tol": 0.045,
+     "unit": "kWh"
+    }
+   ],
+   "answerTex": "R=9.60\\ \\Omega,\\quad I=12.5\\ \\text{A},\\quad4.50\\ \\text{kWh}",
+   "hint": "<p>\\(P=V^2/R=IV\\). Energy = power × time.</p>",
+   "solution": "<p>\\(R=\\dfrac{120^2}{1500}=9.60\\ \\Omega\\). \\(I=\\dfrac{1500}{120}=12.5\\) A. Energy \\(=1.50\\ \\text{kW}\\times3.00\\ \\text{h}=4.50\\) kWh.</p>"
+  },
+  {
+   "id": "w112-circuits-01",
+   "topic": "w112-circuits",
+   "difficulty": 1,
+   "title": "Resistors in series",
+   "prompt": "<p>Resistors of 10.0 Ω, 20.0 Ω and 30.0 Ω are connected in series across 12.0 V. Find the current and the voltage across the 20.0 Ω resistor.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "current",
+     "value": "0.2",
+     "tol": 0.002,
+     "unit": "A"
+    },
+    {
+     "kind": "number",
+     "label": "voltage",
+     "value": "4",
+     "tol": 0.04,
+     "unit": "V"
+    }
+   ],
+   "answerTex": "I=0.200\\ \\text{A},\\quad V_{20}=4.00\\ \\text{V}",
+   "hint": "<p>Series resistances add, and the same current flows through each.</p>",
+   "solution": "<p>\\(R=60.0\\ \\Omega\\), \\(I=\\dfrac{12.0}{60.0}=0.200\\) A. \\(V_{20}=IR=4.00\\) V.</p>"
+  },
+  {
+   "id": "w112-circuits-02",
+   "topic": "w112-circuits",
+   "difficulty": 2,
+   "title": "Resistors in parallel",
+   "prompt": "<p>A 6.00 Ω and a 12.0 Ω resistor are connected in parallel across 24.0 V. Find the equivalent resistance and the total current from the source.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "equivalent resistance",
+     "value": "4",
+     "tol": 0.04,
+     "unit": "Ω"
+    },
+    {
+     "kind": "number",
+     "label": "total current",
+     "value": "6",
+     "tol": 0.06,
+     "unit": "A"
+    }
+   ],
+   "answerTex": "R_{eq}=4.00\\ \\Omega,\\quad I=6.00\\ \\text{A}",
+   "hint": "<p>\\(\\dfrac1{R_{eq}}=\\dfrac1{R_1}+\\dfrac1{R_2}\\).</p>",
+   "solution": "<p>\\(R_{eq}=\\dfrac{6.00(12.0)}{18.0}=4.00\\ \\Omega\\). \\(I=\\dfrac{24.0}{4.00}=6.00\\) A (4.00 A through the 6.00 Ω and 2.00 A through the 12.0 Ω).</p>"
+  },
+  {
+   "id": "w112-circuits-03",
+   "topic": "w112-circuits",
+   "difficulty": 2,
+   "title": "A series-parallel combination",
+   "prompt": "<p>A 4.00 Ω resistor is in series with a parallel pair, 6.00 Ω and 3.00 Ω. The combination is connected to an 18.0 V battery. Find the current from the battery and the current through the 3.00 Ω resistor.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "battery current",
+     "value": "3",
+     "tol": 0.03,
+     "unit": "A"
+    },
+    {
+     "kind": "number",
+     "label": "current in 3.00 Ω",
+     "value": "2",
+     "tol": 0.02,
+     "unit": "A"
+    }
+   ],
+   "answerTex": "I=3.00\\ \\text{A},\\quad I_3=2.00\\ \\text{A}",
+   "hint": "<p>Reduce the parallel pair first, then find the voltage across it.</p>",
+   "solution": "<p>Parallel pair: \\(\\dfrac{6.00(3.00)}{9.00}=2.00\\ \\Omega\\). Total: \\(6.00\\ \\Omega\\). \\(I=\\dfrac{18.0}{6.00}=3.00\\) A.</p><p>Voltage across the pair: \\(3.00(2.00)=6.00\\) V, so \\(I_3=\\dfrac{6.00}{3.00}=2.00\\) A.</p>"
+  },
+  {
+   "id": "w112-circuits-04",
+   "topic": "w112-circuits",
+   "difficulty": 3,
+   "title": "Two batteries, two loops",
+   "prompt": "<p>Two branches are connected in parallel with a third. Branch 1 is a 12.0 V battery in series with 2.00 Ω. Branch 2 is a 6.00 V battery in series with 4.00 Ω. Branch 3 is a 3.00 Ω resistor. Both batteries have their positive terminals toward the same node. Find the current through the 3.00 Ω resistor and the current through the 12.0 V battery.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "current in 3.00 Ω",
+     "value": "2.30769",
+     "tol": 0.0231,
+     "unit": "A"
+    },
+    {
+     "kind": "number",
+     "label": "current in the 12.0 V battery",
+     "value": "2.53846",
+     "tol": 0.0254,
+     "unit": "A"
+    }
+   ],
+   "answerTex": "I_3=2.31\\ \\text{A},\\quad I_1=2.54\\ \\text{A}",
+   "hint": "<p>Let \\(V\\) be the potential of the top node relative to the bottom one. The junction rule gives \\(\\dfrac{12.0-V}{2.00}+\\dfrac{6.00-V}{4.00}=\\dfrac V{3.00}\\).</p>",
+   "solution": "<p>Multiply by 12: \\(6(12.0-V)+3(6.00-V)=4V\\Rightarrow90.0=13V\\Rightarrow V=6.92\\) V.</p><p>\\(I_3=\\dfrac{6.92}{3.00}=2.31\\) A. \\(I_1=\\dfrac{12.0-6.92}{2.00}=2.54\\) A.</p><p>Branch 2: \\(\\dfrac{6.00-6.92}{4.00}=-0.231\\) A. The minus sign means current flows backward through the 6.00 V battery, charging it.</p>"
+  },
+  {
+   "id": "w112-circuits-05",
+   "topic": "w112-circuits",
+   "difficulty": 2,
+   "title": "Charging a capacitor",
+   "prompt": "<p>An uncharged 50.0 μF capacitor is charged through a 20.0 kΩ resistor from a 12.0 V source. Find the time constant and the capacitor voltage after 2.00 s.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "time constant",
+     "value": "1",
+     "tol": 0.01,
+     "unit": "s"
+    },
+    {
+     "kind": "number",
+     "label": "voltage at 2.00 s",
+     "value": "10.376",
+     "tol": 0.104,
+     "unit": "V"
+    }
+   ],
+   "answerTex": "\\tau=1.00\\ \\text{s},\\quad V_C=10.4\\ \\text{V}",
+   "hint": "<p>\\(\\tau=RC\\) and \\(V_C(t)=\\mathcal E\\left(1-e^{-t/\\tau}\\right)\\).</p>",
+   "solution": "<p>\\(\\tau=(20.0\\times10^3)(50.0\\times10^{-6})=1.00\\) s.</p><p>\\(V_C=12.0\\left(1-e^{-2.00}\\right)=12.0(0.865)=10.4\\) V.</p>"
+  },
+  {
+   "id": "w112-circuits-06",
+   "topic": "w112-circuits",
+   "difficulty": 3,
+   "title": "Discharge to ten percent",
+   "prompt": "<p>A 220 μF capacitor discharges through a 4.70 kΩ resistor. How long does it take for the charge to fall to 10.0% of its initial value?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2.38087",
+     "tol": 0.0238,
+     "unit": "s"
+    }
+   ],
+   "answerTex": "t=2.38\\ \\text{s}",
+   "hint": "<p>\\(q=q_0e^{-t/RC}\\). Set \\(q/q_0=0.100\\) and take logs.</p>",
+   "solution": "<p>\\(\\tau=RC=(4.70\\times10^3)(220\\times10^{-6})=1.034\\) s.</p><p>\\(t=\\tau\\ln10=1.034(2.303)=2.38\\) s.</p>"
+  },
+  {
+   "id": "w112-circuits-07",
+   "topic": "w112-circuits",
+   "difficulty": 2,
+   "title": "A voltmeter that changes the answer",
+   "prompt": "<p>Two 10.0 kΩ resistors are in series across 12.0 V. A voltmeter with an internal resistance of 10.0 kΩ is connected across one of them. What does it read?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "4",
+     "tol": 0.04,
+     "unit": "V"
+    }
+   ],
+   "answerTex": "4.00\\ \\text{V}",
+   "hint": "<p>The voltmeter is a resistor in parallel with the one it measures.</p>",
+   "solution": "<p>Resistor and meter in parallel: 5.00 kΩ. This is in series with the other 10.0 kΩ, so the reading is \\(12.0\\times\\dfrac{5.00}{15.0}=4.00\\) V, not the 6.00 V you would expect without the meter. A good voltmeter has a resistance much larger than the circuit\\u2019s.</p>"
+  }
+ ]
+}

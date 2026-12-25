@@ -232,5 +232,115 @@ export const WINTER = [
    "guide": 10,
    "formulas": 7
   }
+ },
+ {
+  "num": "112",
+  "name": "Physics II",
+  "tab": "Physics II",
+  "long": "Physics II",
+  "midScope": "Oscillations, waves, charge, current, DC circuits",
+  "describe": "Oscillations and waves, then electricity and magnetism: charge, current and DC circuits in the first half; electric field and potential, magnetic fields and electromagnetic induction in the second.",
+  "source": {
+   "label": "Queen’s academic calendar, APSC 112",
+   "url": "https://www.queensu.ca/academic-calendar/search/?P=APSC+112"
+  },
+  "note": "The order of topics follows the calendar description; your section may teach them in a different order.",
+  "widget": "rc",
+  "topics": [
+   {
+    "key": "w112-shm",
+    "name": "Oscillations",
+    "half": "mid",
+    "blurb": "Simple harmonic motion: springs, pendulums, energy."
+   },
+   {
+    "key": "w112-waves",
+    "name": "Waves",
+    "half": "mid",
+    "blurb": "Travelling waves, wave speed on a string, standing waves and harmonics."
+   },
+   {
+    "key": "w112-charge",
+    "name": "Electric charge and Coulomb’s law",
+    "half": "mid",
+    "blurb": "Quantised charge and the force between point charges."
+   },
+   {
+    "key": "w112-current",
+    "name": "Current, resistance and EMF",
+    "half": "mid",
+    "blurb": "Ohm’s law, resistivity, power and internal resistance."
+   },
+   {
+    "key": "w112-circuits",
+    "name": "DC circuits and measurements",
+    "half": "mid",
+    "blurb": "Series and parallel, Kirchhoff’s rules, RC circuits, meters."
+   },
+   {
+    "key": "w112-field",
+    "name": "Electric field",
+    "half": "final",
+    "blurb": "Fields of point charges, superposition, and charges moving in a uniform field."
+   },
+   {
+    "key": "w112-potential",
+    "name": "Electric potential",
+    "half": "final",
+    "blurb": "Potential, potential energy, and the link between V and E."
+   },
+   {
+    "key": "w112-magforce",
+    "name": "Magnetic fields and forces",
+    "half": "final",
+    "blurb": "Forces on moving charges and on current-carrying wires; circular motion; torque on a loop."
+   },
+   {
+    "key": "w112-magsource",
+    "name": "Sources of magnetic field",
+    "half": "final",
+    "blurb": "Long wires, loops and solenoids; forces between wires."
+   },
+   {
+    "key": "w112-induction",
+    "name": "Electromagnetic induction",
+    "half": "final",
+    "blurb": "Flux, Faraday’s law, Lenz’s law, motional EMF and generators."
+   }
+  ],
+  "exams": [
+   {
+    "id": "w112m1",
+    "slug": "m1",
+    "track": "mid",
+    "title": "Practice Midterm",
+    "level": "standard",
+    "basis": "First-half topics",
+    "lede": "Six multiple-choice questions and five long answers on oscillations, waves, charge, current and DC circuits.",
+    "marks": 34,
+    "questions": 11,
+    "minutes": 90,
+    "parts": 25
+   },
+   {
+    "id": "w112f1",
+    "slug": "f1",
+    "track": "final",
+    "title": "Practice Final",
+    "level": "standard",
+    "basis": "Whole course, cumulative",
+    "lede": "Eight multiple-choice questions and seven long answers across the whole course.",
+    "marks": 47,
+    "questions": 15,
+    "minutes": 150,
+    "parts": 29
+   }
+  ],
+  "counts": {
+   "mid": 27,
+   "final": 27,
+   "guide": 10,
+   "formulas": 8
+  }
  }
 ];

@@ -1,0 +1,598 @@
+{
+ "version": 1,
+ "course": "APSC 112",
+ "scope": "final",
+ "topics": [
+  {
+   "key": "w112-field",
+   "name": "Electric field"
+  },
+  {
+   "key": "w112-potential",
+   "name": "Electric potential"
+  },
+  {
+   "key": "w112-magforce",
+   "name": "Magnetic fields and forces"
+  },
+  {
+   "key": "w112-magsource",
+   "name": "Sources of magnetic field"
+  },
+  {
+   "key": "w112-induction",
+   "name": "Electromagnetic induction"
+  }
+ ],
+ "problems": [
+  {
+   "id": "w112-field-01",
+   "topic": "w112-field",
+   "difficulty": 1,
+   "title": "Field of a point charge",
+   "prompt": "<p>Find the magnitude of the electric field 0.300 m from a +5.00 nC point charge.</p><p class=\"small muted\">Use \\(k=8.99\\times10^9\\ \\text{N·m}^2/\\text{C}^2\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "499.444",
+     "tol": 4.99,
+     "unit": "N/C"
+    }
+   ],
+   "answerTex": "E=499\\ \\text{N/C}",
+   "hint": "<p>\\(E=k|q|/r^2\\).</p>",
+   "solution": "<p>\\(E=\\dfrac{8.99\\times10^9(5.00\\times10^{-9})}{(0.300)^2}=499\\) N/C, pointing away from the charge.</p>"
+  },
+  {
+   "id": "w112-field-02",
+   "topic": "w112-field",
+   "difficulty": 2,
+   "title": "An electron in a field",
+   "prompt": "<p>An electron is in a uniform electric field of \\(2.00\\times10^4\\) N/C. Find the magnitude of the force on it and of its acceleration.</p><p class=\"small muted\">Use \\(e=1.602\\times10^{-19}\\) C and \\(m_e=9.109\\times10^{-31}\\) kg.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "force",
+     "value": "3.204e-15",
+     "tol": 3.2e-17,
+     "unit": "N"
+    },
+    {
+     "kind": "number",
+     "label": "acceleration",
+     "value": "3.5174e+15",
+     "tol": 35200000000000.0,
+     "unit": "m/s²"
+    }
+   ],
+   "answerTex": "F=3.20\\times10^{-15}\\ \\text{N},\\quad a=3.52\\times10^{15}\\ \\text{m/s}^2",
+   "hint": "<p>\\(F=|q|E\\) and \\(a=F/m\\).</p>",
+   "solution": "<p>\\(F=(1.602\\times10^{-19})(2.00\\times10^4)=3.20\\times10^{-15}\\) N, opposite to the field because the charge is negative.</p><p>\\(a=\\dfrac{3.20\\times10^{-15}}{9.109\\times10^{-31}}=3.52\\times10^{15}\\ \\text{m/s}^2\\).</p>"
+  },
+  {
+   "id": "w112-field-03",
+   "topic": "w112-field",
+   "difficulty": 2,
+   "title": "Between opposite charges",
+   "prompt": "<p>A +4.00 nC charge is at \\(x=0\\) and a −4.00 nC charge is at \\(x=0.200\\) m. Find the magnitude of the electric field at the midpoint.</p><p class=\"small muted\">Use \\(k=8.99\\times10^9\\ \\text{N·m}^2/\\text{C}^2\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "7192",
+     "tol": 71.9,
+     "unit": "N/C"
+    }
+   ],
+   "answerTex": "E=7.19\\times10^3\\ \\text{N/C, toward }+x",
+   "hint": "<p>The field points away from the positive charge and toward the negative one. At the midpoint both point the same way.</p>",
+   "solution": "<p>Each charge is 0.100 m away: \\(E_1=E_2=\\dfrac{k(4.00\\times10^{-9})}{(0.100)^2}=3596\\) N/C, both toward \\(+x\\).</p><p>\\(E=7.19\\times10^3\\) N/C.</p>"
+  },
+  {
+   "id": "w112-field-04",
+   "topic": "w112-field",
+   "difficulty": 3,
+   "title": "On the bisector of a dipole",
+   "prompt": "<p>Charges of +6.00 nC and −6.00 nC are 0.080 m apart on the \\(x\\)-axis, the positive one on the left. Find the magnitude of the field at a point 0.030 m above the midpoint.</p><p class=\"small muted\">Use \\(k=8.99\\times10^9\\ \\text{N·m}^2/\\text{C}^2\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "34521.6",
+     "tol": 345.0,
+     "unit": "N/C"
+    }
+   ],
+   "answerTex": "E=3.45\\times10^4\\ \\text{N/C, toward }+x",
+   "hint": "<p>Each charge is \\(\\sqrt{0.040^2+0.030^2}=0.050\\) m from the point. The vertical components cancel; the horizontal ones add.</p>",
+   "solution": "<p>Each field: \\(\\dfrac{k(6.00\\times10^{-9})}{(0.050)^2}=2.16\\times10^4\\) N/C.</p><p>Horizontal component of each: \\(\\times\\dfrac{0.040}{0.050}\\). Net: \\(2(2.16\\times10^4)(0.800)=3.45\\times10^4\\) N/C, pointing from the positive side toward the negative side.</p>"
+  },
+  {
+   "id": "w112-field-05",
+   "topic": "w112-field",
+   "difficulty": 3,
+   "title": "Deflection between plates",
+   "prompt": "<p>An electron enters the region between two parallel plates moving horizontally at \\(3.00\\times10^6\\) m/s. The field between the plates is 1500 N/C, vertical, and the plates are 4.00 cm long. How far has the electron been deflected vertically when it leaves?</p><p class=\"small muted\">Use \\(e=1.602\\times10^{-19}\\) C and \\(m_e=9.109\\times10^{-31}\\) kg.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2.34493",
+     "tol": 0.0234,
+     "unit": "cm"
+    }
+   ],
+   "answerTex": "y=2.34\\ \\text{cm}",
+   "hint": "<p>This is projectile motion with \\(a=eE/m\\) in place of \\(g\\). The horizontal velocity is constant, so it sets the time.</p>",
+   "solution": "<p>\\(a=\\dfrac{eE}m=\\dfrac{(1.602\\times10^{-19})(1500)}{9.109\\times10^{-31}}=2.64\\times10^{14}\\ \\text{m/s}^2\\).</p><p>\\(t=\\dfrac{0.0400}{3.00\\times10^6}=1.33\\times10^{-8}\\) s.</p><p>\\(y=\\tfrac12at^2=\\tfrac12(2.64\\times10^{14})(1.33\\times10^{-8})^2=0.0234\\) m \\(=2.34\\) cm.</p>"
+  },
+  {
+   "id": "w112-potential-01",
+   "topic": "w112-potential",
+   "difficulty": 1,
+   "title": "Potential of a point charge",
+   "prompt": "<p>Find the electric potential 0.150 m from a +3.00 nC point charge (taking \\(V=0\\) far away).</p><p class=\"small muted\">Use \\(k=8.99\\times10^9\\ \\text{N·m}^2/\\text{C}^2\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "179.8",
+     "tol": 1.8,
+     "unit": "V"
+    }
+   ],
+   "answerTex": "V=180\\ \\text{V}",
+   "hint": "<p>\\(V=kq/r\\). No square on \\(r\\), and the sign of \\(q\\) is kept.</p>",
+   "solution": "<p>\\(V=\\dfrac{8.99\\times10^9(3.00\\times10^{-9})}{0.150}=180\\) V.</p>"
+  },
+  {
+   "id": "w112-potential-02",
+   "topic": "w112-potential",
+   "difficulty": 2,
+   "title": "A proton accelerated from rest",
+   "prompt": "<p>A proton is accelerated from rest through a potential difference of 2500 V. Find its final speed.</p><p class=\"small muted\">Use \\(e=1.602\\times10^{-19}\\) C and \\(m_p=1.673\\times10^{-27}\\) kg.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "691940",
+     "tol": 6920.0,
+     "unit": "m/s"
+    }
+   ],
+   "answerTex": "v=6.92\\times10^5\\ \\text{m/s}",
+   "hint": "<p>Energy conservation: \\(qV=\\tfrac12mv^2\\).</p>",
+   "solution": "<p>\\(v=\\sqrt{\\dfrac{2eV}{m_p}}=\\sqrt{\\dfrac{2(1.602\\times10^{-19})(2500)}{1.673\\times10^{-27}}}=6.92\\times10^5\\) m/s.</p>"
+  },
+  {
+   "id": "w112-potential-03",
+   "topic": "w112-potential",
+   "difficulty": 2,
+   "title": "Field between parallel plates",
+   "prompt": "<p>Two parallel plates 5.00 mm apart have a potential difference of 120 V. Find the electric field between them, and the work done by the field on a +2.00 nC charge that moves from the positive plate to the negative plate.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "field",
+     "value": "24000",
+     "tol": 240.0,
+     "unit": "V/m"
+    },
+    {
+     "kind": "number",
+     "label": "work",
+     "value": "2.4e-07",
+     "tol": 2.4e-09,
+     "unit": "J"
+    }
+   ],
+   "answerTex": "E=2.40\\times10^4\\ \\text{V/m},\\quad W=2.40\\times10^{-7}\\ \\text{J}",
+   "hint": "<p>For a uniform field \\(E=V/d\\). The work done by the field is \\(q\\,\\Delta V\\).</p>",
+   "solution": "<p>\\(E=\\dfrac{120}{5.00\\times10^{-3}}=2.40\\times10^4\\) V/m.</p><p>\\(W=qV=(2.00\\times10^{-9})(120)=2.40\\times10^{-7}\\) J.</p>"
+  },
+  {
+   "id": "w112-potential-04",
+   "topic": "w112-potential",
+   "difficulty": 2,
+   "title": "Potential from two charges",
+   "prompt": "<p>Point P is 0.100 m from a +2.00 nC charge and 0.200 m from a −2.50 nC charge. Find the potential at P.</p><p class=\"small muted\">Use \\(k=8.99\\times10^9\\ \\text{N·m}^2/\\text{C}^2\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "67.425",
+     "tol": 0.674,
+     "unit": "V"
+    }
+   ],
+   "answerTex": "V=67.4\\ \\text{V}",
+   "hint": "<p>Potential is a scalar: add \\(kq/r\\) for each charge with its sign. No components.</p>",
+   "solution": "<p>\\(V=k\\left(\\dfrac{2.00\\times10^{-9}}{0.100}-\\dfrac{2.50\\times10^{-9}}{0.200}\\right)=8.99\\times10^9(7.50\\times10^{-9})=67.4\\) V.</p>"
+  },
+  {
+   "id": "w112-potential-05",
+   "topic": "w112-potential",
+   "difficulty": 3,
+   "title": "Energy to assemble three charges",
+   "prompt": "<p>Three +2.00 μC charges sit at the corners of an equilateral triangle of side 0.300 m. Find the electric potential energy of the arrangement.</p><p class=\"small muted\">Use \\(k=8.99\\times10^9\\ \\text{N·m}^2/\\text{C}^2\\).</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.3596",
+     "tol": 0.0036,
+     "unit": "J"
+    }
+   ],
+   "answerTex": "U=0.360\\ \\text{J}",
+   "hint": "<p>Add \\(kq_iq_j/r_{ij}\\) once for each pair. There are three pairs, all the same.</p>",
+   "solution": "<p>\\(U=3\\cdot\\dfrac{k(2.00\\times10^{-6})^2}{0.300}=3(0.120)=0.360\\) J. Positive: work had to be done to push the charges together.</p>"
+  },
+  {
+   "id": "w112-potential-06",
+   "topic": "w112-potential",
+   "difficulty": 2,
+   "title": "A parallel-plate capacitor",
+   "prompt": "<p>A parallel-plate capacitor has plate area \\(0.0200\\ \\text{m}^2\\) and a 1.00 mm air gap. Find its capacitance in pF and the charge on it, in nC, when connected to 12.0 V. Use \\(\\varepsilon_0=8.854\\times10^{-12}\\) F/m.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "capacitance",
+     "value": "177.08",
+     "tol": 1.77,
+     "unit": "pF"
+    },
+    {
+     "kind": "number",
+     "label": "charge",
+     "value": "2.12496",
+     "tol": 0.0212,
+     "unit": "nC"
+    }
+   ],
+   "answerTex": "C=177\\ \\text{pF},\\quad Q=2.12\\ \\text{nC}",
+   "hint": "<p>\\(C=\\varepsilon_0A/d\\) and \\(Q=CV\\).</p>",
+   "solution": "<p>\\(C=\\dfrac{8.854\\times10^{-12}(0.0200)}{1.00\\times10^{-3}}=1.77\\times10^{-10}\\) F \\(=177\\) pF.</p><p>\\(Q=CV=(1.771\\times10^{-10})(12.0)=2.12\\times10^{-9}\\) C \\(=2.12\\) nC.</p>"
+  },
+  {
+   "id": "w112-magforce-01",
+   "topic": "w112-magforce",
+   "difficulty": 1,
+   "title": "Force on a moving proton",
+   "prompt": "<p>A proton moves at \\(3.00\\times10^5\\) m/s perpendicular to a 0.500 T magnetic field. Find the magnitude of the force on it. Use \\(e=1.602\\times10^{-19}\\) C.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "2.403e-14",
+     "tol": 2.4e-16,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "F=2.40\\times10^{-14}\\ \\text{N}",
+   "hint": "<p>\\(F=|q|vB\\sin\\theta\\), with \\(\\theta=90°\\).</p>",
+   "solution": "<p>\\(F=(1.602\\times10^{-19})(3.00\\times10^5)(0.500)=2.40\\times10^{-14}\\) N.</p>"
+  },
+  {
+   "id": "w112-magforce-02",
+   "topic": "w112-magforce",
+   "difficulty": 2,
+   "title": "An electron going in circles",
+   "prompt": "<p>An electron moves at \\(2.00\\times10^6\\) m/s perpendicular to a 1.50 mT field. Find the radius of its path, in mm, and the period of the motion, in ns.</p><p class=\"small muted\">Use \\(e=1.602\\times10^{-19}\\) C and \\(m_e=9.109\\times10^{-31}\\) kg.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "radius",
+     "value": "7.58136",
+     "tol": 0.0758,
+     "unit": "mm"
+    },
+    {
+     "kind": "number",
+     "label": "period",
+     "value": "23.8175",
+     "tol": 0.238,
+     "unit": "ns"
+    }
+   ],
+   "answerTex": "r=7.58\\ \\text{mm},\\quad T=23.8\\ \\text{ns}",
+   "hint": "<p>The magnetic force is the centripetal force: \\(evB=mv^2/r\\). The period is \\(2\\pi r/v\\).</p>",
+   "solution": "<p>\\(r=\\dfrac{mv}{eB}=\\dfrac{(9.109\\times10^{-31})(2.00\\times10^6)}{(1.602\\times10^{-19})(1.50\\times10^{-3})}=7.58\\times10^{-3}\\) m.</p><p>\\(T=\\dfrac{2\\pi m}{eB}=2.38\\times10^{-8}\\) s \\(=23.8\\) ns. The period does not depend on the speed.</p>"
+  },
+  {
+   "id": "w112-magforce-03",
+   "topic": "w112-magforce",
+   "difficulty": 2,
+   "title": "Force on a wire",
+   "prompt": "<p>A 0.250 m length of wire carries 8.00 A at 60.0° to a 0.300 T field. Find the force on it.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.519615",
+     "tol": 0.0052,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "F=0.520\\ \\text{N}",
+   "hint": "<p>\\(F=ILB\\sin\\theta\\).</p>",
+   "solution": "<p>\\(F=8.00(0.250)(0.300)\\sin60.0°=0.520\\) N, perpendicular to both the wire and the field.</p>"
+  },
+  {
+   "id": "w112-magforce-04",
+   "topic": "w112-magforce",
+   "difficulty": 2,
+   "title": "A velocity selector",
+   "prompt": "<p>In a velocity selector, an electric field of \\(4.00\\times10^4\\) V/m is crossed with a magnetic field of 0.0500 T. What speed must a charged particle have to pass straight through?</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "800000",
+     "tol": 8000.0,
+     "unit": "m/s"
+    }
+   ],
+   "answerTex": "v=8.00\\times10^5\\ \\text{m/s}",
+   "hint": "<p>The particle goes straight when the electric and magnetic forces balance: \\(qE=qvB\\).</p>",
+   "solution": "<p>\\(v=\\dfrac EB=\\dfrac{4.00\\times10^4}{0.0500}=8.00\\times10^5\\) m/s, whatever the charge or mass.</p>"
+  },
+  {
+   "id": "w112-magforce-05",
+   "topic": "w112-magforce",
+   "difficulty": 3,
+   "title": "Torque on a coil",
+   "prompt": "<p>A rectangular coil of 50 turns, 0.100 m by 0.200 m, carries 2.00 A in a 0.400 T field. Find the torque on it (a) when the plane of the coil is parallel to the field and (b) when the normal to the coil makes 30.0° with the field.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "(a)",
+     "value": "0.8",
+     "tol": 0.008,
+     "unit": "N·m"
+    },
+    {
+     "kind": "number",
+     "label": "(b)",
+     "value": "0.4",
+     "tol": 0.004,
+     "unit": "N·m"
+    }
+   ],
+   "answerTex": "\\text{(a) }0.800\\ \\text{N·m}\\qquad\\text{(b) }0.400\\ \\text{N·m}",
+   "hint": "<p>\\(\\tau=NIAB\\sin\\theta\\), where \\(\\theta\\) is the angle between the field and the <em>normal</em> to the coil.</p>",
+   "solution": "<p>\\(NIAB=50(2.00)(0.0200)(0.400)=0.800\\) N·m.</p><p>(a) Plane parallel to the field means the normal is at 90°: \\(\\tau=0.800\\) N·m. (b) \\(\\tau=0.800\\sin30.0°=0.400\\) N·m.</p>"
+  },
+  {
+   "id": "w112-magsource-01",
+   "topic": "w112-magsource",
+   "difficulty": 1,
+   "title": "Field of a long wire",
+   "prompt": "<p>Find the magnetic field 5.00 cm from a long straight wire carrying 15.0 A.</p><p class=\"small muted\">Use \\(\\mu_0=4\\pi\\times10^{-7}\\) T·m/A.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "6e-05",
+     "tol": 6e-07,
+     "unit": "T"
+    }
+   ],
+   "answerTex": "B=6.00\\times10^{-5}\\ \\text{T}",
+   "hint": "<p>\\(B=\\dfrac{\\mu_0I}{2\\pi r}\\).</p>",
+   "solution": "<p>\\(B=\\dfrac{(4\\pi\\times10^{-7})(15.0)}{2\\pi(0.0500)}=6.00\\times10^{-5}\\) T, circling the wire.</p>"
+  },
+  {
+   "id": "w112-magsource-02",
+   "topic": "w112-magsource",
+   "difficulty": 2,
+   "title": "Force between parallel wires",
+   "prompt": "<p>Two long parallel wires 2.00 cm apart each carry 20.0 A in the same direction. Find the force on a 1.50 m length of one of them.</p><p class=\"small muted\">Use \\(\\mu_0=4\\pi\\times10^{-7}\\) T·m/A.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "0.006",
+     "tol": 6e-05,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "F=6.00\\times10^{-3}\\ \\text{N (attractive)}",
+   "hint": "<p>One wire sits in the field of the other: \\(F=\\dfrac{\\mu_0I_1I_2L}{2\\pi d}\\).</p>",
+   "solution": "<p>\\(F=\\dfrac{(4\\pi\\times10^{-7})(20.0)(20.0)(1.50)}{2\\pi(0.0200)}=6.00\\times10^{-3}\\) N. Parallel currents attract.</p>"
+  },
+  {
+   "id": "w112-magsource-03",
+   "topic": "w112-magsource",
+   "difficulty": 2,
+   "title": "Inside a solenoid",
+   "prompt": "<p>A solenoid 0.400 m long has 800 turns and carries 3.00 A. Find the magnetic field inside it, in mT.</p><p class=\"small muted\">Use \\(\\mu_0=4\\pi\\times10^{-7}\\) T·m/A.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "7.53982",
+     "tol": 0.0754,
+     "unit": "mT"
+    }
+   ],
+   "answerTex": "B=7.54\\ \\text{mT}",
+   "hint": "<p>\\(B=\\mu_0nI\\), where \\(n\\) is the number of turns per metre.</p>",
+   "solution": "<p>\\(n=\\dfrac{800}{0.400}=2000\\ \\text{m}^{-1}\\). \\(B=(4\\pi\\times10^{-7})(2000)(3.00)=7.54\\times10^{-3}\\) T.</p>"
+  },
+  {
+   "id": "w112-magsource-04",
+   "topic": "w112-magsource",
+   "difficulty": 2,
+   "title": "Centre of a current loop",
+   "prompt": "<p>A single circular loop of radius 6.00 cm carries 5.00 A. Find the field at its centre, in μT.</p><p class=\"small muted\">Use \\(\\mu_0=4\\pi\\times10^{-7}\\) T·m/A.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "52.3599",
+     "tol": 0.524,
+     "unit": "μT"
+    }
+   ],
+   "answerTex": "B=52.4\\ \\mu\\text{T}",
+   "hint": "<p>\\(B=\\dfrac{\\mu_0I}{2R}\\) at the centre of a loop.</p>",
+   "solution": "<p>\\(B=\\dfrac{(4\\pi\\times10^{-7})(5.00)}{2(0.0600)}=5.24\\times10^{-5}\\) T \\(=52.4\\ \\mu\\)T.</p>"
+  },
+  {
+   "id": "w112-magsource-05",
+   "topic": "w112-magsource",
+   "difficulty": 3,
+   "title": "Two wires, one null point",
+   "prompt": "<p>Two long parallel wires 10.0 cm apart carry 6.00 A and 4.00 A in the same direction. Find the field at the point midway between them, and the distance from the 6.00 A wire to the point between them where the field is zero.</p><p class=\"small muted\">Use \\(\\mu_0=4\\pi\\times10^{-7}\\) T·m/A.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "field at the midpoint",
+     "value": "8e-06",
+     "tol": 8e-08,
+     "unit": "T"
+    },
+    {
+     "kind": "number",
+     "label": "distance to the null point",
+     "value": "6",
+     "tol": 0.06,
+     "unit": "cm"
+    }
+   ],
+   "answerTex": "B=8.00\\times10^{-6}\\ \\text{T},\\quad x=6.00\\ \\text{cm}",
+   "hint": "<p>Between parallel currents in the same direction, the two fields point opposite ways, so they subtract.</p>",
+   "solution": "<p>Midpoint (5.00 cm from each): \\(B=\\dfrac{\\mu_0}{2\\pi(0.0500)}(6.00-4.00)=8.00\\times10^{-6}\\) T.</p><p>Zero field: \\(\\dfrac{6.00}x=\\dfrac{4.00}{10.0-x}\\Rightarrow60.0-6.00x=4.00x\\Rightarrow x=6.00\\) cm, nearer the weaker current.</p>"
+  },
+  {
+   "id": "w112-induction-01",
+   "topic": "w112-induction",
+   "difficulty": 1,
+   "title": "Magnetic flux",
+   "prompt": "<p>A flat loop of area \\(0.0400\\ \\text{m}^2\\) sits in a 0.250 T field. Find the flux through it (a) when the field is perpendicular to the loop and (b) when the normal to the loop makes 60.0° with the field.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "(a)",
+     "value": "0.01",
+     "tol": 0.0001,
+     "unit": "Wb"
+    },
+    {
+     "kind": "number",
+     "label": "(b)",
+     "value": "0.005",
+     "tol": 5e-05,
+     "unit": "Wb"
+    }
+   ],
+   "answerTex": "\\text{(a) }0.0100\\ \\text{Wb}\\qquad\\text{(b) }5.00\\times10^{-3}\\ \\text{Wb}",
+   "hint": "<p>\\(\\Phi=BA\\cos\\theta\\), with \\(\\theta\\) measured from the normal.</p>",
+   "solution": "<p>(a) \\(\\Phi=0.250(0.0400)=0.0100\\) Wb. (b) \\(\\Phi=0.0100\\cos60.0°=5.00\\times10^{-3}\\) Wb.</p>"
+  },
+  {
+   "id": "w112-induction-02",
+   "topic": "w112-induction",
+   "difficulty": 2,
+   "title": "Faraday’s law for a coil",
+   "prompt": "<p>A 200-turn coil of area \\(0.0150\\ \\text{m}^2\\) is perpendicular to a field that rises steadily from 0.100 T to 0.500 T in 0.200 s. Find the magnitude of the induced EMF.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "6",
+     "tol": 0.06,
+     "unit": "V"
+    }
+   ],
+   "answerTex": "\\mathcal E=6.00\\ \\text{V}",
+   "hint": "<p>\\(|\\mathcal E|=N\\dfrac{\\Delta\\Phi}{\\Delta t}=NA\\dfrac{\\Delta B}{\\Delta t}\\).</p>",
+   "solution": "<p>\\(\\mathcal E=200(0.0150)\\dfrac{0.400}{0.200}=6.00\\) V.</p>"
+  },
+  {
+   "id": "w112-induction-03",
+   "topic": "w112-induction",
+   "difficulty": 2,
+   "title": "A rod on rails",
+   "prompt": "<p>A 0.500 m rod slides at 4.00 m/s along rails in a 0.600 T field perpendicular to the circuit. The rails are joined by a 3.00 Ω resistor. Find the EMF, the current, and the force needed to keep the rod moving at constant speed.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "EMF",
+     "value": "1.2",
+     "tol": 0.012,
+     "unit": "V"
+    },
+    {
+     "kind": "number",
+     "label": "current",
+     "value": "0.4",
+     "tol": 0.004,
+     "unit": "A"
+    },
+    {
+     "kind": "number",
+     "label": "force",
+     "value": "0.12",
+     "tol": 0.0012,
+     "unit": "N"
+    }
+   ],
+   "answerTex": "\\mathcal E=1.20\\ \\text{V},\\quad I=0.400\\ \\text{A},\\quad F=0.120\\ \\text{N}",
+   "hint": "<p>Motional EMF: \\(\\mathcal E=BLv\\). The induced current feels a force \\(ILB\\) that opposes the motion.</p>",
+   "solution": "<p>\\(\\mathcal E=0.600(0.500)(4.00)=1.20\\) V. \\(I=\\dfrac{1.20}{3.00}=0.400\\) A.</p><p>\\(F=ILB=0.400(0.500)(0.600)=0.120\\) N. Check with power: \\(Fv=0.480\\) W \\(=I^2R\\). ✓</p>"
+  },
+  {
+   "id": "w112-induction-04",
+   "topic": "w112-induction",
+   "difficulty": 2,
+   "title": "Lenz’s law",
+   "prompt": "<p>A bar magnet is pushed, north pole first, toward a conducting ring. Seen from the side the magnet is on, which way does the induced current flow in the ring while the magnet approaches?</p>",
+   "fields": [
+    {
+     "kind": "choice",
+     "options": [
+      "Counterclockwise",
+      "Clockwise",
+      "There is no induced current",
+      "It alternates direction"
+     ],
+     "answer": 0
+    }
+   ],
+   "answerTex": "\\text{counterclockwise}",
+   "hint": "<p>The induced current makes a field that opposes the <em>change</em> in flux. The flux away from the magnet, through the ring, is increasing.</p>",
+   "solution": "<p>The magnet\\u2019s field through the ring points away from the magnet and is getting stronger. The induced field must point back toward the magnet. By the right-hand rule, a field toward you needs a counterclockwise current. The ring acts like a magnet with its north pole facing the incoming north pole, and repels it.</p>"
+  },
+  {
+   "id": "w112-induction-05",
+   "topic": "w112-induction",
+   "difficulty": 3,
+   "title": "A generator",
+   "prompt": "<p>A generator coil has 100 turns of area \\(0.0300\\ \\text{m}^2\\) and rotates at 60.0 Hz in a 0.200 T field. Find the peak EMF.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "value": "226.195",
+     "tol": 2.26,
+     "unit": "V"
+    }
+   ],
+   "answerTex": "\\mathcal E_{\\max}=226\\ \\text{V}",
+   "hint": "<p>\\(\\Phi=BA\\cos\\omega t\\), so \\(\\mathcal E=NBA\\omega\\sin\\omega t\\). The peak is \\(NBA\\omega\\) with \\(\\omega=2\\pi f\\).</p>",
+   "solution": "<p>\\(\\omega=2\\pi(60.0)=377\\) rad/s. \\(\\mathcal E_{\\max}=100(0.200)(0.0300)(377)=226\\) V.</p>"
+  },
+  {
+   "id": "w112-induction-06",
+   "topic": "w112-induction",
+   "difficulty": 3,
+   "title": "A field that grows as t squared",
+   "prompt": "<p>A circular loop of radius 0.100 m and resistance 2.00 Ω is perpendicular to a field \\(B(t)=0.300\\,t^2\\) (tesla, with \\(t\\) in seconds). At \\(t=2.00\\) s, find the induced EMF in mV and the current in mA.</p>",
+   "fields": [
+    {
+     "kind": "number",
+     "label": "EMF",
+     "value": "37.6991",
+     "tol": 0.377,
+     "unit": "mV"
+    },
+    {
+     "kind": "number",
+     "label": "current",
+     "value": "18.8496",
+     "tol": 0.188,
+     "unit": "mA"
+    }
+   ],
+   "answerTex": "\\mathcal E=37.7\\ \\text{mV},\\quad I=18.8\\ \\text{mA}",
+   "hint": "<p>\\(|\\mathcal E|=A\\dfrac{dB}{dt}\\), and \\(\\dfrac{dB}{dt}=0.600\\,t\\).</p>",
+   "solution": "<p>\\(A=\\pi(0.100)^2=0.0314\\ \\text{m}^2\\). At \\(t=2.00\\) s, \\(\\dfrac{dB}{dt}=1.20\\) T/s.</p><p>\\(\\mathcal E=0.0314(1.20)=0.0377\\) V \\(=37.7\\) mV. \\(I=\\dfrac{\\mathcal E}R=18.8\\) mA.</p>"
+  }
+ ]
+}

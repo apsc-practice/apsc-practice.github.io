@@ -115,6 +115,22 @@ export const WIDGETS = {
         readouts: [['A', `[ ${fmt(p.a)}  ${fmt(p.b)} ;  ${fmt(p.c)}  ${fmt(p.d)} ]`], ['det A (area factor)', fmt(det), Math.abs(det) < 1e-9 ? 'neg' : ''], ['eigenvalues', eig]] };
     },
   },
+  // APSC 112: the exponential approach of a capacitor, and what the time constant means.
+  rc: {
+    title: 'Charging and discharging through a resistor',
+    intro: 'The time constant τ = RC sets the pace. After one τ a charging capacitor has reached 63% of the supply voltage, and a discharging one has fallen to 37%. The time axis is fixed, so a larger R or C visibly slows the curve.',
+    selects: [{ k: 'mode', label: 'Mode', options: [['up', 'Charging'], ['down', 'Discharging']], v: 'up' }],
+    controls: [{ k: 'R', label: 'R (kΩ)', min: 1, max: 100, step: 1, v: 20 }, { k: 'C', label: 'C (μF)', min: 10, max: 500, step: 10, v: 100 }, { k: 'E', label: 'ε (V)', min: 1, max: 24, step: 0.5, v: 12 }],
+    draw(p) {
+      const tau = p.R * 1e3 * p.C * 1e-6;
+      const F = frame({ x: [0, 20], y: [0, 25] });
+      const V = (t) => (p.mode === 'up' ? p.E * (1 - Math.exp(-t / tau)) : p.E * Math.exp(-t / tau));
+      let svg = F.grid({ xl: 't (s)', yl: 'V across C (V)' }) + F.line(0, p.E, 20, p.E, 'dash') + F.text(20, p.E, `ε = ${fmt(p.E)} V`, 'end', -6, -6) + F.curve(V, 'c2');
+      if (tau <= 20) svg += F.line(tau, 0, tau, V(tau), 'probe') + F.dot(tau, V(tau), 'd2') + F.text(tau, V(tau), 'τ', 'start', 8, p.mode === 'up' ? 14 : -8);
+      return { svg, legend: [['c2', 'voltage across the capacitor']],
+        readouts: [['τ = RC', `${fmt(tau)} s`], ['V at t = τ', `${fmt(V(tau))} V`], [p.mode === 'up' ? 'time to reach 99%' : 'time to fall to 1%', `${fmt(tau * Math.log(100))} s`], ['current at t = 0', `${fmt(p.E / p.R)} mA`]] };
+    },
+  },
 };
 
 // Build one widget inside host. Returns a cleanup function.

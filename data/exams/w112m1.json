@@ -1,0 +1,633 @@
+{
+ "id": "w112m1",
+ "title": "Practice Midterm",
+ "level": "standard",
+ "levelLabel": "Original practice paper",
+ "basis": "First-half topics",
+ "minutes": 90,
+ "totalMarks": 34,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 1,
+   "title": "Mass on a spring",
+   "topics": [
+    "w112-shm"
+   ],
+   "statement": "<p>A 0.400 kg mass oscillates on a spring with \\(k=90.0\\) N/m. Its period is:</p>",
+   "solution": "<p>\\(T=2\\pi\\sqrt{m/k}=2\\pi\\sqrt{0.400/90.0}=0.419\\) s.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w112-shm",
+     "prompt": "",
+     "answerTex": "0.419\\ \\text{s}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "0.419 s",
+        "0.209 s",
+        "2.39 s",
+        "0.0279 s",
+        "0.838 s"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 1,
+   "title": "Wave speed",
+   "topics": [
+    "w112-waves"
+   ],
+   "statement": "<p>A wave is described by \\(y=0.050\\sin(2.0x-50t)\\) in SI units. Its speed is:</p>",
+   "solution": "<p>\\(v=\\omega/k=50/2.0=25\\) m/s.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w112-waves",
+     "prompt": "",
+     "answerTex": "25\\ \\text{m/s}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "25 m/s",
+        "0.040 m/s",
+        "100 m/s",
+        "3.1 m/s",
+        "7.96 m/s"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 1,
+   "title": "Scaling Coulomb’s law",
+   "topics": [
+    "w112-charge"
+   ],
+   "statement": "<p>Two point charges exert a force \\(F\\) on each other. One charge is tripled and the distance between them is doubled. The new force is \\(F\\) multiplied by:</p>",
+   "solution": "<p>\\(F\\propto q_1q_2/r^2\\): the factor is \\(3/2^2=0.75\\).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w112-charge",
+     "prompt": "",
+     "answerTex": "0.75",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "0.75",
+        "1.5",
+        "3",
+        "0.375",
+        "6"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 1,
+   "title": "Stretching a wire",
+   "topics": [
+    "w112-current"
+   ],
+   "statement": "<p>A wire is drawn out to twice its original length with no change in volume. Its resistance is multiplied by:</p>",
+   "solution": "<p>\\(R=\\rho L/A\\). Doubling \\(L\\) at constant volume halves \\(A\\), so \\(R\\) is multiplied by \\(2\\div\\tfrac12=4\\).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w112-current",
+     "prompt": "",
+     "answerTex": "4",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "4",
+        "2",
+        "0.5",
+        "0.25",
+        "1"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 1,
+   "title": "Three identical resistors",
+   "topics": [
+    "w112-circuits"
+   ],
+   "statement": "<p>Two identical resistors \\(R\\) are connected in parallel, and the pair is in series with a third identical resistor. The equivalent resistance is:</p>",
+   "solution": "<p>The parallel pair is \\(R/2\\); in series with \\(R\\) that makes \\(1.5R\\).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w112-circuits",
+     "prompt": "",
+     "answerTex": "1.5R",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "1.5R",
+        "3R",
+        "0.67R",
+        "2R",
+        "0.33R"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 1,
+   "title": "Time constant",
+   "topics": [
+    "w112-circuits"
+   ],
+   "statement": "<p>A 3.00 μF capacitor charges through a 2.00 MΩ resistor. The time constant is:</p>",
+   "solution": "<p>\\(\\tau=RC=(2.00\\times10^6)(3.00\\times10^{-6})=6.00\\) s.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w112-circuits",
+     "prompt": "",
+     "answerTex": "6.00\\ \\text{s}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "6.00 s",
+        "0.667 s",
+        "1.50 s",
+        "6.00 ms",
+        "0.167 s"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 5,
+   "title": "Block on a spring",
+   "topics": [
+    "w112-shm"
+   ],
+   "statement": "<p>A 0.300 kg block on a frictionless surface is attached to a spring with \\(k=120\\) N/m. It is pulled 0.0500 m from equilibrium and released from rest.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The angular frequency. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The maximum speed. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The speed when the block is 0.0300 m from equilibrium. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>The total energy of the oscillation. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(\\omega=\\sqrt{k/m}=\\sqrt{120/0.300}=20.0\\) rad/s.</p><p>(b) \\(v_{\\max}=A\\omega=0.0500(20.0)=1.00\\) m/s.</p><p>(c) \\(v=\\omega\\sqrt{A^2-x^2}=20.0\\sqrt{0.0025-0.0009}=20.0(0.0400)=0.800\\) m/s.</p><p>(d) \\(E=\\tfrac12kA^2=\\tfrac12(120)(0.0500)^2=0.150\\) J.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> method shown and the correct final answer. (b) <span class=\"mpt\">1</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer. (d) <span class=\"mpt\">1</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": "<p>Released from rest means the release point is the amplitude. Energy conservation gives the speed at any position without needing the time.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1,
+     "topic": "w112-shm",
+     "prompt": "The angular frequency.",
+     "answerTex": "20.0\\ \\text{rad/s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "20",
+       "tol": 0.2,
+       "unit": "rad/s"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "w112-shm",
+     "prompt": "The maximum speed.",
+     "answerTex": "1.00\\ \\text{m/s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1",
+       "tol": 0.01,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w112-shm",
+     "prompt": "The speed when the block is 0.0300 m from equilibrium.",
+     "answerTex": "0.800\\ \\text{m/s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.8",
+       "tol": 0.008,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1,
+     "topic": "w112-shm",
+     "prompt": "The total energy of the oscillation.",
+     "answerTex": "0.150\\ \\text{J}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.15",
+       "tol": 0.0015,
+       "unit": "J"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 5,
+   "title": "A string fixed at both ends",
+   "topics": [
+    "w112-waves"
+   ],
+   "statement": "<p>A string 1.20 m long has a mass of 6.00 g and is held under 50.0 N of tension between two fixed ends.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The wave speed on the string. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The fundamental frequency. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The wavelength of the third harmonic. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(\\mu=\\dfrac{0.00600}{1.20}=5.00\\times10^{-3}\\) kg/m. \\(v=\\sqrt{50.0/\\mu}=100\\) m/s.</p><p>(b) \\(f_1=\\dfrac v{2L}=\\dfrac{100}{2.40}=41.7\\) Hz.</p><p>(c) \\(\\lambda_3=\\dfrac{2L}3=0.800\\) m.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">1</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w112-waves",
+     "prompt": "The wave speed on the string.",
+     "answerTex": "100\\ \\text{m/s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "100",
+       "tol": 1.0,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w112-waves",
+     "prompt": "The fundamental frequency.",
+     "answerTex": "41.7\\ \\text{Hz}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "41.6667",
+       "tol": 0.417,
+       "unit": "Hz"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "w112-waves",
+     "prompt": "The wavelength of the third harmonic.",
+     "answerTex": "0.800\\ \\text{m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.8",
+       "tol": 0.008,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 6,
+   "title": "Forces from two charges",
+   "topics": [
+    "w112-charge"
+   ],
+   "statement": "<p>Three charges are fixed in the \\(xy\\)-plane: \\(q_1=+5.00\\) μC at the origin, \\(q_2=-2.00\\) μC at \\((0.300\\ \\text{m},0)\\) and \\(q_3=+3.00\\) μC at \\((0,0.400\\ \\text{m})\\). Consider the net force on \\(q_1\\).</p><p class=\"small muted\">Use \\(k=8.99\\times10^9\\ \\text{N·m}^2/\\text{C}^2\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The magnitude of its \\(x\\)-component. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The magnitude of its \\(y\\)-component. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The magnitude of the net force. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>The angle of the net force below the \\(+x\\) axis. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(q_2\\) attracts \\(q_1\\) toward \\(+x\\): \\(\\dfrac{k(5.00)(2.00)\\times10^{-12}}{(0.300)^2}=0.999\\) N.</p><p>(b) \\(q_3\\) repels \\(q_1\\) toward \\(-y\\): \\(\\dfrac{k(5.00)(3.00)\\times10^{-12}}{(0.400)^2}=0.843\\) N.</p><p>(c) \\(\\sqrt{0.999^2+0.843^2}=1.31\\) N. (d) \\(\\tan^{-1}\\dfrac{0.843}{0.999}=40.2°\\) below the \\(+x\\) axis.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">1</span> method shown and the correct final answer. (d) <span class=\"mpt\">1</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w112-charge",
+     "prompt": "The magnitude of its \\(x\\)-component.",
+     "answerTex": "0.999\\ \\text{N}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.998889",
+       "tol": 0.00999,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w112-charge",
+     "prompt": "The magnitude of its \\(y\\)-component.",
+     "answerTex": "0.843\\ \\text{N}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.842813",
+       "tol": 0.00843,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "w112-charge",
+     "prompt": "The magnitude of the net force.",
+     "answerTex": "1.31\\ \\text{N}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.30695",
+       "tol": 0.0131,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1,
+     "topic": "w112-charge",
+     "prompt": "The angle of the net force below the \\(+x\\) axis.",
+     "answerTex": "40.2°",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "40.156",
+       "tol": 0.402,
+       "unit": "°"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 6,
+   "title": "A real battery and three resistors",
+   "topics": [
+    "w112-circuits"
+   ],
+   "statement": "<p>A battery with EMF 12.0 V and internal resistance 1.00 Ω is connected to \\(R_1=3.00\\ \\Omega\\) in series with a parallel pair, \\(R_2=6.00\\ \\Omega\\) and \\(R_3=12.0\\ \\Omega\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The current from the battery. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The terminal voltage of the battery. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The current through \\(R_2\\). <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>The power dissipated in \\(R_1\\). <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>(a) Parallel pair: \\(\\dfrac{6.00(12.0)}{18.0}=4.00\\ \\Omega\\). Total: \\(1.00+3.00+4.00=8.00\\ \\Omega\\). \\(I=1.50\\) A.</p><p>(b) \\(V=\\mathcal E-Ir=12.0-1.50=10.5\\) V.</p><p>(c) Voltage across the pair: \\(1.50(4.00)=6.00\\) V, so \\(I_2=1.00\\) A.</p><p>(d) \\(P_1=I^2R_1=(1.50)^2(3.00)=6.75\\) W.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">1</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer. (d) <span class=\"mpt\">1</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w112-circuits",
+     "prompt": "The current from the battery.",
+     "answerTex": "1.50\\ \\text{A}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.5",
+       "tol": 0.015,
+       "unit": "A"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "w112-circuits",
+     "prompt": "The terminal voltage of the battery.",
+     "answerTex": "10.5\\ \\text{V}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "10.5",
+       "tol": 0.105,
+       "unit": "V"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w112-circuits",
+     "prompt": "The current through \\(R_2\\).",
+     "answerTex": "1.00\\ \\text{A}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1",
+       "tol": 0.01,
+       "unit": "A"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1,
+     "topic": "w112-circuits",
+     "prompt": "The power dissipated in \\(R_1\\).",
+     "answerTex": "6.75\\ \\text{W}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "6.75",
+       "tol": 0.0675,
+       "unit": "W"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 6,
+   "title": "Charging through a resistor",
+   "topics": [
+    "w112-circuits"
+   ],
+   "statement": "<p>An uncharged 100 μF capacitor is connected in series with a 50.0 kΩ resistor and a 9.00 V battery at \\(t=0\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The time constant. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The capacitor voltage at \\(t=5.00\\) s. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The time at which the capacitor voltage reaches 6.00 V. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>The current at \\(t=0\\), in mA. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(\\tau=RC=5.00\\) s.</p><p>(b) \\(V_C=9.00(1-e^{-1})=5.69\\) V.</p><p>(c) \\(6.00=9.00(1-e^{-t/\\tau})\\Rightarrow e^{-t/\\tau}=\\tfrac13\\Rightarrow t=5.00\\ln3=5.49\\) s.</p><p>(d) At \\(t=0\\) the capacitor has no voltage, so all 9.00 V is across the resistor: \\(I=\\dfrac{9.00}{50.0\\times10^3}=1.80\\times10^{-4}\\) A.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer. (d) <span class=\"mpt\">1</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": "<p>After one time constant a charging capacitor has reached 63% of its final voltage. That is a quick check on any RC answer.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1,
+     "topic": "w112-circuits",
+     "prompt": "The time constant.",
+     "answerTex": "5.00\\ \\text{s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "5",
+       "tol": 0.05,
+       "unit": "s"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w112-circuits",
+     "prompt": "The capacitor voltage at \\(t=5.00\\) s.",
+     "answerTex": "5.69\\ \\text{V}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "5.68909",
+       "tol": 0.0569,
+       "unit": "V"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w112-circuits",
+     "prompt": "The time at which the capacitor voltage reaches 6.00 V.",
+     "answerTex": "5.49\\ \\text{s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "5.49306",
+       "tol": 0.0549,
+       "unit": "s"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1,
+     "topic": "w112-circuits",
+     "prompt": "The current at \\(t=0\\), in mA.",
+     "answerTex": "0.180\\ \\text{mA}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.18",
+       "tol": 0.0018,
+       "unit": "mA"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  }
+ ]
+}

@@ -61,11 +61,15 @@ export function sigFigTol(v) {
 }
 
 function numbersMatch(user, expected, raw, tol) {
+  // Round-off slack is measured against max(1, |expected|). For very small answers (a force of
+  // 3e-15 N, a charge of 1.6e-19 C) that would accept anything near zero, so below 1e-6 the
+  // slack is measured against the answer itself.
+  const scale = expected !== 0 && Math.abs(expected) < 1e-6 ? Math.abs(expected) : Math.max(1, Math.abs(expected));
   if (isPlainDecimal(raw)) {
     const t = tol ?? sigFigTol(expected);
-    return Math.abs(user - expected) <= t + 1e-12 * Math.max(1, Math.abs(expected));
+    return Math.abs(user - expected) <= t + 1e-12 * scale;
   }
-  return Math.abs(user - expected) <= 1e-9 * Math.max(1, Math.abs(expected));
+  return Math.abs(user - expected) <= 1e-9 * scale;
 }
 
 const blank = (s) => s === undefined || s === null || String(s).trim() === '';

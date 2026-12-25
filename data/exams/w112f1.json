@@ -1,0 +1,770 @@
+{
+ "id": "w112f1",
+ "title": "Practice Final",
+ "level": "standard",
+ "levelLabel": "Original practice paper",
+ "basis": "Whole course, cumulative",
+ "minutes": 150,
+ "totalMarks": 47,
+ "pdf": null,
+ "keyPdf": null,
+ "questions": [
+  {
+   "n": 1,
+   "marks": 1,
+   "title": "Changing the mass",
+   "topics": [
+    "w112-shm"
+   ],
+   "statement": "<p>The mass on a spring is replaced by one four times as heavy. The period is multiplied by:</p>",
+   "solution": "<p>\\(T=2\\pi\\sqrt{m/k}\\propto\\sqrt m\\), so the period doubles.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w112-shm",
+     "prompt": "",
+     "answerTex": "2",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "2",
+        "4",
+        "0.5",
+        "1.41",
+        "1"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "marks": 1,
+   "title": "Third harmonic",
+   "topics": [
+    "w112-waves"
+   ],
+   "statement": "<p>A string 0.900 m long, fixed at both ends, vibrates in its third harmonic. The wavelength is:</p>",
+   "solution": "<p>\\(\\lambda_n=2L/n=1.80/3=0.600\\) m.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w112-waves",
+     "prompt": "",
+     "answerTex": "0.600\\ \\text{m}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "0.600 m",
+        "0.300 m",
+        "1.80 m",
+        "0.900 m",
+        "2.70 m"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "marks": 1,
+   "title": "Parallel resistors",
+   "topics": [
+    "w112-circuits"
+   ],
+   "statement": "<p>The equivalent resistance of a 12.0 Ω and a 4.00 Ω resistor in parallel is:</p>",
+   "solution": "<p>\\(\\dfrac{12.0(4.00)}{16.0}=3.00\\ \\Omega\\), smaller than either resistor.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w112-circuits",
+     "prompt": "",
+     "answerTex": "3.00\\ \\Omega",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "3.00 Ω",
+        "16.0 Ω",
+        "8.00 Ω",
+        "0.333 Ω",
+        "48.0 Ω"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "marks": 1,
+   "title": "Field and distance",
+   "topics": [
+    "w112-field"
+   ],
+   "statement": "<p>The electric field at distance \\(r\\) from a point charge is \\(E\\). At distance \\(2r\\) it is \\(E\\) multiplied by:</p>",
+   "solution": "<p>\\(E\\propto1/r^2\\), so doubling the distance divides the field by 4.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w112-field",
+     "prompt": "",
+     "answerTex": "0.25",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "0.25",
+        "0.5",
+        "2",
+        "4",
+        "1"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "marks": 1,
+   "title": "Work and potential",
+   "topics": [
+    "w112-potential"
+   ],
+   "statement": "<p>How much work is needed to move a +2.00 μC charge from a point at 50 V to a point at 200 V?</p>",
+   "solution": "<p>\\(W=q\\,\\Delta V=(2.00\\times10^{-6})(150)=3.00\\times10^{-4}\\) J.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w112-potential",
+     "prompt": "",
+     "answerTex": "3.00\\times10^{-4}\\ \\text{J}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "3.00 × 10⁻⁴ J",
+        "7.50 × 10⁻⁵ J",
+        "1.33 × 10⁻⁸ J",
+        "300 J",
+        "3.00 × 10⁻⁶ J"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "marks": 1,
+   "title": "Direction of a magnetic force",
+   "topics": [
+    "w112-magforce"
+   ],
+   "statement": "<p>A proton moves in the \\(+x\\) direction through a magnetic field that points in the \\(+y\\) direction. The magnetic force on it points along:</p>",
+   "solution": "<p>\\(\\mathbf F=q\\mathbf v\\times\\mathbf B\\). \\(\\hat x\\times\\hat y=\\hat z\\), and the charge is positive, so the force is along \\(+z\\). For an electron it would be \\(-z\\).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w112-magforce",
+     "prompt": "",
+     "answerTex": "+z",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "+z",
+        "−z",
+        "+y",
+        "−x",
+        "There is no force"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "marks": 1,
+   "title": "Scaling the field of a wire",
+   "topics": [
+    "w112-magsource"
+   ],
+   "statement": "<p>The field at a distance \\(r\\) from a long straight wire is \\(B\\). The current is doubled and the distance is tripled. The new field is \\(B\\) multiplied by:</p>",
+   "solution": "<p>\\(B\\propto I/r\\): the factor is \\(2/3=0.667\\).</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w112-magsource",
+     "prompt": "",
+     "answerTex": "0.667",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "0.667",
+        "1.5",
+        "6",
+        "0.167",
+        "0.222"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "marks": 1,
+   "title": "Lenz’s law",
+   "topics": [
+    "w112-induction"
+   ],
+   "statement": "<p>A bar magnet is dropped, north pole down, toward a horizontal copper ring. Viewed from above, the current induced in the ring while the magnet approaches is:</p>",
+   "solution": "<p>The magnet\\u2019s field through the ring points down and is growing. The induced field must point up, and by the right-hand rule an upward field needs a counterclockwise current seen from above.</p>",
+   "marking": "<p><span class=\"mpt\">1</span> for the correct option.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "whole",
+     "label": "Answer",
+     "marks": 1,
+     "topic": "w112-induction",
+     "prompt": "",
+     "answerTex": "\\text{counterclockwise}",
+     "fields": [
+      {
+       "kind": "choice",
+       "options": [
+        "Counterclockwise",
+        "Clockwise",
+        "Zero",
+        "Clockwise, then zero"
+       ],
+       "answer": 0
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "marks": 6,
+   "title": "A two-loop circuit",
+   "topics": [
+    "w112-circuits"
+   ],
+   "statement": "<p>Three branches join the same two nodes. Branch 1: a 10.0 V battery in series with 2.00 Ω. Branch 2: a 4.00 V battery in series with 1.00 Ω. Branch 3: a 5.00 Ω resistor. Both batteries have their positive terminals toward the top node.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The current through the 5.00 Ω resistor. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The current through the 10.0 V battery. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The magnitude of the current through the 4.00 V battery. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>The power dissipated in the 5.00 Ω resistor. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>Let \\(V\\) be the potential of the top node. Junction rule: \\(\\dfrac{10.0-V}{2.00}+\\dfrac{4.00-V}{1.00}=\\dfrac V{5.00}\\).</p><p>Multiply by 10: \\(50.0-5V+40.0-10V=2V\\Rightarrow V=\\dfrac{90.0}{17}=5.29\\) V.</p><p>(a) \\(I_3=\\dfrac{5.29}{5.00}=1.06\\) A. (b) \\(I_1=\\dfrac{10.0-5.29}{2.00}=2.35\\) A.</p><p>(c) \\(I_2=\\dfrac{4.00-5.29}{1.00}=-1.29\\) A: 1.29 A flows backward through the 4.00 V battery. Check: \\(2.35-1.29=1.06\\). ✓</p><p>(d) \\(P=\\dfrac{V^2}{R}=\\dfrac{(5.29)^2}{5.00}=5.61\\) W.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">1</span> method shown and the correct final answer. (d) <span class=\"mpt\">1</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": "<p>With only two nodes, one unknown (the node voltage) does the job of two loop equations. A negative branch current just means the arrow you assumed is backward.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w112-circuits",
+     "prompt": "The current through the 5.00 Ω resistor.",
+     "answerTex": "1.06\\ \\text{A}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.05882",
+       "tol": 0.0106,
+       "unit": "A"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w112-circuits",
+     "prompt": "The current through the 10.0 V battery.",
+     "answerTex": "2.35\\ \\text{A}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2.35294",
+       "tol": 0.0235,
+       "unit": "A"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 1,
+     "topic": "w112-circuits",
+     "prompt": "The magnitude of the current through the 4.00 V battery.",
+     "answerTex": "1.29\\ \\text{A}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.29412",
+       "tol": 0.0129,
+       "unit": "A"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1,
+     "topic": "w112-circuits",
+     "prompt": "The power dissipated in the 5.00 Ω resistor.",
+     "answerTex": "5.61\\ \\text{W}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "5.60554",
+       "tol": 0.0561,
+       "unit": "W"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "marks": 6,
+   "title": "Field and potential of two charges",
+   "topics": [
+    "w112-field"
+   ],
+   "statement": "<p>A charge \\(q_1=+8.00\\) nC is at \\(x=0\\) and \\(q_2=-2.00\\) nC is at \\(x=0.300\\) m.</p><p class=\"small muted\">Use \\(k=8.99\\times10^9\\ \\text{N·m}^2/\\text{C}^2\\).</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The magnitude of the electric field at \\(x=0.150\\) m. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The point \\(x>0.300\\) m where the field is zero. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The potential at \\(x=0.150\\) m. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) Between the charges both fields point toward \\(+x\\): \\(E=\\dfrac{k(8.00+2.00)\\times10^{-9}}{(0.150)^2}=4.00\\times10^3\\) N/C.</p><p>(b) Beyond \\(q_2\\) the fields oppose: \\(\\dfrac{8.00}{x^2}=\\dfrac{2.00}{(x-0.300)^2}\\Rightarrow\\dfrac x{x-0.300}=2\\Rightarrow x=0.600\\) m.</p><p>(c) \\(V=\\dfrac{k(8.00-2.00)\\times10^{-9}}{0.150}=360\\) V. Potentials add as signed numbers.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w112-field",
+     "prompt": "The magnitude of the electric field at \\(x=0.150\\) m.",
+     "answerTex": "4.00\\times10^3\\ \\text{N/C}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "3995.56",
+       "tol": 40.0,
+       "unit": "N/C"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w112-field",
+     "prompt": "The point \\(x>0.300\\) m where the field is zero.",
+     "answerTex": "0.600\\ \\text{m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.6",
+       "tol": 0.006,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w112-field",
+     "prompt": "The potential at \\(x=0.150\\) m.",
+     "answerTex": "360\\ \\text{V}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "359.6",
+       "tol": 3.6,
+       "unit": "V"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "marks": 5,
+   "title": "An electron between plates",
+   "topics": [
+    "w112-potential"
+   ],
+   "statement": "<p>An electron starts from rest at the negative plate of a pair of parallel plates 2.00 cm apart with 400 V between them.</p><p class=\"small muted\">Use \\(e=1.602\\times10^{-19}\\) C and \\(m_e=9.109\\times10^{-31}\\) kg.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The electric field between the plates. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The kinetic energy of the electron when it reaches the positive plate. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Its speed there. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(E=V/d=400/0.0200=2.00\\times10^4\\) V/m.</p><p>(b) \\(K=eV=(1.602\\times10^{-19})(400)=6.41\\times10^{-17}\\) J (400 eV).</p><p>(c) \\(v=\\sqrt{2K/m_e}=1.19\\times10^7\\) m/s.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">1</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 1,
+     "topic": "w112-potential",
+     "prompt": "The electric field between the plates.",
+     "answerTex": "2.00\\times10^4\\ \\text{V/m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "20000",
+       "tol": 200.0,
+       "unit": "V/m"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w112-potential",
+     "prompt": "The kinetic energy of the electron when it reaches the positive plate.",
+     "answerTex": "6.41\\times10^{-17}\\ \\text{J}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "6.408e-17",
+       "tol": 6.41e-19,
+       "unit": "J"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w112-potential",
+     "prompt": "Its speed there.",
+     "answerTex": "1.19\\times10^7\\ \\text{m/s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.18615e+07",
+       "tol": 119000.0,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "marks": 6,
+   "title": "A mass spectrometer",
+   "topics": [
+    "w112-magforce"
+   ],
+   "statement": "<p>A singly charged ion of mass \\(3.82\\times10^{-26}\\) kg is accelerated from rest through 2000 V and then enters a 0.200 T field perpendicular to its velocity. Use \\(e=1.602\\times10^{-19}\\) C.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The speed of the ion as it enters the field. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The radius of its path in the field. <span class=\"marks\" title=\"3 marks\">[3]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(eV=\\tfrac12mv^2\\Rightarrow v=\\sqrt{\\dfrac{2(1.602\\times10^{-19})(2000)}{3.82\\times10^{-26}}}=1.30\\times10^5\\) m/s.</p><p>(b) \\(r=\\dfrac{mv}{eB}=\\dfrac{(3.82\\times10^{-26})(1.295\\times10^5)}{(1.602\\times10^{-19})(0.200)}=0.154\\) m.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">3</span> method shown and the correct final answer. (b) <span class=\"mpt\">3</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": "<p>Two steps, two principles: energy conservation in the electric field, then circular motion in the magnetic field. The magnetic force does no work, so the speed stays the same inside the field.</p>",
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 3,
+     "topic": "w112-magforce",
+     "prompt": "The speed of the ion as it enters the field.",
+     "answerTex": "1.30\\times10^5\\ \\text{m/s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "129518",
+       "tol": 1300.0,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 3,
+     "topic": "w112-magforce",
+     "prompt": "The radius of its path in the field.",
+     "answerTex": "0.154\\ \\text{m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.154419",
+       "tol": 0.00154,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "marks": 6,
+   "title": "Solenoid and parallel wires",
+   "topics": [
+    "w112-magsource"
+   ],
+   "statement": "<p>Two separate set-ups.</p><p class=\"small muted\">Use \\(\\mu_0=4\\pi\\times10^{-7}\\) T·m/A.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>A solenoid 0.300 m long with 600 turns carries 2.50 A. The field inside it, in mT. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The flux through one turn of that solenoid, radius 1.50 cm, in μWb. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>Two long parallel wires 3.00 cm apart carry 4.00 A and 10.0 A. The force per metre on each. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(B=\\mu_0nI=(4\\pi\\times10^{-7})(2000)(2.50)=6.28\\times10^{-3}\\) T.</p><p>(b) \\(\\Phi=B\\pi r^2=(6.28\\times10^{-3})\\pi(0.0150)^2=4.44\\times10^{-6}\\) Wb.</p><p>(c) \\(\\dfrac FL=\\dfrac{\\mu_0I_1I_2}{2\\pi d}=\\dfrac{(4\\pi\\times10^{-7})(40.0)}{2\\pi(0.0300)}=2.67\\times10^{-4}\\) N/m.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w112-magsource",
+     "prompt": "A solenoid 0.300 m long with 600 turns carries 2.50 A. The field inside it, in mT.",
+     "answerTex": "6.28\\ \\text{mT}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "6.28319",
+       "tol": 0.0628,
+       "unit": "mT"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w112-magsource",
+     "prompt": "The flux through one turn of that solenoid, radius 1.50 cm, in μWb.",
+     "answerTex": "4.44\\ \\mu\\text{Wb}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "4.44132",
+       "tol": 0.0444,
+       "unit": "μWb"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w112-magsource",
+     "prompt": "Two long parallel wires 3.00 cm apart carry 4.00 A and 10.0 A. The force per metre on each.",
+     "answerTex": "2.67\\times10^{-4}\\ \\text{N/m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.000266667",
+       "tol": 2.67e-06,
+       "unit": "N/m"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "marks": 6,
+   "title": "Motional EMF",
+   "topics": [
+    "w112-induction"
+   ],
+   "statement": "<p>A 0.400 m rod slides at 6.00 m/s on rails in a 0.500 T field perpendicular to the circuit. The circuit resistance is 2.40 Ω.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The induced EMF. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The current. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li><li data-label=\"(c)\"><span class=\"li-label\">(c)</span><p>The force needed to keep the rod at constant speed. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(d)\"><span class=\"li-label\">(d)</span><p>The power dissipated in the resistance. <span class=\"marks\" title=\"1 marks\">[1]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(\\mathcal E=BLv=0.500(0.400)(6.00)=1.20\\) V. (b) \\(I=1.20/2.40=0.500\\) A.</p><p>(c) \\(F=ILB=0.500(0.400)(0.500)=0.100\\) N. (d) \\(P=I^2R=0.600\\) W, which equals \\(Fv\\).</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">1</span> method shown and the correct final answer. (c) <span class=\"mpt\">2</span> method shown and the correct final answer. (d) <span class=\"mpt\">1</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w112-induction",
+     "prompt": "The induced EMF.",
+     "answerTex": "1.20\\ \\text{V}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "1.2",
+       "tol": 0.012,
+       "unit": "V"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 1,
+     "topic": "w112-induction",
+     "prompt": "The current.",
+     "answerTex": "0.500\\ \\text{A}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.5",
+       "tol": 0.005,
+       "unit": "A"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 2,
+     "topic": "w112-induction",
+     "prompt": "The force needed to keep the rod at constant speed.",
+     "answerTex": "0.100\\ \\text{N}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.1",
+       "tol": 0.001,
+       "unit": "N"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 1,
+     "topic": "w112-induction",
+     "prompt": "The power dissipated in the resistance.",
+     "answerTex": "0.600\\ \\text{W}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "0.6",
+       "tol": 0.006,
+       "unit": "W"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "marks": 4,
+   "title": "Waves on a wire",
+   "topics": [
+    "w112-waves"
+   ],
+   "statement": "<p>A wire with linear density 4.00 g/m is under 90.0 N of tension.</p>\n<ol class=\"parts\">\n<li data-label=\"(a)\"><span class=\"li-label\">(a)</span><p>The wave speed. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li><li data-label=\"(b)\"><span class=\"li-label\">(b)</span><p>The wavelength of a 60.0 Hz wave on it. <span class=\"marks\" title=\"2 marks\">[2]</span></p></li>\n</ol>",
+   "solution": "<p>(a) \\(v=\\sqrt{T/\\mu}=\\sqrt{90.0/0.00400}=150\\) m/s. (b) \\(\\lambda=v/f=150/60.0=2.50\\) m.</p>",
+   "marking": "<p>(a) <span class=\"mpt\">2</span> method shown and the correct final answer. (b) <span class=\"mpt\">2</span> method shown and the correct final answer.</p>",
+   "verify": null,
+   "insight": null,
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "topic": "w112-waves",
+     "prompt": "The wave speed.",
+     "answerTex": "150\\ \\text{m/s}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "150",
+       "tol": 1.5,
+       "unit": "m/s"
+      }
+     ],
+     "selfMark": false
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "topic": "w112-waves",
+     "prompt": "The wavelength of a 60.0 Hz wave on it.",
+     "answerTex": "2.50\\ \\text{m}",
+     "fields": [
+      {
+       "kind": "number",
+       "value": "2.5",
+       "tol": 0.025,
+       "unit": "m"
+      }
+     ],
+     "selfMark": false
+    }
+   ]
+  }
+ ]
+}
